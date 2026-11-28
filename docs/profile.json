@@ -1,5 +1,5 @@
 {
-  "_note": "Default profile and preferences for the site. Edit on GitHub to change what every visitor sees; the Customize page overrides these privately in one browser.",
+  "_note": "Default profile for the site. Edit on GitHub to change what every visitor sees; the Customize page overrides these privately in one browser.",
   "honorific": "Advocate",
   "name": "Rochak Dhungel",
   "role": "Co-Founder, Kanooni Astra",
@@ -30,17 +30,5 @@
   ],
   "focus": "corporate",
   "accent": "#D10000",
-  "theme": "auto",
-  "starters": [
-    "What licences does a new restaurant in Kathmandu need, and in what order?",
-    "Walk me through registering a private limited company in Nepal.",
-    "How do I register a trademark at the Department of Industry, and how long does it take?",
-    "What does an annual compliance calendar look like for a private company?",
-    "How must the 10% service charge in hotels and restaurants be shared with staff?",
-    "What are the FDI rules for a foreign investor opening a restaurant or hotel?",
-    "How do Nepali courts treat damages for breach of a commercial contract?",
-    "What can a business do when a client's cheque bounces?",
-    "Which Supreme Court decisions shape trademark disputes and passing off?",
-    "How do I wind up a private company voluntarily?"
-  ]
+  "theme": "auto"
 }

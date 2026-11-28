@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "com-cheque-not-proof-of-loan-8927",
+    "title": "Decision No. 8927 (NKP 2069): Cheque dishonour and debt – a bounced cheque does not by itself prove a loan",
+    "category": "case",
+    "period": "2069 BS (2013)",
+    "year": 2013,
+    "summary": "A creditor said he had lent Rs 3 million and received two cheques of Rs 1.5 million each that bounced. The Supreme Court held that dishonour for insufficient funds does not by itself prove that the holder lent the amount written on the cheque; the debt must be proved by evidence.",
+    "details": "**Facts.** Karna Bahadur Chand lodged a complaint (जाहेरी) that Karam Singh Bhandari had taken Rs 30,00,000 from him and, when asked to repay, handed over two cheques of Rs 15 lakh each that were returned unpaid for lack of funds. The defence disputed who had actually taken the money. The case came to the Supreme Court on a leave to review (निस्सा) under the Administration of Justice Act 2048.\n\n**Issue.** Does dishonour of a cheque, without more, establish a debt (लेनदेन) equal to its face value?\n\n**Holding.** No. A Division Bench held that the fact a cheque bounced for want of funds does not automatically prove that the payee lent the stated amount to the drawer. A drawer may issue a cheque for many reasons, including lending to the holder. A holder who wants the amount decreed as a debt must prove the loan through evidence. The law does not make the drawer automatically liable to the holder as if for a loan; the court must decide, on the evidence, who is liable to the holder and for how much.\n\n**Principle (translated).** \"The mere fact that a cheque was dishonoured for lack of, or insufficient, funds in the bank does not by itself automatically prove that the payee lent the drawer the amount stated in the cheque.\"\n\n**Significance.** The decision separates the negotiable-instrument consequences of a bounced cheque under the Negotiable Instruments Act 2034 (s.107) from proof of the underlying debt. It sits in some tension with Decision No. 8950 (NKP 2070), which refuses to presume that a complete signed cheque was handed over for nothing; read together, the cheque is strong evidence but not conclusive proof of a loan.\n\n**Practical note.** Lenders should keep a written loan record (कपाली तमसुक or loan agreement) in addition to any security cheque. A borrower facing a cheque claim should put the purpose of the cheque in issue early and lead evidence on it.\n\n**Citation.** NKP 2069, Vol. 54, No. 12, Decision No. 8927; decided 2069/09/17 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/613",
+    "keywords": [
+      "cheque dishonour",
+      "burden of proof",
+      "debt",
+      "Negotiable Instruments Act",
+      "चेक अनादर",
+      "लेनदेन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8927 (NKP 2069, Vol. 54, No. 12)",
+        "url": "https://nkp.gov.np/full_detail/613"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "com-cheque-refer-to-drawer-8950",
+      "com-cheque-must-be-presented-10334"
+    ]
+  },
+  {
+    "id": "com-cheque-refer-to-drawer-8950",
+    "title": "Decision No. 8950 (NKP 2070): Cheque dishonour – 'refer to drawer' means insufficient funds; a signed cheque is not presumed gratuitous",
+    "category": "case",
+    "period": "2069 BS (2012)",
+    "year": 2012,
+    "summary": "A lender sued directors of a brick and tile company over dishonoured cheques. The Supreme Court held that a drawer cannot be presumed to have handed a fully completed, signed cheque to someone he owed nothing, and that a bank return marked 'refer to drawer' raises a judicial presumption of insufficient funds.",
+    "details": "**Facts.** Maheshwar Lal Shrestha had a long acquaintance with the directors and shareholders of D.M. Brick and Tile Factory Pvt. Ltd. and had lent them money from time to time; in 2054 BS they asked him for a loan to run the factory. Cheques issued in repayment were returned unpaid. After the Appellate Court Patan decided against him, the Supreme Court granted leave to review.\n\n**Issue.** What inference follows from a cheque returned 'refer to drawer', and can the drawer say the cheque was simply handed over without any liability?\n\n**Holding.** A Division Bench held that it cannot be accepted that a drawer who has properly drawn a cheque, filled in the amount and date, and signed it, gave it for nothing to a person he did not owe. A bank return 'refer to drawer' supports a judicial presumption (न्यायिक अनुमान) that the account lacked sufficient funds. Directors who issued cheques knowing their account had no balance acted contrary to law, because such conduct undermines trust in the banking system.\n\n**Principle (translated).** \"It cannot be accepted that a drawer who duly drew a cheque, stating the amount and date and signing it, simply gave it to a person to whom he owed nothing.\"\n\n**Significance.** One of the most viewed cheque decisions in the archive. It eases the holder's evidential burden and treats 'refer to drawer' as a recognised banking code for insufficient funds. Read it alongside Decision No. 8927 (NKP 2069), which insists that the underlying debt still be proved.\n\n**Practical note.** Keep the bank's return memo; the reason code matters. Company directors who sign cheques on a company account should not assume that the corporate form shields them from the consequences of issuing a cheque they know will bounce.\n\n**Citation.** NKP 2070, Vol. 55, No. 1, Decision No. 8950; decided 2069/07/16 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/432",
+    "keywords": [
+      "cheque dishonour",
+      "refer to drawer",
+      "presumption",
+      "company directors",
+      "Negotiable Instruments Act s.107A",
+      "चेक अनादर"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8950 (NKP 2070, Vol. 55, No. 1)",
+        "url": "https://nkp.gov.np/full_detail/432"
+      }
+    ],
+    "related": [
+      "com-cheque-not-proof-of-loan-8927",
+      "companies-act-2006"
+    ]
+  },
+  {
+    "id": "com-cheque-must-be-presented-10334",
+    "title": "Decision No. 10334 (NKP 2076): Cheque dishonour – no dishonour unless the cheque is presented in time and refused for lack of funds",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "The Supreme Court held that a cheque is not 'dishonoured' merely because it was given; the holder must present it to the bank within the legal time, and dishonour must be shown by the bank's refusal for insufficient funds.",
+    "details": "**Facts.** Dan Bahadur Prajapati of Bhaktapur brought a cheque-dishonour case (case no. 073-CR-0992) against Raju Thapa over a cheque connected with an earlier land-registration dispute between them. The Bhaktapur District Court and the appellate court ruled against him, and the Supreme Court granted leave to review.\n\n**Issue.** What must the holder prove before the drawer can be held liable for cheque dishonour?\n\n**Holding.** A Division Bench held that the law does not treat a cheque as automatically dishonoured just because it was issued. The holder must present the cheque to the bank for payment, and it must be established that the bank declined payment because the account had insufficient funds. Dishonour arises when the drawee bank does not pay or refuses payment, including when the holder is deprived of payment for lack of funds. The duty to present the cheque within the time limit fixed by law rests on the holder.\n\n**Principle (translated).** \"After the defendant drew a cheque in the plaintiff's name, the duty and responsibility to present it to the bank within the legal time limit belongs to the plaintiff-holder.\"\n\n**Significance.** The decision sets the evidential minimum for a cheque-dishonour claim under the Negotiable Instruments Act 2034: presentment, refusal, and the reason for refusal. A claim built only on possession of an unpaid cheque fails.\n\n**Practical note.** Present the cheque promptly (cheques are generally valid for presentment for a limited period from their date) and obtain the bank's written return memo stating the reason. A holder who sits on a post-dated or stale cheque risks losing the statutory remedy and being left with an ordinary debt claim.\n\n**Citation.** NKP 2076, Vol. 61, No. 8, Decision No. 10334; decided 2076/05/17 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9400",
+    "keywords": [
+      "cheque dishonour",
+      "presentment",
+      "limitation",
+      "holder",
+      "Negotiable Instruments Act",
+      "चेक अनादर",
+      "विनिमेय अधिकारपत्र ऐन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10334 (NKP 2076, Vol. 61, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/9400"
+      }
+    ],
+    "related": [
+      "com-cheque-refer-to-drawer-8950",
+      "com-cheque-not-proof-of-loan-8927",
+      "ref-limitation-periods"
+    ]
+  },
+  {
+    "id": "com-cheque-dishonour-civil-route-10446",
+    "title": "Decision No. 10446 (NKP 2077): Cheque dishonour as a banking offence – choose the remedy that best protects the victim; do not turn a private cheque dispute into a state prosecution",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "A woman who took Rs 18.85 lakh and gave a cheque that bounced was prosecuted by the State as a banking offence. The Supreme Court held that where the law offers both a private (plaintiff-driven) route and a State prosecution, cheque disputes between individuals should normally proceed on the victim's own plaint.",
+    "details": "**Facts.** On a complaint by Ganesh Kumar Rawal, the State prosecuted Nirmala Sodari of Tikapur, Kailali, who had received Rs 17,85,000 and then another Rs 1,00,000 in cash and issued a cheque on her Siddhartha Bank account that was not honoured. The case was prosecuted as a banking offence (बैंकिङ कसुर) and reached the Supreme Court on appeal from the High Court.\n\n**Issue.** When a cheque dispute can be pursued as a civil claim, a private criminal case (दुनियाँवादी फौजदारी) or a State-prosecuted offence (सरकारवादी फौजदारी), which route should be used?\n\n**Holding.** A Division Bench held that where the law leaves several routes open, lawyers and judges should adopt the one that keeps peace in society, regularises dealings between individuals and gives the victim an effective remedy. Unless the law provides otherwise, the court should point to the route that best protects the victim's rights. Where an offence can be pursued privately on the victim's plaint without materially harming the victim's rights, it is not appropriate to convert the dispute into a State prosecution.\n\n**Principle (translated).** \"Where there is duplication of procedure, a criminal-type wrong that can proceed at the instance of a private party may be remedied by the victim's own plaint, and it is not appropriate to run it as a State case.\"\n\n**Significance.** Together with Decision No. 9899 (NKP 2074), this decision narrows the use of the Banking Offence and Punishment Act 2064 for ordinary cheque bounces between individuals and channels them to the Negotiable Instruments Act 2034 (s.107A) and civil recovery.\n\n**Practical note.** A holder of a bounced cheque should generally file under the Negotiable Instruments Act within its time limit rather than rely on a police complaint for a banking offence.\n\n**Citation.** NKP 2077, Vol. 62, No. 2, Decision No. 10446; decided 2076/03/09 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9512",
+    "keywords": [
+      "cheque dishonour",
+      "banking offence",
+      "State case",
+      "private prosecution",
+      "choice of remedy",
+      "बैंकिङ कसुर",
+      "चेक अनादर"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10446 (NKP 2077, Vol. 62, No. 2)",
+        "url": "https://nkp.gov.np/full_detail/9512"
+      }
+    ],
+    "related": [
+      "com-banking-offence-cheque-9899",
+      "com-cheque-must-be-presented-10334"
+    ]
+  },
+  {
+    "id": "com-banking-offence-cheque-9899",
+    "title": "Decision No. 9899 (NKP 2074): Banking Offence and Punishment Act s.3(c) – a bounced cheque alone is not a s.3(c) banking offence",
+    "category": "case",
+    "period": "2073 BS (2016)",
+    "year": 2016,
+    "summary": "A borrower who gave a cheque that bounced was prosecuted for a banking offence under s.3(c) of the Banking Offence and Punishment Act 2064. The Supreme Court held that the s.3(c) offence requires the involvement of both the person drawing the cheque and an employee of the paying bank.",
+    "details": "**Facts.** On the complaint of Apsara Khatiwada, the State prosecuted Gita Sthapit, who had borrowed Rs 3,00,000 in 2070 BS for household and business needs, signed a loan note (कपाली तमसुक) and later gave a cheque that was not paid. The Appellate Court Patan ruled for the defendant and the State appealed.\n\n**Issue.** Does issuing a cheque that bounces, without any participation by bank staff, amount to the offence in s.3(c) of the Banking Offence and Punishment Act 2064 (paying or receiving payment improperly)?\n\n**Holding.** A Division Bench held that the s.3(c) offence is made out only where both the person who writes the cheque and the employee of the bank that pays it are involved. Payment cannot be received until it is made; the clause's wording that payment must not be 'taken or given' makes both sides responsible. Taking a cheque to the bank does not itself produce payment. If either the payer or the receiver is not involved, the s.3(c) offence cannot be established.\n\n**Principle (translated).** \"Taking and giving payment on a cheque are interdependent, and without the involvement of one of the person taking and the person giving payment, the offence under s.3(c) cannot be established.\"\n\n**Significance.** Highly viewed, this decision confines the State-prosecuted banking offence to collusive payment frauds and leaves ordinary cheque bounces to the Negotiable Instruments Act 2034 and civil recovery of the debt. See also Decision No. 10446 (NKP 2077).\n\n**Practical note.** Creditors should not frame a simple dishonoured repayment cheque as a banking offence; the prosecution is likely to fail and limitation on the proper civil or Negotiable Instruments Act claim may run in the meantime.\n\n**Citation.** NKP 2074, Vol. 59, No. 11, Decision No. 9899; decided 2073/05/05 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8950",
+    "keywords": [
+      "banking offence",
+      "Banking Offence and Punishment Act 2064",
+      "cheque",
+      "bank employee",
+      "बैंकिङ कसुर",
+      "चेक"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9899 (NKP 2074, Vol. 59, No. 11)",
+        "url": "https://nkp.gov.np/full_detail/8950"
+      }
+    ],
+    "related": [
+      "com-cheque-dishonour-civil-route-10446",
+      "nepal-rastra-bank-regulator"
+    ]
+  },
+  {
+    "id": "com-kapali-tamsuk-written-terms-8532",
+    "title": "Decision No. 8532 (NKP 2068): Debt (lenden) and loan notes – a clear loan document cannot be varied by oral testimony",
+    "category": "case",
+    "period": "2067 BS (2011)",
+    "year": 2011,
+    "summary": "A Larger Full Bench, convened after a split Full Bench, held that in a pure creditor–debtor dispute arising from a loan note (कपाली तमसुक), the court cannot read the document differently on the basis of oral statements, witness testimony or unrecorded dealings between the parties.",
+    "details": "**Facts.** Dukhani Devi Mahato sued Mahendra Prasad Mahato (also known as Mahanthi) of Sunsari on a loan document. The defendant argued that the money had been part of a different arrangement linked to a land sale deed (राजीनामा) between them. A Division Bench could not agree, and the Full Bench of three justices produced three different opinions, so the case was referred to a Larger Full Bench under rule 3(3) of the Supreme Court Rules 2049.\n\n**Issue.** May a court, relying on oral testimony and the parties' wider dealings, give a meaning to a clear loan note that its words do not bear?\n\n**Holding.** No. Where a civil document is clear on its face, alleged oral understandings, other household dealings and witness statements cannot alter it. The argument that No. 5 of the chapter on Debt Transactions (लेनदेन व्यवहारको ५ नं.) should be read non-literally, so that testimony and conduct could be considered, could not override a clear legal provision. The land sale deed and the loan note were separate transactions; nothing showed a nexus between them, and in ordinary life the same people may enter different transactions.\n\n**Principle (translated).** \"In a dispute arising from a loan document between creditor and debtor, the court cannot interpret the matter otherwise on the basis of oral statements and conduct of the parties not stated in the document.\"\n\n**Significance.** The decision states the Nepali equivalent of the parol evidence rule for debt documents and, coming from a Larger Full Bench, carries binding weight. It protects documentary certainty in informal lending, which is common in Nepal.\n\n**Practical note.** If a loan is linked to a land sale or other deal, say so in the document. A party who relies on an unwritten side-understanding will struggle to prove it against a clear tamsuk.\n\n**Citation.** NKP 2068, Vol. 53, No. 1, Decision No. 8532; decided 2067/11/26 BS by a Larger Full Bench. Official text (Nepali): https://nkp.gov.np/full_detail/98",
+    "keywords": [
+      "loan note",
+      "kapali tamsuk",
+      "parol evidence",
+      "documentary evidence",
+      "Larger Full Bench",
+      "कपाली तमसुक",
+      "लेनदेन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8532 (NKP 2068, Vol. 53, No. 1)",
+        "url": "https://nkp.gov.np/full_detail/98"
+      }
+    ],
+    "related": [
+      "evidence-act-1974",
+      "national-civil-code-2017"
+    ]
+  },
+  {
+    "id": "com-baina-not-contract-7874",
+    "title": "Decision No. 7874 (NKP 2064): Earnest money (baina) – a one-sided baina receipt is a debt transaction, not a contract",
+    "category": "case",
+    "period": "2064 BS (2007)",
+    "year": 2007,
+    "summary": "A buyer sought refund of earnest money (बैना) paid for land. The Supreme Court held that a baina receipt signed only by the seller is not a contract under the Contract Act but a debt transaction, so the Debt Transactions chapter of the Muluki Ain, including its limitation rule, applies.",
+    "details": "**Facts.** Prithvi Bahadur Maharjan wanted land and was shown a plot by Birat Bahadur Khadka, to whom he paid an advance. When the sale did not go through he sued to recover the earnest money. The Appellate Court Patan dismissed the suit as time-barred, treating the receipt as a contract under the Contract Act 2023 (1966).\n\n**Issue.** Is a baina-batta receipt a contract, and which limitation period governs a claim to recover the money?\n\n**Holding.** A Division Bench held that a contract is an agreement between two parties to do or not do something for consideration. A baina receipt, by contrast, is a document written by one party acknowledging an advance against a future sale; it does not carry both parties' signatures. Such a document is not a 'contract' and the Contract Act does not apply; it is a debt transaction governed by No. 40 of the Lenden Byabahar chapter. Because the plaint was filed within the two years stated in the document, it was within time, and dismissing it as time-barred was an error of interpretation.\n\n**Principle (translated).** \"A document by which one party has received an advance is not a contract, and for such a document No. 40 of the Debt Transactions chapter applies, not the Contract Act.\"\n\n**Significance.** Heavily cited in land-advance disputes. A related decision, No. 7776 (NKP 2063), held that an agreement to transfer land belonging to someone else (the defendant's daughter) without her consent is not enforceable and so is not a 'contract' under s.2(a) of the Contract Act 2056.\n\n**Practical note.** The National Civil Code 2074 has since replaced both the Muluki Ain and the Contract Act 2056, so check current limitation rules. Buyers paying baina should insist on a two-party sale agreement that states the deadline, refund terms and consequences of default.\n\n**Citation.** NKP 2064, Vol. 49, No. 8, Decision No. 7874; decided 2064/07/22 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/3877",
+    "keywords": [
+      "earnest money",
+      "baina",
+      "land sale",
+      "limitation",
+      "Contract Act",
+      "बैना",
+      "लेनदेन व्यवहार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7874 (NKP 2064, Vol. 49, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/3877"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7776 (NKP 2063, Vol. 48, No. 10)",
+        "url": "https://nkp.gov.np/full_detail/2563"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "com-what-is-a-contract-4447",
+      "ref-limitation-periods"
+    ]
+  },
+  {
+    "id": "com-what-is-a-contract-4447",
+    "title": "Decision No. 4447 (NKP 2049): Formation of contract – a contract needs binding obligations and a meeting of minds, not a particular form or title",
+    "category": "case",
+    "period": "2046 BS (1990)",
+    "year": 1990,
+    "summary": "On review by a seven-member Full Bench, the Supreme Court held that whether a document is a contract depends on whether it binds two or more persons to do or not do something with a meeting of minds; no particular form or label such as 'karar-nama' is required.",
+    "details": "**Facts.** The dispute concerned an arrangement to open and run a hotel and club at Lazimpat, Kathmandu, involving Tirtha Raj Kumari Rana and her son on one side and Ram Shankar Shrestha (later substituted by Binod Shankar Shrestha) on the other. The plaintiff sought registration of a document as agreed. After a Full Bench decision of 2043, the case was reheard by a seven-member Full Bench on a royal order of review (the pre-1990 procedure).\n\n**Issue.** What makes a document a 'contract', and must it be in a prescribed form or called a contract?\n\n**Holding.** To decide whether a document is a contract, the court must see whether it binds two or more persons to do or not do something and whether there was a meeting of minds on what was to be done. The Contract Act did not prescribe any form, so it cannot be said that a contract must use a particular format or expressly describe itself as a karar-nama. Because the document set out binding obligations for both sides and showed consent, it contained the essential elements of a contract.\n\n**Principle (translated).** \"Since the Contract Act has not prescribed a format, it cannot be said that a contract must be in a particular form.\"\n\n**Significance.** An early, frequently cited statement of substance over form in Nepali contract law. Later decisions such as No. 8228 (NKP 2066) repeat that, except where a specific law prescribes a procedure or form, contracts need not be in a two-sided written karar-nama.\n\n**Practical note.** Letters, memoranda and term sheets can create binding contracts if they contain definite mutual obligations. If parties do not intend to be bound until a formal agreement is signed, they should say so expressly.\n\n**Citation.** NKP 2049, Vol. 34, No. 1, Decision No. 4447; decided 2046/12/02 BS by a Full Bench. Official text (Nepali): https://nkp.gov.np/full_detail/1304",
+    "keywords": [
+      "contract formation",
+      "meeting of minds",
+      "form of contract",
+      "Full Bench",
+      "करार",
+      "करारनामा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 4447 (NKP 2049, Vol. 34, No. 1)",
+        "url": "https://nkp.gov.np/full_detail/1304"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "national-civil-code-2017",
+      "com-baina-not-contract-7874"
+    ]
+  },
+  {
+    "id": "com-consideration-certainty-9264",
+    "title": "Decision No. 9264 (NKP 2071): Validity of contract – no consideration, no contract; vague agreements are not contracts",
+    "category": "case",
+    "period": "2071 BS (2014)",
+    "year": 2014,
+    "summary": "In a dispute between a ration contractor and its supplier, the Supreme Court restated that a valid contract needs an agreement enforceable by law, terms clear enough to fix each party's rights, and consideration.",
+    "details": "**Facts.** Shubhakamana Construction and Concern of Dhangadhi (proprietor Chitra Bahadur Karki) held a ration-supply contract worth about Rs 1.29 crore for FY 2059/60 to supply army barracks in Dadeldhura and elsewhere, and sued Agrawal Udyog of Sunsari (proprietor Mani Ram Agrawal) for money it said was owed under their arrangement. The Appellate Court Dipayal decided against it and it appealed.\n\n**Issue.** Did the arrangement between the contractor and the supplier amount to an enforceable contract under the Contract Act 2056?\n\n**Holding.** A Division Bench held that only an enforceable agreement between two or more parties to do or not do something is a contract. Agreement alone is not enough; the legal conditions for validity must also be met, and only agreements the parties can perform to achieve a lawful object qualify. If the language of an agreement is unclear, the parties' rights and duties cannot be fixed, so an unclear agreement cannot create a contract recognised by law. Under the principle 'no consideration, no contract', consideration is an essential element.\n\n**Principle (translated).** \"A legally recognised contract cannot be said to arise from an ambiguous agreement.\"\n\n**Significance.** A compact restatement of the elements of contract under ss.2 and 13 of the Contract Act 2056: enforceability, certainty and consideration. The headnotes do not set out the money figures in dispute.\n\n**Practical note.** Supply chains built on informal understandings are risky: write down price, quantity, delivery and payment terms. A vague 'we will supply as needed' arrangement may not be enforceable when a dispute arises.\n\n**Citation.** NKP 2071, Vol. 56, No. 10, Decision No. 9264; decided 2071/07/17 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8064",
+    "keywords": [
+      "consideration",
+      "certainty",
+      "enforceability",
+      "supply contract",
+      "करार ऐन २०५६",
+      "प्रतिफल"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9264 (NKP 2071, Vol. 56, No. 10)",
+        "url": "https://nkp.gov.np/full_detail/8064"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "com-what-is-a-contract-4447"
+    ]
+  },
+  {
+    "id": "com-freedom-of-contract-10724",
+    "title": "Decision No. 10724 (NKP 2078): Freedom of contract – good faith does not forbid a party from pursuing its own advantage",
+    "category": "case",
+    "period": "2077 BS (2021)",
+    "year": 2021,
+    "summary": "In a land-plot sale dispute, the Supreme Court gave a strong endorsement of freedom of contract, tying it to the market economy, and held that the duty of good faith does not mean a party may not seek its own advantage, though contractual freedom is not unconditional.",
+    "details": "**Facts.** Ram Shrestha agreed to buy a plot of about 0-6-0 carved from land registered to Pawan Rajbhandari at Chabahil, Kathmandu, for Rs 12,50,000, and paid Rs 12,00,000 in advance as earnest money. He sued to enforce the agreement (करार परिपालना) in the Kathmandu District Court, and the defendant ultimately appealed to the Supreme Court.\n\n**Issue.** How should courts treat a bargain that one side says was unfairly advantageous to the other?\n\n**Holding.** A Division Bench said that freedom of contract is an important principle of contract law, inseparably linked with market economics, the individualist ethos, creativity and prosperity. In an open economy it is hard to accept that individual interest must always yield to social interest. When contracting, a party looks after its own interest, and contract law does not require it to give up a natural advantage if the term is not against public policy or law. Contractual freedom is not unconditional, but that does not mean there is no freedom. The requirement to contract in good faith does not mean a party must never bargain for a benefit.\n\n**Principle (translated).** \"Freedom of contract is not unconditional, but that does not mean there is no freedom; to say an agreement must be made in good faith never means that one must not bargain for a benefit.\"\n\n**Significance.** One of the clearest pro-autonomy statements by the Court, referring to the Civil Code 2074, the Consumer Protection Act 2075 and the Competition Promotion and Market Protection Act 2063 as the outer limits. The headnotes do not record the final order on the plot.\n\n**Practical note.** Courts will not rewrite a hard bargain simply because it favours one side; challenges should be framed around illegality, public policy, statutory consumer protection or vitiated consent.\n\n**Citation.** NKP 2078, Vol. 63, No. 8, Decision No. 10724; decided 2077/10/18 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9783",
+    "keywords": [
+      "freedom of contract",
+      "good faith",
+      "market economy",
+      "public policy",
+      "करारीय स्वतन्त्रता",
+      "करार परिपालना"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10724 (NKP 2078, Vol. 63, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/9783"
+      }
+    ],
+    "related": [
+      "national-civil-code-2017",
+      "contract-act-2000",
+      "consumer-protection-act-2018",
+      "competition-act-2007"
+    ]
+  },
+  {
+    "id": "com-penalty-clause-8382",
+    "title": "Decision No. 8382 (NKP 2067): Liquidated damages and penalties – a stipulated sum above actual loss is a penalty; the claimant must prove loss",
+    "category": "case",
+    "period": "2067 BS (2010)",
+    "year": 2010,
+    "summary": "In a failed land deal involving Rs 30 lakh, the Supreme Court held that parties cannot recover a 'penalty' through a contract, that a stipulated sum exceeding actual loss is unenforceable to the extent of the excess, and that a party claiming the contractual sum must plead and prove its loss.",
+    "details": "**Facts.** Bekha Maharjan of Lalitpur paid Rs 30,00,000 to Pawan Kumar K.C. under an arrangement to have two plots on the Araniko Highway at Katunje, Bhaktapur registered to her; the defendant said the land was in his wife's name and she was away. The dispute turned on the amount recoverable for breach of the arrangement. Both sides appealed from the Appellate Court Patan.\n\n**Issue.** Can a party to a contract recover a contractually fixed amount for breach regardless of the actual loss suffered?\n\n**Holding.** A Division Bench held that collecting fines or imposing punishment is the State's function and can be done only under law. A contract is private law that applies only to its parties, so a party cannot collect a 'fine' under the name of compensation. If a sum fixed in the contract exceeds the real loss caused to the innocent party, the excess takes the character of a penalty and cannot be awarded. Courts have wide discretion to assess damages, but must make a real assessment of the loss; it is not mandatory to award the stipulated sum where the aggrieved party cannot prove loss. A claimant must make a clear claim under s.83(2) of the Contract Act 2056 and produce the basis and evidence of its loss.\n\n**Principle (translated).** \"Any amount stated in the contract that is found to exceed the actual loss suffered by the innocent party takes the form of a penalty, and such excess may not be recovered.\"\n\n**Significance.** The leading NKP statement on the penalty/liquidated-damages distinction under ss.83–85 of the Contract Act 2056.\n\n**Practical note.** Draft liquidated-damages clauses as a genuine pre-estimate of loss and keep evidence of how the figure was set. When suing, plead and prove the actual loss rather than relying on the clause alone.\n\n**Citation.** NKP 2067, Vol. 52, No. 5, Decision No. 8382; decided 2067/01/16 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/3634",
+    "keywords": [
+      "penalty clause",
+      "liquidated damages",
+      "compensation",
+      "proof of loss",
+      "Contract Act s.83",
+      "क्षतिपूर्ति",
+      "जरिवाना"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8382 (NKP 2067, Vol. 52, No. 5)",
+        "url": "https://nkp.gov.np/full_detail/3634"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "national-civil-code-2017"
+    ]
+  },
+  {
+    "id": "com-novation-limitation-9832",
+    "title": "Decision No. 9832 (NKP 2074): Novation and limitation – a novated obligation binds the new party; limitation for instalments runs from the last instalment",
+    "category": "case",
+    "period": "2073 BS (2016)",
+    "year": 2016,
+    "summary": "In a helicopter-sale dispute, the Supreme Court explained novation as a tripartite agreement that shifts an obligation to a new party, and held that limitation under s.89(2)(c) of the Contract Act should not be read so that each unpaid instalment needs its own suit.",
+    "details": "**Facts.** Himalayan Helicopter Pvt. Ltd. agreed on 2054/04/13 BS to sell a helicopter to Manakamana Airways Pvt. Ltd. A later arrangement transferred the buyer's payment obligation to another party, the operator of Hotel Centre Point, Kathmandu. When instalments went unpaid, Himalayan Helicopter sued. The defendant argued, among other things, that the claim was time-barred because time ran from the first missed instalment.\n\n**Issue.** What is the effect of a novation agreement, and when does limitation start for a contract payable in instalments?\n\n**Holding.** A Division Bench held that a novation agreement is tripartite: by consent of the original two parties, one party's obligation passes to a new party under a new contract, so the obligation under the earlier contract shifts to the newcomer. Parties must perform their obligations; a party who has received a benefit under a contract may not try to evade its duties. On limitation, treating non-payment of the first instalment as the date the dispute arose, while the second and third instalments were still not due, would force separate suits for each instalment and narrow s.89(2)(c) of the Contract Act 2056 unduly.\n\n**Principle (translated).** \"Novation is a tripartite agreement by which the obligation under the earlier contract passes to the party who has entered under the later contract.\"\n\n**Significance.** One of the few NKP decisions defining novation, and a practical ruling on limitation for instalment contracts.\n\n**Practical note.** When a debt is assigned or taken over, document the novation with all three parties' signatures. Do not rely on this decision to delay suit indefinitely; time limits still apply after the final instalment falls due.\n\n**Citation.** NKP 2074, Vol. 59, No. 6, Decision No. 9832; decided 2073/05/23 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8878",
+    "keywords": [
+      "novation",
+      "assignment",
+      "limitation",
+      "instalments",
+      "Contract Act s.89",
+      "नोभेसन",
+      "हदम्याद"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9832 (NKP 2074, Vol. 59, No. 6)",
+        "url": "https://nkp.gov.np/full_detail/8878"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "ref-limitation-periods"
+    ]
+  },
+  {
+    "id": "com-frustration-9368",
+    "title": "Decision No. 9368 (NKP 2072): Frustration of contract – frustration applies only in narrow cases such as illegality, destruction, death or failure of a specified event",
+    "category": "case",
+    "period": "2071 BS (2014)",
+    "year": 2014,
+    "summary": "In a dispute over an agreement concerning a jointly registered Kathmandu land parcel, the Supreme Court held that the doctrine of frustration excuses performance only where performance has become impossible for reasons beyond the parties' control.",
+    "details": "**Facts.** Karma Laxmi Kansakar sued Pradip Raj Pandey to enforce an agreement concerning part of a large plot in Kathmandu ward 18 jointly registered in the name of Piyush Raj Pandey and others, including a road-front strip. The defendant argued that the agreement could no longer be performed. The Supreme Court heard the case on leave to review.\n\n**Issue.** When does a contract become frustrated so that the parties are released from their obligations?\n\n**Holding.** A Division Bench held that if the main subject matter of a contract is destroyed by causes beyond the parties' control, performance becomes impossible, the contract is frustrated and the parties are freed from their obligations. Frustration applies when natural or legal causes or circumstances beyond the parties' control make it impossible to fulfil the contract's conditions. Under the doctrine, a party is excused only where a change in law makes the contract illegal, the subject matter is destroyed, a contracting party dies, or a specific event that had to occur does not occur.\n\n**Principle (translated).** \"Only where the law changes and the contract itself becomes illegal, the subject matter is destroyed, a contracting party dies, or a particular event that had to happen does not happen, is a party not bound to perform.\"\n\n**Significance.** The standard NKP citation on frustration, applying the Contract Act 2023 (1966) s.12. The headnotes do not say whether the defence succeeded on the facts.\n\n**Practical note.** Mere hardship, delay or a rise in cost is not frustration. Parties who want relief for wider events (pandemics, blockades, permit delays) should negotiate a force majeure clause.\n\n**Citation.** NKP 2072, Vol. 57, No. 3, Decision No. 9368; decided 2071/07/25 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8411",
+    "keywords": [
+      "frustration",
+      "impossibility",
+      "force majeure",
+      "Contract Act 2023",
+      "करार हतास",
+      "असम्भव"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9368 (NKP 2072, Vol. 57, No. 3)",
+        "url": "https://nkp.gov.np/full_detail/8411"
+      }
+    ],
+    "related": [
+      "contract-act-2000",
+      "national-civil-code-2017"
+    ]
+  },
+  {
+    "id": "com-premature-deed-no-specific-performance-10548",
+    "title": "Decision No. 10548 (NKP 2077): Specific performance of land agreements – courts will not order land transfer on an unregistered, premature document",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "A Larger Full Bench held that a court should not order registration of a deed transferring immovable property on the strength of a contractual document that lacks the formalities or registration required by law, since title to land cannot pass on such a premature document.",
+    "details": "**Facts.** A Lalitpur house and land parcel of about 0-6-0 was registered jointly to the defendant (Chet Sundar Shrestha Patrabansha, later substituted by Tara Shrestha Patrabansha) and his brother. Tula Ratna Bajracharya sued to have the defendant's half share (0-3-0) transferred to him under an agreement between them. A Division Bench referred the case to a Full Bench in 2066 under rule 3(1)(d) of the Supreme Court Rules, and it was decided by a six-member Larger Full Bench.\n\n**Issue.** Can a court compel execution and registration of a land transfer on the basis of a contractual document that has not been registered as the law requires?\n\n**Holding.** Where there is no legal provision under which a premature document (one lacking legal formality or the registration required at a government office) can end one person's title and create another's in immovable property, it is neither reasonable nor just for the court to order registration of a transfer on the basis of that contractual document.\n\n**Principle (translated).** \"Ordering the registration of a deed that would transfer title to immovable property on the basis of a contractual document that lacks legal formality or the required government registration does not appear reasonable or just.\"\n\n**Significance.** A binding Larger Full Bench limit on specific performance of informal land-sale agreements. It pushes buyers towards money remedies (refund and damages) when the formal transfer has not happened. The headnote cites the Civil Code 2074 and the Contract Act 2056.\n\n**Practical note.** For land, the registered deed at the Land Revenue Office (मालपोत) is what transfers title. Buyers paying large advances should secure a registered agreement or other protection, and should plead alternative relief for refund with interest.\n\n**Citation.** NKP 2077, Vol. 62, No. 8, Decision No. 10548; decided 2076/03/29 BS by a Larger Full Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9612",
+    "keywords": [
+      "specific performance",
+      "land sale agreement",
+      "registration",
+      "immovable property",
+      "Larger Full Bench",
+      "करार परिपालना",
+      "रजिस्ट्रेसन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10548 (NKP 2077, Vol. 62, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/9612"
+      }
+    ],
+    "related": [
+      "property-registration-procedure",
+      "national-civil-code-2017",
+      "contract-act-2000",
+      "com-baina-not-contract-7874"
+    ]
+  },
+  {
+    "id": "com-performance-bank-guarantee-8451",
+    "title": "Decision No. 8451 (NKP 2067): Performance bank guarantee – a guarantor bank is bound only by the guarantee's own terms, not the underlying contract",
+    "category": "case",
+    "period": "2066 BS (2009)",
+    "year": 2009,
+    "summary": "A distillery sued a bank on a performance guarantee connected with a distributor's contract. The Supreme Court held that a performance bank guarantee is a special, independent obligation enforceable only on its stated conditions and cannot be used to make the bank perform the underlying commercial contract.",
+    "details": "**Facts.** Himalayan Distillery Ltd. appointed Fairward Marketing as its distributor for Lalitpur for one year from 2058/04/01 BS. A performance bank guarantee issued by Nepal Bangladesh Bank Ltd. was connected with the distribution arrangement. When the distillery claimed under it, the bank resisted. After the Appellate Court Patan ruled in 2063 BS, the bank appealed.\n\n**Issue.** Can a beneficiary use a performance guarantee to hold the bank responsible for the obligations of the parties to the underlying contract, beyond the guarantee's own conditions?\n\n**Holding.** A Division Bench held that the law does not make a bank responsible for ensuring that two other parties perform their contract, so a performance bank guarantee cannot be used as a means of enforcing that contract. A performance guarantee is a special obligation that the bank must honour only according to the conditions stated when it was given; it cannot be stretched beyond them. Where the main party that failed to perform the contract was not itself made a defendant, full relief could not be expected; a party that errs in choosing its remedy bears the consequences.\n\n**Principle (translated).** \"A performance bank guarantee is a special kind of obligation, and it cannot be held that the bank must bear it beyond the conditions stated when it was undertaken.\"\n\n**Significance.** Read with Decision No. 10227 (NKP 2076), which stresses that once a bank guarantee is issued it must be honoured without reference to disputes between the underlying parties, this decision shows the other side of autonomy: the bank's liability is defined, and limited, by the guarantee text.\n\n**Practical note.** Beneficiaries should check that the guarantee's trigger conditions match what they will actually need to demand, and should join the defaulting principal as a defendant when suing on the underlying breach.\n\n**Citation.** NKP 2067, Vol. 52, No. 8, Decision No. 8451; decided 2066/02/17 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/3543",
+    "keywords": [
+      "bank guarantee",
+      "performance guarantee",
+      "autonomy principle",
+      "distribution contract",
+      "बैंक ग्यारेन्टी",
+      "जमानत"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8451 (NKP 2067, Vol. 52, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/3543"
+      }
+    ],
+    "related": [
+      "com-bid-bond-bank-guarantee-10227",
+      "contract-act-2000"
+    ]
+  },
+  {
+    "id": "com-bid-bond-bank-guarantee-10227",
+    "title": "Decision No. 10227 (NKP 2076): Bid bond and bank guarantees in public procurement – a bid bond is forfeitable only after acceptance; a bank guarantee must be honoured regardless of the parties' dispute",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "In a dispute over a Nepal Food Corporation rice tender, the Supreme Court explained when a bid bond may be forfeited and held that a bank must honour a guarantee on demand, without seeking the applicant's consent and regardless of disputes between the buyer and the bidder.",
+    "details": "**Facts.** Himalayan Industries Pvt. Ltd., a company registered in 2016 BS, bid in a tender published by the Nepal Food Corporation on 2068/12/04 BS to buy arwa rice. A dispute arose over the bid security (Bid Bond) and its forfeiture. The company's writ petition against the Ministry of Commerce and Supplies and others reached the Supreme Court on appeal (case no. 071-CI-1424).\n\n**Issue.** When can a procuring entity forfeit a bid bond, and can a bank refuse to pay a guarantee because the underlying parties are in dispute?\n\n**Holding.** A Division Bench held that a bid bond is not forfeited where the bid is not accepted. Once a bid is accepted and the bidder is notified to sign the procurement contract, the bid bond may be forfeited if the bidder fails to furnish the performance security or does not sign the contract on the stated terms. Once a bank guarantee has been issued, the bank must honour it respectfully and in full immediately, without seeking the opinion or consent of the person who requested it. A dispute, disagreement or misunderstanding between the procuring entity and the bidder or contractor cannot affect payment of the bank guarantee.\n\n**Principle (translated).** \"Any dispute, disagreement or misunderstanding between buyer, seller or contractor cannot affect payment of the bank guarantee.\"\n\n**Significance.** The clearest NKP statement of the autonomy of on-demand bank guarantees, applied under the Public Procurement Act 2063 and Rules 2064.\n\n**Practical note.** Bidders should treat the bid bond as at risk from the moment of acceptance. Injunction strategies aimed at stopping payment of a guarantee because of an underlying dispute face this decision; fraud or a non-conforming demand are the more realistic grounds.\n\n**Citation.** NKP 2076, Vol. 61, No. 3, Decision No. 10227; decided 2076/01/09 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9277",
+    "keywords": [
+      "bid bond",
+      "bid security",
+      "bank guarantee",
+      "public procurement",
+      "performance security",
+      "बोलपत्र जमानत",
+      "बैंक जमानत"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10227 (NKP 2076, Vol. 61, No. 3)",
+        "url": "https://nkp.gov.np/full_detail/9277"
+      }
+    ],
+    "related": [
+      "public-procurement-act-2007",
+      "com-performance-bank-guarantee-8451"
+    ]
+  },
+  {
+    "id": "com-guarantor-secondary-liability-8025",
+    "title": "Decision No. 8025 (NKP 2065): Third-party mortgagors and guarantors – the borrower is primarily liable; a third-party guarantor answers only if the borrower defaults",
+    "category": "case",
+    "period": "2065 BS (2008)",
+    "year": 2008,
+    "summary": "A woman whose property secured loans to businesses connected with her challenged the bank's recovery action. The Supreme Court held that a third-party guarantor's collateral may be used only if the guarantor expressly agreed, and that the borrower is primarily liable while the guarantor answers only on the borrower's default.",
+    "details": "**Facts.** Industries in which Shakuntala Homagai of Biratnagar was a partner or shareholder (including Jaydurge Iron Furniture Udyog, Kanchanjunga Krishi Yantra Udyog Pvt. Ltd. and Dudhkoshi Chemical Udyog) borrowed from Rastriya Banijya Bank. An arrangement for repayment was also made between the bank and Rudra Bahadur Homagai. She sought mandamus and appealed from the Appellate Court Biratnagar's decision of 2062/03/19 BS.\n\n**Issue.** On what terms can a bank recover a loan from property pledged by a third party, and in what order are borrower and guarantor liable?\n\n**Holding.** A Division Bench stated that the third party providing security must have executed a term or document stating that, if the borrower fails to repay, principal and interest may be recovered from the property pledged. In loan recovery the borrower is the party mainly accountable; the guarantor becomes accountable only where the borrower does not pay. At the same time, a guarantor cannot treat the terms of the guarantee deed that benefit him as valid and those that benefit the bank as illegal.\n\n**Principle (translated).** \"In loan recovery, the first party, the borrower, must be mainly answerable; the guarantor becomes answerable only when the borrower fails to pay.\"\n\n**Significance.** A frequently cited statement of the secondary nature of guarantor liability in Nepali bank lending. The headnotes do not state the final order on the mandamus petition.\n\n**Practical note.** Families often pledge property for relatives' businesses. Guarantors should read the guarantee deed (जमानी कबुलियतनामा) closely, since they will be held to all of its terms, and should insist that the bank pursue the borrower first.\n\n**Citation.** NKP 2065, Vol. 50, No. 10, Decision No. 8025; decided 2065/03/12 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/2505",
+    "keywords": [
+      "guarantor",
+      "third-party mortgage",
+      "secondary liability",
+      "loan recovery",
+      "जमानी",
+      "धितो",
+      "ऋण असुली"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8025 (NKP 2065, Vol. 50, No. 10)",
+        "url": "https://nkp.gov.np/full_detail/2505"
+      }
+    ],
+    "related": [
+      "com-guarantor-limited-liability-9646",
+      "debt-recovery-tribunal",
+      "nepal-rastra-bank-regulator"
+    ]
+  },
+  {
+    "id": "com-guarantor-limited-liability-9646",
+    "title": "Decision No. 9646 (NKP 2073): Guarantor's liability and bank auctions – a guarantor's liability is capped at the guaranteed amount; a bank must auction fairly",
+    "category": "case",
+    "period": "2072 BS (2016)",
+    "year": 2016,
+    "summary": "On a review petition by Lumbini Bank, a Full Bench restated that a guarantor's liability is limited to the amount guaranteed, that collateral must be released once that amount is paid, and that a bank which undervalues collateral and buys it itself is not engaged in fair banking practice.",
+    "details": "**Facts.** Sangita Tripathi's land at Kathmandu ward 22 was mortgaged to Lumbini Bank Ltd.'s Hetauda branch to secure a loan to Harati Wire Industries Pvt. Ltd. A Division Bench decided her writ petition, and the bank sought review; a Full Bench heard the review (case no. 067-NF-0001).\n\n**Issue.** How far does a third-party guarantor's liability extend, and what fairness is required when a bank auctions and buys in the collateral?\n\n**Holding.** Under the principle of guarantee, if the principal debtor does not repay, the amount the guarantor undertook is recovered from the security; the guarantor's liability is not unlimited but capped at the guaranteed sum. If the guarantor pays that sum, keeping the pledged property frozen is unjustified. When a bank auctions under statutory authority it must be fair: undervaluing collateral and then buying it itself is not within fair banking practice, and the guarantor should be allowed to pay the price at which the bank bought and take the property back. Lending uses depositors' and investors' money, so loans should not be allowed to sink, but borrowers must not be exploited either; the relationship between bank and customer should be complementary. Inserting conditions that put the guarantor in the borrower's place is neither fair nor proper.\n\n**Principle (translated).** \"The guarantor's liability is limited only to the extent of the amount the guarantor undertook.\"\n\n**Significance.** One of the most viewed banking decisions in the archive. It tempers Decision No. 10477 (NKP 2077), which upheld a bank's self-purchase at auction under s.57(1) of the Banks and Financial Institutions Act 2063.\n\n**Practical note.** Guarantors should insist on a stated monetary cap. Borrowers and guarantors facing an auction should document valuation irregularities and offer to redeem at the bid price.\n\n**Citation.** NKP 2073, Vol. 58, No. 8, Decision No. 9646; decided 2072/09/16 BS by a Full Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8689",
+    "keywords": [
+      "guarantor",
+      "limited guarantee",
+      "bank auction",
+      "collateral",
+      "fair banking",
+      "Lumbini Bank",
+      "जमानी",
+      "धितो लिलाम"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9646 (NKP 2073, Vol. 58, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/8689"
+      }
+    ],
+    "related": [
+      "com-guarantor-secondary-liability-8025",
+      "com-bank-auction-self-purchase-10477",
+      "debt-recovery-tribunal"
+    ]
+  },
+  {
+    "id": "com-bank-auction-self-purchase-10477",
+    "title": "Decision No. 10477 (NKP 2077): Bank auction of collateral – a bank may buy in collateral itself when no one bids; omitting some items from valuation alone does not void the auction",
+    "category": "case",
+    "period": "2076 BS (2020)",
+    "year": 2020,
+    "summary": "A borrower challenged a bank's auction and self-purchase of mortgaged land and building in Birgunj. The Supreme Court held that a bank may, under s.57(1) of the Banks and Financial Institutions Act 2063, buy the collateral itself and register it when no bidder comes forward.",
+    "details": "**Facts.** Mahamad Ijhar of Birgunj borrowed about Rs 74.5 lakh from Nepal Bangladesh Bank's Birgunj branch for his business, secured on land and a building registered to Mobin Iftekhar. On default the bank auctioned the collateral; when nobody bid, it bought the property itself and registered it. The borrower sued to cancel the auction purchase (case no. 067-CI-0701) and reached the Supreme Court on leave to review.\n\n**Issue.** Is a bank auction invalid because the valuation did not include certain other items on the mortgaged property, and may the bank buy in the property itself?\n\n**Holding.** A Division Bench held that the auction is not unlawful merely because the value of other items on the mortgaged property was not included in the collateral's value. Where the bank, exercising its power under s.57(1) of the Banks and Financial Institutions Act 2063 to recover its loan, auctioned the security as the law provides and, nobody bidding, bought it in and registered it in its own name, its action was lawful.\n\n**Principle (translated).** \"Where nobody bid at the auction and the bank bought in the security itself and registered it, that action is lawful.\"\n\n**Significance.** Confirms the statutory self-help power of banks to enforce collateral without going to court. Contrast the fairness limits stated in Decision No. 9646 (NKP 2073) on undervaluation and the guarantor's right to redeem.\n\n**Practical note.** Borrowers who want to challenge an auction need more than a valuation omission: they should show procedural breaches (notice, publication, valuation process) or unfairness. Banks should follow the auction procedure strictly and document valuation.\n\n**Citation.** NKP 2077, Vol. 62, No. 4, Decision No. 10477; decided 2076/10/06 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9543",
+    "keywords": [
+      "bank auction",
+      "self-purchase",
+      "collateral enforcement",
+      "BAFIA s.57",
+      "धितो लिलाम",
+      "सकार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10477 (NKP 2077, Vol. 62, No. 4)",
+        "url": "https://nkp.gov.np/full_detail/9543"
+      }
+    ],
+    "related": [
+      "com-guarantor-limited-liability-9646",
+      "debt-recovery-tribunal",
+      "nepal-rastra-bank-regulator"
+    ]
+  },
+  {
+    "id": "com-nrb-blacklisting-7295",
+    "title": "Decision No. 7295 (NKP 2060): Blacklisting of defaulting borrowers – Nepal Rastra Bank may direct blacklisting of wilful defaulters under its credit-control powers",
+    "category": "case",
+    "period": "2060 BS (2003)",
+    "year": 2003,
+    "summary": "A textile company challenged its listing as a defaulter. The Supreme Court treated Nepal Rastra Bank's circular directing financial institutions to blacklist borrowers who do not repay on the agreed terms as a natural exercise of its credit-control powers, not barred by law.",
+    "details": "**Facts.** Tandon Textile Pvt. Ltd., set up in the Nepalgunj industrial area to make terry-cloth for domestic and export markets, obtained a loan of Rs 36,00,000 from the Nepal Industrial Development Corporation in 2042 BS, secured by hypothecation of its machinery. After default, it and its promoter faced blacklisting. They petitioned for certiorari and other writs against Nepal Rastra Bank and others under Article 88(2) of the 1990 Constitution.\n\n**Issue.** Does Nepal Rastra Bank have power to direct banks and financial institutions to blacklist borrowers who fail to repay?\n\n**Holding.** A Division Bench held that a Rastra Bank circular, issued under its power to control credit, directing that persons or institutions who do not repay loans on the agreed conditions or within the set time be placed on a blacklist should be treated as natural. Taking into account the reasons a borrower defaulted, the law does not clearly bar the Rastra Bank from issuing such a circular. The Court added that financial institutions must take collateral carefully, and where staff negligence leads to defects in security, action against those responsible should be taken in time.\n\n**Principle (translated).** \"No clear legal bar is found on Nepal Rastra Bank issuing a circular to financial institutions to blacklist borrowers who breach loan conditions or miss repayment dates.\"\n\n**Significance.** An early endorsement of the Credit Information Bureau blacklisting regime, which has since been elaborated through NRB directives. The headnotes indicate the regulator's power was upheld; they do not record further relief.\n\n**Practical note.** Blacklisting cuts off access to credit across the banking system and can affect promoters personally. Borrowers in difficulty should negotiate rescheduling before default ripens into blacklisting, and should keep records showing reasons for default.\n\n**Citation.** NKP 2060, Vol. 45, No. 11, Decision No. 7295; decided 2060/05/31 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/1273",
+    "keywords": [
+      "blacklisting",
+      "Credit Information Bureau",
+      "Nepal Rastra Bank",
+      "wilful default",
+      "credit control",
+      "कालो सूची",
+      "कर्जा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7295 (NKP 2060, Vol. 45, No. 11)",
+        "url": "https://nkp.gov.np/full_detail/1273"
+      }
+    ],
+    "related": [
+      "nepal-rastra-bank-regulator",
+      "source-nrb",
+      "debt-recovery-tribunal"
+    ]
+  },
+  {
+    "id": "com-insolvency-secured-bank-priority-8109",
+    "title": "Decision No. 8109 (NKP 2066): Insolvency distribution (damasahi) – the secured bank is paid first; decree-holders share the remainder pro rata; later homemade debt deeds cannot dilute them",
+    "category": "case",
+    "period": "2065 BS (2009)",
+    "year": 2009,
+    "summary": "A hotelier who could not pay his debts sought a damasahi (rateable distribution of assets among creditors). The Supreme Court held that the bank holding a mortgage has first claim, that only what remains can be shared rateably among creditors holding court decrees, and that creditors relying on homemade documents cannot be ranked equally with them.",
+    "details": "**Facts.** Kashinath Paudel of Baglung, who had separated from his brothers and lived with his wife and five minor children, borrowed for a hotel business and suffered losses. In 2060 BS he asked that his minor children's shares and marriage costs be set aside and the rest of his property be distributed among creditors. Some creditors had decrees from debt suits; others relied on household (घरसारको) documents. Part of his land was mortgaged to the Agricultural Development Bank.\n\n**Issue.** How are a debtor's assets distributed among a secured bank, judgment creditors and creditors holding private documents?\n\n**Holding.** A Division Bench held that the bank's rights over mortgaged land continue until its loan is repaid; only property left after the bank is paid can be shared rateably (दामासाही) among creditors whose claims have been decreed. Distributing the assets in a way that harms creditors holding court decrees, on the basis of homemade documents that can be produced at any time and had not surfaced while the debt suits were pending, would be contrary to law and justice. Treating decree-holders and creditors who rely only on such documents as equals is not reasonable.\n\n**Principle (translated).** \"Only if the bank's loan is repaid and property remains can there be a rateable distribution, from that remainder, among those found entitled by judgment to recover their dues from other creditors.\"\n\n**Significance.** Applies the damasahi chapter of the Muluki Ain (Nos. 13–16) and s.20 of the Agricultural Development Bank Act 2024. The Insolvency Act 2063 now governs corporate insolvency, but this decision remains a guide for individual debtors.\n\n**Practical note.** Unsecured private lenders should sue and obtain a decree early; an undated or unregistered household note ranks poorly when the debtor's assets are being divided.\n\n**Citation.** NKP 2066, Vol. 51, No. 3, Decision No. 8109; decided 2065/11/11 BS. Official text (Nepali): https://nkp.gov.np/full_detail/7606",
+    "keywords": [
+      "insolvency",
+      "damasahi",
+      "secured creditor",
+      "priority",
+      "judgment creditor",
+      "दामासाही",
+      "धितो"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8109 (NKP 2066, Vol. 51, No. 3)",
+        "url": "https://nkp.gov.np/full_detail/7606"
+      }
+    ],
+    "related": [
+      "insolvency-act-2006",
+      "national-civil-code-2017"
+    ]
+  },
+  {
+    "id": "com-cooperative-loan-recovery-11318",
+    "title": "Decision No. 11318 (NKP 2081): Cooperative loan recovery – cooperatives should recover large loans from collateral first; a debt suit in court is the last resort",
+    "category": "case",
+    "period": "2080 BS (2023)",
+    "year": 2023,
+    "summary": "A Kathmandu multipurpose cooperative sued a borrower for about Rs 38.5 lakh lent for a hotel. The Supreme Court explained that cooperatives should make large loans only against adequate collateral and recover by auctioning it, and that a debt suit in the regular courts is a last resort because cooperatives lack access to the Debt Recovery Tribunal.",
+    "details": "**Facts.** Pachali Multipurpose Cooperative Ltd. of Teku, Kathmandu lent Rabindra Man Malla a total of Rs 38,48,000 in several tranches in 2061–2062 BS to run Hotel Mountain, and he mortgaged land in Kathmandu ward 1. The cooperative sued in the Kathmandu District Court (case no. 075-CI-0576) and appealed to the Supreme Court.\n\n**Issue.** How should a cooperative recover a large loan, and when may it bring an ordinary debt (lenden) suit?\n\n**Holding.** A Division Bench said that, apart from small loans made among members on trust and need, a cooperative should normally lend larger sums only where the collateral covers the loan, and should recover by auctioning that collateral. If the collateral is insufficient, it should recover from the business financed or other assets. Because cooperatives cannot use the Debt Recovery Tribunal process available to banks, they may pursue general legal remedies, but entering the regular courts under the debt-transactions law is the last resort.\n\n**Principle (translated).** \"In such a situation, entering the regular court under the debt-transactions law is the last remedy.\"\n\n**Significance.** Decided as Nepal's savings-and-credit cooperative crisis came to light, it sets expectations of prudent lending and enforcement for cooperatives under the Cooperatives Acts 2048 and 2074. The headnote does not state the final amount decreed.\n\n**Practical note.** Cooperatives should document and register mortgages properly and exhaust collateral enforcement before suing; borrowers sued on cooperative loans may question whether the collateral route was used.\n\n**Citation.** NKP 2081, Vol. 66, No. 7, Decision No. 11318; decided 2080/06/09 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/10413",
+    "keywords": [
+      "cooperative",
+      "savings and credit",
+      "loan recovery",
+      "collateral",
+      "Debt Recovery Tribunal",
+      "सहकारी",
+      "लेनदेन",
+      "ऋण असुली"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 11318 (NKP 2081, Vol. 66, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/10413"
+      }
+    ],
+    "related": [
+      "debt-recovery-tribunal",
+      "com-cooperative-fraud-director-liability-10941",
+      "rabi-lamichhane-cooperative-case"
+    ]
+  },
+  {
+    "id": "com-cooperative-fraud-director-liability-10941",
+    "title": "Decision No. 10941 (NKP 2079): Cooperative fraud – officers' criminal liability depends on intent, negligence and knowledge; all are liable if the cooperative was a vehicle for fraud",
+    "category": "case",
+    "period": "2079 BS (2022)",
+    "year": 2022,
+    "summary": "In a prosecution arising from depositors' inability to recover savings from a Kathmandu savings and credit cooperative, the Supreme Court held that individual liability of directors and managers turns on intent, negligence and knowledge of wrongdoing, but all may be treated as participants where the cooperative was set up with a shared fraudulent purpose.",
+    "details": "**Facts.** Roshani Joshi and other depositors of Manas Savings and Credit Cooperative Ltd., Rabi Bhawan, could not get their savings back. The State prosecuted officials for cheating (ठगी). One accused, from Lalitpur, appealed after the High Court Patan's judgment of 2073/11/11 BS, with leave (case no. 075-CR-0585).\n\n**Issue.** How should the court decide which directors and managers of a failed cooperative are criminally liable for cheating?\n\n**Holding.** A Division Bench held that the question of by whom, at what level and in what form fraudulent acts occurred in a cooperative must be analysed by looking at intent, negligence and knowledge of wrongdoing. If a cooperative was established with the aim of defrauding, with equal intent and participation, and the board and management knowingly took part, all directors and managers may be treated as involved in the offence.\n\n**Principle (translated).** \"If a cooperative was established motivated by the aim of cheating, with equal intent and participation, all directors and managers can be held to have been involved in the offence.\"\n\n**Significance.** Gives a framework for allocating individual liability in the cooperative-collapse prosecutions that multiplied after 2079 BS, under the Cooperatives Acts 2048 and 2074. The headnotes reviewed do not state how the appellant's own case was decided.\n\n**Practical note.** Board members of cooperatives cannot rely on passivity: evidence of knowledge or wilful blindness exposes them. Directors who dissent from irregular lending should record their dissent in minutes.\n\n**Citation.** NKP 2079, Vol. 64, No. 9, Decision No. 10941; decided 2079/01/19 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/10001",
+    "keywords": [
+      "cooperative fraud",
+      "cheating",
+      "director liability",
+      "savings and credit cooperative",
+      "intent",
+      "सहकारी",
+      "ठगी"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10941 (NKP 2079, Vol. 64, No. 9)",
+        "url": "https://nkp.gov.np/full_detail/10001"
+      }
+    ],
+    "related": [
+      "rabi-lamichhane-cooperative-case",
+      "com-cooperative-loan-recovery-11318",
+      "national-penal-code-2017"
+    ]
+  },
+  {
+    "id": "com-separate-legal-personality-9809",
+    "title": "Decision No. 9809 (NKP 2074): Company law – separate legal personality – a company is not bound by its shareholders' private share agreements; shares are the holders' personal property",
+    "category": "case",
+    "period": "2073 BS (2016)",
+    "year": 2016,
+    "summary": "A buyer of shares in Himalayan Spring Water Company sought the shares and the company's assets. The Supreme Court held that a company is legally distinct from its shareholders and directors, that shares are their personal property, and that the company cannot be made liable for shareholders' personal agreements to sell their shares.",
+    "details": "**Facts.** Himalayan Spring Water Company Pvt. Ltd. had issued 15 lakh shares, held by four individuals. Mukti Shree Pvt. Ltd. claimed under an agreement that the shares should be transferred to it, and further argued that the company's movable and immovable property should come to it as well. It sued the company and shareholders (case no. 067-CI-0333) and appealed.\n\n**Issue.** Is a company bound by, and liable under, its shareholders' private agreements to transfer their shares? Do the company's assets follow the shares?\n\n**Holding.** A Division Bench held that a company and its shareholders are entirely different in principle. Under the principles of corporate personality, limited liability and separate legal personality, which the Companies Act 2063 follows, the company, its shareholders and its directors or founders are distinct. A company is responsible for obligations it enters into; it cannot be made responsible for agreements or obligations of shareholders or directors in their personal capacity. Shares and debentures are the holders' personal property, which they may enjoy, give, pledge or sell by following the legal process; the company's other assets belong to the company. The company could not be held responsible for whether the parties to a private share sale performed it.\n\n**Principle (translated).** \"The company cannot be made responsible for personal agreements or obligations entered into by shareholders or directors.\"\n\n**Significance.** The leading NKP statement of Salomon-type separate personality in a share-sale context.\n\n**Practical note.** In share purchase deals, sue the selling shareholders on the share agreement, and complete the transfer through the company's register and the Office of the Company Registrar. Do not assume that buying shares gives direct rights over company assets.\n\n**Citation.** NKP 2074, Vol. 59, No. 5, Decision No. 9809; decided 2073/08/13 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8855",
+    "keywords": [
+      "separate legal personality",
+      "limited liability",
+      "share transfer",
+      "Companies Act 2063",
+      "कम्पनी",
+      "सेयर",
+      "सेयर नामसारी"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9809 (NKP 2074, Vol. 59, No. 5)",
+        "url": "https://nkp.gov.np/full_detail/8855"
+      }
+    ],
+    "related": [
+      "companies-act-2006",
+      "office-of-the-company-registrar",
+      "company-registration-procedure"
+    ]
+  },
+  {
+    "id": "com-director-competing-business-8704",
+    "title": "Decision No. 8704 (NKP 2068): Directors' duties – absent a bar in the articles or statute, a director may run a similar business; self-dealing must be specifically proved",
+    "category": "case",
+    "period": "2068 BS (2011)",
+    "year": 2011,
+    "summary": "In a dispute between co-founders of a publishing company, the Supreme Court held that where neither the company's constitutional documents nor the Companies Act 2053 barred a director from running a similar business, he could publish another magazine and register its trademark, and that a claim of improper personal benefit requires specific proof.",
+    "details": "**Facts.** Madan Prasad Lamsal and another person jointly registered Repsona Publications Pvt. Ltd. under the Companies Act 2053 to publish an English business magazine. Lamsal, who also held permission to publish the English monthly New Business Age, brought proceedings under the Companies Act; the dispute centred on whether a director could run a competing publication and on alleged personal benefit from company dealings. The Appellate Court Patan decided in 2061 BS, and the case came on appeal.\n\n**Issue.** May a director of a private company carry on a similar business, and what must be proved to establish improper personal benefit?\n\n**Holding.** A Division Bench held that where the memorandum and articles of a private limited company did not stop a director from carrying on a similar profession or business, and the Companies Act 2053 then in force imposed no such bar, it could not be said that a director was barred from using his knowledge, experience and skill to publish and register another magazine, or from registering a trademark for it. To prove that a director, dealing through or in the name of the company, took personal benefit in breach of ss.76(2) and 80 of that Act, it must be shown that he represented the company in a particular transaction and the value obtained must be clearly established.\n\n**Principle (translated).** \"The fact must be proved that the accused director represented the company in a transaction and the value taken from it must be clearly specified.\"\n\n**Significance.** Relevant to founders' disputes: Nepali law did not imply a general non-compete on directors. The current Companies Act 2063 has more detailed conflict-of-interest rules. A companion decision on the same parties' trademark dispute is No. 8686 (NKP 2068).\n\n**Practical note.** Founders who want exclusivity should put non-compete and related-party clauses in the articles or a shareholders' agreement.\n\n**Citation.** NKP 2068, Vol. 53, No. 10, Decision No. 8704; decided 2068/04/15 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/1228",
+    "keywords": [
+      "directors' duties",
+      "non-compete",
+      "conflict of interest",
+      "private company",
+      "Companies Act 2053",
+      "सञ्चालक",
+      "कम्पनी ऐन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8704 (NKP 2068, Vol. 53, No. 10)",
+        "url": "https://nkp.gov.np/full_detail/1228"
+      }
+    ],
+    "related": [
+      "companies-act-2006",
+      "com-trademark-registration-first-8686"
+    ]
+  },
+  {
+    "id": "com-third-party-motor-insurance-10497",
+    "title": "Decision No. 10497 (NKP 2077): Compulsory third-party motor insurance – insurers cannot escape third-party liability through a mechanical reading of policy conditions",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "After a motorcycle collision in Bardiya, an insurer argued it was not liable because the vehicle was being driven by an unlicensed person without the owner's consent. The Supreme Court held that compulsory third-party cover is welfare legislation and cannot be narrowed by policy terms read mechanically.",
+    "details": "**Facts.** On 2069/07/06 BS two motorcycles collided on a road section in Sorahawa, Bardiya. The case, brought on a complaint by Sushil Parajuli, included a claim for compensation against NLG Insurance Company Ltd., which had insured one motorcycle. The insurer argued that, because the vehicle was taken and ridden by someone without a driving licence and without the owner's knowledge or consent, policy conditions excluded its liability. The Supreme Court heard the case on leave to review (case no. 072-CI-2011).\n\n**Issue.** Can an insurer rely on policy exclusions to avoid paying compensation to an injured third party under compulsory third-party insurance?\n\n**Holding.** A Division Bench held that s.152(1) of the Vehicles and Transport Management Act 2049 makes third-party insurance mandatory as a welfare provision designed to ensure compensation for third parties injured by insured vehicles. The provision's wide purpose cannot be narrowed by terms of the policy or by a mechanical interpretation of them. Where a vehicle was taken without the owner's knowledge and driven by an unlicensed person, the insurer could not, by mechanically reading the policy conditions, escape the third-party liability arising from the accident.\n\n**Principle (translated).** \"The provision of law cannot be narrowed by stating it in the policy agreement or conditions, or by interpreting them mechanically, contrary to the broad object and spirit of the Act.\"\n\n**Significance.** Strengthens victims' access to compensation and limits exclusion clauses in compulsory cover.\n\n**Practical note.** Insurers should price for this risk and pursue any recovery against the wrongdoer or owner separately; victims and their lawyers should join the insurer as a party.\n\n**Citation.** NKP 2077, Vol. 62, No. 5, Decision No. 10497; decided 2076/07/17 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9563",
+    "keywords": [
+      "third-party insurance",
+      "motor accident",
+      "exclusion clause",
+      "compensation",
+      "Vehicles and Transport Management Act",
+      "बिमा",
+      "क्षतिपूर्ति"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10497 (NKP 2077, Vol. 62, No. 5)",
+        "url": "https://nkp.gov.np/full_detail/9563"
+      }
+    ],
+    "related": [
+      "national-civil-code-2017"
+    ]
+  },
+  {
+    "id": "com-ncell-lto-penalty-10301",
+    "title": "Decision No. 10301 (NKP 2076): Ncell v. Large Taxpayers Office – tax assessments must rest on justiciable reasons; penalty-type charges need evidence, hearing and reasons",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "Ncell Pvt. Ltd. challenged the Large Taxpayers Office's assessment of capital gains tax, interest and penalties arising from the 2015 sale of its parent's stake to Axiata. A five-member Larger Full Bench held that tax must be assessed according to the spirit of the law on justiciable grounds, and that charges with a quasi-criminal flavour require evidence, a fair hearing and clear reasons; press reports say the Court struck out the late-payment fine.",
+    "details": "**Facts.** After the Supreme Court in Dwarika Nath Dhungel's case (Decision No. 10163, decided 2075/10/23 BS) ordered that capital gains tax arising from TeliaSonera's 2015 sale of its stake in Ncell to Axiata be recovered, the Large Taxpayers Office (ठुला करदाता कार्यालय) issued an assessment against Ncell that included tax, interest and a fee or fine for late payment. Ncell, a telecom company registered as a large industry, filed a writ under Articles 46 and 133(2)–(3) of the Constitution (case nos. 075-WF-0005 and 074-WO-0475). It was decided by a Larger Full Bench of Justices Tej Bahadur K.C., Purushottam Bhandari, Dambar Bahadur Shahi, Sushma Lata Mathema and Manoj Kumar Sharma.\n\n**Issue.** What standards govern the tax authority's assessment, especially of penalty-type charges, under the Income Tax Act 2058?\n\n**Holding.** The tax officer must assess in keeping with the spirit and purpose of the law, and the assessment process is complete only if justiciable grounds are actually applied in practice. Where the decision concerns conduct with a flavour of a criminal offence, the authority must examine the evidence, give the party a sufficient opportunity to present its evidence, and determine the charge very carefully, stating its reasons and grounds clearly. According to contemporaneous reporting (Setopati, 26 August 2019), the Court quashed the late fine levied under the Act's penalty provision on the ground that the liability arose only after the Court's earlier order, while leaving the rest of the assessment in place. The NKP headnotes themselves state only the principles.\n\n**Principle (translated).** \"The process of tax assessment is complete only when justiciable grounds have actually been applied in practice.\"\n\n**Significance.** The companion to the Ncell capital gains case: it shows the Court requiring procedural fairness in assessing penalties even in a politically charged, very high-value matter.\n\n**Practical note.** Taxpayers facing penalties or fees should insist on a reasoned notice and an opportunity to be heard; an unreasoned penalty is vulnerable to challenge.\n\n**Citation.** NKP 2076, Vol. 61, No. 7, Decision No. 10301; decided 2076/05/09 BS by a Larger Full Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9367",
+    "keywords": [
+      "Ncell",
+      "Axiata",
+      "capital gains tax",
+      "penalty",
+      "Large Taxpayers Office",
+      "Income Tax Act 2058",
+      "पुँजीगत लाभकर",
+      "कर निर्धारण"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10301 (NKP 2076, Vol. 61, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/9367"
+      },
+      {
+        "title": "Setopati (English) – SC revokes late fine on Ncell's capital gains tax (26 August 2019)",
+        "url": "https://en.setopati.com/market/150756"
+      }
+    ],
+    "related": [
+      "ncell-capital-gains-2019",
+      "income-tax-act-2002",
+      "revenue-tribunal"
+    ]
+  },
+  {
+    "id": "com-business-judgment-tax-10338",
+    "title": "Decision No. 10338 (NKP 2076): Income tax – business judgment and amended assessment – business decisions are presumed made in the business's interest; the tax office must give clear reasons for adjustments",
+    "category": "case",
+    "period": "2075 BS (2018)",
+    "year": 2018,
+    "summary": "Shree Ram Sugar Mills challenged an amended income-tax assessment. The Supreme Court held that, unless shown otherwise, a business is presumed to decide in the interest of its business, that an amended assessment needs a clear basis beyond saying a valuation was below cost, and that the burden of supporting a tax decision lies on the authority.",
+    "details": "**Facts.** Shree Ram Sugar Mills Ltd. of Rautahat filed its income return with the Large Taxpayers Office, which made an amended assessment that, among other things, revalued items it said were below cost and disputed a tax exemption. The Revenue Tribunal Kathmandu decided on 2069/03/19 BS; both the taxpayer and the tax office obtained leave to appeal under s.8(d) of the Revenue Tribunal Act 2031 (case nos. 072-RB-0473/0474).\n\n**Issue.** How far may the tax authority second-guess a taxpayer's business decisions, and what must an amended assessment contain?\n\n**Holding.** A Division Bench held that, unless otherwise proved or unless the taxpayer does something prohibited by law, it must be believed that a business makes decisions in the interest of its business. In an amended assessment it is not enough to say that a valuation was below cost; a clear basis must be given. Tax assessment is a quasi-judicial function performed by an administrative body, and the burden of supporting the decision with evidence lies on the decision-maker. Where the Act does not require a particular body's recommendation for a tax exemption, the Inland Revenue Department itself should take judicial notice of the exemption.\n\n**Principle (translated).** \"Tax assessment is a function of a judicial nature performed by an administrative body, and the burden of proving it in support of the decision lies on the decision-maker.\"\n\n**Significance.** A taxpayer-friendly restatement of reason-giving and burden in income-tax disputes under the Income Tax Act 2058. A companion decision of the same bench on the same day, No. 10297 (NKP 2076), holds that an amended assessment under s.101(6) requires the authority to identify the error in the return and give the taxpayer an opportunity to respond.\n\n**Practical note.** Keep board minutes and commercial reasons for pricing and expenditure decisions; they support the presumption of genuine business purpose.\n\n**Citation.** NKP 2076, Vol. 61, No. 8, Decision No. 10338; decided 2075/02/14 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9404",
+    "keywords": [
+      "income tax",
+      "amended assessment",
+      "business judgment",
+      "burden of proof",
+      "Revenue Tribunal",
+      "आयकर",
+      "संशोधित कर निर्धारण"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10338 (NKP 2076, Vol. 61, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/9404"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10297 (NKP 2076, Vol. 61, No. 6)",
+        "url": "https://nkp.gov.np/full_detail/9363"
+      }
+    ],
+    "related": [
+      "income-tax-act-2002",
+      "revenue-tribunal",
+      "com-tax-burden-of-proof-7730"
+    ]
+  },
+  {
+    "id": "com-tax-decor-not-physical-asset-10981",
+    "title": "Decision No. 10981 (NKP 2079): Income tax – fit-out, design and logo expenditure – the taxpayer decides what premises and fit-out its business needs; decor is not a physical asset merely because it is visible",
+    "category": "case",
+    "period": "2077 BS (2020)",
+    "year": 2020,
+    "summary": "In a dispute between the Large Taxpayers Office and Siddhartha Bank, the Supreme Court held that a business's spending on decoration, design and logos should not be classed as a physical asset for income-tax purposes merely because it can be seen, and that, unless the law directs otherwise, the taxpayer decides what premises and furnishings its business needs.",
+    "details": "**Facts.** Siddhartha Bank Ltd. filed its return for FY 2062/63 declaring taxable income of about Rs 9.08 crore. The Large Taxpayers Office disputed the bank's tax treatment of expenditure on decorating, designing and branding its business premises. After the Revenue Tribunal ruled, the tax office obtained leave to appeal under s.8(d) of the Revenue Tribunal Act 2031.\n\n**Issue.** Should a taxpayer's spending on decoration, design, 'patent' and logo be classified as a physical (tangible) asset for the purposes of the Income Tax Act 2058 because it is visible?\n\n**Holding.** A Division Bench held that it is not reasonable, for income-tax purposes, to count decoration, design, patent, decoration work or logo undertaken for business needs as a thing with physical existence merely because it can be seen. Fit-out and changes in appearance depend on the nature of the business and market demand; otherwise a business could not expand competitively in the open market. The taxpayer itself decides what kind of place, office, furniture and furnishings its business needs, and unless the law directs or controls this, it is not a matter for the tax administration to dictate.\n\n**Principle (translated).** \"Counting a business's decoration, design, patent, decor or logo as an item of physical existence merely because it exists visibly to the eye cannot be said to be reasonable for the purposes of the Income Tax Act.\"\n\n**Significance.** Relevant to how fit-out and branding costs are classified (and therefore deducted or depreciated) by banks, retailers and hospitality businesses. The headnotes do not spell out the precise depreciation pool or deduction the Court approved, so check the full text before relying on it for a specific treatment.\n\n**Practical note.** Document the business purpose of refurbishment and branding spend, and separate genuinely durable assets (furniture, equipment) from design and decorative work in the accounts.\n\n**Citation.** NKP 2079, Vol. 64, No. 11, Decision No. 10981; decided 2077/08/29 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/10041",
+    "keywords": [
+      "income tax",
+      "capital vs revenue",
+      "depreciation",
+      "fit-out",
+      "Siddhartha Bank",
+      "आयकर",
+      "साजसज्जा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10981 (NKP 2079, Vol. 64, No. 11)",
+        "url": "https://nkp.gov.np/full_detail/10041"
+      }
+    ],
+    "related": [
+      "income-tax-act-2002",
+      "revenue-tribunal"
+    ]
+  },
+  {
+    "id": "com-tax-burden-of-proof-7730",
+    "title": "Decision No. 7730 (NKP 2063): Income tax – burden of proof – the tax office must prove that an amount is taxable income",
+    "category": "case",
+    "period": "2062 BS (2006)",
+    "year": 2006,
+    "summary": "In a dispute with Hulas Wire Industries over its 2050/51 return, the Supreme Court held that a tax officer who assesses tax acts judicially, and that where the taxpayer shows why an amount is not taxable, the burden of proving it is taxable income lies on the tax office.",
+    "details": "**Facts.** Hulas Wire Industries Pvt. Ltd. of Biratnagar filed a self-assessment for FY 2050/51 in 2051 BS. The Tax Office Biratnagar made a further assessment based in part on a statement given by one Mohan Lal Kothari and added amounts to income, including an amount connected with tax not fully withheld at source. The Revenue Tribunal Biratnagar ruled for the taxpayer, and the tax office obtained leave to appeal under s.8(b) of the Revenue Tribunal Act 2031.\n\n**Issue.** Who bears the burden of proof in an income-tax dispute, and could the tax office add to income an amount relating to tax the taxpayer had failed to deduct at source but later paid?\n\n**Holding.** A Division Bench held that a tax officer's assessment is a judicial act; as both investigator and assessor, the officer is in the position of accuser and decision-maker. Where the taxpayer shows that a given amount is not taxable for a stated reason, the tax officer or office that wants to tax it must show why it is taxable; the burden of proving that something is taxable income lies on the tax office. Where the taxpayer, having by mistake not withheld in full, later withheld and paid the amount required by law, it could not be said that the taxpayer broke the law, and the Tribunal was right not to add that amount to net income.\n\n**Principle (translated).** \"The burden of proving that something is taxable income lies on the tax office or tax officer.\"\n\n**Significance.** A foundational statement, under the Income Tax Act 2031, that the revenue bears the onus once the taxpayer has explained an item. Later decisions, including No. 10338 (NKP 2076), build on it under the Income Tax Act 2058.\n\n**Practical note.** Taxpayers should give the tax office a documented explanation for each disputed item; doing so shifts the burden to the authority.\n\n**Citation.** NKP 2063, Vol. 48, No. 7, Decision No. 7730; decided 2062/12/14 BS. Official text (Nepali): https://nkp.gov.np/full_detail/7640",
+    "keywords": [
+      "income tax",
+      "burden of proof",
+      "quasi-judicial",
+      "withholding tax",
+      "Revenue Tribunal",
+      "आयकर",
+      "प्रमाणको भार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7730 (NKP 2063, Vol. 48, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/7640"
+      }
+    ],
+    "related": [
+      "income-tax-act-2002",
+      "revenue-tribunal",
+      "com-business-judgment-tax-10338"
+    ]
+  },
+  {
+    "id": "com-vat-input-credit-shortage-8173",
+    "title": "Decision No. 8173 (NKP 2066): VAT – input credit and stock reconciliation – unexplained gaps between purchases and sales are deemed stock, but normal production wastage of raw material is not",
+    "category": "case",
+    "period": "2065 BS (2009)",
+    "year": 2009,
+    "summary": "Mittal Tea Industries disputed a VAT assessment that treated differences between creditable purchases, sales and stock as unaccounted goods. The Supreme Court accepted that unexplained differences may be deemed stock, but held that this rule cannot be applied to raw material lost in the ordinary production process.",
+    "details": "**Facts.** Mittal Tea Industries Pvt. Ltd. of Bhadrapur, Jhapa, a VAT-registered tea manufacturer, was assessed for 15 tax months between 2055 and 2057 BS. The VAT Department (now the Inland Revenue Department) applied rules 39 and 40 of the VAT Rules 2053, treating the shortfall between raw material on which input tax had been credited and the quantities sold or held in stock as goods in stock or sold. The Revenue Tribunal ruled, and the taxpayer appealed with leave.\n\n**Issue.** Can the deemed-stock rule in the VAT Rules be applied to raw material that is lost in manufacturing?\n\n**Holding.** A Division Bench accepted that a registered person who takes input credit but cannot show either the sale of the goods or their presence in stock may be abusing rules 39(1) and 39(3), and that treating any difference between sales and stock as goods still in stock is logical and fair. But that rule cannot apply to goods used as raw material in production. Raw materials and goods bought for resale must be looked at separately. Treating raw material that is naturally lost in production in the same way as goods bought for resale, and applying rule 40(1) to such wastage, would defeat the rule's purpose. Shortage in production can be regarded neither as stock nor as sales.\n\n**Principle (translated).** \"Where it is accepted that some shortage occurs in raw material during production, the shortage cannot be considered to be in stock, nor can it be considered sold.\"\n\n**Significance.** Important for manufacturers (tea, sugar, food processing) whose VAT records will always show conversion losses. The headnotes do not state the final figures.\n\n**Practical note.** Maintain production records and technical wastage norms so that normal process losses can be proved; unexplained shortages of resale goods will still be taxed.\n\n**Citation.** NKP 2066, Vol. 51, No. 6, Decision No. 8173; decided 2065/12/10 BS. Official text (Nepali): https://nkp.gov.np/full_detail/8003",
+    "keywords": [
+      "VAT",
+      "input tax credit",
+      "stock reconciliation",
+      "production wastage",
+      "VAT Rules 2053",
+      "मूल्य अभिवृद्धि कर",
+      "कर कट्टी"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8173 (NKP 2066, Vol. 51, No. 6)",
+        "url": "https://nkp.gov.np/full_detail/8003"
+      }
+    ],
+    "related": [
+      "vat-act-1996",
+      "revenue-tribunal"
+    ]
+  },
+  {
+    "id": "com-vat-ebooks-8841",
+    "title": "Decision No. 8841 (NKP 2069): VAT on digital goods – the VAT exemption for printed books does not cover e-books sold online",
+    "category": "case",
+    "period": "2069 BS (2012)",
+    "year": 2012,
+    "summary": "A foreign-invested company selling computer education and e-books over the internet argued its sales were VAT-exempt as books. The Supreme Court held that the exemption for printed books does not extend to e-books, upheld the Department of Revenue Investigation officer's power to assess VAT, and upheld freezing of the company's bank account to recover the tax.",
+    "details": "**Facts.** Deusoft Overseas Nepal Pvt. Ltd. was a foreign-invested company established under the Companies Act 2053 and the Foreign Investment and Technology Transfer Act 2049. It ran computer-education programmes over the internet and sold e-books online. The Department of Revenue Investigation assessed VAT and froze its account. The company petitioned for certiorari and mandamus under the Interim Constitution 2063.\n\n**Issue.** Are e-books covered by the VAT exemption for books, and could a revenue investigation officer assess and recover VAT?\n\n**Holding.** A Division Bench held that Group 7 of Schedule 1 to the VAT Act 2052 covers printed books but not e-books sold through online services, so the sale of e-books is not an exempt transaction. A revenue investigation officer designated as a tax officer by government decision can assess the tax payable under the VAT Act, so the assessment was not without jurisdiction. Because ss.21(1)(b) and 23(d) of the VAT Act and s.110(1)(b) of the Income Tax Act 2058 allow a tax officer to take a defaulting taxpayer's movable and immovable property to recover tax, freezing the company's bank account and recovering the assessed tax from it was not unlawful.\n\n**Principle (translated).** \"Since Schedule 1 Group 7 covers printed books but not e-books traded through online service, the sale of e-books cannot be treated as an exempt transaction.\"\n\n**Significance.** An early Nepali ruling on the VAT treatment of digital products, decided long before the 2079/80 BS rules on digital services by non-residents. It reflects a strict reading of exemptions.\n\n**Practical note.** Exemptions are read narrowly; digital equivalents of exempt physical goods should be assumed taxable unless the schedule says otherwise. Online businesses should register and collect VAT rather than rely on analogy.\n\n**Citation.** NKP 2069, Vol. 54, No. 6, Decision No. 8841; decided 2069/02/23 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/454",
+    "keywords": [
+      "VAT",
+      "e-books",
+      "digital services",
+      "exemption",
+      "account freeze",
+      "Department of Revenue Investigation",
+      "मूल्य अभिवृद्धि कर",
+      "ई-बुक"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8841 (NKP 2069, Vol. 54, No. 6)",
+        "url": "https://nkp.gov.np/full_detail/454"
+      }
+    ],
+    "related": [
+      "vat-act-1996",
+      "income-tax-act-2002",
+      "electronic-transactions-act-2008"
+    ]
+  },
+  {
+    "id": "com-customs-valuation-9528",
+    "title": "Decision No. 9528 (NKP 2073): Customs valuation – customs may reject a declared transaction value only after asking the importer to justify a low price",
+    "category": "case",
+    "period": "2071 BS (2015)",
+    "year": 2015,
+    "summary": "The Department of Customs appealed after the Revenue Tribunal ordered refund of a deposit taken when customs uplifted the declared value of an import from Singapore. The Supreme Court held that customs may set aside the declared transaction value and use reference values, but the file must show that the importer was asked to justify the lower price.",
+    "details": "**Facts.** Pashupati Export and Import House of Birgunj (proprietor Nirmala Devi Goenka) imported goods from KAJ Establishment Pvt. Ltd., Singapore, under an invoice of January 2005 at CNF US$2,600. Customs considered the declared value lower than that of similar goods, assessed duty on a higher value and took a deposit. The Revenue Tribunal Kathmandu decided on 2066/05/11 BS, and the Director General of Customs obtained leave to appeal (case no. 067-CR-0796).\n\n**Issue.** When may a customs officer reject the importer's declared transaction value?\n\n**Holding.** A Division Bench held that s.13(4) of the Customs Act 2019 allows a customs officer, where the declared transaction value does not fit the 'actual transaction value' method, to disregard it and fix the value using records, price lists or the value of similar goods. But the decision file did not show that, under s.7(3) of Schedule 1 to the Finance Ordinance 2061, the importer had been written to, asked or given an opportunity to give sufficient reasons why the declared value was lower than that of similar goods. In rejecting a declaration and fixing a higher value, the customs officer must follow the valuation principles of the World Trade Organization's valuation agreement as incorporated into Nepali law.\n\n**Principle (translated).** \"The decision file does not show that the importer was written to, asked or given an opportunity to present sufficient reasons why the value was lower.\"\n\n**Significance.** Applies WTO-based transaction-value principles and natural justice to customs uplift practice, a frequent source of disputes at Nepal's land border.\n\n**Practical note.** Importers should keep contracts, payment proof and correspondence supporting the invoice price, and respond in writing to any valuation query. Customs officers should record that the importer was invited to explain.\n\n**Citation.** NKP 2073, Vol. 58, No. 1, Decision No. 9528; decided 2071/11/15 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8571",
+    "keywords": [
+      "customs valuation",
+      "transaction value",
+      "WTO valuation",
+      "Customs Act 2019",
+      "Revenue Tribunal",
+      "भन्सार मूल्याङ्कन",
+      "धरौटी"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9528 (NKP 2073, Vol. 58, No. 1)",
+        "url": "https://nkp.gov.np/full_detail/8571"
+      }
+    ],
+    "related": [
+      "revenue-tribunal"
+    ]
+  },
+  {
+    "id": "com-procurement-review-committee-8893",
+    "title": "Decision No. 8893 (NKP 2069): Public procurement review – the Review Committee's decisions bind procuring entities; awarding to a higher bidder needs objective reasons",
+    "category": "case",
+    "period": "2069 BS (2012)",
+    "year": 2012,
+    "summary": "A ration supplier challenged an Army procurement in which it was the low bidder. The Supreme Court held that the Public Procurement Review Committee is an authoritative statutory body whose decisions procuring entities must respect, and that awarding a contract to a higher bidder requires objective reasons that can withstand independent scrutiny.",
+    "details": "**Facts.** Khadka Krishna Ration Supply and Suppliers of Kohalpur, Banke, which supplied rations to security agencies, bid in a sealed-tender procurement advertised by the Nepal Army's food and transport directorate on 2068/06/12 BS; 15 bidders took part. A dispute arose over the evaluation and award, the Public Procurement Review Committee became involved, and the supplier sought certiorari and mandamus against the Committee and others.\n\n**Issue.** What is the status of the Review Committee under the Public Procurement Act 2063, and when may a procuring entity reject the lowest bid?\n\n**Holding.** A Division Bench held that the Review Committee constituted under s.48 of the Act is an authoritative legal body which, on an application under s.49, may annul a procurement decision in whole or in part under s.50. Showing ignorance of or defiance towards this core feature of the law is in substance a breach of the law. In a lawful evaluation, the lowest bidder may not always win, but there must be objective grounds for awarding to a higher bidder, and it is not enough that the decision-maker is personally satisfied; the reasons must also satisfy the conscience and judicial mind of the body the law has set up to examine them. The Court added that lack of transparency in financial administration leads to irregularity, and misuse of discretion is the starting point of corruption.\n\n**Principle (translated).** \"Objective grounds for giving the work to a higher bidder instead of the lowest bidder must exist; it is not sufficient that they occur to the decision-maker's mind alone.\"\n\n**Significance.** Strengthens the review mechanism under ss.47–51 of the Public Procurement Act and the duty to give reasons in award decisions.\n\n**Practical note.** Disappointed bidders should use the s.47 application to the head of the entity and then the Review Committee before going to court; procuring entities should record clear evaluation reasons.\n\n**Citation.** NKP 2069, Vol. 54, No. 9, Decision No. 8893; decided 2069/05/18 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/539",
+    "keywords": [
+      "public procurement",
+      "Review Committee",
+      "lowest bid",
+      "tender evaluation",
+      "Public Procurement Act 2063",
+      "बोलपत्र",
+      "सार्वजनिक खरिद"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8893 (NKP 2069, Vol. 54, No. 9)",
+        "url": "https://nkp.gov.np/full_detail/539"
+      }
+    ],
+    "related": [
+      "public-procurement-act-2007",
+      "com-bid-acceptance-contractual-9742"
+    ]
+  },
+  {
+    "id": "com-bid-acceptance-contractual-9742",
+    "title": "Decision No. 9742 (NKP 2074): Procurement and the anti-graft commission – bid acceptance is a contractual civil process; the CIAA should not take over the employer's decision",
+    "category": "case",
+    "period": "2072 BS (2016)",
+    "year": 2016,
+    "summary": "The Energy Minister, as chair of the Nepal Electricity Authority board, challenged directions by the Commission for the Investigation of Abuse of Authority (CIAA) in a transmission-line tender financed by an Indian EXIM Bank credit line. The Supreme Court held that accepting a bid is a contractual civil process for the employer to decide, and the CIAA should step in only where there is abuse of authority, corruption or similar wrongdoing.",
+    "details": "**Facts.** Under a US$250 million line of credit agreed between the Government of Nepal and the Export-Import Bank of India on 21 October 2011, US$29 million was set aside for the Solu Corridor 132 kV transmission line. The CIAA intervened in the tender process for the project. Energy Minister Radha Kumari Gyawali, as chair of the Nepal Electricity Authority board, filed a writ against the CIAA (case no. 072-WO-0260).\n\n**Issue.** May the CIAA intervene in, or effectively decide, the evaluation and award of a tender that is still in progress?\n\n**Holding.** A Division Bench held that accepting a bid is a civil process of a contractual nature that should be allowed to run its course under contract and procurement law. Before the legal process is completed, others should not interfere with the discretion of the employer to decide. Who gets the contract and whether bids meet the requirements are mainly for the employer to decide, and the law provides complaint and review remedies for errors. Remedies created for one purpose cannot be used through a body set up for another purpose. If someone knowingly submits false information, commits a crime, obtains unlawful benefit, or clearly exceeds authority, the CIAA can act on that question; otherwise it should exercise restraint.\n\n**Principle (translated).** \"Accepting a bid is a civil process of a contractual nature.\"\n\n**Significance.** Defines the boundary between procurement remedies under the Public Procurement Act 2063 and anti-corruption oversight, an issue that recurs in large infrastructure tenders.\n\n**Practical note.** Bidders should pursue the statutory procurement review route for evaluation complaints; a complaint to the CIAA is appropriate only where there is evidence of corruption or abuse of authority.\n\n**Citation.** NKP 2074, Vol. 59, No. 1, Decision No. 9742; decided 2072/12/03 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8744",
+    "keywords": [
+      "public procurement",
+      "CIAA",
+      "abuse of authority",
+      "Nepal Electricity Authority",
+      "EXIM Bank of India",
+      "बोलपत्र",
+      "अख्तियार दुरुपयोग अनुसन्धान आयोग"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9742 (NKP 2074, Vol. 59, No. 1)",
+        "url": "https://nkp.gov.np/full_detail/8744"
+      }
+    ],
+    "related": [
+      "public-procurement-act-2007",
+      "com-procurement-review-committee-8893",
+      "prevention-of-corruption-act-2002"
+    ]
+  },
+  {
+    "id": "com-foreign-award-consent-10138",
+    "title": "Decision No. 10138 (NKP 2075): Recognition of foreign arbitral awards – a foreign award is recognised only if the arbitrator was appointed and acted under the parties' agreement",
+    "category": "case",
+    "period": "2074 BS (2018)",
+    "year": 2018,
+    "summary": "A Korean construction company sought enforcement in Nepal of an award made by an arbitrator appointed by the Korean Commercial Arbitration Board. The Supreme Court held that consent of the parties is the foundation of arbitration, explained the doctrine of severability, and found that an appointment and procedure the parties had not agreed to, made prematurely despite an amicable-settlement clause, could not be recognised.",
+    "details": "**Facts.** Hanil Engineering & Construction Co. Ltd. of Seoul had a contract with Koneko Pvt. Ltd., a Nepali construction company jointly owned by Korean and Nepali investors. On one party's application, the Korean Commercial Arbitration Board appointed an arbitrator, who followed his own procedure and made an award. Hanil sought recognition in Nepal; after the Appellate Court Patan ruled, it filed a writ (case no. 067-WO-0419).\n\n**Issue.** What must be shown before a foreign arbitral award is recognised and enforced under the Arbitration Act 2055?\n\n**Holding.** A Division Bench held that the parties must have agreed, in their contract or separately, on the appointment of arbitrators, and the arbitrator must have been appointed and decided under the law and procedure stated in that agreement; this is the main condition for recognising a foreign award. The dispute-resolution clause is treated as a separate contract (doctrine of severability), so the status of the main contract does not affect it and its governing law may differ. Choosing a country's law for the substance of the contract does not by itself mean choosing that country's procedure or appointment process. Exchanges of letters, telex, fax and similar communications can show written agreement to arbitrate. Where no procedure was agreed, appointment by the Korean board on one party's application did not satisfy the consent principle, and proceeding to arbitration without attempting the agreed amicable settlement made the award premature.\n\n**Principle (translated).** \"The fundamental source of the arbitrator's authority is the agreement between the parties.\"\n\n**Significance.** The most viewed arbitration decision in the archive and a key reference on enforcement of foreign awards in Nepal, a New York Convention state.\n\n**Practical note.** Specify the seat, institution, rules, number of arbitrators and appointing authority. Document good-faith negotiation if the contract has a tiered dispute clause before starting arbitration.\n\n**Citation.** NKP 2075, Vol. 60, No. 11, Decision No. 10138; decided 2074/09/11 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9190",
+    "keywords": [
+      "foreign arbitral award",
+      "recognition and enforcement",
+      "severability",
+      "consent",
+      "multi-tier dispute clause",
+      "New York Convention",
+      "मध्यस्थता",
+      "विदेशी मध्यस्थ निर्णय"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10138 (NKP 2075, Vol. 60, No. 11)",
+        "url": "https://nkp.gov.np/full_detail/9190"
+      }
+    ],
+    "related": [
+      "arbitration-act-1999",
+      "arbitration-and-mediation",
+      "com-uncitral-rules-contractual-8437"
+    ]
+  },
+  {
+    "id": "com-uncitral-rules-contractual-8437",
+    "title": "Decision No. 8437 (NKP 2067): UNCITRAL Rules and appointment of arbitrators – UNCITRAL Rules bind only as contract terms; national law prevails; the court cannot itself fill two seats on a three-member tribunal",
+    "category": "case",
+    "period": "2067 BS (2010)",
+    "year": 2010,
+    "summary": "In a Department of Roads contract dispute, the Supreme Court held that the UNCITRAL Arbitration Rules apply only as agreed contract terms, that the Arbitration Act 2055 prevails where they conflict, that a party who fails to appoint its arbitrator waives that right, and that the appellate court acted without jurisdiction by appointing two arbitrators instead of letting the party-appointed arbitrators choose the third.",
+    "details": "**Facts.** Kalika Swachchhanda Kanchanjunga JV and the Department of Roads signed a contract on 18 April 2001. A dispute over amounts claimed by the contractor went to an adjudicator and then towards arbitration. The Department applied to the Appellate Court Patan under s.7(1)(b) of the Arbitration Act 2055 to appoint arbitrators; the JV then sought certiorari against the resulting order.\n\n**Issue.** What is the legal status of the UNCITRAL Rules incorporated in a contract, and how far may the appellate court go in appointing arbitrators?\n\n**Holding.** A Division Bench held that the UNCITRAL Rules do not apply automatically like national law; their force comes only through agreement, as terms of the contract binding its parties, and the parties may limit their use. Under s.7(1)(a)–(b) of the Act, where the agreement says nothing about appointment, or its procedure fails, the appointing power lies with the appellate court. A party committed to the agreed procedure, who receives a request to appoint its arbitrator and does not do so, is taken to have waived that right. Where national law and the UNCITRAL Rules conflict on who appoints, national law applies. But where the two party-appointed arbitrators were to appoint a third to make a tribunal of three, the appellate court's own appointment of two arbitrators to complete the number was unauthorised and without jurisdiction.\n\n**Principle (translated).** \"The provisions of the UNCITRAL Rule do not apply automatically like national law; their application and binding force arise through agreement.\"\n\n**Significance.** A frequently cited ruling on the interplay between institutional or ad hoc rules and the Arbitration Act 2055, and on the limits of court assistance in constituting tribunals.\n\n**Practical note.** Appoint your party arbitrator promptly when asked; delay can forfeit the right. Draft appointment clauses that work even if one side refuses to cooperate.\n\n**Citation.** NKP 2067, Vol. 52, No. 8, Decision No. 8437; decided 2067/02/24 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/3529",
+    "keywords": [
+      "UNCITRAL Rules",
+      "appointment of arbitrators",
+      "waiver",
+      "Department of Roads",
+      "Arbitration Act 2055 s.7",
+      "मध्यस्थ नियुक्ति",
+      "मध्यस्थता"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8437 (NKP 2067, Vol. 52, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/3529"
+      }
+    ],
+    "related": [
+      "arbitration-act-1999",
+      "arbitration-and-mediation",
+      "com-court-appoints-arbitrator-7933"
+    ]
+  },
+  {
+    "id": "com-court-appoints-arbitrator-7933",
+    "title": "Decision No. 7933 (NKP 2065): Arbitration clause survives breach – a party cannot block arbitration by refusing to appoint; the arbitration clause survives breach of the main contract",
+    "category": "case",
+    "period": "2064 BS (2007)",
+    "year": 2007,
+    "summary": "A state-owned construction company and a zonal hospital disagreed over a building contract. The Supreme Court held that where the agreed appointment procedure fails, the appellate court must appoint arbitrators under s.7 of the Arbitration Act, that a party cannot frustrate arbitration by refusing to appoint, and that the arbitration agreement survives even a unilateral breach of the main contract.",
+    "details": "**Facts.** National Construction Company Nepal, wholly owned by the Government of Nepal, signed a contract on 2057/02/13 BS with Janakpur Zonal Hospital to build its indoor ward building. A dispute arose and arbitration could not be constituted under the contract's procedure. The company filed a writ against the Appellate Court Patan and others.\n\n**Issue.** What happens when the contractual procedure for appointing arbitrators does not produce a tribunal, and can one party defeat arbitration by repudiating the contract?\n\n**Holding.** A Division Bench held that where the agreement specified the method and number of arbitrators but appointments still could not be made through it, the appellate court must use its power as appointing authority under s.7 of the Arbitration Act 2055 and appoint. A party may not, directly or indirectly, act to prevent the tribunal from being formed so as to deny the other party justice; where the contract provides for arbitration, one party cannot refuse the other's proposal to appoint arbitrators. An agreement made by consent and in good faith cannot be changed unilaterally; doing so breaches stabilisation clauses and the principle pacta sunt servanda. Even if a party breaks the contract unilaterally, the agreement to arbitrate is not broken and survives, so no party can frustrate dispute resolution by arbitration.\n\n**Principle (translated).** \"Even if the contract is breached, the agreement to arbitrate survives.\"\n\n**Significance.** Confirms the separability of the arbitration clause and the court's supportive role under the 2055 Act.\n\n**Practical note.** If the counterparty stalls, apply to the High Court (formerly the Appellate Court) under s.7 rather than litigating the merits in an ordinary court.\n\n**Citation.** NKP 2065, Vol. 50, No. 2, Decision No. 7933; decided 2064/07/27 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/2178",
+    "keywords": [
+      "arbitration",
+      "separability",
+      "appointing authority",
+      "pacta sunt servanda",
+      "public works contract",
+      "मध्यस्थता",
+      "करार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7933 (NKP 2065, Vol. 50, No. 2)",
+        "url": "https://nkp.gov.np/full_detail/2178"
+      }
+    ],
+    "related": [
+      "arbitration-act-1999",
+      "arbitration-and-mediation",
+      "com-uncitral-rules-contractual-8437"
+    ]
+  },
+  {
+    "id": "com-arbitrator-final-on-facts-8479",
+    "title": "Decision No. 8479 (NKP 2067): Court review of arbitral awards – the arbitrator is the 'last judge' of facts; courts set awards aside only for serious legal error",
+    "category": "case",
+    "period": "2067 BS (2010)",
+    "year": 2010,
+    "summary": "The Department of Roads challenged an award in favour of a road contractor who had broken rock by hand during the insurgency because explosives were unavailable. The Supreme Court held that courts cannot re-examine the facts found by an arbitrator, who is the final judge of facts, especially in technical construction disputes.",
+    "details": "**Facts.** The Department of Roads and Waiba Construction Company Pvt. Ltd. signed a contract on 5 July 2001 for packages of the Kalikot–Jumla road. During the work, amid the Maoist insurgency and state of emergency, explosives could not be obtained, and the contractor broke rock manually. The arbitrator's award in the contractor's favour was challenged by the Department in a writ petition.\n\n**Issue.** May a court, on a challenge to an arbitral award, re-examine facts such as the hardness of rock, measurement of work done, or who was responsible for arranging explosives?\n\n**Holding.** A Division Bench held that the court has no power to sift the facts of the dispute or test the award on its facts. The final authority to examine and decide the facts lies with the arbitrator, the 'last judge', particularly in disputes over technical work and contracts. Valuing and measuring the work done are matters on which the arbitrator is more expert than the court, which is why the law provides no appeal from an award and allows the regular courts to set one aside only for a serious legal error. The Court also noted the practical difficulty, during the insurgency and emergency, of a private party buying, transporting, storing and using explosives. Factual questions of that kind fall within the arbitrator's jurisdiction, not the writ court's.\n\n**Principle (translated).** \"The arbitrator is the most competent decision-maker (Last Judge) to sift and decide the facts related to the dispute.\"\n\n**Significance.** A leading pro-arbitration statement under ss.30 and 32 of the Arbitration Act 2055, repeated in Decision No. 10645 (NKP 2078), which says an arbitrator is 'a kind of court' whose decision is final.\n\n**Practical note.** Parties should put their full factual case to the arbitrator. A challenge in the High Court must identify a ground under s.30, not simply re-argue the evidence.\n\n**Citation.** NKP 2067, Vol. 52, No. 10, Decision No. 8479; decided 2067/02/24 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/3447",
+    "keywords": [
+      "arbitral award",
+      "setting aside",
+      "finality",
+      "construction dispute",
+      "Arbitration Act 2055 s.30",
+      "मध्यस्थको निर्णय",
+      "सडक विभाग"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8479 (NKP 2067, Vol. 52, No. 10)",
+        "url": "https://nkp.gov.np/full_detail/3447"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10645 (NKP 2078, Vol. 63, No. 2)",
+        "url": "https://nkp.gov.np/full_detail/9706"
+      }
+    ],
+    "related": [
+      "arbitration-act-1999",
+      "arbitration-and-mediation"
+    ]
+  },
+  {
+    "id": "com-arbitration-clause-ousts-court-8078",
+    "title": "Decision No. 8078 (NKP 2066): Arbitration clause and court jurisdiction – parties who agree to arbitrate cannot sue in court; courts must read the contract before registering a plaint",
+    "category": "case",
+    "period": "2063 BS (2006)",
+    "year": 2006,
+    "summary": "A trader sued an insurer in court over insured goods pledged to a bank, although the policy required arbitration. The Supreme Court held that parties who agree to arbitration oust the court's jurisdiction over that dispute, that suing in court is itself a breach, and that courts should check the contract before accepting such a plaint.",
+    "details": "**Facts.** Ram Krishna Rawal of Siddharthanagar took a loan from Nepal Bank Ltd. in 2046 BS against cloth stock worth about Rs 9.8 lakh, insured with The Oriental Insurance Company Ltd. He later sued the insurer in court for the insured sum and compensation. The insurer argued that the policy referred disputes to arbitration. After the Appellate Court Butwal ruled in 2058 BS, the insurer obtained leave to review.\n\n**Issue.** May a party to a contract containing an arbitration clause bring the dispute directly to court?\n\n**Holding.** A Division Bench held that parties may, by contract, choose arbitration as the forum for disputes and oust the jurisdiction of the court; the court then cannot exercise jurisdiction over that dispute. A party who has agreed to arbitration cannot file a plaint contrary to the agreement, and is estopped from doing so; suing without first going to arbitration is itself another breach of contract. Courts should not register a plaint without reading the contract or decide without looking at the law and contract. Quashing a judgment after many years and sending the parties back to arbitration delays justice and lowers public trust in the courts. The Arbitration Act reflects the worldwide practice of resolving commercial disputes by arbitration.\n\n**Principle (translated).** \"Parties may, by contract, fix arbitration as the forum for resolving disputes and oust the jurisdiction of the court.\"\n\n**Significance.** Applied s.13 of the Arbitration Act 2038 and No. 29 of the court-procedure chapter of the Muluki Ain. The rule continues under the Arbitration Act 2055.\n\n**Practical note.** A defendant should raise the arbitration clause at the first opportunity; a claimant who sues in breach of it risks years of wasted litigation.\n\n**Citation.** NKP 2066, Vol. 51, No. 2, Decision No. 8078; decided 2063/01/04 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/2655",
+    "keywords": [
+      "arbitration clause",
+      "ouster of jurisdiction",
+      "estoppel",
+      "insurance claim",
+      "Arbitration Act 2038",
+      "मध्यस्थता",
+      "क्षेत्राधिकार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8078 (NKP 2066, Vol. 51, No. 2)",
+        "url": "https://nkp.gov.np/full_detail/2655"
+      }
+    ],
+    "related": [
+      "arbitration-act-1999",
+      "arbitration-and-mediation",
+      "com-foreign-award-consent-10138"
+    ]
+  },
+  {
+    "id": "com-trademark-registration-first-8686",
+    "title": "Decision No. 8686 (NKP 2068): Trademark – registration versus use – Nepali law protects registered marks; use alone gives no exclusive right",
+    "category": "case",
+    "period": "2068 BS (2011)",
+    "year": 2011,
+    "summary": "In a dispute over the 'Business Age' title between a publisher and Repsona Publications, the Supreme Court held that Nepali law protects only trademarks registered with the Department of Industry; however long an unregistered mark has been used, use alone gives no monopoly, and where two parties claim the same mark the registered owner prevails.",
+    "details": "**Facts.** Madan Prasad Lamsal held permission from the District Administration Office, Kathmandu to publish the English monthly New Business Age. The dispute with Repsona Publications Pvt. Ltd. concerned the combined words and label 'BUSINESS AGE' and registration of a trademark for it. The Appellate Court Patan decided in 2061 BS and the plaintiff appealed.\n\n**Issue.** Does long use of an unregistered trademark give the user an exclusive right against a party that has registered it?\n\n**Holding.** A Division Bench held that Nepali law protects only registered trademarks. However long an unregistered trademark has been used, its creator or user cannot obtain a monopoly right on the basis of use alone. Where two firms, companies or persons use or claim the same mark, the one in whose name it is registered is recognised as the true owner and has the monopoly of its use; a party relying only on use has no legal right to the mark.\n\n**Principle (translated).** \"Nepali law protects only registered trademarks; an unregistered trademark, however long it has been used, gives its creator or user no monopoly right on the basis of use alone.\"\n\n**Significance.** The leading statement of Nepal's first-to-register approach under ss.2(c), 16–21 of the Patent, Design and Trademark Act 2022. Later decisions temper it where registration was obtained in bad faith (see Decision No. 10561, NKP 2077), and well-known foreign marks receive some protection (Decision No. 8577, NKP 2068).\n\n**Practical note.** Founders should file trademark applications with the Department of Industry before launch, including for publication titles and logos. Relying on use or on company or press registration is not enough.\n\n**Citation.** NKP 2068, Vol. 53, No. 9, Decision No. 8686; decided 2068/04/15 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/808",
+    "keywords": [
+      "trademark",
+      "registration",
+      "first to file",
+      "unregistered mark",
+      "publication title",
+      "Patent, Design and Trademark Act 2022",
+      "ट्रेडमार्क दर्ता"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8686 (NKP 2068, Vol. 53, No. 9)",
+        "url": "https://nkp.gov.np/full_detail/808"
+      }
+    ],
+    "related": [
+      "patent-design-trademark-act-1965",
+      "com-director-competing-business-8704",
+      "com-trademark-bad-faith-10561"
+    ]
+  },
+  {
+    "id": "com-trademark-bad-faith-10561",
+    "title": "Decision No. 10561 (NKP 2077): Trademark – deceptive similarity and bad faith – near-identical marks are deceptively similar; no limitation bars cancelling a mark registered in bad faith",
+    "category": "case",
+    "period": "2076 BS (2020)",
+    "year": 2020,
+    "summary": "Kansai Nerolac Paints of India challenged a Nepali company's registration of a near-identical mark. The Supreme Court described when marks are deceptively similar and held that where a mark was registered with bad intent, including copying a foreign company's mark, no limitation period bars cancelling it.",
+    "details": "**Facts.** Kansai Nerolac Paints Ltd. of Mumbai (acting through a Kathmandu law firm) said it had obtained its trademark from the Department of Industry on 2068/08/08 BS, and that Rukmani Chemical Industries Pvt. Ltd. had applied for a mark matching its name, design and colours, which was published on 2068/09/29 BS without checking for prior registration, harming its goodwill. The matter reached the Supreme Court on leave to review under the Administration of Justice Act 2073.\n\n**Issue.** When is a mark deceptively similar to a registered mark, and is a challenge to a bad-faith registration subject to limitation?\n\n**Holding.** A Division Bench held that where a mark copies the letters of a registered mark, or copies a letter in the middle or end, or adds something slight, so that pronunciation is very similar with little difference and the letters and symbol look the same at a glance, this is deceptive similarity. If a company registers another's, or a foreign company's, mark with bad intent, or if from the start of the registration process the registrant's and registering office's good faith is not apparent and bad faith appears prima facie, no question of limitation arises in an application to cancel that registration.\n\n**Principle (translated).** \"If bad faith appears at first sight from the beginning of the trademark registration process, no question of limitation arises for cancelling such a registration.\"\n\n**Significance.** Moderates Nepal's strict first-to-register rule and helps foreign brand owners against squatters under the Patent, Design and Trademark Act 2022.\n\n**Practical note.** Brand owners should monitor trademark publications from the Department of Industry and oppose promptly, but this decision gives a route to cancellation later where bad faith is clear.\n\n**Citation.** NKP 2077, Vol. 62, No. 8, Decision No. 10561; decided 2076/11/07 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9682",
+    "keywords": [
+      "trademark",
+      "deceptive similarity",
+      "bad faith",
+      "trademark squatting",
+      "limitation",
+      "Kansai Nerolac",
+      "ट्रेडमार्क"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10561 (NKP 2077, Vol. 62, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/9682"
+      }
+    ],
+    "related": [
+      "patent-design-trademark-act-1965",
+      "com-trademark-registration-first-8686"
+    ]
+  },
+  {
+    "id": "com-kohinoor-online-piracy-9435",
+    "title": "Decision No. 9435 (NKP 2072): Copyright – online film piracy – police must register and investigate a producer's complaint of online piracy",
+    "category": "case",
+    "period": "2071 BS (2015)",
+    "year": 2015,
+    "summary": "The producer of the Nepali feature film 'Kohinoor' asked the Supreme Court to compel the police to act against unauthorised uploads of the film to websites. The Court issued mandamus directing the police to register the complaint, investigate under the Electronic Transactions Act and the Copyright Act, and stop the infringing activity.",
+    "details": "**Facts.** Nepa Movies Pvt. Ltd., a film production company, obtained permission on 2070/04/07 BS to make the Nepali feature film 'Kohinoor' under the Motion Picture (Production, Exhibition and Distribution) Act 2026 and received censor clearance in 2071 BS. The film was then uploaded and shown on various websites without authorisation. When the Metropolitan Police Range, Hanumandhoka did not act on its complaint, the company sought mandamus (case no. 071-WO-0543).\n\n**Issue.** Must the police register and investigate a complaint of online copyright piracy as a government case?\n\n**Holding.** A Division Bench held that if unauthorised posting of the film on websites was not stopped, the producer would suffer irreparable loss. It issued mandamus directing the respondents to register the petitioner's complaint under s.3 of the State Cases Act 2049 for offences against ss.44–47 of the Electronic Transactions Act 2063 and s.25 of the Copyright Act 2059, to investigate whoever had uploaded and displayed the film, and to identify and stop the criminal activity.\n\n**Principle (translated).** \"A writ of mandamus is issued to register the petitioner's complaint, investigate, detect the criminal act and also stop it.\"\n\n**Significance.** One of the few NKP decisions on digital copyright enforcement, linking the Copyright Act 2059 with the cyber-offence provisions of the Electronic Transactions Act 2063.\n\n**Practical note.** Rights holders facing online piracy should file a written complaint with the police (now including the Cyber Bureau) citing both Acts, keep evidence of the infringing URLs, and use mandamus if the complaint is not registered.\n\n**Citation.** NKP 2072, Vol. 57, No. 7, Decision No. 9435; decided 2071/11/03 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8478",
+    "keywords": [
+      "copyright",
+      "online piracy",
+      "film",
+      "mandamus",
+      "Electronic Transactions Act",
+      "Copyright Act 2059",
+      "प्रतिलिपि अधिकार",
+      "चलचित्र"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9435 (NKP 2072, Vol. 57, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/8478"
+      }
+    ],
+    "related": [
+      "copyright-act-2002",
+      "electronic-transactions-act-2008",
+      "source-nepal-police-cyber-bureau"
+    ]
+  },
+  {
+    "id": "com-consumer-health-service-10061",
+    "title": "Decision No. 10061 (NKP 2075): Consumer protection – medical negligence – health care is a consumer service; consumer bodies' standing is read broadly; negligence turns on duty of care and causation",
+    "category": "case",
+    "period": "2074 BS (2017)",
+    "year": 2017,
+    "summary": "A father-in-law sued a hospital and doctor on behalf of a woman injured during childbirth. The Supreme Court held that health care, whether public or private, is a service to consumers that must be of quality, that the right to complain under the Consumer Protection Act is not limited to consumer organisations, and that negligence depends on breach of the duty of care and direct causation.",
+    "details": "**Facts.** Rajiya Khatun was admitted to Prithvi Chandra Hospital, Parasi, Nawalparasi on 2064/03/09 BS for delivery and gave birth that night. Her father-in-law, Nesar Ahmad Miya, sued the hospital, Dr. Pramod Paudel and two nurses, alleging that negligent treatment and surgery had seriously harmed her health. The suit sought compensation under the Consumer Protection Act 2054 (case no. 066-CI-0420).\n\n**Issue.** Is medical care a 'service' to a 'consumer' under the Act, who may bring a complaint, and how is negligence assessed?\n\n**Holding.** A Division Bench held that health care is a service received by consumers, whether provided by government, non-governmental or private institutions or individuals, and must be of good quality; without quality care, other rights such as health, education, employment and dignified life become meaningless. Given the Act's protective provisions, the definition of 'consumer' in s.2(a) covering 'person or organisation', and the social and educational position of victims of substandard goods and services, the provision on complaints by consumer organisations should not be narrowly read to mean that only such organisations may complain. Whether a doctor or institution was negligent depends mainly on whether the duty of care was properly exercised and whether there is a direct causal link between the doctor's act and the outcome; the duty of care includes obtaining consent, treating, and treating with caution.\n\n**Principle (translated).** \"Health service is a service received by a consumer.\"\n\n**Significance.** The most viewed consumer decision in the archive, extending consumer law to medical care. The Consumer Protection Act 2075 has replaced the 2054 Act.\n\n**Practical note.** Hospitals should keep consent forms and treatment records; patients should obtain records early and frame claims around duty, breach and causation.\n\n**Citation.** NKP 2075, Vol. 60, No. 7, Decision No. 10061; decided 2074/07/26 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9113",
+    "keywords": [
+      "consumer protection",
+      "medical negligence",
+      "duty of care",
+      "causation",
+      "standing",
+      "उपभोक्ता संरक्षण",
+      "चिकित्सकीय लापरवाही"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10061 (NKP 2075, Vol. 60, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/9113"
+      }
+    ],
+    "related": [
+      "consumer-protection-act-2018",
+      "consumer-complaint-procedure",
+      "com-airline-delay-consumer-9989"
+    ]
+  },
+  {
+    "id": "com-airline-delay-consumer-9989",
+    "title": "Decision No. 9989 (NKP 2075): Consumer protection – airline schedule changes – an airline cannot hide behind ticket terms after negligently changing a schedule without timely notice",
+    "category": "case",
+    "period": "2072 BS (2015)",
+    "year": 2015,
+    "summary": "A passenger whose Yeti Airlines flight schedule was changed claimed compensation under the Consumer Protection Act. The Supreme Court held that an airline that promptly informs passengers of delays caused by technical problems beyond its control is not at fault, but one that negligently changes schedules and causes loss cannot avoid all liability by pointing to ticket conditions.",
+    "details": "**Facts.** Ghamraj Luintel, station manager of Radio Sagarmatha, booked Yeti Airlines flights Kathmandu–Biratnagar on 1 March 2007 and back on 8 March 2007 to run a radio programme. A change to the flight schedule disrupted his travel. Through a letter from the Consumer Interest Protection Forum he sought compensation; after the Appellate Court Patan ruled against the airline on 2067/05/23 BS, the airline appealed (case no. 068-CI-0714).\n\n**Issue.** Can an airline rely on ticket conditions to escape liability to a passenger for schedule changes and delays?\n\n**Holding.** A Division Bench held that where an airline states its technical difficulties and informs consumers as soon as possible of delays caused by circumstances beyond its control, that cannot be faulted. But where the service provider negligently changes the flight schedule and flies contrary to it, causing loss to the consumer, it cannot escape by pointing to the ticket conditions and saying it has no liability. With advanced information technology, informing passengers is not an impossible task. Air transport is a basic and essential service for Nepal, so its quality standards must be set; cancelling flights without reasonable cause and failing to give timely notice of cancellation are matters of service quality.\n\n**Principle (translated).** \"Even where loss was caused to a consumer because the provider negligently changed the flight schedule, it cannot avoid liability by showing the ticket terms.\"\n\n**Significance.** Applies the Consumer Protection Act 2054 to domestic aviation and limits reliance on standard-form exclusion terms.\n\n**Practical note.** Airlines should keep records showing when and how passengers were notified of changes; passengers should keep booking confirmations and evidence of the loss caused.\n\n**Citation.** NKP 2075, Vol. 60, No. 4, Decision No. 9989; decided 2072/05/31 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9040",
+    "keywords": [
+      "consumer protection",
+      "airline",
+      "flight delay",
+      "exclusion clause",
+      "notice",
+      "Yeti Airlines",
+      "उपभोक्ता",
+      "हवाई सेवा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9989 (NKP 2075, Vol. 60, No. 4)",
+        "url": "https://nkp.gov.np/full_detail/9040"
+      }
+    ],
+    "related": [
+      "consumer-protection-act-2018",
+      "consumer-complaint-procedure",
+      "com-consumer-health-service-10061"
+    ]
+  },
+  {
+    "id": "lab-labour-act-foreign-workers-4768",
+    "title": "Decision No. 4768 (NKP 2050): Labour Act 2048 s.4(1) – employment of non-citizens – laws may not unreasonably restrict citizens' freedom of employment; rules cannot go beyond the Act",
+    "category": "case",
+    "period": "2050 BS (1993)",
+    "year": 1993,
+    "summary": "An advocate challenged s.4(1) of the Labour Act 2048, which required employers to give priority to Nepali citizens when appointing staff, arguing that it implicitly allowed foreigners to compete for jobs reserved by the 1990 Constitution's freedom of occupation for citizens. The Special Bench stated principles on delegated legislation, the presumption of constitutionality and citizens' right to employment.",
+    "details": "**Facts.** Advocate Balkrishna Neupane petitioned the Supreme Court under Article 88(1) of the Constitution of the Kingdom of Nepal 1990 against the Parliament Secretariat and others. He argued that s.4(1) of the Labour Act 2048 (published in the Gazette on 2049/02/02 BS) required managers to give appointment letters and to 'give priority' to Nepali citizens, which meant non-citizens could also be appointed in industries, companies and other institutions, contrary to Article 12(2)(e), which guarantees citizens the freedom to practise any profession or occupation.\n\n**Issue.** Was s.4(1) inconsistent with the Constitution, and could rules made under the Act cure the problem?\n\n**Holding.** The Special Bench stated that rules made under delegated power must implement the Act and cannot contradict it; if a law is unconstitutional, rules under it cannot make it constitutional. A law that imposes unreasonable restrictions on fundamental rights is inconsistent with the Constitution and void, and an industrialisation policy is no justification. Courts presume that legislation is constitutional and will not strike it down in doubtful cases. The headnotes go on to reason that, where the law provides that labour for industry should come from Nepalis, s.4(1)'s scheme of making citizens compete with non-citizens for appointment adversely affected citizens' constitutional freedom of employment, and that citizens and non-citizens may reasonably be treated differently. The harvested headnotes do not set out the operative order, so whether s.4(1) was struck down in whole or in part must be checked in the full text.\n\n**Principle (translated).** \"A rule cannot give what the Act has not given.\"\n\n**Significance.** An early labour-constitutional decision under the 1990 Constitution, often cited on delegated legislation and work permits for foreigners. The Labour Act 2074 now governs foreign workers through work permits.\n\n**Practical note.** Employers hiring foreign nationals must follow the current Labour Act 2074 and work-permit rules, which still prefer Nepali citizens.\n\n**Citation.** NKP 2050, Vol. 35, No. 8, Decision No. 4768; decided 2050/06/07 BS by a Special Bench. Official text (Nepali): https://nkp.gov.np/full_detail/703",
+    "keywords": [
+      "foreign workers",
+      "work permit",
+      "freedom of occupation",
+      "Special Bench",
+      "delegated legislation",
+      "Labour Act 2048",
+      "श्रम ऐन",
+      "विदेशी कामदार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 4768 (NKP 2050, Vol. 35, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/703"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "supreme-court-writ-jurisdiction"
+    ]
+  },
+  {
+    "id": "lab-labour-act-presumed-applicable-7753",
+    "title": "Decision No. 7753 (NKP 2063): Scope of the Labour Act – the Labour Act applies to every establishment unless a law clearly excludes it; doubts are resolved for the worker",
+    "category": "case",
+    "period": "2063 BS (2006)",
+    "year": 2006,
+    "summary": "A development NGO argued that the Labour Act did not apply to it when a dismissed employee claimed leave encashment. The Supreme Court held that the Labour Act applies to any establishment within its definition unless the law clearly says otherwise, and that accrued home and sick leave must be paid unless law or contract expressly takes it away.",
+    "details": "**Facts.** Rajan Prasad Bhattarai was appointed to Swabalamban Bikas Kendra in Kathmandu on 2055/04/12 BS. The organisation removed him with effect from 2058/11/22 BS, saying he had obstructed its work. The Labour Court ruled on his claims, and the organisation sought certiorari against the Labour Court and the employee under Article 88(2) of the 1990 Constitution.\n\n**Issue.** Does the Labour Act 2048 apply to a non-profit development organisation, and is a departing employee entitled to the value of accumulated leave?\n\n**Holding.** A Division Bench held that if the Labour Act is not meant to apply to employees or workers of an organisation or establishment, the law must say so clearly; without such a clear statement, it cannot be presumed that the Act does not apply. Because the Labour Rules clearly allow payment for accumulated home leave and sick leave, and the contract between the parties did not say these would not be paid, the law should be interpreted in favour of the worker unless law or contract clearly takes the benefit away. Earned benefits such as accumulated home leave cannot be denied by implication. As the organisation had more than ten workers or employees, it was an 'establishment' under s.2(b) of the Act, so the Act and Rules applied.\n\n**Principle (translated).** \"Unless a law or contract clearly deprives them of a benefit, the interpretation should be in favour of the rights of workers and employees.\"\n\n**Significance.** Confirms that NGOs and similar bodies are employers under labour law and states a pro-worker rule of interpretation. The threshold of ten workers applied under the 2048 Act; the Labour Act 2074 applies more broadly.\n\n**Practical note.** NGOs and INGOs should budget for leave encashment and statutory benefits; employment contracts cannot silently exclude statutory rights.\n\n**Citation.** NKP 2063, Vol. 48, No. 8, Decision No. 7753; decided 2063/07/14 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/2540",
+    "keywords": [
+      "Labour Act",
+      "NGO",
+      "leave encashment",
+      "establishment",
+      "pro-worker interpretation",
+      "Labour Court",
+      "श्रम ऐन",
+      "सञ्चित बिदा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7753 (NKP 2063, Vol. 48, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/2540"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "labour-dispute-procedure"
+    ]
+  },
+  {
+    "id": "lab-state-enterprise-staff-9786",
+    "title": "Decision No. 9786 (NKP 2074): Labour Act and public enterprises – in government-owned enterprises, 'employees' are governed by the enterprise's regulations and only 'workers' by the Labour Act; contract staff cannot demand automatic permanence",
+    "category": "case",
+    "period": "2073 BS (2017)",
+    "year": 2017,
+    "summary": "Contract staff of Nepal Airlines Corporation obtained a Labour Court order making them permanent. The Supreme Court held that under s.88 of the Labour Act 2048 the Act governs only 'workers' in government-owned enterprises, while 'employees' are governed by the enterprise's own service regulations, and that staff hired on contract without open competition cannot be made permanent automatically.",
+    "details": "**Facts.** Nepal Airlines Corporation, wholly owned by the Government under the Nepal Airlines Corporation Act 2019, hired staff on contract under regulation 36 of its Employees Service Regulations 2058, which allowed contract appointments when qualified permanent staff were unavailable. The contract staff, who had not been selected when permanent posts were advertised, claimed before the Labour Court that they were 'workers' entitled to permanence under the Labour Act, and the Labour Court agreed. The Corporation sought certiorari (case no. 070-WO-0261).\n\n**Issue.** Does the Labour Act govern contract staff of a fully government-owned corporation, and can they be made permanent without open competition?\n\n**Holding.** A Division Bench held that s.88 of the Labour Act 2048 has two conditions for disapplying the Act: the establishment must be wholly or partly government-owned, and the person must be an 'employee' rather than a 'worker'. Employees are governed by the enterprise's service rules; only workers are governed by the Act. Regulation 36 contemplated appointment of 'employees', and the regulations did not contemplate 'workers' at all, so the staff's claim to be workers entitled to permanence under the Act was unfounded. Their claim to permanence after failing selection was itself contradictory. Because the Corporation is fully state-owned, all Nepalis must have equal opportunity to fill its posts through open competition, and the Corporation had no power to make contract staff permanent without it. The Labour Court's order was therefore not legally sustainable.\n\n**Principle (translated).** \"For the Labour Act not to apply, the establishment must be wholly or partly owned by the Government and the person concerned must be an employee, not a worker.\"\n\n**Significance.** Important for state-owned enterprises and for the long-running dispute over contract staff 'regularisation'. Under the Labour Act 2074 and later decisions, the boundary between the Labour Act and public-sector service rules remains contested.\n\n**Practical note.** Contract staff in public enterprises should not expect regularisation through the Labour Court; open competition is the route to permanence.\n\n**Citation.** NKP 2074, Vol. 59, No. 3, Decision No. 9786; decided 2073/09/05 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/8815",
+    "keywords": [
+      "public enterprise",
+      "contract staff",
+      "regularisation",
+      "Nepal Airlines",
+      "worker vs employee",
+      "Labour Act s.88",
+      "श्रम ऐन",
+      "करार सेवा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9786 (NKP 2074, Vol. 59, No. 3)",
+        "url": "https://nkp.gov.np/full_detail/8815"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "labour-dispute-procedure",
+      "lab-contract-staff-no-job-security-8892"
+    ]
+  },
+  {
+    "id": "lab-misconduct-time-limits-7237",
+    "title": "Decision No. 7237 (NKP 2060): Dismissal for misconduct – statutory time limits – dismissal is valid if explanation is sought within two months of the misconduct and punishment follows within two months of that",
+    "category": "case",
+    "period": "2060 BS (2003)",
+    "year": 2003,
+    "summary": "A casino dismissed an employee who supervised vehicle fuel for misconduct, and the Labour Court reinstated him as out of time. The Supreme Court held that the employer had sought an explanation within two months of the misconduct and punished within two months of that, as s.53 of the Labour Act 2048 requires, and quashed the Labour Court's reinstatement order.",
+    "details": "**Facts.** Uttam Prasad Silwal worked in the transport section of Casino Anna, run by Nepal Recreation Centre Pvt. Ltd. at Hotel de l'Annapurna, where his job included monitoring fuel for the casino's vehicles so that petrol and diesel were not stolen and payment matched fuel actually supplied. The casino removed him for misconduct. On 2059/09/11 BS the Labour Court held that the action was out of time and ordered reinstatement with back pay. The casino sought certiorari.\n\n**Issue.** Did the employer comply with the time limits in s.53 of the Labour Act 2048 for disciplinary action?\n\n**Holding.** A Division Bench found that, as s.53(1) requires, the employer had asked for an explanation within two months from the date of the alleged misconduct, and that, as s.53(2) requires, it had imposed punishment within two months from the date the explanation was requested. Since the action was taken within time, it could not be said that the employer had acted beyond the limitation period. The Labour Court's judgment ordering reinstatement was contrary to law and was quashed by certiorari.\n\n**Principle (translated).** \"Since the explanation was sought and punishment imposed within the time limits of the Act, it cannot be said that action was taken beyond the statutory limitation.\"\n\n**Significance.** A clear application of the strict procedural timetable for misconduct dismissals, which Labour Courts enforce strictly in both directions. The Labour Act 2074 has its own disciplinary procedure and time limits.\n\n**Practical note.** Employers should date the discovery of misconduct, the explanation notice and the decision carefully. Missing a statutory deadline is the most common reason dismissals are overturned.\n\n**Citation.** NKP 2060, Vol. 45, No. 5, Decision No. 7237; decided 2060/05/24 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/1189",
+    "keywords": [
+      "dismissal",
+      "misconduct",
+      "limitation",
+      "explanation",
+      "reinstatement",
+      "Labour Court",
+      "casino",
+      "सेवाबाट हटाउने",
+      "स्पष्टीकरण"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7237 (NKP 2060, Vol. 45, No. 5)",
+        "url": "https://nkp.gov.np/full_detail/1189"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "labour-dispute-procedure"
+    ]
+  },
+  {
+    "id": "lab-contract-staff-no-job-security-8892",
+    "title": "Decision No. 8892 (NKP 2069): Fixed-term contract employees – statutory job security and disciplinary procedure do not apply to staff engaged on contract for specific work",
+    "category": "case",
+    "period": "2069 BS (2012)",
+    "year": 2012,
+    "summary": "Dabur Nepal challenged a Labour Court decision in favour of a contract employee. The Supreme Court held that the Labour Act 2048 itself allowed employers to engage staff on contract for specific work on agreed terms, and that the Act's job-security provision (s.10) and misconduct procedure (s.53) do not apply to them.",
+    "details": "**Facts.** Dabur Nepal Pvt. Ltd., a manufacturing industry at Rampur Tokani, Bara, engaged agricultural labourers, daily-wage workers and agriculture and nursery specialists, some by contract appointment. The Labour Court decided a dispute with a contract employee against the company, which sought certiorari under the Interim Constitution 2063.\n\n**Issue.** Do the Labour Act's guarantees of job security and its procedure for punishing misconduct apply to employees engaged on a contract for a specific job?\n\n**Holding.** A Division Bench said that employees of a company, especially contract staff in specialised posts, must be fully committed to the company and their work, and the company must be able to trust their conduct; without that trust, quality, productivity and goodwill suffer. The Labour Act itself allows management and staff to agree on pre-set conditions for engaging a worker or employee on contract for particular work. For such contract workers or employees, the job-security provision in s.10 and the procedure in s.53 of the Labour Act 2048 cannot apply.\n\n**Principle (translated).** \"For such contract employees or workers, the job security under s.10 and the procedure under s.53 of the Labour Act 2048 cannot apply.\"\n\n**Significance.** Recognised fixed-term contracting as a lawful alternative to permanent employment under the old Act. The Labour Act 2074 now regulates time-bound, casual and part-time employment expressly and restricts using contracts for regular work.\n\n**Practical note.** Use written fixed-term contracts that state the specific work and duration; repeatedly renewed 'contracts' for ongoing core work are now vulnerable under the 2074 Act.\n\n**Citation.** NKP 2069, Vol. 54, No. 9, Decision No. 8892; decided 2069/06/03 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/538",
+    "keywords": [
+      "contract employment",
+      "fixed-term",
+      "job security",
+      "Dabur Nepal",
+      "Labour Act s.10",
+      "करार सेवा",
+      "सेवा सुरक्षा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8892 (NKP 2069, Vol. 54, No. 9)",
+        "url": "https://nkp.gov.np/full_detail/538"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "lab-state-enterprise-staff-9786"
+    ]
+  },
+  {
+    "id": "lab-collective-agreement-retrenchment-8866",
+    "title": "Decision No. 8866 (NKP 2069): Collective agreements and retrenchment – collective agreements are subject to judicial review and cannot be used to retrench workers",
+    "category": "case",
+    "period": "2068 BS (2012)",
+    "year": 2012,
+    "summary": "Workers of Nepal Bayern Electrical challenged a decision, approved through a collective agreement, to cut 50 percent of the workforce. The Supreme Court held that collective agreements are open to judicial scrutiny and that retrenchment under s.12 of the Labour Act 2048 is governed by the Act itself and cannot be the subject of a collective agreement.",
+    "details": "**Facts.** Anita Neupane and other workers had worked at Nepal Bayern Electrical Pvt. Ltd. since its founding in 2050 BS and were not members of any trade union. A decision of 2065/11/05 BS approved cutting 50 percent of the establishment's 274 workers and employees under s.12 of the Labour Act 2048, in connection with a collective agreement. The workers sought certiorari and mandamus against the Ministry of Labour and Transport Management and others.\n\n**Issue.** Can a collective agreement under s.74 of the Labour Act authorise retrenchment, and may courts review its terms?\n\n**Holding.** A Division Bench held that because a collective agreement could deprive workers of employment and property rights guaranteed by law and the Constitution, the terms of a collective agreement under s.74 are subject to judicial review and the court may examine and intervene. Section 12, on reducing the workforce, is a complete and independent law and cannot be the subject matter of a collective agreement under s.74; collective bargaining is for demanding additional collective rights, interests and benefits for workers. The Act's guarantee of job security for permanent workers under s.10, and ss.52–53 which allow dismissal only for proven misconduct, also had to be respected.\n\n**Principle (translated).** \"The terms of a collective agreement made under s.74 of the Labour Act 2048 are a matter for judicial examination and adjudication.\"\n\n**Significance.** Protects non-union workers from retrenchment negotiated between management and a union, and confirms that collective agreements cannot lower statutory protections.\n\n**Practical note.** Retrenchment must follow the statutory procedure in the Labour Act 2074 and cannot be achieved by a union deal alone.\n\n**Citation.** NKP 2069, Vol. 54, No. 7, Decision No. 8866; decided 2068/09/05 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/492",
+    "keywords": [
+      "collective agreement",
+      "retrenchment",
+      "trade union",
+      "judicial review",
+      "job security",
+      "Labour Act s.12",
+      "सामूहिक सम्झौता",
+      "सेवा कटौती"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8866 (NKP 2069, Vol. 54, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/492"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "trade-union-act-1992",
+      "lab-minimum-wage-sabbatical-11508"
+    ]
+  },
+  {
+    "id": "lab-minimum-wage-sabbatical-11508",
+    "title": "Decision No. 11508 (NKP 2082): Minimum wage, unpaid 'sabbatical' leave and collective bargaining – statutory minimum-wage increases apply to all grades; an employer cannot impose unpaid leave unknown to the Labour Act",
+    "category": "case",
+    "period": "2080 BS (2024)",
+    "year": 2024,
+    "summary": "Hotel Yak & Yeti challenged a Labour Court decision for employees who had been denied a wage increase and placed on eight months' unpaid 'sabbatical leave'. The Supreme Court held that minimum-wage increases apply to all grades unless the law says otherwise, that unpaid leave not contemplated by the Labour Act is unlawful, and that collective-agreement benefits apply to all employees unless the agreement limits them.",
+    "details": "**Facts.** Employees of Hotel Yak & Yeti, Durbar Marg, complained to the Labour Court that the hotel had not given them a government-set pay increase of Rs 3,750, had placed them on eight months' unpaid 'sabbatical leave', and had capped gratuity at Rs 10,40,000. After the Labour Court ruled for the employees, the hotel filed a writ under Article 133(2)–(3) of the Constitution (case no. 079-WO-0350), decided on 2080/11/16 BS.\n\n**Issue.** May an employer limit minimum-wage increases to certain grades, place workers on unpaid leave not provided for in the Labour Act, and exclude managerial-level staff from collective bargaining?\n\n**Holding.** A Division Bench held that the minimum wage is set by the Government through the Gazette and the law and reviewed every two years; where the law does not clearly say it applies only to certain grades or fields, an employer cannot decide that minimum wages and increases apply only to some grades. Putting workers on unpaid leave under the name of 'sabbatical leave', which the Labour Act does not contemplate, is unlawful; an employer may make bylaws, but they must conform to the law. Where a collective agreement does not classify employees, its benefits apply to all levels. Under s.171(2) of the Labour Act 2074, managers and managerial-level workers may not present collective demands, take part in them or strike, but managerial-level workers other than the chief executive with direct final authority may take part in collective bargaining.\n\n**Principle (translated).** \"Placing workers on unpaid leave under the name of sabbatical leave, which the Labour Act does not contemplate, is not lawful.\"\n\n**Significance.** A recent (NKP 2082) decision on post-pandemic cost-cutting in the hotel sector and on the scope of collective bargaining under the 2074 Act.\n\n**Practical note.** Employers in financial difficulty must use the procedures the Labour Act 2074 provides rather than invented forms of unpaid leave.\n\n**Citation.** NKP 2082, Vol. 67, No. 11, Decision No. 11508; decided 2080/11/16 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/10604",
+    "keywords": [
+      "minimum wage",
+      "unpaid leave",
+      "sabbatical",
+      "collective bargaining",
+      "hotel industry",
+      "Labour Act 2074",
+      "न्यूनतम पारिश्रमिक",
+      "सामूहिक सौदाबाजी"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 11508 (NKP 2082, Vol. 67, No. 11)",
+        "url": "https://nkp.gov.np/full_detail/10604"
+      }
+    ],
+    "related": [
+      "labour-act-2017",
+      "trade-union-act-1992",
+      "lab-collective-agreement-retrenchment-8866"
+    ]
+  },
+  {
+    "id": "lab-civil-service-benefits-no-cut-8153",
+    "title": "Decision No. 8153 (NKP 2066): Civil service – protection of accrued benefits – benefits already enjoyed cannot be cut without the statutory procedure and the employees' consent",
+    "category": "case",
+    "period": "2066 BS (2009)",
+    "year": 2009,
+    "summary": "Staff of the Supreme Court whose benefits were reduced challenged the cut. The Supreme Court held that the Civil Service Act guarantees service conditions so that civil servants have certainty, and that benefits already being enjoyed may be changed only by following the statutory procedure and with the consent of those affected.",
+    "details": "**Facts.** Keshav Bahadur Thapa Kshetri, a handwriting expert (gazetted second class) working at the Supreme Court, and colleagues appointed between 2041 and 2052 BS challenged a government decision that reduced a benefit they had been receiving. They sought certiorari and mandamus against the Office of the Prime Minister and Council of Ministers and others under the Interim Constitution 2063.\n\n**Issue.** May the Government reduce benefits that civil servants have been receiving, and on what conditions?\n\n**Holding.** A Division Bench held that the Civil Service Act guarantees service conditions and benefits to give employees certainty; without certainty, serving civil servants would suffer and prospective entrants would be discouraged. Reducing benefits that employees have been enjoying requires following the procedure the Act prescribes and obtaining the consent of the affected employees. Allowing benefits already acquired to be cut retroactively would make serving employees feel their trust had been betrayed and would encourage decision-makers to act irresponsibly towards others.\n\n**Principle (translated).** \"When reducing benefits the employees have been enjoying, the procedure prescribed by the Act must be followed and benefits altered only with the consent of the affected employees.\"\n\n**Significance.** Applies the guarantee in s.58 of the Civil Service Act 2049 (protection of service conditions). The principle was reaffirmed in Decision No. 10372 (NKP 2076), which held that benefits may not be cut to employees' detriment without consent, and that this protection applies equally across services and groups.\n\n**Practical note.** Public-sector employees facing benefit cuts should check whether the statutory procedure was followed and whether their consent was obtained; employers should grandfather existing staff when changing benefits.\n\n**Citation.** NKP 2066, Vol. 51, No. 5, Decision No. 8153; decided 2066/01/13 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/2637",
+    "keywords": [
+      "civil service",
+      "accrued benefits",
+      "service conditions",
+      "consent",
+      "Civil Service Act s.58",
+      "निजामती सेवा",
+      "सुविधा कटौती"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8153 (NKP 2066, Vol. 51, No. 5)",
+        "url": "https://nkp.gov.np/full_detail/2637"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10372 (NKP 2076, Vol. 61, No. 10)",
+        "url": "https://nkp.gov.np/full_detail/9438"
+      }
+    ],
+    "related": [
+      "civil-service-act-1993",
+      "administrative-court"
+    ]
+  },
+  {
+    "id": "lab-special-promotion-additional-7984",
+    "title": "Decision No. 7984 (NKP 2065): Civil service promotion – special promotion rule – seniority-based special promotion is an additional opportunity and does not bar long-serving officers from merit promotion",
+    "category": "case",
+    "period": "2065 BS (2008)",
+    "year": 2008,
+    "summary": "Junior gazetted officers in the Revenue Group challenged rule 87kha(2) of the Civil Service Rules 2050 on special promotion. The Special Bench held that special promotion for officers who have long served in the same post is an additional opportunity designed to motivate them, not a device to remove them from regular performance-based promotion so that juniors can be promoted sooner.",
+    "details": "**Facts.** Kabiraj Paudel and other officers of the Nepal Administrative Service, Revenue Group, at gazetted third class, were candidates for promotion to second class by evaluation of efficiency but had not completed the fifteen years' service needed for promotion by evaluation of performance and experience. They petitioned the Special Bench to declare rule 87kha(2) of the Civil Service Rules 2050 void and for mandamus.\n\n**Issue.** Does the special promotion scheme for officers who have long served in one post exclude them from competing in ordinary efficiency-based promotion?\n\n**Holding.** The Special Bench held that the special promotion provision was not introduced to deprive long-serving senior civil servants of efficiency-based promotion and push them into the special scheme so that juniors could be promoted unexpectedly early. It was introduced to motivate senior staff who had worked in one post for a long time but could not be promoted through efficiency evaluation. It is an additional promotion opportunity, so it cannot be said that those eligible for it may not take part in the regular efficiency-based promotion.\n\n**Principle (translated).** \"Because special promotion is an additional opportunity for promotion, it cannot be said that [those eligible for it] may not take part in the promotion made through the ordinary evaluation of efficiency.\"\n\n**Significance.** Important in the long-running contest between seniority-based and merit-based promotion in Nepal's civil service. The headnotes reviewed do not state the operative order on the rule.\n\n**Practical note.** Officers should check which promotion channels they qualify for in each cycle; eligibility for one channel does not, under this reasoning, disqualify them from another.\n\n**Citation.** NKP 2065, Vol. 50, No. 7, Decision No. 7984; decided 2065/04/16 BS by a Special Bench. Official text (Nepali): https://nkp.gov.np/full_detail/1608",
+    "keywords": [
+      "civil service",
+      "promotion",
+      "special promotion",
+      "seniority",
+      "Special Bench",
+      "Civil Service Rules 2050",
+      "बढुवा",
+      "निजामती सेवा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7984 (NKP 2065, Vol. 50, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/1608"
+      }
+    ],
+    "related": [
+      "civil-service-act-1993",
+      "lab-time-bound-promotion-seniority-11334"
+    ]
+  },
+  {
+    "id": "lab-time-bound-promotion-seniority-11334",
+    "title": "Decision No. 11334 (NKP 2081): Civil service – time-bound promotion and seniority – service after a time-bound promotion counts for seniority, performance and geographical marks in the promoted post",
+    "category": "case",
+    "period": "2079 BS (2022)",
+    "year": 2022,
+    "summary": "A chief conservation officer challenged the Public Service Commission's refusal to count marks for service rendered after his time-bound promotion. The Supreme Court held that under s.24D1 of the Civil Service Act 2049 such service counts towards seniority in the promoted post, and that performance and geographical-area marks for the same period must also be counted.",
+    "details": "**Facts.** Ram Chandra Kandel, chief conservation officer (gazetted second class) at Chitwan National Park, had been promoted under the time-bound promotion provision in s.24D1 of the Civil Service Act 2049. In a later promotion contest the authorities counted that period for seniority in the promoted post but did not count marks for performance and geographical area for the same period. He petitioned against the Public Service Commission and others (case no. 072-WO-1154).\n\n**Issue.** After a time-bound promotion, does the period served count for all promotion criteria in the promoted post?\n\n**Holding.** A Division Bench held that s.24D1 provides time-bound promotion to prevent frustration among employees who remain in the same post for a long time. Even though an officer so promoted continues doing the work of the previous post, for seniority the period is counted in the post to which he was promoted. Once that service is counted for seniority, it is neither logical nor just to say that performance and geographical-area marks for the same period are not counted. Although the procedures for promotion under s.24 and under s.24D1 differ, both are promotions.\n\n**Principle (translated).** \"Once the service period of employees promoted in that way is counted for seniority, it is neither logical nor just to say that the marks for performance and for working in geographical areas during the same period are not counted.\"\n\n**Significance.** Clarifies how time-bound promotions interact with later competitive promotions, a frequent source of civil-service litigation.\n\n**Practical note.** Civil servants promoted under time-bound schemes should check that all marks for that period are counted in later promotion files and raise objections within the complaint period.\n\n**Citation.** NKP 2081, Vol. 66, No. 8, Decision No. 11334; decided 2079/03/29 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/10429",
+    "keywords": [
+      "civil service",
+      "time-bound promotion",
+      "seniority",
+      "promotion marks",
+      "Civil Service Act s.24D1",
+      "बढुवा",
+      "ज्येष्ठता"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 11334 (NKP 2081, Vol. 66, No. 8)",
+        "url": "https://nkp.gov.np/full_detail/10429"
+      }
+    ],
+    "related": [
+      "civil-service-act-1993",
+      "lab-special-promotion-additional-7984"
+    ]
+  },
+  {
+    "id": "lab-hearing-before-dismissal-8663",
+    "title": "Decision No. 8663 (NKP 2068): Dismissal from police service – right to be heard – a decision affecting rights taken without a hearing is not a valid decision",
+    "category": "case",
+    "period": "2068 BS (2011)",
+    "year": 2011,
+    "summary": "A police constable was dismissed without being heard, the authorities saying he could not be found. A five-member Full Bench held that a hearing is mandatory before a decision affecting a person's rights, and that a notice not served because security personnel did not go to the address does not make the person absent or untraceable.",
+    "details": "**Facts.** Bir Bahadur Raut Ahir of Parsa was appointed a police constable on 2047/05/24 BS and was later removed from service. The notice to him was not served at his home; the police communication said this was because there was no security post and staff could not go to search for him, not that he could not be found. A Division Bench could not agree on his writ petition, a three-member Full Bench referred it, and it was decided by a five-member Full Bench.\n\n**Issue.** Was the dismissal valid when the employee had not been given a chance to be heard?\n\n**Holding.** The Full Bench held that if a decision will harm someone's rights, giving an opportunity to be heard beforehand is mandatory and natural. A decision taken without hearing cannot take the place of a decision and cannot gain legal validity. Natural justice makes the process fair and credible, and a decision that ignores it can properly be called prejudiced. Where the police report showed only that the notice was not served because no security body was present to search, rather than that the person or his home could not be found, the person could not be said to have disappeared or to be out of contact.\n\n**Principle (translated).** \"A decision taken without giving an opportunity to be heard cannot take the place of a decision, and cannot acquire legal validity in the judicial process.\"\n\n**Significance.** A leading Full Bench statement of the audi alteram partem rule in service law, applied under the Police Act 2012 and Police Rules 2049. It applies across the civil service and public enterprises.\n\n**Practical note.** Employers must make real efforts to serve show-cause notices and keep proof. Employees challenging dismissal should examine whether service was genuinely attempted.\n\n**Citation.** NKP 2068, Vol. 53, No. 7, Decision No. 8663; decided 2068/05/08 BS by a Full Bench. Official text (Nepali): https://nkp.gov.np/full_detail/738",
+    "keywords": [
+      "natural justice",
+      "right to be heard",
+      "dismissal",
+      "police",
+      "service of notice",
+      "Full Bench",
+      "प्राकृतिक न्याय",
+      "बर्खास्त"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8663 (NKP 2068, Vol. 53, No. 7)",
+        "url": "https://nkp.gov.np/full_detail/738"
+      }
+    ],
+    "related": [
+      "supreme-court-writ-jurisdiction",
+      "administrative-court",
+      "nepal-police-and-cib"
+    ]
+  },
+  {
+    "id": "lab-retiree-benefits-nepal-bank-10000",
+    "title": "Decision No. 10000 (NKP 2075): Pension rights of retired bank employees – an employer's duties do not end at retirement; differential treatment of retirees must follow law and service rules",
+    "category": "case",
+    "period": "2074 BS (2018)",
+    "year": 2018,
+    "summary": "Retired Nepal Bank Ltd. employees who had taken a seven-year lump-sum pension sought the benefit of a later pension increase. The Supreme Court held that an institution is not wholly freed of responsibility towards employees once they retire, that caring for retirees is a legal duty and part of social justice, and that any difference in treatment must accord with the law and service conditions.",
+    "details": "**Facts.** Anit Bahadur Shrestha and other former employees of Nepal Bank Ltd. had retired at various times and, under the Nepal Bank Ltd. Employees Service Regulations 2068, had taken seven years' pension as a lump sum. When pensions were later increased, they applied for the increased amount and, when refused, petitioned the Supreme Court against the bank (case no. 071-WO-0777).\n\n**Issue.** Do retired employees who commuted their pension have any claim to later increases, and how far does the employer's responsibility to retirees extend?\n\n**Holding.** A Division Bench held that an institution is not fully freed of responsibility towards an employee merely because the employee retired. After someone has spent valuable and productive years in service, taking an interest in the welfare of those who retire under the service rules is not only a legal duty but an aspect of social justice. If an employee was disciplined for breaching the law or service conditions, and as a result the rules deprive him of some benefit, he may be treated somewhat differently from others, but even that difference must accord with the law and service conditions.\n\n**Principle (translated).** \"Bearing responsibility towards retired employees is not only a legal duty but also an aspect of social justice.\"\n\n**Significance.** Relevant to state-owned and private banks and enterprises whose pension schemes include commutation options. The headnotes reviewed do not state whether the specific increase was ordered, so the full text should be checked.\n\n**Practical note.** Employees offered lump-sum commutation should read the scheme for how future increases are treated; employers should state this expressly.\n\n**Citation.** NKP 2075, Vol. 60, No. 4, Decision No. 10000; decided 2074/10/21 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9051",
+    "keywords": [
+      "pension",
+      "retirement",
+      "commutation",
+      "Nepal Bank",
+      "social justice",
+      "निवृत्तिभरण",
+      "अवकाश"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10000 (NKP 2075, Vol. 60, No. 4)",
+        "url": "https://nkp.gov.np/full_detail/9051"
+      }
+    ],
+    "related": [
+      "civil-service-act-1993",
+      "social-security-act-2017"
+    ]
+  },
+  {
+    "id": "lab-conflict-displaced-teachers-10784",
+    "title": "Decision No. 10784 (NKP 2078): Teachers displaced by the armed conflict – teachers forced from their schools by the conflict cannot be retroactively removed and must be treated like others reinstated",
+    "category": "case",
+    "period": "2078 BS (2021)",
+    "year": 2021,
+    "summary": "Teachers who had to leave their schools during the 1996–2006 armed conflict were later removed from service. The Supreme Court held that the State, having failed to protect them, could not tell them to keep teaching under threat or lose their jobs, that retroactive removal was not lawful, and that displaced teachers must be reinstated on the same terms as employees reinstated through litigation.",
+    "details": "**Facts.** The petitioners, from Ramechhap and elsewhere, were teachers who during the armed conflict (from 2052/11/01 to 2063/08/05 BS) were displaced by threats, forced donations, abduction and killings by the then rebel side and by human-rights violations on both sides. Schools and education offices later treated them as having abandoned their posts and removed them from service with retroactive effect. They petitioned under Articles 46 and 133(2)–(3) of the Constitution against the Government and education authorities (case no. 075-WO-0977).\n\n**Issue.** Can teachers who left their schools because of the conflict be removed from service as if they had abandoned their posts?\n\n**Holding.** A Division Bench held that the State cannot say to teachers who lived in fear for themselves, their families and property, under threats and extortion, that they must keep their jobs or be retired. Where serious violations by the rebels and the State made it impossible to teach, and the State failed to protect teachers who were displaced while performing their duties, removing them from service retroactively could not be treated as lawful. Because the teachers were displaced not voluntarily but by the conflict, those reinstated after displacement must receive the same legal treatment as employees reinstated through court cases.\n\n**Principle (translated).** \"Displaced teachers were displaced not by their own will but compelled by the situation of armed rebellion.\"\n\n**Significance.** Connects service law with transitional justice, recognising the conflict's effect on public employment.\n\n**Practical note.** Conflict-affected public employees should gather evidence of displacement (police reports, Ministry of Peace records, local recommendations) when seeking reinstatement or service credit.\n\n**Citation.** NKP 2078, Vol. 63, No. 11, Decision No. 10784; decided 2078/05/15 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9844",
+    "keywords": [
+      "teachers",
+      "armed conflict",
+      "displacement",
+      "reinstatement",
+      "transitional justice",
+      "Education Act 2028",
+      "शिक्षक",
+      "विस्थापित",
+      "पुनर्बहाली"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10784 (NKP 2078, Vol. 63, No. 11)",
+        "url": "https://nkp.gov.np/full_detail/9844"
+      }
+    ],
+    "related": [
+      "trc-act-2014",
+      "administrative-court"
+    ]
+  },
+  {
+    "id": "lab-foreign-employment-fraud-civil-10243",
+    "title": "Decision No. 10243 (NKP 2076): Foreign employment fraud – if it is not proved the money was taken for sending abroad, the remedy is civil recovery, not criminal liability",
+    "category": "case",
+    "period": "2076 BS (2019)",
+    "year": 2019,
+    "summary": "A man paid Rs 7.93 lakh and handed over his passport to a woman who promised to send him to the United Kingdom for work. The Supreme Court held that because it was not established that the money was taken for foreign employment, she could not be held criminally liable under the Foreign Employment Act, though the sum in the document could be recovered from her as a civil debt.",
+    "details": "**Facts.** Buddhiman Sunuwar complained that on 2063/07/14 BS Tika Maya Sunuwar (Tiwari) of Goldhunga, Kathmandu, took Rs 7,93,000 and his original passport, promising to send him to the United Kingdom for work within three months or refund the money. The State prosecuted her for a foreign-employment offence. The Foreign Employment Tribunal decided on 2071/08/21 BS, and the State appealed under s.66(2) of the Foreign Employment Act 2064 (case no. 068-CR-0102).\n\n**Issue.** Where money was taken and a document executed, but it is not proved that the payment was for sending the complainant abroad, is the accused criminally liable under the Foreign Employment Act?\n\n**Holding.** A Division Bench held that even if it was not established that the money was taken for foreign employment, the defendant had taken the amount stated in the document unless shown otherwise, and the complainant could recover that amount under civil liability according to law. The defendant did not, however, bear the criminal liability charged in the case.\n\n**Principle (translated).** \"Since the amount can be recovered under civil liability, the defendant does not have to bear criminal liability in this case as charged.\"\n\n**Significance.** Draws a line between foreign-employment fraud, prosecuted before the Foreign Employment Tribunal, and ordinary debts. Compare Decision No. 9674 (NKP 2073), which stresses that documentary evidence is the best evidence in foreign-employment cases unless shown otherwise.\n\n**Practical note.** Migrant workers should pay only licensed recruitment agencies, get receipts stating that the payment is for foreign employment, and report to the Department of Foreign Employment. Without such evidence, the remedy may be limited to a civil claim.\n\n**Citation.** NKP 2076, Vol. 61, No. 4, Decision No. 10243; decided 2076/01/19 BS by a Division (joint) Bench. Official text (Nepali): https://nkp.gov.np/full_detail/9295",
+    "keywords": [
+      "foreign employment",
+      "fraud",
+      "civil liability",
+      "Foreign Employment Tribunal",
+      "migrant workers",
+      "Foreign Employment Act 2064",
+      "वैदेशिक रोजगार",
+      "ठगी"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10243 (NKP 2076, Vol. 61, No. 4)",
+        "url": "https://nkp.gov.np/full_detail/9295"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9674 (NKP 2073, Vol. 58, No. 9)",
+        "url": "https://nkp.gov.np/full_detail/8717"
+      }
+    ],
+    "related": [
+      "foreign-employment-tribunal",
+      "human-trafficking-act-2007"
+    ]
+  }
+]

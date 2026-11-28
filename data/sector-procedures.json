@@ -1,0 +1,1940 @@
+[
+ {
+  "id": "how-choose-business-form",
+  "title": "Choosing a business form in Nepal: sole proprietorship, partnership, private company, public company, not-for-profit company or branch",
+  "category": "procedure",
+  "period": "2006–present",
+  "year": null,
+  "summary": "Most founders choose between a private firm (sole proprietorship), a partnership and a private limited company. The company is the only vehicle for foreign investment, outside equity, ESOPs and limited liability, but it carries the heaviest annual compliance at the Office of the Company Registrar.",
+  "details": "**The options.**\n| Form | Governing law | Liability | Typical use |\n|---|---|---|---|\n| Private firm (sole proprietorship) | Private Firm Registration Act 2014 BS | Unlimited | Shops, freelancers who need a PAN/VAT trading identity |\n| Partnership firm | Partnership Act 2020 BS | Unlimited, joint | Small professional or family businesses |\n| Private limited company | Companies Act 2063 (2006) | Limited to share capital | Start-ups, SMEs, any foreign-invested business |\n| Public limited company | Companies Act 2063 | Limited | Banks, insurers, hydropower, anything that will list |\n| Not-for-profit company | Companies Act 2063 (not-for-profit chapter) | Limited | Foundations and think-tanks that want corporate form |\n| Branch/liaison of a foreign company | Companies Act 2063 (foreign company provisions) | Parent liable | Project offices, contractors |\n\n**How to decide.**\n1. **Will anyone outside the founders put in money?** If yes, use a company: firms cannot issue shares, preference shares or ESOPs. A private company may have up to 101 shareholders, and the 2081 amendments let it add ESOP holders beyond that ceiling.\n2. **Is any investor foreign (including an NRN with foreign citizenship)?** Foreign investment needs FITTA approval and is made into a company, not a firm.\n3. **Is the activity regulated?** Banks, insurers, PSPs, travel and trekking agencies and hydropower developers must be companies, and several must be public companies.\n4. **Compliance appetite.** A firm renews with its registering office and files tax returns; a company must hold an AGM, file audited accounts and annual returns with the OCR, and pay escalating fines for late filing.\n\n**Pitfalls.** Converting a firm into a company later is not a simple re-registration: assets, contracts and tax registrations must be transferred. Founders often under-capitalise a company and then find that sector regulators (tourism, payments) set minimum paid-up capital. A not-for-profit company cannot distribute profit. Fees and minimum capital vary by form and objective: verify the current OCR schedule before filing.",
+  "keywords": [
+   "business structure",
+   "private limited company",
+   "sole proprietorship",
+   "partnership",
+   "Companies Act 2063",
+   "OCR"
+  ],
+  "sources": [
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "Business 360 – Employee stock option plan in Nepal (2026)",
+    "url": "https://www.b360nepal.com/detail/27981/employee-stock-option-plan-in-nepal"
+   },
+   {
+    "title": "Niti Partners – Tourism company registration in Nepal 2026",
+    "url": "https://nitipartners.com/tourism-company-registration-in-nepal-2026/"
+   }
+  ],
+  "related": [
+   "company-registration-procedure",
+   "companies-act-2006",
+   "partnership-and-private-firm-acts",
+   "office-of-the-company-registrar",
+   "how-fdi-approval-automatic-route",
+   "how-set-up-esop-employee-shares"
+  ]
+ },
+ {
+  "id": "how-fdi-approval-automatic-route",
+  "title": "Foreign direct investment approval under FITTA 2019: thresholds, the automatic route and the 2026 notification",
+  "category": "procedure",
+  "period": "2019–present",
+  "year": 2019,
+  "summary": "Foreign investors need an FDI approval from the Department of Industry before incorporating or injecting capital. Since a 16 February 2026 notification, 102 listed industry areas get the approval automatically through an online application, with no upper cap; the NPR 20 million minimum still applies outside nine IT and digital sectors.",
+  "details": "**Governing law.** Foreign Investment and Technology Transfer Act 2075 (2019) (FITTA), its 2077 Rules, the Industrial Enterprises Act 2076, the Companies Act 2063 and Nepal Rastra Bank foreign-exchange rules. Section 42 of FITTA lets the government create a simplified, automatic approval route by Gazette notification.\n\n**Thresholds.**\n- **Minimum investment:** NPR 20 million per investor, set by the 14 November 2022 (2079/07/28) notification. Exceptions include joint investment with Non-Resident Nepalis or the Government.\n- **IT and digital carve-out:** the minimum does not apply to Technology Park, IT Park, Bio-tech Park, software development, data processing, digital mapping, BPO/KPO, data centres/data mining/cloud computing, and web portals/design/hosting.\n- **Approving body:** the Department of Industry (DOI) for most projects; very large projects go to the Investment Board Nepal (verify the current threshold on doind.gov.np).\n\n**The automatic route since 16 February 2026 (2082/11/04).** The Ministry of Industry, Commerce and Supplies notification covers 102 industry areas in seven categories and repeals the 2 October 2023 notification, which had covered 60 areas and capped automatic approvals at NPR 500 million. For listed sectors the cap is gone: the investor files online through the DOI's information system and the FDI certificate issues without a prior DOI decision.\n\n**Steps.**\n1. Check the FITTA negative list and the sector rules (for example, payment companies are capped at 15% foreign ownership).\n2. Apply for FDI approval (automatic or manual) with investor KYC, source-of-funds evidence and a project profile.\n3. Incorporate the company at the OCR with the approval letter.\n4. Bring in the money through banking channels and have it recorded with Nepal Rastra Bank; without NRB recording, repatriation later becomes very difficult.\n5. Register the industry with DOI and obtain PAN/VAT.\n\n**Pitfalls.** Sector rules and the negative list override the automatic route. Later transfers of a foreign investor's shares need DOI approval. Processing times are not fixed by the notification: verify current practice.",
+  "keywords": [
+   "FITTA",
+   "FDI",
+   "automatic route",
+   "Department of Industry",
+   "minimum investment",
+   "NPR 20 million",
+   "section 42"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – FDI made easier: automatic route expanded to 102 sectors (2026)",
+    "url": "https://nitipartners.com/fdi-made-easier-in-nepal-automatic-route-for-fdi-expanded-to-102-sectors-2026/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "My Republica – NRB increases minimum paid-up capital threshold for PSOs and PSPs",
+    "url": "https://myrepublica.nagariknetwork.com/news/nrb-increases-minimum-paid-up-capital-threshold-for-psos-and-psps-by-multifold/"
+   }
+  ],
+  "related": [
+   "fitta-2019",
+   "source-department-of-industry",
+   "industrial-enterprises-act-2020",
+   "how-transfer-foreign-investment-and-repatriate",
+   "company-registration-procedure"
+  ]
+ },
+ {
+  "id": "how-transfer-foreign-investment-and-repatriate",
+  "title": "Transferring and repatriating foreign investment: DOI approval, NRB recording, SIF units and loans",
+  "category": "procedure",
+  "period": "2019–present",
+  "year": 2025,
+  "summary": "Foreign investors can sell their shares and repatriate sale proceeds, dividends and loan repayments, but only if the original inflow was approved and recorded. The 2081 business-environment amendments require Department of Industry approval for transfers of foreign investment and let SEBON clear repatriation from specialised investment funds within seven days.",
+  "details": "**Governing law.** FITTA 2075 (2019) as amended by the Act to Amend Some Nepal Acts Relating to Improving Economic and Business Environment and Enhancing Investment 2081 (authenticated 31 March 2025), the Foreign Exchange (Regulation) Act 2019 and NRB foreign-exchange directives.\n\n**What the 2081 amendments changed.**\n- **Transfers:** foreign investment may be transferred in whole or in part with DOI approval.\n- **Funds:** foreign investors may buy units of SEBON-registered specialised investment funds (e.g. venture capital funds); the fund needs DOI approval before investing in a portfolio company. SEBON must decide on repatriation of SIF unit-sale proceeds within 7 days, and once SEBON approves, separate NRB approval is no longer needed.\n- **Loans:** industries may borrow from foreign financial institutions against immovable property for project loans, with NRB approval.\n- **Outbound:** Nepali companies may reinvest technology-transfer foreign currency abroad with NRB permission.\n\n**Steps to exit or repatriate.**\n1. Confirm that the original capital was approved (FDI approval) and recorded with NRB.\n2. For a share sale, obtain DOI approval for the transfer, then register the transfer with the OCR.\n3. Settle tax: a non-resident selling shares in a Nepali company is taxed at 25% on the gain under the rates summarised by practitioners (verify for the current fiscal year), and the company may have withholding duties.\n4. Apply to NRB (through a commercial bank) with tax clearance, audited accounts and approvals to convert and remit.\n\n**Pitfalls.** Indirect (offshore) transfers can still trigger Nepali tax: in the Ncell/Axiata litigation the Supreme Court held that a change in underlying ownership counts under Income Tax Act s.57. Dividends cannot be remitted before audited accounts and tax payment. Missing paperwork from the entry stage is the most common reason repatriation stalls.",
+  "keywords": [
+   "repatriation",
+   "share transfer",
+   "foreign investor exit",
+   "NRB approval",
+   "SIF",
+   "DOI approval"
+  ],
+  "sources": [
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "Niti Partners – Taxation of mergers and acquisitions in Nepal (2026)",
+    "url": "https://nitipartners.com/taxation-of-mergers-and-acquisitions-in-nepal-2026/"
+   },
+   {
+    "title": "Niti Partners – FDI made easier: automatic route expanded to 102 sectors (2026)",
+    "url": "https://nitipartners.com/fdi-made-easier-in-nepal-automatic-route-for-fdi-expanded-to-102-sectors-2026/"
+   }
+  ],
+  "related": [
+   "fitta-2019",
+   "ncell-capital-gains-2019",
+   "nepal-rastra-bank-regulator",
+   "how-fdi-approval-automatic-route",
+   "how-transfer-shares-private-company"
+  ]
+ },
+ {
+  "id": "how-close-company-liquidation-deregistration",
+  "title": "Closing a company: special deregistration, voluntary liquidation and insolvency",
+  "category": "procedure",
+  "period": "2006–present",
+  "year": 2025,
+  "summary": "A company that simply stops trading still exists and keeps accruing filing fines. Dormant companies can now use the OCR's 2025 Special Deregistration Directive, with fines capped at 0.5% of paid-up capital; companies with assets or liabilities go through voluntary liquidation with a liquidator, and insolvent ones through the Insolvency Act 2063.",
+  "details": "**Three routes.**\n1. **Special deregistration (administrative).** The OCR's Special Deregistration Directive 2025, issued under s.136A of the Companies Act 2063, covers companies that never commenced business or were not operating, and companies that defaulted on s.80 annual filings. No liquidator, no court.\n2. **Voluntary liquidation.** Shareholders pass a special resolution, a liquidator is appointed, assets are realised, creditors paid and the surplus distributed; the OCR then strikes the company off.\n3. **Insolvency.** Where liabilities exceed assets, creditors or the company go to court under the Insolvency Act 2063.\n\n**Special deregistration steps.**\n1. Upload every missing year's financial statements and annual details through CAMIS (s.80 compliance).\n2. File the cancellation application (खारेजीको निवेदन) online, signed by an authorised director or shareholder.\n3. Upload a general-meeting resolution, a self-declaration that there are no liabilities, lawsuits, undisclosed assets or tax dues, and identity verification (सनाखत) of directors before a notary, the District Administration Office or a Nepali mission abroad.\n4. The OCR publishes a 30-day public notice inviting objections, then decides through CAMIS.\n\n**Fine cap.** The company pays the lower of (a) the fines CAMIS calculates or (b) 0.5% of its latest paid-up capital.\n\n**Tax and other clearances.** Practitioners report that the IRD tax clearance, VAT deregistration and PAN closure are often the longest stage; SSF and labour dues must be settled.\n\n**Pitfalls.** Deregistration does not extinguish liabilities: claims and obligations survive and the OCR publishes the names of responsible shareholders and directors. Use a liquidator where there are tax disputes, loans, pending cases or disputed assets. A separate 90% fine amnesty for late filings expired at the end of Asar 2082 (16 July 2025).",
+  "keywords": [
+   "company closure",
+   "deregistration",
+   "khareji",
+   "liquidation",
+   "s.136A",
+   "CAMIS",
+   "insolvency"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – Special company deregistration in Nepal (2026)",
+    "url": "https://nitipartners.com/special-company-deregistration-in-nepal-2026-legal-guide/"
+   },
+   {
+    "title": "Niti Partners – How to close a company in Nepal",
+    "url": "https://nitipartners.com/how-to-close-a-company-in-nepal/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   }
+  ],
+  "related": [
+   "companies-act-2006",
+   "insolvency-act-2006",
+   "office-of-the-company-registrar",
+   "company-registration-procedure"
+  ]
+ },
+ {
+  "id": "how-transfer-shares-private-company",
+  "title": "Transferring shares in a private company: approvals, OCR registration and capital gains tax",
+  "category": "procedure",
+  "period": "2006–present",
+  "year": null,
+  "summary": "A share sale in a Nepali private company follows the articles of association, must be recorded with the Office of the Company Registrar, and is taxed as a capital gain. Watch the 50% change-of-ownership rule in Income Tax Act s.57 and, for foreign holders, the DOI approval requirement.",
+  "details": "**Governing law.** Companies Act 2063 (transfer restrictions in the articles; share register), Income Tax Act 2058 (capital gains, s.57 change in control, s.95A withholding), FITTA 2075 for foreign holders, and sector regulators where relevant (NRB, SEBON, Insurance Authority).\n\n**Steps.**\n1. **Check the articles and shareholder agreement** for pre-emption rights, board consent, lock-ins (e.g. promoter lock-ins imposed by NRB on payment companies) and tag/drag clauses.\n2. **Value the shares.** There is no official valuation method for private shares; use audited net worth or an independent valuation, because the IRD may challenge an undervalue.\n3. **Sign the transfer deed (शेयर हस्तान्तरण)** and obtain any board or general-meeting approval.\n4. **Pay tax.** Practitioner tables give capital-gains rates on unlisted shares of 10% for resident individuals, 15% for resident entities and 25% for non-residents (verify for the current fiscal year, since the 2083/84 Finance Act revised several capital-gains rates). Under s.95A the tax on disposal of an interest in an unlisted resident entity is collected through the company.\n5. **Register the transfer** with the OCR through CAMIS and update the share register; for foreign sellers or buyers obtain DOI approval first.\n\n**Change in control.** Under s.57, if 50% or more of underlying ownership changes within three consecutive income years, the company is deemed to have disposed of all its assets and liabilities at market value and pays the tax itself. An IRD notice of 27 January 2026 says non-voting preference shares do not count toward that 50% unless they carry voting rights. The Supreme Court applied s.57 to an offshore transfer in the Ncell case.\n\n**Pitfalls.** Unregistered transfers are not effective against the company. Old case law (NKP 2034, Decision No. 1104) shows that whether a transfer was proper is decided on a complaint by a person with standing under the company law, not by self-help.",
+  "keywords": [
+   "share transfer",
+   "capital gains tax",
+   "section 57",
+   "section 95A",
+   "private company",
+   "OCR"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – Taxation of mergers and acquisitions in Nepal (2026)",
+    "url": "https://nitipartners.com/taxation-of-mergers-and-acquisitions-in-nepal-2026/"
+   },
+   {
+    "title": "Niti Partners – IRD clarifies treatment of preference shares under section 57 (2026)",
+    "url": "https://nitipartners.com/ird-clarifies-treatment-of-preference-shares-under-section-57-2026/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "NKP Decision No. 1104 – share transfer dispute under the old Company Act",
+    "url": "https://nkp.gov.np/full_detail/6227"
+   }
+  ],
+  "related": [
+   "companies-act-2006",
+   "income-tax-act-2002",
+   "ncell-capital-gains-2019",
+   "how-transfer-foreign-investment-and-repatriate",
+   "how-raise-startup-investment-preference-shares"
+  ]
+ },
+ {
+  "id": "how-set-up-esop-employee-shares",
+  "title": "Employee share schemes (ESOP and ESPP) under the 2081 Companies Act amendments",
+  "category": "procedure",
+  "period": "2025–present",
+  "year": 2025,
+  "summary": "Since the 2081 (2025) amendments a Nepali company may reserve part of its authorised capital for employee share options or a purchase plan, approved by special resolution. The schemes work on paper but face illiquidity and tax on exercise, and private companies can now have ESOP holders beyond the 101-shareholder ceiling.",
+  "details": "**Governing law.** Companies Act 2063 as amended by the Act to Amend Some Nepal Acts Relating to Improving Economic and Business Environment and Enhancing Investment 2081 (introducing s.66A on ESOPs), the Income Tax Act 2058 and the Foreign Exchange (Regulation) Act 2019.\n\n**What the law now allows.**\n- An **ESOP pool** carved out of authorised capital, granted under a written scheme that fixes vesting and exercise price.\n- An **Employee Share Purchase Plan** for directors and employees, including those of a parent or subsidiary, that sets the share count, eligible staff, purchase period, price and allocation, with a company-set non-transfer period; shares issued must be disclosed in the directors' report under s.109(4).\n- **Shares in lieu of salary**, allowances or benefits.\n- **Foreign-parent ESOPs**: Nepal-based employees may hold shares and receive dividends under a foreign parent's plan if no foreign currency is remitted out of Nepal.\n- Promoters of government-recognised start-ups may join ESOPs during the company's first five years.\n\n**Steps.**\n1. Amend the articles if needed and draft the scheme document (pool size, vesting, exercise price, leaver rules).\n2. Pass a special resolution at a general meeting (practitioners describe a 75% vote).\n3. Grant options by board resolution and keep a register.\n4. On exercise, allot shares and file the allotment with the OCR.\n\n**Tax.** Practitioners read the Income Tax Act as taxing the difference between market value and exercise price as employment income on exercise, at the employee's marginal rate, even though the shares cannot be sold. Plan cashless exercise or company buy-backs. There is no IRD valuation guidance for private shares yet.\n\n**Pitfalls.** Listed companies sell through NEPSE, but SEBON has not issued detailed ESOP rules; private-company shares are illiquid, so put options and tag-along rights matter. Verify current OCR filing requirements.",
+  "keywords": [
+   "ESOP",
+   "employee stock option",
+   "ESPP",
+   "s.66A",
+   "sweat equity",
+   "start-up"
+  ],
+  "sources": [
+   {
+    "title": "Business 360 – Employee stock option plan in Nepal (2026)",
+    "url": "https://www.b360nepal.com/detail/27981/employee-stock-option-plan-in-nepal"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   }
+  ],
+  "related": [
+   "companies-act-2006",
+   "income-tax-act-2002",
+   "how-choose-business-form",
+   "how-raise-startup-investment-preference-shares"
+  ]
+ },
+ {
+  "id": "how-raise-startup-investment-preference-shares",
+  "title": "Raising start-up investment: ordinary and preference shares, non-cash shares and the missing convertible note",
+  "category": "procedure",
+  "period": "2006–present",
+  "year": 2025,
+  "summary": "Nepali start-ups raise money mainly by issuing new shares by private placement. The 2081 amendments allow shares for intellectual property and services (up to 40% of paid-up capital for start-ups), and a January 2026 IRD notice makes non-voting preference shares useful for investors, but there is still no statutory framework for convertible notes or SAFEs.",
+  "details": "**Instruments that work.**\n- **Ordinary shares** issued to named investors by board and shareholder resolution (a private placement). Private companies no longer need OCR approval to issue shares at a premium, according to practitioner summaries of the 2081 amendments (verify).\n- **Preference shares** under Companies Act s.65: the terms must state whether they carry votes; typical features are a preferential dividend and priority on liquidation.\n- **Non-cash (sweat) shares**: issued for intellectual property, services, goodwill or know-how after valuation by a certified engineer or chartered accountant, a pricing rationale and a special resolution. Cap: 20% of paid-up capital, 40% for start-ups.\n\n**Tax structuring.** An IRD notice dated 27 January 2026 says preference shares count toward the 50% change-of-ownership test in Income Tax Act s.57 only if they carry voting rights. An investor can therefore take non-voting preference shares without triggering a deemed disposal, but converting them later into ordinary shares within the three-year window can trigger s.57.\n\n**Convertible notes and SAFEs.** No Nepali statute or directive specifically recognises convertible notes or SAFEs for private companies; a loan converting into equity raises foreign-exchange issues if the lender is foreign and corporate-law issues on pricing. Treat them as untested and take advice.\n\n**Foreign angels and funds.** Foreign investors need FDI approval and must meet the NPR 20 million minimum unless the business is in one of the nine exempt IT and digital sectors. Foreign money can also come indirectly through SEBON-registered venture capital funds.\n\n**Steps.**\n1. Agree a term sheet and amend the articles (share classes, investor rights).\n2. Board resolution, then special resolution of shareholders.\n3. Receive funds into the company's bank account (NRB-recorded if foreign).\n4. Allot shares and file with the OCR; update the share register.\n\n**Pitfalls.** The 101-shareholder ceiling for private companies, and the absence of IRD valuation rules for private shares.",
+  "keywords": [
+   "start-up funding",
+   "preference shares",
+   "private placement",
+   "convertible note",
+   "SAFE",
+   "sweat equity",
+   "section 57"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – IRD clarifies treatment of preference shares under section 57 (2026)",
+    "url": "https://nitipartners.com/ird-clarifies-treatment-of-preference-shares-under-section-57-2026/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "Niti Partners – FDI made easier: automatic route expanded to 102 sectors (2026)",
+    "url": "https://nitipartners.com/fdi-made-easier-in-nepal-automatic-route-for-fdi-expanded-to-102-sectors-2026/"
+   }
+  ],
+  "related": [
+   "companies-act-2006",
+   "income-tax-act-2002",
+   "how-sif-venture-capital-fund",
+   "how-set-up-esop-employee-shares",
+   "how-fdi-approval-automatic-route"
+  ]
+ },
+ {
+  "id": "how-sif-venture-capital-fund",
+  "title": "Venture capital and private equity funds: SEBON's Specialised Investment Fund rules and the 2083 draft",
+  "category": "procedure",
+  "period": "2019–present",
+  "year": 2019,
+  "summary": "Private equity and venture capital funds in Nepal are licensed by SEBON under the Specialised Investment Fund Regulations 2075. The manager must be a Nepali company with at least Rs 20 million paid-up capital. In November 2026 SEBON published a draft that renames the rules the Alternative Investment Fund Regulations 2083.",
+  "details": "**Governing law.** Securities Act 2063, SEBON's Specialised Investment Fund (SIF) Regulations 2075, SEBON circulars, and, for foreign investors, FITTA as amended in 2081.\n\n**Two licences.**\n1. **Fund manager licence.** Application fee Rs 300,000 with Schedule-3 documents. The manager must be a company incorporated in Nepal with minimum paid-up capital of Rs 20 million. The CEO needs a master's degree and 10 years' experience in finance, law or management, or CA/CFA with 15 years. Directors need a bachelor's degree and five years' experience. A compliance officer is required. Under a SEBON circular of 2077/05/22 the office must be at least 1,000 sq ft, held on a lease of at least two years, and the fund unit must include a CA or financial analyst.\n2. **Fund registration.** Application fee Rs 50,000 plus a size fee: Rs 500,000 up to Rs 500 million, Rs 700,000 up to Rs 1 billion, Rs 1 million above. Documents: fund constitution, investor agreement, projections, investor commitments.\n\n**Ongoing.** Annual fee Rs 150,000; 2% of fund service fees remitted to SEBON within two months; 10% annual penalty on late payment.\n\n**Investor rules.** The minimum commitment per investor and the cap on unit holders are set in the Regulations; practitioners cite Rs 5 million per investor (verify in the current text). Since 2025 foreign investors may buy SIF units, and the fund needs DOI approval before investing in a portfolio company; SEBON must decide on repatriation of unit-sale proceeds within 7 days.\n\n**Reform.** On 18 November 2026 SEBON published a draft Alternative Investment Fund Regulations 2083 for seven days of comment. Reports suggest higher manager capital and a lower investor minimum for venture capital and angel funds, but these are draft figures: verify the final text.\n\n**Pitfalls.** Long licensing timelines, few eligible exits (the IPO queue at SEBON), and tax treatment of fund pass-through income that practitioners describe as unsettled.",
+  "keywords": [
+   "SEBON",
+   "specialised investment fund",
+   "venture capital",
+   "private equity",
+   "AIF Regulations 2083",
+   "fund manager"
+  ],
+  "sources": [
+   {
+    "title": "Business 360 – Setting up a SIF fund in Nepal: a guide for fund managers (2025)",
+    "url": "https://www.b360nepal.com/detail/26480/setting-up-a-sif-fund-in-nepal-a-guide-for-fund-managers"
+   },
+   {
+    "title": "ShareSansar – SEBON drafts Alternative Investment Fund Regulations 2083 (Nov 2026)",
+    "url": "https://www.sharesansar.com/newsdetail/sebon-drafts-alternative-investment-fund-regulations-2083-to-promote-private-equity-and-venture-capital-2026-11-18"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   }
+  ],
+  "related": [
+   "securities-act-2006",
+   "how-raise-startup-investment-preference-shares",
+   "how-transfer-foreign-investment-and-repatriate"
+  ]
+ },
+ {
+  "id": "how-get-nrb-psp-pso-licence",
+  "title": "Fintech and payment licensing: NRB licences for payment service providers (PSP) and operators (PSO)",
+  "category": "procedure",
+  "period": "2019–present",
+  "year": 2023,
+  "summary": "Wallets, payment gateways and switches need a Nepal Rastra Bank licence under the Payment and Settlement Act 2075. NRB's 2023 licensing policy raised minimum paid-up capital to Rs 50 million for PSPs and Rs 400 million for PSOs, and caps foreign investment at 15% of paid-up capital.",
+  "details": "**Governing law.** Payment and Settlement Act 2075 (2019), NRB's Payment and Settlement Bylaws, and NRB's licensing policy for institutions doing payment-related work (the 2079/2023 policy replaced the 2073 policy). Foreign investors also need FITTA approval; remittance companies are licensed separately under NRB's remittance bylaws.\n\n**Categories.**\n- **PSP (payment service provider):** wallets, payment gateways, card or instrument issuers.\n- **PSO (payment system operator):** switches, clearing and settlement systems.\n\n**Capital and fees under the 2023 policy (as reported).**\n| | Minimum paid-up capital | Licence fee |\n|---|---|---|\n| PSP (instruments other than payment cards) | Rs 50 million (was Rs 10 million) | Rs 100,000 (was Rs 25,000) |\n| PSO | Rs 400 million (was Rs 40 million) | Rs 600,000 |\n| PSO settling cross-border payments with domestic instruments | Rs 800 million (was Rs 250 million) | verify |\n\nOther conditions: foreign investment up to 15% of paid-up capital; promoters locked in for five years (except on merger or technology adoption); elected officials and BFI board members barred; concessions possible for foreign operators active in more than 10 countries. Existing licensees were given a transition period to top up capital: verify the current deadline.\n\n**Steps.**\n1. Incorporate a public or private company (check the policy's required form) with payment objectives.\n2. Apply to NRB's Payment Systems Department with business plan, IT and security architecture, KYC/AML policies and promoter documents.\n3. Receive a letter of intent, deposit capital and complete IT audit and infrastructure checks.\n4. Receive the licence; report transactions and maintain AML compliance with the Financial Information Unit.\n\n**Pitfalls.** NRB periodically pauses new licences and encourages consolidation; card-based PSPs face higher capital (verify). Crypto, buy-now-pay-later and cross-border wallets need separate NRB permission or are prohibited.",
+  "keywords": [
+   "fintech",
+   "payment service provider",
+   "PSP",
+   "PSO",
+   "NRB",
+   "Payment and Settlement Act 2075",
+   "wallet licence"
+  ],
+  "sources": [
+   {
+    "title": "My Republica – NRB increases minimum paid-up capital threshold for PSOs and PSPs",
+    "url": "https://myrepublica.nagariknetwork.com/news/nrb-increases-minimum-paid-up-capital-threshold-for-psos-and-psps-by-multifold/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   }
+  ],
+  "related": [
+   "nepal-rastra-bank-regulator",
+   "source-nrb",
+   "how-crypto-ban-works",
+   "money-laundering-prevention-act-2008"
+  ]
+ },
+ {
+  "id": "how-crypto-ban-works",
+  "title": "The crypto ban: what is illegal, which laws are used, and how enforcement works",
+  "category": "concept",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "Trading, mining and dealing in cryptocurrency are illegal in Nepal under Nepal Rastra Bank notices first issued in 2017 and repeated since, enforced through foreign-exchange and NRB legislation. Police arrests have continued into 2026 even as the IMF reports that crypto use is growing.",
+  "details": "**The rule.** Nepal Rastra Bank declared bitcoin transactions illegal in a public notice of 13 August 2017 and has reiterated the position in later notices (including September 2021), warning that trading and mining are punishable. There is no licence, sandbox or exemption for exchanges, mining, stablecoins or NFTs paid in crypto.\n\n**Legal basis used.** The notices rest on the Foreign Exchange (Regulation) Act and the Nepal Rastra Bank Act 2058; police have charged traders under NRB Act provisions and, where large sums move, under hundi (informal transfer), money-laundering and organised-crime laws. Exact penalties depend on the provision charged and the amount: verify before advising.\n\n**Enforcement record.** Reported actions include arrests in Baneshwar (January 2022); the Central Investigation Bureau's arrest of 50 people, including foreigners, at a crypto-scam call centre in Ekantakuna (September 2024); action against a Thamel operation; arrests in Kalanki and Dallu (November 2025); and arrests in March 2026 over virtual-asset dealings worth more than US$5 million.\n\n**What the IMF said.** In a report covered in June 2026 the IMF found that stablecoin and crypto flows \"grew markedly\" between 2019 and 2024, and urged monitoring, a clear framework aligned with international standards, and limits on circumvention of capital controls.\n\n**Practical consequences.**\n- Banks and PSPs block card payments to exchanges; using a Nepali card or wallet to buy crypto risks account freezes and reports to the Financial Information Unit.\n- Freelancers paid in crypto cannot convert lawfully in Nepal and cannot claim the concessional tax rate for foreign-currency service exports, which requires banking channels.\n- Courts have no reported Supreme Court decision on the ban in the local NKP archive.\n\n**Debate.** Industry groups argue for a regulated framework; regulators cite capital-flight and AML risks. Watch for NRB policy changes rather than relying on informal assurances.",
+  "keywords": [
+   "cryptocurrency",
+   "bitcoin",
+   "crypto ban",
+   "NRB notice",
+   "Foreign Exchange Regulation Act",
+   "hundi"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – IMF flags rising crypto adoption in Nepal despite ban (June 2026)",
+    "url": "https://kathmandupost.com/money/2026/06/09/imf-flags-rising-crypto-adoption-in-nepal-despite-ban-urges-close-monitoring"
+   },
+   {
+    "title": "My Republica – NRB increases minimum paid-up capital threshold for PSOs and PSPs",
+    "url": "https://myrepublica.nagariknetwork.com/news/nrb-increases-minimum-paid-up-capital-threshold-for-psos-and-psps-by-multifold/"
+   }
+  ],
+  "related": [
+   "nepal-rastra-bank-regulator",
+   "money-laundering-prevention-act-2008",
+   "how-get-nrb-psp-pso-licence",
+   "how-tax-freelancers-remote-workers"
+  ]
+ },
+ {
+  "id": "how-comply-ecommerce-act-2081",
+  "title": "Selling online: registration and consumer duties under the Electronic Commerce Act 2081",
+  "category": "procedure",
+  "period": "2025–present",
+  "year": 2025,
+  "summary": "Since mid-April 2025 anyone selling goods or services online in Nepal, including through Facebook or Instagram, must register on the Department of Commerce, Supplies and Consumer Protection portal. Unregistered sellers face fines of up to Rs 200,000, and buyers have a statutory right to a full refund for misdescribed goods.",
+  "details": "**Governing law.** Electronic Commerce Act 2081 (2025), the Consumer Protection Act 2075, the Electronic Transactions Act 2063 and tax law. The Act came into force on 15 April 2025 and gave existing and new businesses a three-month window, which closed on 18 July 2025.\n\n**Who must register.** Every e-commerce business regardless of size, including sellers who only use social media. Sites that only advertise and do not process transactions are outside the Act. Foreign platforms selling into Nepal must set up a local office or representative and are subject to Nepali tax law.\n\n**Registration steps.**\n1. Register the business (firm or company) and obtain a PAN.\n2. Register on the Department's online portal with the platform name, business registration number, office address, registered entity name, whether the model is platform-based or listing-based, and a grievance contact person.\n3. Display the registration and grievance details on the site or page.\n\n**Ongoing duties.**\n- Update changes in price, availability or specifications within 24–48 hours.\n- Intermediary platforms must sign written and digital agreements with vendors.\n- Operate a system for receiving and resolving consumer complaints.\n- Give a full refund if the product differs from its advertised design, image, weight, warranty terms or country of origin; sellers cannot refuse refunds for defective, late or inconsistent products. The Act does not fix return windows in the coverage reviewed: check the rules.\n\n**Enforcement.** Market inspections and consumer complaints; unregistered sellers face fines up to Rs 200,000. Bill-stage reports of imprisonment terms did not survive in the reported final law: verify the enacted penalty schedule.\n\n**Pitfalls.** Registering the platform does not replace VAT registration or the Privacy Act duties on customer data. Cash-on-delivery sellers still owe tax on turnover.",
+  "keywords": [
+   "e-commerce",
+   "online sellers",
+   "social media sellers",
+   "E-Commerce Act 2081",
+   "Department of Commerce",
+   "refund"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – Nepal's online sellers must register or pay up to Rs200,000 fine (July 2025)",
+    "url": "https://kathmandupost.com/money/2025/07/08/nepal-s-online-sellers-must-register-or-pay-up-to-rs200-000-fine"
+   }
+  ],
+  "related": [
+   "consumer-protection-act-2018",
+   "consumer-complaint-procedure",
+   "electronic-transactions-act-2008",
+   "how-app-data-privacy-obligations"
+  ]
+ },
+ {
+  "id": "how-app-data-privacy-obligations",
+  "title": "Data obligations for apps and websites: the Privacy Act 2075 and its Rules",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": 2018,
+  "summary": "Nepal has no GDPR-style data protection act or regulator. Apps must obtain consent before collecting personal data, tell users how it will be used, keep electronic data secure, and not disclose it without consent; breaches of listed Privacy Act provisions carry up to three years' imprisonment, a fine of up to Rs 30,000, or both.",
+  "details": "**Governing law.** Constitution Article 28 (privacy), the Individual Privacy Act 2075 (2018), the Individual Privacy Rules 2077 (2020), the Electronic Transactions Act 2063, and sector rules from NRB (banks, PSPs) and the Nepal Telecommunications Authority.\n\n**Core duties for an app.**\n1. **Consent before collection.** Section 12(2) requires consent to collect personal or family data; Rule 4(1) requires consent before another person uses electronically held personal information; Rule 11 requires telling the user the intended use before collection.\n2. **Purpose and disclosure.** Section 26(1) bars a public body or body corporate from using or providing personal information without consent, subject to exceptions.\n3. **Security.** Rule 4(2) requires bodies holding electronic information to keep it confidential and secure against unauthorised access.\n4. **Access and correction.** Build in-app tools for users to view, correct and delete data.\n\n**What the law does not have.** No regulator, no registration of controllers, no general breach-notification duty (ETA s.37(2) covers only compromised digital-signature keys), and no express cross-border transfer regime, so hosting abroad is not prohibited but is unregulated.\n\n**Liability.** Section 29 punishes contravention of ss.12(4), 23(1), (3) and (7), 26(1) and 27(1) with up to three years' imprisonment, a fine up to Rs 30,000, or both. Section 31 gives compensation for damage. A person may complain to the District Court within three months (s.30); for s.29(3) offences the Government is plaintiff.\n\n**Reform status.** The IT and Cyber Security Bill 2082 lapsed when the House was dissolved on 12 September 2025. A draft Personal Data Protection Policy 2082 proposes a Data Protection Board; as of November 2026 no standalone data protection bill was registered.\n\n**Practical checklist.** Consent screen with granular choices; a Nepali- and English-language privacy notice; data-minimisation; encryption; a complaints contact; contractual terms with processors; sector-specific KYC retention rules.",
+  "keywords": [
+   "data protection",
+   "Privacy Act 2075",
+   "consent",
+   "apps",
+   "personal data",
+   "privacy notice"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – Does Nepal have a data protection law? A Q&A for global counsel (Nov 2026)",
+    "url": "https://nitipartners.com/?p=10046"
+   }
+  ],
+  "related": [
+   "privacy-act-2018",
+   "data-protection-law-gap",
+   "electronic-transactions-act-2008",
+   "it-cybersecurity-bill-2025",
+   "how-comply-ecommerce-act-2081"
+  ]
+ },
+ {
+  "id": "how-buy-property-as-a-nepali",
+  "title": "Buying land or a house as a Nepali citizen: due-diligence checks before the malpot deed",
+  "category": "procedure",
+  "period": "1964–present",
+  "year": null,
+  "summary": "Before signing a sale deed at the Land Revenue Office, a Nepali buyer should verify title, the cadastral map, road access, land-use zoning, building permits, and any mortgage or court bar. Registration fees and capital-gains tax change most fiscal years and should be checked on the day.",
+  "details": "**Governing law.** National Civil Code 2074 (property and contracts), Land Revenue Act 2034, Lands Act 2021 (ceilings), Land Use Act 2076, local building bylaws, Income Tax Act 2058 (gains on sale) and the annual Finance Act (registration fees).\n\n**Due-diligence steps.**\n1. **Title (लालपुर्जा).** Get the seller's ownership certificate and a certified record extract (श्रेस्ता) from the Land Revenue Office (मालपोत); confirm the name, plot number and area match.\n2. **Map (नक्सा).** Obtain the cadastral trace from the Survey Office and walk the boundaries; check access to a public road of the width the municipality requires for a building permit.\n3. **Encumbrances.** Ask the Land Revenue Office whether the plot is mortgaged (रोक्का) or frozen by a court, the CIAA or a bank.\n4. **Land-use and ceilings.** Check the zoning classification under the Land Use Act and whether the purchase pushes you over Lands Act ceilings.\n5. **Buildings.** For a house, insist on the municipal permit (नक्सा पास) and completion certificate; unpermitted floors cannot be registered or mortgaged easily.\n6. **Heirs.** If the seller inherited the land, confirm that co-heirs (अंशियार) have partitioned or consent; daughters now have equal inheritance rights.\n7. **Deed and payment.** Execute the sale deed (राजिनामा) at the Land Revenue Office through a licensed deed writer, pay registration fee and the seller's capital-gains tax, and pay through banks to keep a trail.\n\n**Tax.** Individuals selling land pay capital-gains tax at rates that depend on holding period and fiscal year; the Finance Act 2083 reportedly revised property gains rates, so verify current figures.\n\n**Courts.** Possession does not override ownership: the Supreme Court held that continuous occupation and even adding storeys to another's house does not transfer title (NKP 2077, Decision No. 10505).\n\n**Pitfalls.** Guthi land, public land and land under land-reform tenancy claims carry hidden restrictions; plots sold off a 'plotting' scheme may lack legal access.",
+  "keywords": [
+   "land purchase",
+   "lalpurja",
+   "malpot",
+   "due diligence",
+   "rajinama",
+   "capital gains",
+   "land use"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 10505 – possession does not displace ownership",
+    "url": "https://nkp.gov.np/full_detail/9571"
+   },
+   {
+    "title": "Legal 500 – Hydropower project registration in Nepal: notes for developers and lenders (2026)",
+    "url": "https://www.legal500.com/intelligence/nepal/energy-and-natural-resources/hydropower-project-registration-in-nepal-notes-for-developers-and-lenders-%282026%29"
+   }
+  ],
+  "related": [
+   "property-registration-procedure",
+   "land-revenue-act-1978",
+   "land-act-1964",
+   "national-civil-code-2017",
+   "how-get-building-permit",
+   "source-dolma-land-records"
+  ]
+ },
+ {
+  "id": "how-foreigners-nrns-own-property-nepal",
+  "title": "Real estate for foreigners and Non-Resident Nepalis: what can and cannot be owned",
+  "category": "procedure",
+  "period": "2008–present",
+  "year": 2008,
+  "summary": "Foreign nationals with no Nepali origin generally cannot buy land or houses in Nepal. Nepali citizens living abroad buy like any citizen; foreign citizens of Nepali origin holding an NRN identity card may acquire limited residential property under the Non-Resident Nepali Act 2064, but not agricultural land, and the area limits must be checked in the Act and Rules.",
+  "details": "**Three categories of buyer.**\n1. **Nepali citizens abroad** (including migrant workers and students): no special restriction; buy and register through the Land Revenue Office, usually by a power of attorney (अधिकृत वारेसनामा) attested at a Nepali mission.\n2. **Foreign citizens of Nepali origin with an NRN card:** the Non-Resident Nepali Act 2064 and its Rules allow limited ownership of residential property, typically an apartment or residential plot within prescribed limits, subject to approval and evidence that the funds came through banking channels. Agricultural land is generally excluded. Area limits differ by location: verify the current figures in the Act and Rules before relying on any number.\n3. **Foreigners without Nepali origin:** may not own land. Options are long leases (subject to Civil Code limits), owning through a Nepali company in which the foreigner holds FITTA-approved shares (land use must match the industry's purpose, and real-estate business is on the FITTA negative list), or a diplomatic or intergovernmental exemption.\n\n**Steps for an NRN buyer.**\n1. Obtain or renew the NRN identity card at a Nepali mission or the Ministry of Foreign Affairs.\n2. Remit purchase money from abroad through a bank and keep the remittance certificates.\n3. Seek any approval the NRN Rules require, then register the deed at the Land Revenue Office.\n\n**Inheritance.** An NRN-card holder may inherit, but holdings beyond what the NRN law permits may have to be sold within a set period (verify). Nepali-citizen heirs inherit without limit.\n\n**Pitfalls.** Nominee arrangements (a Nepali relative holding title for a foreigner) are unenforceable and risky; courts treat registered title as decisive. Selling and repatriating proceeds needs NRB approval and proof that the original funds came from abroad.\n\n**Debate.** NRN groups continue to press for full property rights through the NRN citizenship provisions of the 2023 Citizenship Act amendment, which remain only partly implemented.",
+  "keywords": [
+   "foreigners buy land",
+   "NRN property",
+   "Non-Resident Nepali Act 2064",
+   "land ownership",
+   "apartment"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – NRN can buy property in Nepal 2026/2083",
+    "url": "https://nitipartners.com/nrn-can-buy-property-in-nepal-2026-2083/"
+   },
+   {
+    "title": "Ekantipur – Demand to amend the law to implement NRNA citizenship (March 2026)",
+    "url": "https://ekantipur.com/news/2026/03/15/en/demand-to-amend-the-law-to-implement-nrna-citizenship-06-07.html"
+   }
+  ],
+  "related": [
+   "property-registration-procedure",
+   "how-nrn-citizenship-and-nrn-card",
+   "how-inherit-property-as-nrn",
+   "fitta-2019"
+  ]
+ },
+ {
+  "id": "how-rent-house-civil-code",
+  "title": "Renting a house or flat: tenancy rules under the National Civil Code 2074",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": 2018,
+  "summary": "House rent is governed by Chapter 9 of Part 4 of the National Civil Code (ss.383–405). A written deed is strongly advisable, eviction for the owner's own need requires at least 35 days' written notice, landlords may not evict by changing locks or cutting utilities, and rental income tax is paid to the local government.",
+  "details": "**Governing law.** National Civil Code 2074, Part 4, Chapter 9 (house rent), Local Government Operation Act 2074 (house-rent tax), Income Tax Act 2058 (withholding on rent in specified cases).\n\n**Steps for a lease.**\n1. **Deed.** Write a rent deed (घर बहाल सम्झौता) naming the parties, premises, rent, payment date and mode, deposit, utilities, repairs, permitted use and subletting. Practitioner summaries say a written deed is mandatory above a monthly rent threshold (s.386) and that residential terms are capped at five years (s.385): verify against the Code text.\n2. **Deposit.** The Code sets no statutory maximum; one to three months is customary. Record deductions in writing.\n3. **Tax.** The landlord pays house-rent tax to the municipality/ward (Kathmandu Metropolitan City charges 10% on gross rent); a company tenant may have withholding duties, so check with the IRD.\n4. **Receipts.** Pay through bank or against signed receipts.\n\n**Ending the tenancy.**\n- The owner may evict for non-payment, illegal use or bona fide own need; for own need the owner must give written notice at least 35 days in advance.\n- A tenant leaving voluntarily is also expected to give 35 days' notice (per practitioner summaries).\n- If the tenant refuses to leave, the landlord must sue in the District Court; local judicial committees often mediate first. Self-help eviction exposes the landlord to civil and criminal liability.\n\n**What the courts have said.** A tenancy creates contractual rights only: a tenant cannot claim a long-term 'right to habitat' over the rented property merely by living there, though tenants may insist on the minimum facilities agreed (NKP 2068, Decision No. 8574). Possession, even with additions to the building, never displaces ownership (NKP 2077, Decision No. 10505).\n\n**Pitfalls.** Oral leases are hard to prove; unpaid rental tax can be pursued against the tenant, who may then set it off against rent.",
+  "keywords": [
+   "house rent",
+   "tenancy",
+   "eviction",
+   "35 days notice",
+   "Civil Code Chapter 9",
+   "rent deed"
+  ],
+  "sources": [
+   {
+    "title": "Law Alpine – House rent law in Nepal",
+    "url": "https://lawalpine.com/blog/house-rent-law-in-nepal"
+   },
+   {
+    "title": "NKP Decision No. 8574 – tenancy is contractual; no right to habitat",
+    "url": "https://nkp.gov.np/full_detail/143"
+   },
+   {
+    "title": "NKP Decision No. 10505 – suit for rent and eviction",
+    "url": "https://nkp.gov.np/full_detail/9571"
+   }
+  ],
+  "related": [
+   "national-civil-code-2017",
+   "judicial-committees-local-level",
+   "how-use-local-judicial-committee",
+   "civil-case-procedure"
+  ]
+ },
+ {
+  "id": "how-get-building-permit",
+  "title": "Building permits (naksha pass): the municipal approval, inspection and completion certificate",
+  "category": "procedure",
+  "period": "2015–present",
+  "year": 2015,
+  "summary": "Every new building or extension needs a permit from the municipality or rural municipality under its bylaws and the National Building Code. Kathmandu Valley cities process applications online through the electronic Building Permit System (e-BPS), introduced from 2015, with staged inspection and a completion certificate.",
+  "details": "**Governing law.** Local Government Operation Act 2074 (local power over building permits), the Building Act 2055 and National Building Code, each municipality's building bylaws, and, in the valley, Kathmandu Valley Development Authority standards.\n\n**Typical stages.**\n1. **Hire a registered designer.** Drawings must be prepared and signed by an engineer or architect registered with the municipality for the relevant building category.\n2. **Online application.** Upload ownership certificate (लालपुर्जा), current land-revenue receipt, cadastral map, citizenship copy and drawings to the e-BPS portal (for example, Kathmandu's system launched in December 2015) or file at the municipal office.\n3. **Notice to neighbours.** The municipality issues a public notice to adjoining owners (सँधियार) and invites objections (verify the notice period in your municipality).\n4. **Plinth-level (DPC) approval.** A temporary permit lets you build to plinth level; a municipal engineer inspects before superstructure work.\n5. **Superstructure permit.** Issued after the plinth check confirms setbacks, ground coverage and road-widening reservations.\n6. **Completion certificate (निर्माण सम्पन्न प्रमाणपत्र).** Issued after the final inspection; needed for utility connections, bank mortgages, sale and registration of extra floors.\n\n**Fees and timelines.** Set by each municipality per square foot and building class; verify on the municipal schedule. Digitised maps are stored at the Government Integrated Data Centre and approvals are refused unless the plans meet the National Building Code.\n\n**Pitfalls.** Adding floors without approval makes the building non-compliant, blocks mortgage and sale, and invites demolition notices; road-widening setbacks are enforced retroactively. Buyers should check the permit and completion certificate before purchase.",
+  "keywords": [
+   "building permit",
+   "naksha pass",
+   "e-BPS",
+   "completion certificate",
+   "building code",
+   "municipality"
+  ],
+  "sources": [
+   {
+    "title": "My Republica – Automation to make obtaining building permit easier",
+    "url": "https://myrepublica.nagariknetwork.com/news/automation-to-make-obtaining-building-permit-easier"
+   }
+  ],
+  "related": [
+   "local-government-operation-act-2017",
+   "how-buy-property-as-a-nepali",
+   "property-registration-procedure"
+  ]
+ },
+ {
+  "id": "how-write-employment-contract-probation",
+  "title": "Employment contracts and probation under the Labour Act 2074",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "Every employee in Nepal should have a written contract of one of the types the Labour Act 2074 recognises. Probation may last up to six months; if the employer does not terminate during probation the employment is automatically confirmed.",
+  "details": "**Governing law.** Labour Act 2074 (2017), Chapter 3 (ss.10–15), Labour Rules 2075, Social Security Act 2074, and any collective agreement or registered employee bylaws.\n\n**Types of employment (s.10).** Regular, work-based, time-based, casual and part-time; part-time workers are covered by Chapter 5 and may work elsewhere (s.20). Choose the type honestly: a 'time-based' contract renewed repeatedly for a permanent job invites a claim of regular employment.\n\n**What the contract should contain (s.11).** Parties, job, workplace, start date, type and duration, basic remuneration and allowances, working hours, leave, probation, notice, SSF enrolment and confidentiality. Foreign workers' contracts must be in a language they understand (s.25).\n\n**Probation (s.13).** The employer may set a probation period of up to six months. It may end the contract during probation if the work is not satisfactory; if it does not, the employment is ipso facto confirmed when probation ends. The section does not authorise repeated or extended probation.\n\n**Steps for an employer.**\n1. Issue an appointment letter and contract before work starts.\n2. Enrol the employee in the Social Security Fund within the prescribed time and deduct 11% of basic salary, adding the 20% employer share.\n3. Register the employee for income-tax withholding (TDS on salary).\n4. Adopt employee bylaws for workplaces above the size the Rules specify, covering conduct and grievance procedures.\n\n**Minimum pay.** Set by the government on the recommendation of the Minimum Remuneration Fixation Committee (ss.106–107), usually revised every two years: verify the current figure.\n\n**Pitfalls.** Offering 'consultancy' contracts to people who work full-time under control is risky: labour offices look at the substance. Managers (s.171) have some different rules. Contracts cannot waive statutory minimums (s.3).",
+  "keywords": [
+   "employment contract",
+   "probation",
+   "Labour Act 2074",
+   "s.13",
+   "appointment letter",
+   "minimum wage"
+  ],
+  "sources": [
+   {
+    "title": "NepalLaws – Labour Act 2074 s.13 (probation)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-3-provisions-relating-to-employment/section-13-provision-relating-to-probation-period/"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074, chapter and section index",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/"
+   },
+   {
+    "title": "Pioneer Law – Social security system in Nepal",
+    "url": "https://pioneerlaw.com/resource/social-security-system-in-nepal/"
+   }
+  ],
+  "related": [
+   "labour-act-2017",
+   "social-security-act-2017",
+   "how-terminate-employment-severance",
+   "how-working-hours-overtime-leave",
+   "how-register-social-security-fund"
+  ]
+ },
+ {
+  "id": "how-terminate-employment-severance",
+  "title": "Ending employment: notice, misconduct, retrenchment compensation and final dues",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "Under the Labour Act 2074 an employer may end employment only on statutory grounds. Outside misconduct cases it must give notice (one day, seven days or 30 days depending on service) or pay in lieu; retrenchment needs 30 days' notice and pays one month's basic remuneration per year of service.",
+  "details": "**Governing law.** Labour Act 2074, Chapter 20 (misconduct, ss.130–138) and Chapter 21 (termination, ss.139–150); disputes go to the Labour Office and then the Labour Court (Chapters 18 and 22).\n\n**Grounds (Chapter 21).** End of a time- or work-based contract (s.140); voluntary resignation (s.141); incompetence (s.142); health (s.143); retrenchment (s.145); compulsory retirement (s.147); and dismissal for misconduct (s.131). Security of employment (s.139) means termination outside these grounds is unlawful.\n\n**Notice (s.144).** Except for misconduct: at least 1 day for service up to 4 weeks, 7 days from 4 weeks to 1 year, and 30 days beyond 1 year. An employer who skips notice pays remuneration for the notice period; an employee who leaves without notice may have that amount deducted.\n\n**Misconduct.** Before punishment the worker must be given a chance to submit a clarification (s.135) and the decision must be made within the prescribed period (s.137). Keep a written record.\n\n**Retrenchment (s.145).** Permitted for financial difficulty, redundancy after merger, or partial or full closure. Steps: give the Labour Office and the authorised trade union (or labour relations committee) at least 30 days' notice of the reason, date and numbers; discuss alternatives and selection criteria; then retrench in the order foreign workers, workers with more misconduct penalties, weaker performers, then most recently hired. Compensation: one month's basic remuneration per year of service (proportionate below one year), not payable where the worker gets unemployment benefit under social-security law. The section does not apply to employers with ten or fewer workers.\n\n**Final settlement (s.148).** Pay outstanding remuneration, leave encashment, festival allowance and other benefits; gratuity and provident fund sit with the SSF for enrolled workers. Issue an experience certificate (s.150).\n\n**Disputes.** A worker may file an individual claim with the Labour Office (s.113–115); appeals go to the Labour Court.",
+  "keywords": [
+   "termination",
+   "severance",
+   "retrenchment",
+   "notice period",
+   "misconduct",
+   "Labour Act s.144",
+   "s.145"
+  ],
+  "sources": [
+   {
+    "title": "NepalLaws – Labour Act 2074 s.144 (notice)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-21-provisions-relating-to-termination-of-employment/section-144-notice-to-be-given/"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074 s.145 (retrenchment)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-21-provisions-relating-to-termination-of-employment/section-145-retrenchment-may-be-made/"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074, chapter and section index",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/"
+   }
+  ],
+  "related": [
+   "labour-act-2017",
+   "labour-dispute-procedure",
+   "how-write-employment-contract-probation",
+   "how-register-social-security-fund"
+  ]
+ },
+ {
+  "id": "how-maternity-paternity-leave",
+  "title": "Maternity and paternity leave in the private sector",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "A pregnant employee is entitled to 14 weeks of maternity leave, of which 60 days are fully paid by the employer; a male employee gets 15 days of paid leave when his wife gives birth. The Social Security Fund adds maternity benefits for contributors who meet its contribution conditions.",
+  "details": "**Governing law.** Labour Act 2074, s.45 (maternity leave) and s.46 (birth registration), Social Security Act 2074 and its schemes, and Constitution Article 38 (women's right to reproductive health and maternity leave).\n\n**Entitlements under s.45.**\n- **Total leave:** 14 weeks, before or after delivery.\n- **Compulsory period:** from at least two weeks before the expected delivery date to at least six weeks after delivery.\n- **Pay:** full pay for 60 days; the rest is unpaid.\n- **Extra unpaid leave:** up to one additional month if a recognised doctor recommends it for the mother's or baby's health, or combined with other leave.\n- **Stillbirth or miscarriage from the seventh month:** same leave as a normal delivery.\n- **Death of the mother within 60 days of birth:** the father may take paid leave for the remainder of that period to care for the child.\n- **Fathers:** 15 days of fully paid maternity-care leave when the wife is about to deliver.\n\n**Social Security Fund.** The Medical, Health and Maternity scheme requires 12 months of contributions within 18 months before maternity benefits are payable; check with the SSF how its benefit interacts with the employer's 60 paid days.\n\n**Steps for the employee.**\n1. Notify the employer in writing with the expected delivery date and a medical note.\n2. Submit the birth registration certificate after delivery (s.46).\n3. For SSF benefits, file the claim with hospital documents through the employer or the SSF portal.\n\n**Pitfalls.** Dismissing or demoting a worker because of pregnancy is discrimination under the Labour Act and the Gender Equality laws; government-service rules (98 days for civil servants) are separate and do not apply to private employers. Courts have treated reproductive decisions as part of a woman's fundamental rights (NKP 2067, Decision No. 8384).",
+  "keywords": [
+   "maternity leave",
+   "paternity leave",
+   "14 weeks",
+   "60 days paid",
+   "Labour Act s.45",
+   "SSF maternity"
+  ],
+  "sources": [
+   {
+    "title": "NepalLaws – Labour Act 2074 s.45 (maternity leave)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-9-provisions-relating-to-leave/section-45-maternity-leave/"
+   },
+   {
+    "title": "Pioneer Law – Social security system in Nepal",
+    "url": "https://pioneerlaw.com/resource/social-security-system-in-nepal/"
+   },
+   {
+    "title": "NKP Decision No. 8384 – reproductive rights of women",
+    "url": "https://nkp.gov.np/full_detail/3639"
+   }
+  ],
+  "related": [
+   "labour-act-2017",
+   "social-security-act-2017",
+   "gender-equality-act-2006",
+   "how-working-hours-overtime-leave"
+  ]
+ },
+ {
+  "id": "how-working-hours-overtime-leave",
+  "title": "Working hours, overtime and leave under the Labour Act 2074",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "The standard limit is eight hours a day and 48 hours a week, with overtime capped at four hours a day and 24 hours a week. Workers get weekly and public holidays, home leave, 12 days of paid sick leave and mourning leave, and work done instead of substitute leave counts as overtime.",
+  "details": "**Governing law.** Labour Act 2074, Chapter 7 (working hours, ss.28–33) and Chapter 9 (leave, ss.40–51); Labour Rules 2075.\n\n**Hours.**\n- **Normal hours (s.28):** commonly summarised as 8 hours a day and 48 hours a week, with rest breaks as prescribed.\n- **No compulsion (s.29):** overtime cannot be forced.\n- **Overtime limits (s.30):** at most 4 hours a day and 24 hours a week. Work performed without the substitute leave due under s.42 is deemed overtime.\n- **Overtime pay (s.31):** additional remuneration at the statutory premium (widely cited as 150% of the normal rate; verify against s.31).\n- **Transport (s.33):** employers must arrange transport for prescribed late or early shifts.\n\n**Leave.**\n| Leave | Section | Key rule |\n|---|---|---|\n| Weekly | s.40 | One day a week |\n| Public holidays | s.41 | As notified; work on a holiday earns substitute leave (s.42) |\n| Home leave | s.43 | Accrues with days worked (verify the accrual rate and cap) |\n| Sick leave | s.44 | 12 days paid a year, prorated in the first year; medical certificate needed for more than three consecutive days |\n| Maternity / paternity | s.45 | 14 weeks (60 days paid) / 15 days paid |\n| Mourning | s.48 | Paid leave on the death of specified relatives (verify days) |\n\nLeave may be accumulated up to limits (s.49) and encashed at separation; leave is \"not a matter of right\" in the sense that timing needs approval (s.51).\n\n**Steps for compliance.** Keep attendance and overtime registers; pay overtime with the monthly salary; record leave balances; adopt shift and night-work policies for women workers that meet safety and transport requirements.\n\n**Disputes.** Unpaid overtime or leave can be claimed at the Labour Office as an individual claim. The Supreme Court has noted that filing a leave application is different from leave being approved (NKP 2080, Decision No. 11186).",
+  "keywords": [
+   "working hours",
+   "overtime",
+   "sick leave",
+   "home leave",
+   "Labour Act s.28",
+   "s.30"
+  ],
+  "sources": [
+   {
+    "title": "NepalLaws – Labour Act 2074 s.30 (overtime)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-7-provisions-relating-to-working-hours/section-30-provisions-relating-to-overtime/"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074 s.44 (sick leave)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-9-provisions-relating-to-leave/section-44-sick-leave/"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074, chapter and section index",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/"
+   },
+   {
+    "title": "NKP Decision No. 11186 – leave application versus approval",
+    "url": "https://nkp.gov.np/full_detail/10281"
+   }
+  ],
+  "related": [
+   "labour-act-2017",
+   "how-maternity-paternity-leave",
+   "how-write-employment-contract-probation",
+   "labour-dispute-procedure"
+  ]
+ },
+ {
+  "id": "how-register-social-security-fund",
+  "title": "Registering with the Social Security Fund: contributions, schemes and claims",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": 2018,
+  "summary": "Private employers must enrol themselves and their employees with the Social Security Fund and remit 31% of basic salary each month: 11% deducted from the employee and 20% paid by the employer. The money funds medical and maternity, accident and disability, dependent-family and old-age schemes.",
+  "details": "**Governing law.** Contribution-Based Social Security Act 2074, Social Security Regulations 2075, Social Security Schemes Operational Directives 2075, and Labour Act 2074 ss.52–53 (provident fund and gratuity now deposited with the SSF).\n\n**Contributions (of basic salary).** Employee 11%, employer 20%, total 31%, deducted at source and remitted monthly. Allocation: Medical, Health and Maternity 1%; Accident and Disability 1.40%; Dependent Family 0.27%; Old Age 28.33% (10% + 10% provident fund and 8.33% gratuity). The 8.33% gratuity matches Labour Act s.53.\n\n**Steps.**\n1. **Employer registration** online with the SSF (company registration, PAN, address, authorised person).\n2. **Enrol employees** within three months of the employer's registration and for each new hire thereafter, with identity documents and nominee details.\n3. **Remit** monthly contributions through the SSF payment system and keep payslip records.\n4. **Claims:** employees file medical, maternity, accident or pension claims with supporting documents.\n\n**Scheme highlights.** Medical benefits after 3 months' contributions; maternity after 12 months within 18 months; hospital treatment capped at NPR 100,000 a year and outpatient at NPR 25,000, with a 20% co-payment. Disability pays 60% of basic remuneration. On a contributor's death the spouse gets a lifetime pension of 60% of last basic pay and each child under 18 a monthly 40% scholarship, plus NPR 25,000 funeral expenses. Old-age pension requires age 60 and 180 months of contributions.\n\n**Pitfalls.** Participation in all schemes is compulsory (Act s.6); employees cannot opt out individually. Pre-SSF provident fund and gratuity balances may be transferred, paid out or left in the old fund. SSF contributors' first-slab 1% social security tax is waived. Verify current benefit caps, which the Fund revises.",
+  "keywords": [
+   "Social Security Fund",
+   "SSF",
+   "31%",
+   "provident fund",
+   "gratuity",
+   "pension"
+  ],
+  "sources": [
+   {
+    "title": "Pioneer Law – Social security system in Nepal",
+    "url": "https://pioneerlaw.com/resource/social-security-system-in-nepal/"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074 s.53 (gratuity)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-10-provisions-relating-to-provident-fund-gratuity-and-insurance/section-53-to-receive-gratuity/"
+   }
+  ],
+  "related": [
+   "social-security-act-2017",
+   "labour-act-2017",
+   "how-write-employment-contract-probation",
+   "how-income-tax-slabs-2082-83"
+  ]
+ },
+ {
+  "id": "how-hire-foreign-worker-work-permit",
+  "title": "Hiring a foreign worker: labour permit and non-tourist work visa",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "A Nepali employer may hire a foreigner only for skilled work that no Nepali can be found to do, after advertising the job in a national daily. The Department of Labour and Occupational Safety issues a one-year work permit, renewable annually, and the Department of Immigration then grants a non-tourist work visa.",
+  "details": "**Governing law.** Labour Act 2074, Chapter 6 (ss.22–27), Labour Rules 2075, Immigration Act 2049 and Immigration Rules, FITTA (visas for foreign investors and their experts), and the Income Tax Act.\n\n**Conditions (ss.22–24).** Employers may employ foreign labour only where skilled workers cannot be supplied from among Nepali citizens, and must plan to train Nepalis to replace them. Diplomats and persons covered by treaties are exempt. Foreign workers' contracts must be in a language they understand (s.25), and remuneration may be repatriated in convertible currency (s.26). Foreign workers are the first to be retrenched under s.145.\n\n**Steps.**\n1. Publish a vacancy notice for Nepali citizens in a national daily newspaper.\n2. If no qualified Nepali applies, apply to the Department of Labour and Occupational Safety with: the prescribed form; the advertisement and details of any Nepali applicants; the foreigner's personal details and passport; the employer's MoA/AoA; the employer's tax clearance; a Ministry of Home Affairs no-objection letter (the Department may request this); and a replacement plan.\n3. Pay the fee (reported in 2020 as Rs 15,000 for up to six months and Rs 20,000 for longer: verify current figure).\n4. Receive the permit (practitioners report about a month), valid for one year and renewable annually.\n5. Apply to the Department of Immigration for a non-tourist work visa on the strength of the permit.\n6. Register the worker for income tax; SSF coverage of foreign workers depends on the scheme rules (verify).\n\n**Investor visas.** Foreign investors and the families of foreign experts in FITTA-approved industries get non-tourist visas under FITTA; the 2081 amendments extended this to family members.\n\n**Pitfalls.** Working on a tourist visa is illegal and leads to fines and deportation. Renew the permit before expiry, since visa extension depends on it.",
+  "keywords": [
+   "work permit",
+   "foreign worker",
+   "labour permit",
+   "non-tourist visa",
+   "Labour Act s.22",
+   "Department of Labour"
+  ],
+  "sources": [
+   {
+    "title": "Onlinekhabar – How can foreigners obtain a work permit in Nepal? (2020)",
+    "url": "https://english.onlinekhabar.com/how-can-foreigners-obtain-a-work-permit-in-nepal.html"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074, chapter and section index",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "NepalLaws – Labour Act 2074 s.145 (retrenchment)",
+    "url": "https://nepallaws.com/Laws/labour-act-2074/chapter-21-provisions-relating-to-termination-of-employment/section-145-retrenchment-may-be-made/"
+   }
+  ],
+  "related": [
+   "labour-act-2017",
+   "source-department-of-immigration",
+   "how-tourist-and-non-tourist-visas",
+   "fitta-2019"
+  ]
+ },
+ {
+  "id": "how-claim-medical-negligence",
+  "title": "Medical negligence claims: consumer court, criminal complaint and the Medical Council",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": null,
+  "summary": "A patient harmed by careless treatment can seek compensation under the Consumer Protection Act, file a criminal complaint where the Penal Code applies, and complain to the Nepal Medical Council about professional misconduct. The Supreme Court treats health care as a consumer service and tests negligence by duty of care and causation, while recognising that medicine is an applied science.",
+  "details": "**Routes.**\n1. **Compensation as a consumer.** Health services, public or private, are 'services' under consumer-protection law; a patient or family may claim compensation from the hospital and doctor. The Consumer Protection Act 2075 replaced the 2054 Act and provides the complaint and compensation machinery.\n2. **Criminal complaint.** The National Penal Code 2074 contains offences of negligent or careless treatment and of causing death or injury by negligence (verify the sections for the facts).\n3. **Professional discipline.** The Nepal Medical Council (doctors) and the Nursing Council investigate misconduct and can suspend registration.\n4. **Civil damages.** A tort claim under the National Civil Code 2074 is also possible.\n\n**Steps.**\n1. Request the full medical records, prescriptions and discharge summary in writing immediately.\n2. Get an independent medical opinion.\n3. Preserve bills and evidence of loss.\n4. File within the applicable limitation period (consumer and penal limitation periods are short: check before filing).\n\n**What the courts have said.**\n- In *Nesar Ahmad Miya v. Prithvi Chandra Hospital* (NKP 2075, Vol. 60, No. 7, Decision No. 10061) the Supreme Court held that health care is a consumer service whether provided by government, NGO or private providers, and that negligence turns on whether the duty of care was properly exercised and whether there is a direct causal link between the doctor's act and the harm; negligence can create civil and criminal liability.\n- In NKP 2076, Decision No. 10377, the Court cautioned that medicine is an applied science: a bad outcome is not proof of the doctor's fault, and informed consent after discussion of the illness, options and risks is essential.\n- A 2082 decision (NKP 2082, Decision No. 11462) linked children's right to quality treatment to Articles 16(1) and 39 and the consumer-protection framework.\n\n**Pitfalls.** Mob pressure on hospitals for on-the-spot settlements is common and has led to laws protecting health workers; a documented legal claim is slower but enforceable.",
+  "keywords": [
+   "medical negligence",
+   "consumer protection",
+   "duty of care",
+   "informed consent",
+   "hospital",
+   "compensation"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 10061 – health service as consumer service; duty of care",
+    "url": "https://nkp.gov.np/full_detail/9113"
+   },
+   {
+    "title": "NKP Decision No. 10377 – medicine as applied science; informed consent",
+    "url": "https://nkp.gov.np/full_detail/9443"
+   },
+   {
+    "title": "NKP Decision No. 11462 – child's right to quality treatment",
+    "url": "https://nkp.gov.np/full_detail/10558"
+   }
+  ],
+  "related": [
+   "consumer-protection-act-2018",
+   "consumer-complaint-procedure",
+   "national-penal-code-2017",
+   "national-civil-code-2017"
+  ]
+ },
+ {
+  "id": "how-register-renew-ngo",
+  "title": "Registering and renewing an NGO: District Administration Office and Social Welfare Council",
+  "category": "procedure",
+  "period": "1977–present",
+  "year": 1977,
+  "summary": "A Nepali NGO is registered at the District Administration Office under the Association Registration Act 2034, with at least seven citizen founders, and must renew every year. To receive foreign funding it must also affiliate with the Social Welfare Council and obtain project approval.",
+  "details": "**Governing law.** Association Registration Act 2034 (1977), Social Welfare Act 2049 (1992) and Rules, Local Government Operation Act 2074 (local approvals), and Income Tax Act (tax-exempt status). A National Integrity Policy 2083 approved on 2 July 2026 sets transparency expectations; an NGO Registration, Regulation and Management Bill introduced in August 2025 would consolidate these laws but had not been enacted as of October 2026.\n\n**Registration steps.**\n1. At least seven Nepali citizens adopt a constitution (विधान) with objectives, membership and governance rules.\n2. Obtain a ward recommendation and police/background checks as required.\n3. Apply to the District Administration Office (Chief District Officer) with the constitution, founders' citizenship copies and minutes.\n4. Obtain a PAN and apply to the IRD for tax-exempt status.\n5. Affiliate with the Social Welfare Council (SWC) if the NGO will work with foreign donors.\n\n**Annual renewal.** Renew with the DAO every year with a progress report, audit report and annual plan; the fee reported by ICNL is NPR 500. Renewal requires clearance letters from the ward and municipality. An association that does not renew within five years is automatically cancelled.\n\n**Foreign funding.** Advance SWC approval is required to receive foreign funds or run foreign-supported programmes (Social Welfare Act s.16(1)); the SWC should decide within 45 days. Projects up to NPR 200,000 need only advance notice and a report within three months. Audited statements, progress reports and plans are due within six months of the fiscal year-end; banks will not release donor funds without an SWC letter.\n\n**Courts.** In March 2026 the Patan High Court upheld a National Information Commission decision that NGOs are public entities subject to the Right to Information Act. On dissolution, assets pass to the government (s.14).\n\n**Pitfalls.** DAOs sometimes refuse renewal until SWC programme approvals are in place; a lapse freezes bank accounts.",
+  "keywords": [
+   "NGO registration",
+   "Association Registration Act 2034",
+   "Social Welfare Council",
+   "DAO renewal",
+   "foreign funding"
+  ],
+  "sources": [
+   {
+    "title": "ICNL – Civic Freedom Monitor: Nepal",
+    "url": "https://www.icnl.org/resources/civic-freedom-monitor/nepal"
+   }
+  ],
+  "related": [
+   "how-ingo-swc-general-agreement",
+   "right-to-information-act-2007",
+   "local-government-operation-act-2017"
+  ]
+ },
+ {
+  "id": "how-ingo-swc-general-agreement",
+  "title": "INGOs in Nepal: the Social Welfare Council general agreement and project agreements",
+  "category": "procedure",
+  "period": "1992–present",
+  "year": 1992,
+  "summary": "An international NGO may operate in Nepal only after signing a general agreement with the Social Welfare Council and a separate project agreement for each programme, usually implemented through local partner NGOs. Agreements are time-limited and must be renewed.",
+  "details": "**Governing law.** Social Welfare Act 2049 (1992) and Rules, the SWC's INGO guidelines, the Labour Act and immigration rules for expatriate staff, and the Ministry of Finance's Aid Management Platform (mandatory for INGO projects since July 2012).\n\n**Steps.**\n1. **Preparation.** Show registration and good standing in the home country, audited accounts, a country strategy and evidence of funding.\n2. **General agreement (GA).** Apply to the SWC; after review and line-ministry consultation the INGO signs a GA allowing it to open a country office. Practitioner guides describe GAs as typically running for five years (verify current term).\n3. **Project agreements (PA).** Each project is approved separately, often with sign-off from several ministries (ICNL reports up to seven), and is generally implemented through Nepali partner NGOs.\n4. **Registration on the Aid Management Platform** and reporting of disbursements.\n5. **Expatriate staff.** Non-tourist visas for INGO staff depend on SWC recommendations.\n6. **Renewal.** Apply to renew the GA before expiry with progress and audit reports.\n\n**Compliance.** Submit audited statements and progress reports; allow SWC monitoring; local governments may require prior agreement for studies, surveys or programmes in their area under the Local Government Operation Act.\n\n**Policy climate.** The National Integrity Policy 2083 (July 2026) directs INGOs to operate consistently with the Constitution, laws and national interest. A March 2026 commission report recommended restricting NGO assistance in seven sensitive sectors and stricter enforcement of the 'one-door' policy; these remain recommendations.\n\n**Pitfalls.** Operating projects before PA approval, paying staff of partner NGOs outside the agreed budget, and delays in renewal (which block visas and bank releases).",
+  "keywords": [
+   "INGO",
+   "Social Welfare Council",
+   "general agreement",
+   "project agreement",
+   "one-door policy"
+  ],
+  "sources": [
+   {
+    "title": "ICNL – Civic Freedom Monitor: Nepal",
+    "url": "https://www.icnl.org/resources/civic-freedom-monitor/nepal"
+   }
+  ],
+  "related": [
+   "how-register-renew-ngo",
+   "source-department-of-immigration"
+  ]
+ },
+ {
+  "id": "how-register-cooperative",
+  "title": "Registering and running a cooperative under the Cooperative Act 2074",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "Cooperatives are registered with the local, provincial or federal registrar depending on their working area, under the Cooperative Act 2074. After the savings-and-credit collapses of 2023–2024 the Act was amended by ordinance to tighten supervision, seize hidden assets and fund depositor repayments.",
+  "details": "**Governing law.** the Constitution's schedules of federal, provincial and local powers (all three levels have cooperative powers), Cooperative Act 2074 and Rules 2075, provincial and local cooperative laws, and the amendments made by ordinance in 2081 and 2026 after the cooperative fraud crisis.\n\n**Who registers.** A cooperative working within one local level registers with that municipality; one spanning several local levels within a province registers with the province; those working across provinces register with the federal Department of Cooperatives.\n\n**Steps.**\n1. Gather the minimum number of founding members the Act prescribes for the type of cooperative (verify current figure), with a common bond (area, occupation or purpose).\n2. Hold a founding meeting; adopt bylaws (विनियम) and a business plan; elect an ad hoc committee.\n3. Apply to the competent registrar with the bylaws, members' citizenship copies and share-capital evidence.\n4. After registration, open accounts, issue shares to members, and obtain PAN.\n5. Hold annual general meetings, audit accounts and report to the registrar.\n\n**Savings and credit limits.** A cooperative may take savings only from and lend only to its members; it is not a bank. Interest rates, loan concentration and loans to board members are restricted by the Act, directives and the post-2024 amendments (verify).\n\n**What the courts have said.** Liability for cooperative fraud is individual: the Supreme Court held that who did what, at what level, with what intent and knowledge must be analysed, rather than convicting every board member automatically (NKP 2079, Decision No. 10941). An older decision noted that a cooperative operating beyond its law can have its registration cancelled (NKP 2067, Decision No. 8302).\n\n**Pitfalls.** Taking deposits from non-members, investing members' savings in members' own real estate or companies, and opaque related-party loans are the patterns behind the crisis.",
+  "keywords": [
+   "cooperative registration",
+   "Cooperative Act 2074",
+   "savings and credit",
+   "bylaws",
+   "Department of Cooperatives"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 10941 – fraud in a cooperative: individual liability",
+    "url": "https://nkp.gov.np/full_detail/10001"
+   },
+   {
+    "title": "NKP Decision No. 8302 – cooperative beyond its law; cancellation",
+    "url": "https://nkp.gov.np/full_detail/2691"
+   },
+   {
+    "title": "Kathmandu Post – Cooperative fraud victims to begin receiving repayments from mid-May (May 2026)",
+    "url": "https://kathmandupost.com/money/2026/05/06/cooperative-fraud-victims-to-begin-receiving-repayments-from-mid-may"
+   }
+  ],
+  "related": [
+   "how-cooperative-fraud-victim-recovery",
+   "rabi-lamichhane-cooperative-case",
+   "local-government-operation-act-2017"
+  ]
+ },
+ {
+  "id": "how-cooperative-fraud-victim-recovery",
+  "title": "Getting money back from a failed cooperative: the Problematic Cooperatives Management Committee and the revolving fund",
+  "category": "procedure",
+  "period": "2024–present",
+  "year": 2026,
+  "summary": "Depositors of cooperatives declared 'problematic' are repaid in phases from a revolving fund run by the Problematic Cooperatives Management Committee. Payments began in May 2026, with small savers (up to Rs 10,000) paid in full first; larger claims depend on recovery of loans and sale of assets.",
+  "details": "**Legal framework.** The Cooperative Act 2074 as amended by an ordinance of 2081 (allowing confiscation of property hidden by cooperative fraudsters to repay victims) and later amendments; the Procedures for the Establishment and Operation of the Revolving Fund for Returning Savings of Members of Troubled Cooperative Institutions 2026, published in the Gazette; and criminal laws on fraud, organised crime and money laundering for the people responsible.\n\n**The fund (May 2026).** About Rs 600 million: Rs 250 million from the Ministry of Finance plus about Rs 350 million recovered from borrowers. It is reimbursed from loan recovery and asset sales, and the government can add money.\n\n**Phases.**\n1. Savings up to Rs 10,000 repaid in full (about 18,000 depositors).\n2. Repayment extended up to Rs 50,000, with 50% of the remaining amount paid according to recovery progress.\n3. Ceilings rise gradually up to Rs 1 million.\n\n**Scale.** At the time 20 federal cooperatives had been declared problematic, with about 76,444 depositors and Rs 4.56 billion in pending savings; victims' groups say hundreds more cooperatives under provincial and local registrars have failed.\n\n**Steps for a depositor.**\n1. Check whether the cooperative has been declared problematic and by which level of government.\n2. Register your claim with the Committee during an open claims window (a new window for missed victims was announced for mid-July 2026) with passbooks, share certificates, receipts and citizenship.\n3. Where the cooperative is not 'problematic', complain to the registrar and, for fraud, to the police; criminal cases have been brought against operators.\n\n**What the courts have said.** Fraud liability in a cooperative is assessed person by person, looking at intent, negligence and knowledge (NKP 2079, Decision No. 10941).\n\n**Pitfalls.** Selling claims to middlemen at a discount; missing the claims window. Repayment for large depositors is uncertain and slow.",
+  "keywords": [
+   "cooperative fraud",
+   "savings return",
+   "Problematic Cooperatives Management Committee",
+   "revolving fund",
+   "depositors"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – Cooperative fraud victims to begin receiving repayments from mid-May (May 2026)",
+    "url": "https://kathmandupost.com/money/2026/05/06/cooperative-fraud-victims-to-begin-receiving-repayments-from-mid-may"
+   },
+   {
+    "title": "NKP Decision No. 10941 – cooperative fraud liability",
+    "url": "https://nkp.gov.np/full_detail/10001"
+   }
+  ],
+  "related": [
+   "how-register-cooperative",
+   "rabi-lamichhane-cooperative-case",
+   "money-laundering-prevention-act-2008"
+  ]
+ },
+ {
+  "id": "how-hydropower-licence-and-ppa",
+  "title": "Hydropower licensing: survey licence, generation licence and the PPA with NEA",
+  "category": "procedure",
+  "period": "1992–present",
+  "year": 1992,
+  "summary": "A hydropower developer needs a survey licence and then a generation licence from the Department of Electricity Development, environmental clearance, and a power purchase agreement with the Nepal Electricity Authority. In 2026 new survey licences were paused and 281 projects of 16,425.77 MW were waiting for PPAs.",
+  "details": "**Governing law.** Electricity Act 2049 (1992) and Rules 2050, Hydropower Development Policy 2058, Environment Protection Act 2076, Industrial Enterprises Act 2076, FITTA for foreign investors, and the Investment Board Act for large projects. An Electricity Bill 2080, which would replace the 1992 Act, was still pending in 2026.\n\n**Sequence.**\n1. Incorporate a company with power-generation objectives; obtain PAN.\n2. **Survey licence** from the DoED with a feasibility plan (verify validity period).\n3. **Environmental clearance**: IEE or EIA approved by the Ministry of Forests and Environment.\n4. **Generation licence** from the DoED (or IBN above its threshold). The Act allows up to 50 years; most licences in practice run about 35 years under the 2058 Policy, after which BOOT assets revert to the state.\n5. **Grid connection agreement and PPA** with NEA, which is effectively the only buyer.\n6. Financial close, land acquisition, local-share IPO (about 10% for project-affected people) and construction.\n\n**PPA terms (2026).** NEA signs at Rs 8.40 per unit in the dry season (mid-November to mid-May) and Rs 4.80 in the wet season; the budget for FY 2082/83 moved run-of-river projects to 'take-and-pay', reducing NEA's purchase obligation. Returns above a 17% IRR/ROE ceiling can trigger tariff revision. Reservoir rates for projects up to 100 MW have been set by the Electricity Regulatory Commission.\n\n**The 2026 bottleneck.** Since April 2026 the Energy Minister directed the DoED to stop issuing new survey licences pending a policy review; 257 projects (12,321 MW) hold survey licences and 360 (7,336.69 MW) hold generation licences. A review committee has reported but no decisions were announced.\n\n**Pitfalls.** The Industrial Enterprises Act limits land mortgages to 50% except for project financing documented under the 2081 amendment; tax-incentive deadlines (commercial operation by mid-April 2028 for general projects) have moved before; termination for NEA payment default is not a practical remedy.\n\n**Courts.** Licensing decisions are reviewable by writ: the Supreme Court considered a challenge to the Trishuli-1 generation licence (NKP 2073, Decision No. 9544).",
+  "keywords": [
+   "hydropower",
+   "generation licence",
+   "survey licence",
+   "PPA",
+   "NEA",
+   "Electricity Act 2049",
+   "DoED"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – Nepal power monopoly yet to commit purchases from 281 projects (July 2026)",
+    "url": "https://kathmandupost.com/money/2026/07/26/nepal-power-monopoly-yet-to-commit-purchases-from-281-projects-worth-16-425-77-mw"
+   },
+   {
+    "title": "Legal 500 – Hydropower project registration in Nepal: notes for developers and lenders (2026)",
+    "url": "https://www.legal500.com/intelligence/nepal/energy-and-natural-resources/hydropower-project-registration-in-nepal-notes-for-developers-and-lenders-%282026%29"
+   },
+   {
+    "title": "NKP Decision No. 9544 – Trishuli-1 generation licence challenge",
+    "url": "https://nkp.gov.np/full_detail/8586"
+   }
+  ],
+  "related": [
+   "environment-protection-act-2019",
+   "industrial-enterprises-act-2020",
+   "fitta-2019",
+   "how-fdi-approval-automatic-route"
+  ]
+ },
+ {
+  "id": "how-tourism-travel-trekking-licence",
+  "title": "Licences for travel agencies, trekking agencies and hotels",
+  "category": "procedure",
+  "period": "1978–present",
+  "year": 1978,
+  "summary": "Travel and trekking agencies and tourist hotels must hold a licence from the Department of Tourism under the Tourism Act 2035 after incorporating and registering for tax. The Travel and Trekking Agency Rules require minimum paid-up capital and a bank guarantee in the Ministry's favour; the current amounts should be confirmed with the Department.",
+  "details": "**Governing law.** Tourism Act 2035 (1978), Tourism Regulations 2036, Travel and Trekking Agency Rules (2005 rules as amended), Companies Act 2063, FITTA (some tourism activities are restricted for foreign investors), and Labour Act s.87 (tourism workers).\n\n**Steps.**\n1. **Incorporate** a firm or (usually) a private limited company at the OCR with tourism objectives.\n2. **Tax registration**: PAN and VAT where required.\n3. **Capital and guarantee**: deposit the minimum paid-up capital and provide a bank guarantee to the Ministry for the licence term, as fixed in the Rules. Older rule text sets NPR 5 lakh for firms, and law-firm summaries cite higher figures for companies; verify current amounts.\n4. **Operating set-up**: office, qualified staff, insurance; trekking agencies must use licensed guides and comply with trekker registration and permit rules (TIMS and conservation-area permits).\n5. **Apply to the Department of Tourism** for the licence; the Department inspects and issues it. Practitioners report two to four weeks for this stage and three to five weeks overall.\n6. **Local registration** with the ward or municipality, and membership in sector associations where required for permits.\n7. **Renew** the licence on schedule and maintain the guarantee.\n\n**Hotels.** Star-rated hotels and resorts are licensed and classified by the Department of Tourism; 2081 amendments listed star hotels and tourism resorts in the Industrial Enterprises Act schedules, which affects incentives.\n\n**Foreign investment.** Foreign investors must check the FITTA negative list and the minimum threshold before investing in travel or trekking businesses (verify the current sector restrictions).\n\n**Pitfalls.** Operating treks without a licensed agency or guide, or letting the bank guarantee lapse, can void the licence. Foreign guides cannot work without labour permits.",
+  "keywords": [
+   "tourism licence",
+   "trekking agency",
+   "travel agency",
+   "Department of Tourism",
+   "Tourism Act 2035",
+   "bank guarantee"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – Tourism company registration in Nepal 2026",
+    "url": "https://nitipartners.com/tourism-company-registration-in-nepal-2026/"
+   },
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   }
+  ],
+  "related": [
+   "how-choose-business-form",
+   "how-fdi-approval-automatic-route",
+   "how-hire-foreign-worker-work-permit"
+  ]
+ },
+ {
+  "id": "how-road-accident-claim-and-driving-licence",
+  "title": "Driving licences, third-party insurance and road-accident claims",
+  "category": "procedure",
+  "period": "1992–present",
+  "year": 1992,
+  "summary": "Driving without a licence is an offence, every vehicle must carry third-party insurance, and a road accident can lead to a criminal case for negligent driving plus a compensation claim against the insurer and the driver. The Supreme Court treats the licence requirement as mandatory, not optional.",
+  "details": "**Governing law.** Motor Vehicles and Transport Management Act 2049 (1992) and Rules, National Penal Code 2074, National Civil Code 2074 (compensation), Insurance Act 2079 and Nepal Insurance Authority directives.\n\n**Getting a licence.** Apply online to the Department of Transport Management, pass the written test and the practical trial at a transport management office, give biometrics and receive a smart-card licence; renew before expiry. Fees and test schedules change: verify on the Department's site.\n\n**After an accident.**\n1. Get the injured to hospital and call police (100); do not move vehicles until police record the scene unless needed for safety.\n2. The driver must report to the nearest police; leaving the scene is a serious aggravating factor.\n3. Obtain the police report (मुचुल्का), medical reports and bills.\n4. **Insurance claim:** file with the vehicle's insurer under the compulsory third-party cover, attaching the police report, medical or death documents and vehicle papers. The statutory third-party amounts have been raised over time (death cover was raised to Rs 500,000 in 2019 and further increases were planned): verify the current figure with the Insurance Authority.\n5. **Criminal case:** police investigate negligent or reckless driving causing death or injury and the Government prosecutes in the District Court.\n6. **Civil compensation** beyond insurance may be claimed against the driver and owner in the District Court.\n\n**What the courts have said.**\n- The obligation to hold a driving licence is mandatory, not discretionary (NKP 2074, Decision No. 9794).\n- Section 161(2) of the Motor Vehicles Act punishes negligent driving that causes death, read with s.45 on driving duties (NKP 2075, Decision No. 9965).\n- Courts have stressed strict punishment for vehicle offences to deter repetition, measured against a negligence standard (NKP 2071, Decision No. 9207).\n\n**Pitfalls.** Road blockades to extract on-the-spot settlements are common but leave no enforceable record; settling privately can affect the criminal case. A draft road-safety bill proposing state compensation for hit-and-run victims was pending: verify its status.",
+  "keywords": [
+   "road accident",
+   "third-party insurance",
+   "driving licence",
+   "negligent driving",
+   "compensation",
+   "Motor Vehicles Act 2049"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – Bike, car, jeep, truck and bus accident law in Nepal",
+    "url": "https://nitipartners.com/bike-car-jeep-truck-bus-accident-law-in-nepal-a-complete-guide/"
+   },
+   {
+    "title": "NKP Decision No. 9794 – licence requirement mandatory",
+    "url": "https://nkp.gov.np/full_detail/8840"
+   },
+   {
+    "title": "NKP Decision No. 9965 – negligent driving causing death, s.161(2)",
+    "url": "https://nkp.gov.np/full_detail/9016"
+   }
+  ],
+  "related": [
+   "national-penal-code-2017",
+   "criminal-case-procedure",
+   "national-civil-code-2017"
+  ]
+ },
+ {
+  "id": "how-tourist-and-non-tourist-visas",
+  "title": "Visas for Nepal: tourist visa fees, extensions and non-tourist categories",
+  "category": "procedure",
+  "period": "1992–present",
+  "year": 1992,
+  "summary": "Most nationalities can get a multiple-entry tourist visa on arrival or apply online in advance: US$30 for 15 days, US$50 for 30 days and US$125 for 90 days. Extensions cost US$45 for the first 15 days and US$3 per extra day; work, study, business and residential stays need non-tourist visas issued on the basis of a sponsoring approval.",
+  "details": "**Governing law.** Immigration Act 2049 (1992), Immigration Rules 2051, and Department of Immigration directives; FITTA and the Labour Act for investor and work visas.\n\n**Tourist visa.**\n- Fees (multiple entry): 15 days US$30, 30 days US$50, 90 days US$125, payable in US dollars, other convertible currency or by card.\n- Online form before arrival at the Department's portal (nepaliport.immigration.gov.np), then payment and sticker at the border.\n- **Gratis visas:** SAARC nationals (except Afghans) for up to 30 days on the first visit in a visa year; children under 10 (except US citizens); Chinese nationals; NRN-card holders. Indian nationals need no visa.\n- **No visa on arrival** for nationals of several countries (including Nigeria, Ghana, Zimbabwe, Somalia, Iraq, Palestine, Afghanistan, Iran and Syria) and refugees with travel documents; they must apply at a Nepali mission.\n\n**Extension.** At the Department of Immigration in Kathmandu or Pokhara: minimum 15 days for US$45, then US$3 a day; overstay attracts a US$5-per-day fine. Tourist stays are commonly capped at 150 days per visa year (verify).\n\n**Non-tourist visas.** Categories include business/investor (on DOI or IBN recommendation), work (on a Department of Labour permit), study (on an institution's and ministry's recommendation), INGO staff (SWC recommendation), residential and family (spouse of a Nepali citizen), and research. Steps: obtain the sponsoring approval, apply online, submit at the Department with passport and recommendation, pay the fee, renew annually.\n\n**Pitfalls.** Working or volunteering on a tourist visa is a violation that leads to fines and deportation. Trekking in restricted areas needs separate permits. Fees change by Cabinet decision: check the Department of Immigration before travel.",
+  "keywords": [
+   "tourist visa",
+   "visa on arrival",
+   "visa extension",
+   "non-tourist visa",
+   "Department of Immigration",
+   "NRN card"
+  ],
+  "sources": [
+   {
+    "title": "Nepal Tourism Board – Tourist visa",
+    "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa"
+   },
+   {
+    "title": "Onlinekhabar – How can foreigners obtain a work permit in Nepal? (2020)",
+    "url": "https://english.onlinekhabar.com/how-can-foreigners-obtain-a-work-permit-in-nepal.html"
+   }
+  ],
+  "related": [
+   "source-department-of-immigration",
+   "how-hire-foreign-worker-work-permit",
+   "how-nrn-citizenship-and-nrn-card"
+  ]
+ },
+ {
+  "id": "how-nrn-citizenship-and-nrn-card",
+  "title": "NRN rights and the dual-citizenship debate: the NRN card and 'non-resident citizenship'",
+  "category": "concept",
+  "period": "2008–present",
+  "year": 2023,
+  "summary": "Nepal does not allow full dual citizenship. Foreign citizens of Nepali origin can hold an NRN identity card with economic rights, and the Citizenship Act amendment authenticated on 31 May 2023 created a non-resident citizenship with economic, social and cultural but no political rights for those living outside SAARC; NRN groups say it remains largely unimplemented.",
+  "details": "**Legal sources.** Constitution of Nepal 2015, Article 14 (non-resident citizenship with economic, social and cultural rights, as provided by federal law); Nepal Citizenship Act 2063 as amended; Non-Resident Nepali Act 2064 and Rules (the NRN card).\n\n**The NRN identity card.** Issued by Nepali missions and the Ministry of Foreign Affairs to foreign citizens of Nepali origin and Nepali citizens living abroad. It gives rights to invest (with FITTA concessions: joint investment with NRNs is an exception to the NPR 20 million minimum), open bank accounts, own limited property, and a gratis tourist visa.\n\n**Non-resident citizenship.** The amendment bill had been refused twice by President Bidya Devi Bhandari (returned on 14 August 2022 with 15 concerns, then left unsigned). President Ramchandra Paudel authenticated it on 31 May 2023. As reported, it allows a person living outside SAARC countries whose parent or grandparent was a Nepali citizen, and who has acquired foreign citizenship, to obtain non-resident citizenship without political or administrative rights (no voting or public office). The same amendment opened citizenship by descent to children of birthright citizens.\n\n**Status.** In March 2026 the NRNA president said the NRN card was not functioning as non-resident citizenship and demanded legal amendments; parties' 2026 manifestos promised further changes. Implementing procedures and the practical rights attached should be verified with the Ministry of Home Affairs before applying.\n\n**The debate.** Supporters want full dual citizenship to keep the diaspora invested; opponents cite the risk of foreign influence and India-border concerns, which is why South Asia is excluded. Questions remain about land ownership, inheritance and whether non-resident citizens may hold shares in restricted sectors.\n\n**Practical point.** Acquiring a foreign passport ends Nepali citizenship automatically; continuing to use a Nepali passport after naturalising abroad is unlawful.",
+  "keywords": [
+   "NRN",
+   "dual citizenship",
+   "non-resident citizenship",
+   "NRN card",
+   "Citizenship Act amendment 2023",
+   "Article 14"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – President Ramchandra Paudel authenticates bill to amend Citizenship Act (31 May 2023)",
+    "url": "https://kathmandupost.com/national/2023/05/31/president-ramchandra-paudel-authenticates-bill-to-amend-citizenship-act"
+   },
+   {
+    "title": "Ekantipur – Demand to amend the law to implement NRNA citizenship (March 2026)",
+    "url": "https://ekantipur.com/news/2026/03/15/en/demand-to-amend-the-law-to-implement-nrna-citizenship-06-07.html"
+   },
+   {
+    "title": "Nepal Tourism Board – Tourist visa",
+    "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa"
+   },
+   {
+    "title": "Niti Partners – FDI made easier: automatic route expanded to 102 sectors (2026)",
+    "url": "https://nitipartners.com/fdi-made-easier-in-nepal-automatic-route-for-fdi-expanded-to-102-sectors-2026/"
+   }
+  ],
+  "related": [
+   "citizenship-act-2006",
+   "citizenship-by-descent-and-gender-discrimination",
+   "how-foreigners-nrns-own-property-nepal",
+   "how-inherit-property-as-nrn"
+  ]
+ },
+ {
+  "id": "how-get-passport",
+  "title": "Getting or renewing a Nepali e-passport",
+  "category": "procedure",
+  "period": "2021–present",
+  "year": 2021,
+  "summary": "Nepali e-passports are issued on the basis of a citizenship certificate (or a minor identity card). Regular applications go through the District or Area Administration Office or a Nepali mission abroad and take about 10–30 days; the Department of Passports in Tripureshwor offers only fast-track service, issued within about two working days after enrolment.",
+  "details": "**Governing law.** Passport Act 2076 and Passport Rules, Citizenship Act 2063.\n\n**Steps.**\n1. **Fill the online form** on the Department of Passports system and print the copy with barcode and QR code.\n2. **Pay the revenue** at a bank or online and keep the voucher.\n3. **Enrol in person** (photo, fingerprints) at the District/Area Administration Office that issued your citizenship (regular), at the Department of Passports in Tripureshwor (fast track), or at a Nepali mission abroad.\n4. **Collect** the passport.\n\n**Documents (in Nepal).** Form copy; original citizenship certificate or minor identity card; current or expired passport if any; National Identity Card or its number; payment voucher. Minors under 16 need the minor ID verification and the parents' citizenship. Children born abroad apply through the mission with parents' citizenship and passports, the marriage certificate and the birth registration; they need a minor ID card from the DAO for later renewals.\n\n**Fees.** When e-passports launched in November 2021: Rs 5,000 (34 pages) and Rs 10,000 (66 pages) for regular service; Rs 12,000 and Rs 20,000 for fast track. The Department currently lists an urgent-service surcharge of NPR 7,000 (34-page) and NPR 12,000 (66-page). Abroad, fees range from US$50 (Gulf and Malaysia) to US$150 (USA, Australia, Japan, Korea, Hong Kong): verify current schedules.\n\n**Special cases.** A date of birth mismatch needs the SLC/SEE certificate or foreign pension papers; married women adding the husband's surname need the marriage certificate, and divorced women removing it need the divorce certificate.\n\n**Pitfalls.** A passport reported lost or stolen must not be used even if found. Names and dates must match the citizenship exactly; correct the citizenship first. Taking a foreign citizenship ends entitlement to a Nepali passport.",
+  "keywords": [
+   "passport",
+   "e-passport",
+   "Department of Passports",
+   "fast track",
+   "passport fee"
+  ],
+  "sources": [
+   {
+    "title": "Department of Passports – Passport application process",
+    "url": "https://nepalpassport.gov.np/en/process/process-20"
+   },
+   {
+    "title": "Onlinekhabar – Nepal e-passports: here are fee details (2021)",
+    "url": "https://english.onlinekhabar.com/nepal-e-passports-here-are-fee-details.html"
+   }
+  ],
+  "related": [
+   "how-get-citizenship-certificate",
+   "citizenship-act-2006",
+   "how-nrn-citizenship-and-nrn-card"
+  ]
+ },
+ {
+  "id": "how-get-citizenship-certificate",
+  "title": "Obtaining a Nepali citizenship certificate (नागरिकता प्रमाणपत्र)",
+  "category": "procedure",
+  "period": "2006–present",
+  "year": 2006,
+  "summary": "Citizenship certificates are issued by the District Administration Office of the applicant's permanent address, normally from age 16, on the recommendation of the ward office and proof of a parent's citizenship. It is the gateway document for passports, land, bank accounts, jobs and voting.",
+  "details": "**Governing law.** Constitution of Nepal 2015, Part 2 (Articles 10–15), Nepal Citizenship Act 2063 (amended 2023 and 2025), Citizenship Rules, and the Birth, Death and Other Personal Events (Registration) Act.\n\n**Types.** By descent (वंशज), by birth (जन्मसिद्ध), naturalised (अंगीकृत), non-resident citizenship (under the 2023 amendment) and honorary. Most people apply by descent.\n\n**Steps (by descent).**\n1. **Ward recommendation.** Obtain a recommendation (सिफारिस) from the ward office of the permanent address, which verifies identity and relationship.\n2. **Documents.** Father's or mother's citizenship certificate; birth registration; school certificate; photos; and, for married women applying through the husband, the marriage certificate and husband's citizenship.\n3. **Apply at the DAO** of the permanent address; staff verify and may hold a short identification (सनाखत) in the presence of a relative.\n4. **Issue.** The Chief District Officer issues the certificate; copies and corrections are also handled by the DAO.\n\n**Recent changes.** The 2023 amendment (authenticated 31 May 2023) opened citizenship by descent to children of birthright citizens, affecting a reported 400,000 stateless people. A further amendment, reported as authenticated on 21 September 2025, allows citizenship through mothers and lets applicants leave the father's name off the certificate in specified cases: verify the implementing rules.\n\n**What the courts have said.**\n- The Supreme Court held that 'person' and 'citizen' in the Constitution are gender-neutral, supporting women's ability to pass citizenship (NKP 2074, Decision No. 9921).\n- Address on a citizenship certificate follows birth and residence registration law (NKP 2072, Decision No. 9517).\n- Citizenship obtained by false statements can be cancelled after investigation (NKP 2064, Decision No. 7883).\n\n**Pitfalls.** Officials sometimes demand the father's presence despite the law; insist on the written legal basis, and use the CDO or a writ if refused.",
+  "keywords": [
+   "citizenship certificate",
+   "nagarikta",
+   "DAO",
+   "by descent",
+   "ward recommendation",
+   "Citizenship Act 2063"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – President Ramchandra Paudel authenticates bill to amend Citizenship Act (31 May 2023)",
+    "url": "https://kathmandupost.com/national/2023/05/31/president-ramchandra-paudel-authenticates-bill-to-amend-citizenship-act"
+   },
+   {
+    "title": "Department of Passports – Passport application process",
+    "url": "https://nepalpassport.gov.np/en/process/process-20"
+   },
+   {
+    "title": "NKP Decision No. 9921 – gender-neutral reading of 'citizen'",
+    "url": "https://nkp.gov.np/full_detail/8972"
+   },
+   {
+    "title": "NKP Decision No. 7883 – cancellation of citizenship obtained by fraud",
+    "url": "https://nkp.gov.np/full_detail/3891"
+   }
+  ],
+  "related": [
+   "citizenship-act-2006",
+   "citizenship-by-descent-and-gender-discrimination",
+   "deepti-gurung-citizenship-2017",
+   "how-get-passport"
+  ]
+ },
+ {
+  "id": "how-foreign-employment-labour-permit",
+  "title": "Going abroad for work: the Department of Foreign Employment labour permit",
+  "category": "procedure",
+  "period": "2007–present",
+  "year": 2007,
+  "summary": "A Nepali going abroad for a job must obtain a labour permit (final labour approval) from the Department of Foreign Employment, recruited either individually or through a licensed manpower agency. Since 2023 approvals follow the contract length, missions can issue re-entry approvals, and workers pay Rs 1,500 or Rs 2,500 into the welfare fund.",
+  "details": "**Governing law.** Foreign Employment Act 2064 (2007) and Rules 2064; Foreign Employment Policy; bilateral labour agreements; Department of Foreign Employment (DoFE) directives. Fraud cases go to the Foreign Employment Tribunal.\n\n**Two routes.**\n- **Through a licensed recruitment agency**, which must have a demand letter approved by DoFE.\n- **Individually**, where the worker has a job offer and visa directly, applying for an individual labour permit.\n\n**Steps.**\n1. **Verify the job**: check the agency's licence and the approved demand letter on DoFE's records; check the employer and wages.\n2. **Medical test** at a DoFE-approved centre.\n3. **Pre-departure orientation** at a recognised centre.\n4. **Insurance** for the contract period.\n5. **Welfare fund deposit**: Rs 1,500 for a two-year approval or Rs 2,500 for a longer one.\n6. **Apply for the labour permit** through the online system (FEIMS) and collect the sticker or e-approval before travel.\n7. **Re-entry**: workers renewing contracts abroad obtain re-entry approvals at the Nepali mission (since 2023).\n\n**2023 change.** Labour approvals are now issued for the period of the contract rather than a fixed two years, so workers on three- or four-year contracts need not return to renew.\n\n**Rights and remedies.** Keep the contract, receipts and agency papers. Fraud (taking money for a job that does not exist, or a different job) is a criminal offence; the Supreme Court has held that the offence covers licensed agency operators or anyone else who deceives a person, takes money promising foreign work, and neither sends them nor refunds it, though merely advising someone without intent or knowledge is not fraud (NKP 2070, Decision No. 9046). The prosecution must still prove the charge (NKP 2073, Decision No. 9536).\n\n**Pitfalls.** Travelling on a visit visa and taking work abroad leaves the worker without a labour permit, insurance or welfare-fund protection; overstayers lose eligibility for state assistance.",
+  "keywords": [
+   "foreign employment",
+   "labour permit",
+   "DoFE",
+   "manpower agency",
+   "FEIMS",
+   "re-entry permit",
+   "welfare fund"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – Nepal removes fixed-term labour approvals (March 2023)",
+    "url": "https://kathmandupost.com/money/2023/03/19/nepal-removes-fixed-term-labour-approvals"
+   },
+   {
+    "title": "NKP Decision No. 9046 – who can commit foreign-employment fraud",
+    "url": "https://nkp.gov.np/full_detail/273"
+   },
+   {
+    "title": "NKP Decision No. 9536 – burden of proof in foreign-employment fraud",
+    "url": "https://nkp.gov.np/full_detail/8579"
+   }
+  ],
+  "related": [
+   "source-dofe",
+   "foreign-employment-tribunal",
+   "how-claim-foreign-employment-welfare-fund"
+  ]
+ },
+ {
+  "id": "how-claim-foreign-employment-welfare-fund",
+  "title": "Claiming from the Foreign Employment Welfare Fund after death, injury or illness abroad",
+  "category": "procedure",
+  "period": "2008–present",
+  "year": null,
+  "summary": "Families of migrant workers who die abroad, and workers who return with serious injury or illness, can claim financial assistance from the Foreign Employment Welfare Fund managed by the Foreign Employment Board. Eligibility depends on the worker having gone abroad with a valid labour permit and having paid into the fund.",
+  "details": "**Governing law.** Foreign Employment Act 2064 and Rules, Foreign Employment Welfare Fund operating procedures, and the worker's insurance policy. The Foreign Employment Board (FEB, formerly the Foreign Employment Promotion Board) handles welfare; DoFE regulates; the Foreign Employment Tribunal decides fraud cases.\n\n**Who can claim.**\n- The nominated beneficiary or family of a worker who died during the permit period.\n- A worker who suffered major physical injury or serious illness during foreign employment.\n- Related support (repatriation of bodies, rescue of stranded workers, scholarships for children of deceased workers) under the Board's programmes (verify current schemes).\n\n**Steps.**\n1. **Collect documents**: the worker's labour permit, passport, employment contract, death certificate or medical reports from the destination country (translated and attested by the Nepali mission), police report where relevant, and the claimant's citizenship and relationship proof.\n2. **Apply** through the Board's online welfare information system, which allows families to apply from their local level (ward or municipality), or at the Board's office.\n3. **Insurance claim**: separately claim the compulsory life and accident insurance purchased before departure, through the insurer.\n4. **Employer compensation**: claim end-of-service benefits, unpaid wages and any employer insurance through the mission and the destination country's labour authorities.\n\n**Amounts.** The Board's schedule sets fixed assistance amounts for death and for categories of injury or illness; these have been revised over time, so verify the current figures with the Board before advising families.\n\n**Pitfalls.** Workers without a valid labour permit, or who overstayed their permit, and their families are not eligible for state financial support. Restrictive entitlement criteria and documentation abroad cause most delays; ask the mission early for attested reports. Agencies cannot charge families for processing welfare claims.",
+  "keywords": [
+   "welfare fund",
+   "migrant worker death",
+   "Foreign Employment Board",
+   "compensation",
+   "insurance",
+   "FEIMS"
+  ],
+  "sources": [
+   {
+    "title": "Kathmandu Post – Nepal removes fixed-term labour approvals (March 2023)",
+    "url": "https://kathmandupost.com/money/2023/03/19/nepal-removes-fixed-term-labour-approvals"
+   }
+  ],
+  "related": [
+   "source-dofe",
+   "foreign-employment-tribunal",
+   "how-foreign-employment-labour-permit"
+  ]
+ },
+ {
+  "id": "how-file-police-complaint-fir",
+  "title": "Filing a police complaint (jaheri) and what to do if police refuse",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": 2018,
+  "summary": "Anyone who knows of a state-prosecuted offence can lodge a first information report (जाहेरी) at the nearest police office; police must register it, issue a receipt and begin investigation. If police refuse, the National Criminal Procedure Code lets the informant take the complaint to the Chief District Officer or higher police authority (verify the section).",
+  "details": "**Governing law.** National Criminal Procedure (Code) Act 2074, National Penal Code 2074, Police Act 2012 and Police Regulations, Crime Victim Protection Act 2075, and special laws (cybercrime, banking offence, domestic violence, trafficking) that set their own filing rules and limitation periods.\n\n**Steps.**\n1. **Go to the police office** with jurisdiction over the place of the offence (any police office will usually accept and forward an urgent complaint). For cybercrime use the Cyber Bureau; for cheque dishonour the police under the Banking Offence Act.\n2. **Write the complaint** with your details, the accused (if known), date, place, what happened, witnesses and evidence; police often help draft it. Keep a copy.\n3. **Get a receipt (दर्ता नम्बर)** showing registration.\n4. **Statement and evidence**: give a statement, hand over documents, photos or medical reports; for injuries ask for a medical examination letter.\n5. **Follow up**: the investigating officer must file the case with the government attorney, who decides on prosecution within the statutory time.\n\n**If police refuse to register.** Ask for the refusal in writing; complain to the superior police office or the Chief District Officer, who can direct registration; contact the National Human Rights Commission or the government attorney's office; as a last resort file a writ of mandamus.\n\n**Limitation.** Each offence has its own limitation period (some as short as three months; some unlimited for serious crimes): file promptly and check the relevant chapter.\n\n**Victims' rights.** The Crime Victim Protection Act gives victims rights to information about the case, privacy, protection and compensation.\n\n**What the courts have said.** A jaheri is information about a crime; its credibility depends on consistency between the complaint, supporting documents and the informant's later testimony in court, and a complainant who first calls a document a foreign-employment deal and later a loan undermines it (NKP 2075, Decision No. 9939).\n\n**Pitfalls.** Civil disputes (debts, land boundaries) are not crimes; police may decline and refer you to court or a judicial committee.",
+  "keywords": [
+   "FIR",
+   "jaheri",
+   "police complaint",
+   "Criminal Procedure Code",
+   "victim rights",
+   "CDO"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 9939 – consistency of the jaheri and informant testimony",
+    "url": "https://nkp.gov.np/full_detail/8990"
+   },
+   {
+    "title": "Law Alpine – Cyber Bureau Nepal: how to report",
+    "url": "https://lawalpine.com/blog/cyber-bureau-nepal"
+   }
+  ],
+  "related": [
+   "criminal-case-procedure",
+   "national-criminal-procedure-code-2017",
+   "nepal-police-and-cib",
+   "how-rights-on-arrest-detention",
+   "how-report-cybercrime"
+  ]
+ },
+ {
+  "id": "how-rights-on-arrest-detention",
+  "title": "Rights on arrest and what to do when someone is detained",
+  "category": "procedure",
+  "period": "2015–present",
+  "year": 2015,
+  "summary": "Under Article 20 of the Constitution, an arrested person must be told the grounds of arrest, may consult a lawyer from the moment of arrest, and must be produced before a case-hearing authority within 24 hours (excluding travel time). Further custody needs a court order; unlawful detention can be challenged by habeas corpus.",
+  "details": "**Legal sources.** Constitution of Nepal 2015, Articles 20 (rights regarding justice), 21 (victims' rights), 22 (right against torture) and 133/144 (writ jurisdiction); National Criminal Procedure Code 2074 (arrest warrants, custody, remand); National Penal Code 2074 (torture and cruel treatment are offences).\n\n**On arrest.**\n1. Police should show an arrest warrant (पक्राउ पुर्जी), except in specified emergencies, and give a copy.\n2. Ask for the grounds of arrest and the police office where you will be held.\n3. Ask to inform a family member and to speak to a lawyer; you need not answer questions without counsel and cannot be compelled to testify against yourself.\n4. Do not sign a statement you have not read or do not agree with.\n5. Ask for a medical check-up on arrival and before court production; this documents torture.\n\n**Within 24 hours.** You must be produced before the court (or other adjudicating authority) within 24 hours of arrest, excluding travel time. To keep you longer, police must seek a remand (हिरासतमा राख्ने अनुमति) from the court, which may extend custody in stages up to the statutory maximum (verify the limit for the offence).\n\n**What families and lawyers can do.**\n- Find out the police office and ask for the arrest warrant and custody order.\n- Contact a lawyer or the Nepal Bar Association's legal-aid desk, or the court's paid (वैतनिक) lawyer.\n- File a **habeas corpus** petition in the High Court or Supreme Court if detention is unlawful.\n- Report torture to the NHRC and file a complaint under the Penal Code.\n\n**What the courts have said.** Requesting custody and extending it under the Criminal Procedure Code is not a formality: the court must examine reasons and grounds for detention, and peaceful political activities such as distributing pamphlets do not justify detention (NKP 2076, Decision No. 10281). Detention for trial requires evidence showing the accused is likely guilty (NKP 2066, Decision No. 8202).",
+  "keywords": [
+   "arrest rights",
+   "Article 20",
+   "24 hours",
+   "habeas corpus",
+   "remand",
+   "detention",
+   "lawyer"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 10281 – custody extension is not a formality",
+    "url": "https://nkp.gov.np/full_detail/9347"
+   },
+   {
+    "title": "NKP Decision No. 8202 – grounds for pre-trial detention",
+    "url": "https://nkp.gov.np/full_detail/3281"
+   },
+   {
+    "title": "Himalayan Times – Free legal aid provision needs to be revisited (June 2023)",
+    "url": "https://thehimalayantimes.com/nepal/free-legal-aid-provision-needs-to-be-revisited"
+   }
+  ],
+  "related": [
+   "constitution-2015-fundamental-rights",
+   "habeas-corpus-in-practice",
+   "torture-law-nepal",
+   "national-criminal-procedure-code-2017",
+   "how-get-free-legal-aid"
+  ]
+ },
+ {
+  "id": "how-report-cybercrime",
+  "title": "Reporting cybercrime: the Nepal Police Cyber Bureau, evidence and the law used",
+  "category": "procedure",
+  "period": "2008–present",
+  "year": 2008,
+  "summary": "Online fraud, hacking, impersonation, sextortion and online harassment are reported to the Nepal Police Cyber Bureau (online portal, email or in person at Bhotahiti) or to the nearest district police. Most cases are prosecuted under the Electronic Transactions Act 2063 and the Penal Code.",
+  "details": "**Governing law.** Electronic Transactions Act 2063 (2008), especially the computer-offence chapter (ss.44–47 cover unauthorised access, damage to systems and publishing illegal material); National Penal Code 2074 (fraud, defamation, sexual harassment, privacy); Privacy Act 2075; Banking Offence and Punishment Act (card and banking fraud). A comprehensive IT and Cyber Security Bill lapsed with the dissolution of the House in September 2025.\n\n**Where to report.**\n- **Online portal:** cyberbureau.nepalpolice.gov.np (report-cyber-crime page).\n- **Email:** cyberbureau@nepalpolice.gov.np; office phone 01-5319044; toll-free 16600141516 (as listed by practitioners; check the live page).\n- **In person:** Cyber Bureau, Nepal Police Headquarters, Bhotahiti, Kathmandu, or the nearest district police office or provincial cyber unit outside the valley.\n- **Emergencies:** police 100.\n\n**Steps.**\n1. **Preserve evidence**: full URLs of profiles and posts, screenshots showing dates and usernames, chat exports, transaction records and bank SMS. Do not delete messages or forward intimate images.\n2. **Secure accounts**: change passwords, enable two-factor authentication, report the account to the platform.\n3. **For money lost**: call your bank or wallet provider immediately to freeze the transaction, then file the police complaint.\n4. **File the complaint** with identity documents, a written chronology and the evidence.\n5. **Follow up** with the case number; serious cases are investigated and prosecuted by the Government in court.\n\n**What the courts have said.** In a 2079 decision on an ETA offence the Supreme Court gave weight to forensic (scientific) evidence that the victim's courtroom testimony did not contradict (NKP 2080, Decision No. 11129). Courts have also ordered the blocking of pirated films posted online (NKP 2072, Decision No. 9435).\n\n**Pitfalls.** ETA prosecutions for online speech have been criticised as chilling free expression; defamation between private persons may need a private complaint with short limitation periods (verify).",
+  "keywords": [
+   "cybercrime",
+   "Cyber Bureau",
+   "online fraud",
+   "Electronic Transactions Act",
+   "hacking",
+   "sextortion"
+  ],
+  "sources": [
+   {
+    "title": "Law Alpine – Cyber Bureau Nepal: how to report",
+    "url": "https://lawalpine.com/blog/cyber-bureau-nepal"
+   },
+   {
+    "title": "NKP Decision No. 11129 – Electronic Transactions Act offence and forensic evidence",
+    "url": "https://nkp.gov.np/full_detail/10225"
+   },
+   {
+    "title": "NKP Decision No. 9435 – blocking pirated film online",
+    "url": "https://nkp.gov.np/full_detail/8478"
+   }
+  ],
+  "related": [
+   "source-nepal-police-cyber-bureau",
+   "cybercrime-trends-and-law",
+   "electronic-transactions-act-2008",
+   "it-cybersecurity-bill-2025",
+   "how-file-police-complaint-fir"
+  ]
+ },
+ {
+  "id": "how-recover-bounced-cheque",
+  "title": "Recovering a bounced cheque: the 2025 Banking Offence Act regime",
+  "category": "procedure",
+  "period": "2008–present",
+  "year": 2025,
+  "summary": "Since a 2025 amendment, cheque dishonour is handled only as a banking offence: the payee complains to the police within one year of dishonour, police must file the case in court within six months, and the drawer faces jail graded by the cheque amount plus repayment with interest and a 5% penalty. The old direct court claim under the Negotiable Instruments Act was repealed.",
+  "details": "**Governing law.** Banking Offence and Punishment Act 2064 (2008) as amended in 2025; Negotiable Instruments Act 2034 (its clause allowing direct court action for insufficient funds was repealed); NRB guidelines on cheque dishonour.\n\n**Steps for the payee.**\n1. **Present the cheque** to the bank within its validity period.\n2. **Bank process:** if funds are insufficient, the bank must give the account holder a 45-day notice to deposit the amount; if not deposited, the bank returns the cheque to the bearer with proof of dishonour within three days.\n3. **Complain to police** within one year of the dishonour date, with the cheque, the bank's dishonour certificate and evidence of the underlying debt.\n4. **Investigation and prosecution:** only police investigate; they must register the case in court within six months of the complaint; the Government is the plaintiff.\n5. **Settlement:** the amended Act now contains its own out-of-court settlement provisions (verify the conditions).\n\n**Punishment by cheque amount (as reported).**\n| Amount | Imprisonment |\n|---|---|\n| Up to Rs 15 lakh | one month |\n| Rs 15–50 lakh | three months |\n| Rs 50 lakh–1 crore | one year |\n| Rs 1–10 crore | two years |\n| Above Rs 10 crore | up to four years |\n\nThe drawer must also repay the principal with interest and a 5% penalty.\n\n**Transition.** The one-year limit replaced a five-year limitation period; the amendment does not clearly address pending cases.\n\n**What the courts have said.**\n- A cheque is not 'dishonoured' just because it is handed over: it must be presented and the bank must certify insufficient funds (NKP 2076, Decision No. 10334).\n- A drawer who signs a dated cheque for a stated amount cannot claim it was given to someone to whom nothing was owed (NKP 2070, Decision No. 8950).\n- Dishonour alone does not automatically prove a loan of that amount for a civil debt claim (NKP 2069, Decision No. 8927).\n\n**Pitfalls.** Post-dated 'security cheques' taken with blank dates invite disputes; date and amount should be filled at issue. Missing the one-year window ends the remedy.",
+  "keywords": [
+   "cheque bounce",
+   "cheque dishonour",
+   "Banking Offence Act",
+   "45-day notice",
+   "one year limit",
+   "Negotiable Instruments Act"
+  ],
+  "sources": [
+   {
+    "title": "ICT Frame – Cheque bounce law amendment: Banking Offences Act, police investigation, time limit (May 2025)",
+    "url": "https://ictframe.com/?p=74140"
+   },
+   {
+    "title": "Onlinekhabar – Cheque dishonouring law in Nepal (2021)",
+    "url": "https://english.onlinekhabar.com/cheque-dishonouring-law-in-nepal-everything-you-need-to-know-about.html"
+   },
+   {
+    "title": "NKP Decision No. 10334 – presentation and bank certification needed",
+    "url": "https://nkp.gov.np/full_detail/9400"
+   },
+   {
+    "title": "NKP Decision No. 8950 – drawer of a dated, signed cheque",
+    "url": "https://nkp.gov.np/full_detail/432"
+   }
+  ],
+  "related": [
+   "bafia-2017",
+   "criminal-case-procedure",
+   "ref-limitation-periods",
+   "how-file-police-complaint-fir"
+  ]
+ },
+ {
+  "id": "how-use-local-judicial-committee",
+  "title": "Taking a dispute to the local judicial committee (न्यायिक समिति)",
+  "category": "procedure",
+  "period": "2017–present",
+  "year": 2017,
+  "summary": "Each municipality and rural municipality has a three-member judicial committee, chaired by the deputy mayor or vice-chair, that mediates and decides a limited list of everyday disputes: boundaries, water and irrigation, wages, maintenance of elderly parents, small damages, and similar. Its jurisdiction is confined to what the Local Government Operation Act 2074 lists.",
+  "details": "**Governing law.** Constitution Article 217; Local Government Operation Act 2074, s.47 (the lists of disputes it may decide and those it may only mediate); each local level's judicial committee procedure law; Mediation Act 2068 for mediation practice.\n\n**Typical matters (s.47).** Boundaries and encroachment on public roads, water use and irrigation canals, damage to crops, unpaid wages, lost-and-found animals, maintenance of senior citizens, failure to provide food and clothing to a spouse, tenancy and house-rent disputes, and similar local matters; others (e.g. certain family and neighbour disputes) can only be mediated. Check the list before filing.\n\n**Steps.**\n1. **File a written complaint (उजुरी)** at the municipal or rural municipal office with the fee prescribed by local law, the facts, the relief sought and supporting documents.\n2. **Notice to the other party** to reply within the time fixed by local procedure.\n3. **Mediation first**: the committee refers the matter to a mediator or ward-level mediation centre; a settlement is recorded and enforceable.\n4. **Hearing and decision** if mediation fails, for matters within s.47.\n5. **Appeal**: a party dissatisfied with the decision may appeal to the District Court within the statutory period (commonly cited as 35 days; verify).\n6. **Enforcement** of the decision through the local level, with District Court help where needed.\n\n**What the courts have said.** Section 47 confines the committee's jurisdiction; it cannot be used without limit. A committee that summoned a person to return land already sold and transferred out of the petitioner's ownership acted without jurisdiction, and its proceedings were quashed (NKP 2076, Decision No. 10363).\n\n**Pitfalls.** Title disputes, partition of property and criminal matters belong to the District Court or police. Committee members are elected politicians, so insist on written reasons and record of proceedings.",
+  "keywords": [
+   "judicial committee",
+   "nyayik samiti",
+   "local government",
+   "mediation",
+   "s.47",
+   "deputy mayor"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 10363 – limits of judicial committee jurisdiction under s.47",
+    "url": "https://nkp.gov.np/full_detail/9429"
+   }
+  ],
+  "related": [
+   "judicial-committees-local-level",
+   "local-government-operation-act-2017",
+   "how-use-mediation",
+   "how-choose-court-arbitration-mediation"
+  ]
+ },
+ {
+  "id": "how-track-court-case-online",
+  "title": "Tracking a court case online: cause lists, the e-portal and online filing",
+  "category": "procedure",
+  "period": "2015–present",
+  "year": null,
+  "summary": "The Supreme Court's website publishes daily and weekly cause lists (पेसी सूची) for the Supreme Court, every High Court bench, each District Court and the specialised courts and tribunals, plus an e-portal and an online case-filing link. Judgments are published in the Nepal Kanoon Patrika at nkp.gov.np.",
+  "details": "**Where to look.**\n- **Supreme Court daily cause list:** supremecourt.gov.np/lic/sys.php?d=reports&f=daily_public; weekly list at f=weekly_public.\n- **High Courts:** each bench has a court-selection cause-list report under the 'उच्च अदालतहरू' menu (e.g. Biratnagar).\n- **District Courts:** each court's daily cause list is linked under 'जिल्ला अदालतहरू' (e.g. Kathmandu at /weekly_dainik/pesi/daily/39), and each court has its own page under 'अदालत रोज्नुहोस्'.\n- **Specialised bodies:** Special Court, Labour Court, Revenue Tribunal, Foreign Employment Tribunal, Administrative Court, Debt Recovery Tribunal and Consumer Court each have cause-list links.\n- **E-portal and online filing:** supremecourt.gov.np/eportal/ and supremecourt.gov.np/online/.\n- **Published decisions:** nkp.gov.np (Nepal Kanoon Patrika), searchable by decision number, year and subject.\n\n**Steps to follow a case.**\n1. Note the case number (मुद्दा नं.), registration date, parties and bench from your filing receipt.\n2. Check the weekly list to see if the case is scheduled, then the daily list for the bench and serial number.\n3. After a hearing, check the order (आदेश) or judgment (फैसला) tabs; full texts can take weeks to be uploaded.\n4. Track your next appearance date (तारेख); missing it can lead to dismissal.\n\n**Mediation.** The Supreme Court site also posts annual mediator lists (for FY 2083/84 a list was posted in October 2026) for court-referred mediation.\n\n**Pitfalls.** The visible tools are mainly cause lists, not a full case-status search by number for lower courts; ask the registry or your lawyer for certified copies. Much of the interface is in Nepali.",
+  "keywords": [
+   "case tracking",
+   "cause list",
+   "peshi suchi",
+   "e-portal",
+   "online filing",
+   "Supreme Court website"
+  ],
+  "sources": [
+   {
+    "title": "Supreme Court of Nepal – home page (cause lists, e-portal, online filing)",
+    "url": "https://supremecourt.gov.np/"
+   }
+  ],
+  "related": [
+   "supreme-court-e-services",
+   "nepal-kanoon-patrika-online",
+   "judicial-reform-and-e-courts",
+   "civil-case-procedure"
+  ]
+ },
+ {
+  "id": "how-use-mediation",
+  "title": "Using mediation: court-referred mediation, community mediation and private mediators",
+  "category": "procedure",
+  "period": "2011–present",
+  "year": 2011,
+  "summary": "Mediation in Nepal runs on three tracks: courts refer pending civil and compoundable criminal cases to listed mediators; ward and local judicial committees run community mediation; and parties may hire private mediators. A settlement signed in mediation is binding and ends the dispute.",
+  "details": "**Governing law.** Mediation Act 2068 (2011) and Mediation Rules; National Civil Procedure Code 2074 (court referral of disputes to mediation); Local Government Operation Act 2074 (community mediation through judicial committees); Supreme Court mediation rules and directives; Labour Act s.118 (mediation of collective disputes).\n\n**Court-referred mediation.**\n1. At the first hearings in a civil or compoundable criminal case, the judge asks whether the parties will try mediation; if both agree, the case is referred.\n2. The parties choose a mediator from the court's list (the Supreme Court publishes annual lists; one for FY 2083/84 was posted in October 2026) or the court appoints one.\n3. Sessions are confidential; the mediator helps the parties reach terms but does not decide.\n4. If they settle, the agreement is submitted to the court, which records a decision accordingly; the case ends and the court fee may be partly refunded under court rules (verify).\n5. If they do not settle, the case returns to the regular list.\n\n**Community mediation.** Wards and municipalities train local mediators for neighbourhood, family and small money disputes. Settlements are recorded by the judicial committee and are enforceable.\n\n**Private mediation.** Parties can agree on a mediator in a contract or after a dispute arises; the settlement is a contract and can be enforced through court.\n\n**What the courts have said.** In divorce matters the Supreme Court has observed that a marriage survives only on mutual understanding and reconciliation, and that keeping a broken relationship alive serves no purpose (NKP 2067, Decision No. 8487). Judicial committees' mediation powers are limited to the matters the statute lists (NKP 2076, Decision No. 10363).\n\n**When mediation fits.** Family, neighbour, landlord–tenant, business-partner and small commercial disputes, where the relationship continues. It is unsuitable where one party needs a precedent, urgent injunction or criminal accountability.",
+  "keywords": [
+   "mediation",
+   "Mediation Act 2068",
+   "court-referred mediation",
+   "community mediation",
+   "settlement"
+  ],
+  "sources": [
+   {
+    "title": "Supreme Court of Nepal – home page (cause lists, e-portal, online filing)",
+    "url": "https://supremecourt.gov.np/"
+   },
+   {
+    "title": "NKP Decision No. 8487 – reconciliation in marriage disputes",
+    "url": "https://nkp.gov.np/full_detail/3475"
+   },
+   {
+    "title": "NKP Decision No. 10363 – judicial committee limits",
+    "url": "https://nkp.gov.np/full_detail/9429"
+   }
+  ],
+  "related": [
+   "arbitration-and-mediation",
+   "judicial-committees-local-level",
+   "how-use-local-judicial-committee",
+   "how-choose-court-arbitration-mediation"
+  ]
+ },
+ {
+  "id": "how-get-free-legal-aid",
+  "title": "Free legal aid: who qualifies and where to ask",
+  "category": "procedure",
+  "period": "1997–present",
+  "year": 1997,
+  "summary": "Article 20 of the Constitution gives an indigent party the right to free legal aid. Under the Legal Aid Act 2054 and its 1997 rules, district legal aid committees and court-paid (वैतनिक) lawyers help people whose annual income is below Rs 40,000, certified by the ward office; the threshold has been widely criticised as outdated.",
+  "details": "**Governing law.** Constitution Article 20(10) and Article 21; Legal Aid Act 2054 (1997); Legal Aid Regulations 2054; court rules on paid lawyers; special laws giving free legal aid to children, victims of trafficking and domestic violence, and persons with disabilities.\n\n**Who qualifies.**\n- **Income test:** annual income below Rs 40,000, shown by a ward recommendation letter.\n- **Exclusions:** aid is not available for narcotic drugs, corruption, rape and revenue-leakage cases under the regulations, as reported.\n- **Special groups:** children in conflict with the law, victims of certain crimes and others entitled under special laws may get aid regardless of income (verify for the particular law).\n- **Repayment:** a person who later gains economic benefit from the case must repay the costs.\n\n**Where to go.**\n1. **Court-appointed (वैतनिक) lawyer:** every court has paid lawyers for indigent parties; ask the court registry. In 2023 Kathmandu District Court had only one such lawyer for about three dozen benches.\n2. **District Legal Aid Committee:** apply in writing with the ward recommendation; the committee decides and assigns a lawyer.\n3. **Nepal Bar Association and NGOs:** the Bar's legal-aid units and organisations such as legal-aid clinics at law schools.\n4. **Quasi-judicial bodies** (DAO, forest offices) have no formal free legal-aid mechanism.\n\n**What the courts have said.** The Supreme Court has stressed that if only the wealthy and legally informed can participate in litigation, the poor and helpless are shut out of justice institutions (NKP 2060, Decision No. 7214). A claim that an unrepresented accused was denied a fair hearing must be assessed on the record (NKP 2074, Decision No. 9774).\n\n**Reform.** Commentators propose abolishing the income cap, paying lawyers per case and funding NGOs; a new free legal aid bill has been under preparation (verify status).",
+  "keywords": [
+   "legal aid",
+   "free lawyer",
+   "baitanik lawyer",
+   "Legal Aid Act 2054",
+   "Rs 40,000",
+   "Article 20"
+  ],
+  "sources": [
+   {
+    "title": "Himalayan Times – Free legal aid provision needs to be revisited (June 2023)",
+    "url": "https://thehimalayantimes.com/nepal/free-legal-aid-provision-needs-to-be-revisited"
+   },
+   {
+    "title": "NKP Decision No. 7214 – access to justice for the poor",
+    "url": "https://nkp.gov.np/full_detail/1166"
+   },
+   {
+    "title": "NKP Decision No. 9774 – unrepresented accused and fair hearing",
+    "url": "https://nkp.gov.np/full_detail/8796"
+   }
+  ],
+  "related": [
+   "legal-aid-act-1997",
+   "legal-aid-system",
+   "paralegals-nepal",
+   "how-rights-on-arrest-detention"
+  ]
+ },
+ {
+  "id": "how-notarise-attest-documents",
+  "title": "Notarisation, attestation and the apostille question",
+  "category": "procedure",
+  "period": "2006–present",
+  "year": 2006,
+  "summary": "Nepal is not a party to the Hague Apostille Convention, according to practitioners and Nepali missions, so documents travel by a legalisation chain: notarisation, verification by the issuing authority, attestation by the Ministry of Foreign Affairs' Department of Consular Services, then the destination country's embassy. Foreign documents for use in Nepal go through the Nepali mission abroad.",
+  "details": "**Governing law.** Notary Public Act 2063 (2006), which requires anyone notarising documents to hold a licence from the Nepal Notary Public Council (s.3); MoFA consular directives; Evidence Act 2031 (foreign documents).\n\n**Nepali documents for use abroad.**\n1. **Translate** Nepali-language documents into English and have the translation certified by the issuing authority or a licensed translator, then notarised.\n2. **Verify at source**: academic certificates go to the issuing board or university (and Ministry of Education where required); civil-registration documents to the issuing local level; police reports to Police HQ.\n3. **MoFA attestation** at the Department of Consular Services, Tripureshwor, Kathmandu.\n4. **Embassy legalisation** of the destination country in Kathmandu if required (for example, UAE digital attestation).\n\n**Foreign documents for use in Nepal.** Notarise in the issuing country, then have the Nepali embassy or consulate attest the notary's seal. The Nepali Embassy in London, for instance, charges £40 for personal documents (academic, birth, marriage, citizenship, driving licence) and £75 for financial, police, migration documents and affidavits, and requires Nepali documents to carry a MoFA-attested translation. Practice varies by mission: verify fees.\n\n**Powers of attorney.** A Nepali abroad selling land or acting in court signs an authorised power of attorney (अधिकृत वारेसनामा) at the Nepali mission, which then goes to the Land Revenue Office or court.\n\n**Steps checklist.** Confirm what the receiving authority asks for (notarised copy, attested original, translation); start at the issuing authority; keep originals; allow extra time for verification of older records.\n\n**Pitfalls.** Commercial agencies sometimes advertise 'apostille' for Nepali documents; until Nepal accedes to the Convention no Nepali authority can issue a valid apostille. Check the HCCH status table if in doubt.",
+  "keywords": [
+   "notary",
+   "apostille",
+   "attestation",
+   "legalisation",
+   "MoFA consular",
+   "power of attorney"
+  ],
+  "sources": [
+   {
+    "title": "Embassy of Nepal, London – Document attestation",
+    "url": "https://uk.nepalembassy.gov.np/pages/document-legalization/"
+   }
+  ],
+  "related": [
+   "notary-public",
+   "evidence-act-1974",
+   "how-divorce-for-nepalis-abroad",
+   "how-inherit-property-as-nrn"
+  ]
+ },
+ {
+  "id": "how-make-will-and-pass-property",
+  "title": "Wills and succession: the 'after-death gift' deed (शेषपछिको बकसपत्र) and transfer of title",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": 2018,
+  "summary": "Nepal has no probate court. A person can direct who gets their property after death by registering a deed of gift effective after death (शेषपछिको बकसपत्र) at the Land Revenue Office, or by a will under the Civil Code; otherwise property passes to heirs by succession and title is transferred by mutation (नामसारी). Courts uphold such gifts to caregivers but scrutinise deeds made by the very old or sick.",
+  "details": "**Governing law.** National Civil Code 2074, Part 3 (family: partition and succession) and Part 4 (property: gifts and transfers); Land Revenue Act 2034 and Land Revenue Rules (registration and mutation).\n\n**What you can give.** Self-acquired property (निजी आर्जन) can be gifted freely. Ancestral or joint family property can be given only to the extent of your own share (अंश), whether or not partition has happened.\n\n**Making an after-death gift.**\n1. Draft the deed with a licensed deed writer, describing the property, the beneficiary and that ownership passes on the donor's death.\n2. Register it at the Land Revenue Office with the donor present (or through a mission-attested power of attorney), paying the registration fee for gifts (verify the current rate, which differs for close relatives).\n3. Keep the registered deed; on death the beneficiary applies for mutation with the death certificate.\n\n**Without a will or gift.** Heirs (spouse, sons and daughters equally, then others in the Civil Code order) apply to the ward office for a relationship certificate and to the Land Revenue Office for mutation (नामसारी) with the death certificate; bank accounts and shares are transferred on similar documents. Disputes go to the District Court as partition or succession cases.\n\n**What the courts have said.**\n- A father may gift part of the property within his share to the daughter who cared for him without the son's consent; the donor's free will matters (NKP 2081, Decision No. 11374).\n- A co-heir may gift his share by an after-death deed even while a partition case is pending, and the beneficiary may then claim that share (NKP 2080, Decision No. 11209).\n- Deeds executed by elderly or seriously ill persons are assessed in context: the reason for the deed, the whole estate, and who actually cared for the donor (NKP 2075, Decision No. 10161).\n\n**Pitfalls.** Unregistered handwritten wills are hard to enforce over land. Family members often challenge deeds for lack of capacity: record the donor's soundness of mind and independent witnesses.",
+  "keywords": [
+   "will",
+   "after-death gift",
+   "sheshpachhiko bakaspatra",
+   "succession",
+   "namsari",
+   "probate"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 11374 – after-death gift to caring daughter upheld",
+    "url": "https://nkp.gov.np/full_detail/10469"
+   },
+   {
+    "title": "NKP Decision No. 11209 – after-death gift of a share during partition case",
+    "url": "https://nkp.gov.np/full_detail/10304"
+   },
+   {
+    "title": "NKP Decision No. 10161 – scrutiny of deeds by elderly or sick donors",
+    "url": "https://nkp.gov.np/full_detail/9213"
+   }
+  ],
+  "related": [
+   "national-civil-code-2017",
+   "partition-ansha-banda",
+   "daughters-inheritance-11th-amendment-2002",
+   "property-registration-procedure",
+   "how-inherit-property-as-nrn"
+  ]
+ },
+ {
+  "id": "how-adopt-a-child",
+  "title": "Adoption in Nepal: domestic adoption under the Civil Code and the suspended inter-country route",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": 2018,
+  "summary": "Adoption is a legal relationship created only in accordance with the National Civil Code 2074, which sets conditions on the adopter's age, the age gap and consent. Inter-country adoption requires Government permission under a separate chapter and, according to the US State Department, no inter-country adoptions have been completed since 2019.",
+  "details": "**Governing law.** National Civil Code 2074, Part 3 (family), chapters on adoption (domestic) and inter-country adoption (practitioners cite ss.188–204, with s.189 barring any adoption abroad without Government permission); Act Relating to Children 2075; Ministry of Women, Children and Senior Citizens procedures.\n\n**Domestic adoption: typical conditions.** Practitioners summarise the Code as requiring that the adopter be of a minimum age and that there be at least 25 years between adopter and child (except within close family), that both parents (or guardian) consent, that a married adopter's spouse consent, and that the child's best interests be served. Verify the exact age and eligibility rules in the Code before applying.\n\n**Steps (domestic).**\n1. Identify the child and obtain written consent of parents or guardian (or a children's home and the child welfare authority for an abandoned child).\n2. Prepare the adoption deed (धर्मपुत्र/धर्मपुत्री राख्ने लिखत) and supporting documents.\n3. Obtain approval from the District Court (verify the competent authority) and register the adoption.\n4. Register the change at the ward office so the child's birth and citizenship records name the adoptive parents.\n\n**Inter-country adoption.** Requires Government permission through the Inter-country Adoption Board at the Ministry, which practitioners describe as effectively suspended; Nepal is not party to the Hague Adoption Convention, and several receiving countries have suspended processing after past abuses.\n\n**What the courts have said.** Parent–child relationships are either natural or legal; legal ones arise only from adoption under the law, and the right to adopt is subject to the statutory conditions, which are matters of public policy (NKP 2074, Decision No. 9757). Adoption is a relationship established by law, not by biology (NKP 2072, Decision No. 9475).\n\n**Pitfalls.** Informal 'adoptions' without a registered deed give the child no inheritance rights; taking a child abroad without permission is a trafficking risk.",
+  "keywords": [
+   "adoption",
+   "dharmaputra",
+   "inter-country adoption",
+   "Civil Code",
+   "children",
+   "Hague Adoption Convention"
+  ],
+  "sources": [
+   {
+    "title": "NKP Decision No. 9757 – adoption creates a legal relationship subject to statute",
+    "url": "https://nkp.gov.np/full_detail/8770"
+   },
+   {
+    "title": "NKP Decision No. 9475 – adoption is a relationship established by law",
+    "url": "https://nkp.gov.np/full_detail/8518"
+   }
+  ],
+  "related": [
+   "national-civil-code-2017",
+   "children-act-2018",
+   "human-trafficking-act-2007"
+  ]
+ },
+ {
+  "id": "how-marry-foreigner-in-nepal",
+  "title": "Marrying a foreigner in Nepal: court marriage registration and documents",
+  "category": "procedure",
+  "period": "1971–present",
+  "year": null,
+  "summary": "A marriage between a Nepali citizen and a foreign national is usually registered as a 'court marriage' at the District Court under the Marriage Registration Act 2028 and the National Civil Code 2074. The foreign partner must prove legal capacity to marry, normally through a certificate of no impediment or equivalent from their embassy, with documents notarised and translated.",
+  "details": "**Governing law.** National Civil Code 2074, Part 3 (marriage: minimum age 20 for both parties, consent, prohibited degrees, no existing marriage); Marriage Registration Act 2028 (1971) (registration of marriages, including court marriages); Immigration Rules (spouse visa); Citizenship Act 2063 (naturalisation of foreign wives of Nepali men; rules for foreign husbands differ).\n\n**Steps.**\n1. **Collect the foreign partner's documents:** passport and valid visa; a certificate of no impediment (CNI), single-status certificate or equivalent from the embassy or home authority; divorce decree or former spouse's death certificate if previously married; all notarised and translated as the court requires (some guides say Nepali translation, others English: confirm with the court).\n2. **Collect the Nepali partner's documents:** citizenship certificate, ward-issued unmarried certificate, photographs.\n3. **File the application** at the District Court of the district where one party lives; both parties appear with witnesses.\n4. **Hearing and registration:** the registrar checks capacity and consent; once satisfied, the marriage is registered and a certificate issued (practitioners report one to two working days once documents are complete; some courts expect a period of residence in the district, so verify).\n5. **Follow-on registration:** register the marriage at the ward office (vital registration), then apply for a spouse (non-tourist) visa and, where eligible, citizenship.\n\n**Recognition abroad.** Many countries require the Nepali certificate to be translated and attested by the MoFA consular department and their own embassy.\n\n**Same-sex couples.** Following the 2023 interim order and the 2026 marriage-equality verdict, registration of same-sex marriages involving foreigners has been tested in Nepali courts; check the current position before filing.\n\n**Pitfalls.** Marriage under 20 is void and an offence; marrying while a previous marriage subsists is bigamy. Marriage alone does not give the foreign partner a right to work: a work permit is still needed.",
+  "keywords": [
+   "court marriage",
+   "foreigner marriage",
+   "Marriage Registration Act 2028",
+   "CNI",
+   "spouse visa",
+   "District Court"
+  ],
+  "sources": [
+   {
+    "title": "My Republica – How to marry and divorce abroad",
+    "url": "https://myrepublica.nagariknetwork.com/index.php/news/how-to-marry-and-divorce-abroad"
+   },
+   {
+    "title": "Embassy of Nepal, London – Document attestation",
+    "url": "https://uk.nepalembassy.gov.np/pages/document-legalization/"
+   }
+  ],
+  "related": [
+   "marriage-registration-act-1971",
+   "marriage-and-divorce-procedure",
+   "national-civil-code-2017",
+   "same-sex-marriage-interim-order-2023",
+   "marriage-equality-verdict-2026",
+   "how-tourist-and-non-tourist-visas"
+  ]
+ },
+ {
+  "id": "how-divorce-for-nepalis-abroad",
+  "title": "Divorce for Nepalis living abroad: foreign decrees, filing in Nepal and updating records",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": null,
+  "summary": "A divorce obtained abroad by a Nepali citizen is recognised in Nepal if it was granted in accordance with the law of that country. A Nepali abroad may alternatively file for divorce in a Nepali District Court through an authorised representative, which is often necessary to settle property (अंश) in Nepal.",
+  "details": "**Governing law.** National Civil Code 2074, Part 3 (marriage, divorce, partition between spouses, maintenance, custody); National Civil Procedure Code 2074 (filing through a representative); Evidence Act 2031 (foreign documents); Marriage Registration Act 2028 and vital-registration law (recording divorce).\n\n**Route 1: divorce abroad.**\n1. Obtain the divorce under the law of the country of residence. Eligibility to marry follows Nepali law, but procedure follows local law; a divorce that complies with the foreign law is recognised in Nepal.\n2. Have the decree certified, translated and attested (foreign notary or court, then the Nepali mission).\n3. In Nepal, present the attested decree to the ward office to register the divorce and update marital status; women who wish to change surname on the citizenship and passport present the divorce certificate.\n\n**Route 2: divorce in Nepal while abroad.**\n1. Sign an authorised power of attorney (अधिकृत वारेसनामा) at the Nepali mission for a relative or lawyer.\n2. File the petition (with grounds under the Civil Code, or by mutual consent) at the District Court where the spouse lives or the marriage was registered.\n3. The court attempts reconciliation and decides divorce, partition of the wife's share in the husband's property, maintenance and child custody.\n\n**Property and children.** A foreign decree may not effectively divide land in Nepal; a separate partition or enforcement case in Nepal is often needed. Custody orders abroad are not automatically enforced in Nepal.\n\n**What the courts have said.** A marriage survives only through mutual understanding and reconciliation; where a wife had received her partition share and lived separately for 22 years, maintaining the marriage served no purpose (NKP 2067, Decision No. 8487).\n\n**Pitfalls.** Remarrying in Nepal on the strength of an unregistered foreign decree can lead to bigamy complaints; register the divorce first. Keep proof of service on the other spouse.",
+  "keywords": [
+   "divorce abroad",
+   "foreign divorce decree",
+   "Nepali diaspora",
+   "power of attorney",
+   "partition",
+   "custody"
+  ],
+  "sources": [
+   {
+    "title": "My Republica – How to marry and divorce abroad",
+    "url": "https://myrepublica.nagariknetwork.com/index.php/news/how-to-marry-and-divorce-abroad"
+   },
+   {
+    "title": "Embassy of Nepal, London – Document attestation",
+    "url": "https://uk.nepalembassy.gov.np/pages/document-legalization/"
+   },
+   {
+    "title": "NKP Decision No. 8487 – divorce where reconciliation impossible",
+    "url": "https://nkp.gov.np/full_detail/3475"
+   }
+  ],
+  "related": [
+   "marriage-and-divorce-procedure",
+   "partition-ansha-banda",
+   "national-civil-code-2017",
+   "how-notarise-attest-documents",
+   "how-marry-foreigner-in-nepal"
+  ]
+ },
+ {
+  "id": "how-inherit-property-as-nrn",
+  "title": "Inheriting property in Nepal while living abroad, as a Nepali citizen or an NRN",
+  "category": "procedure",
+  "period": "2018–present",
+  "year": null,
+  "summary": "Heirs who are still Nepali citizens inherit exactly as residents do: get a relationship certificate, then register the property in their name (नामसारी) at the Land Revenue Office, usually through a mission-attested power of attorney. Heirs who have taken foreign citizenship can inherit only within the limits of the Non-Resident Nepali law and may have to sell any excess.",
+  "details": "**Governing law.** National Civil Code 2074 (succession, partition, equal rights of sons and daughters); Land Revenue Act 2034 and Rules (mutation); Non-Resident Nepali Act 2064 and Rules (foreign-citizen heirs); Foreign Exchange (Regulation) Act and NRB rules (repatriation of sale proceeds).\n\n**Steps.**\n1. **Death and relationship documents.** Obtain the death certificate from the ward office of the deceased and a relationship certificate (नाता प्रमाणित) listing all heirs.\n2. **Power of attorney.** If you cannot travel, sign an authorised power of attorney (अधिकृत वारेसनामा) at a Nepali mission for a trusted relative or lawyer.\n3. **Agree among heirs.** If several heirs inherit, either register jointly or execute a partition deed (बण्डापत्र) at the Land Revenue Office; disputes go to the District Court as partition (अंश) cases.\n4. **Mutation (नामसारी).** Apply to the Land Revenue Office with the death and relationship certificates, the lalpurja and tax receipts; mutation should be done within the statutory time to avoid fines (verify).\n5. **Bank accounts, shares and vehicles** are transferred on similar documents through the bank, the share registrar (RTA) and the transport office.\n\n**Foreign-citizen heirs.** A person who has given up Nepali citizenship cannot hold land like a citizen. With an NRN card, inheritance is allowed within the NRN law's limits and approval process; holdings beyond the limit may need to be sold within a fixed period (verify the current rule). Non-resident citizenship under the 2023 amendment may change this once implemented.\n\n**Selling and repatriating.** Sale proceeds can be remitted abroad only with NRB approval; keep proof of title, tax payment and, where relevant, the source of the original funds.\n\n**What the courts have said.** A co-heir may dispose of his own share even during a partition case, and the transferee can then claim it (NKP 2080, Decision No. 11209); daughters inherit equally with sons.\n\n**Pitfalls.** Relatives in Nepal sometimes register inherited land in their own names in the heir's absence: register promptly and check the malpot record.",
+  "keywords": [
+   "inheritance",
+   "NRN",
+   "namsari",
+   "succession",
+   "power of attorney",
+   "partition",
+   "foreign citizen heir"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – NRN can buy property in Nepal 2026/2083",
+    "url": "https://nitipartners.com/nrn-can-buy-property-in-nepal-2026-2083/"
+   },
+   {
+    "title": "Embassy of Nepal, London – Document attestation",
+    "url": "https://uk.nepalembassy.gov.np/pages/document-legalization/"
+   },
+   {
+    "title": "NKP Decision No. 11209 – disposal of a share during partition",
+    "url": "https://nkp.gov.np/full_detail/10304"
+   }
+  ],
+  "related": [
+   "partition-ansha-banda",
+   "daughters-inheritance-11th-amendment-2002",
+   "how-foreigners-nrns-own-property-nepal",
+   "how-make-will-and-pass-property",
+   "how-nrn-citizenship-and-nrn-card"
+  ]
+ },
+ {
+  "id": "how-income-tax-slabs-2082-83",
+  "title": "Personal income-tax slabs for FY 2082/83, and what changed in FY 2083/84",
+  "category": "concept",
+  "period": "2025–2026",
+  "year": 2025,
+  "summary": "For FY 2082/83 (mid-July 2025 to mid-July 2026) a resident single individual paid 1% social security tax on the first Rs 500,000 (Rs 600,000 for couples), then 10%, 20%, 30%, 36% and 39% on higher bands. The Finance Act 2083 reportedly merged the single and couple tables and cut the top rate from FY 2083/84.",
+  "details": "**Governing law.** Income Tax Act 2058 (Schedule 1 rates) as amended each year by the Finance Act; Finance Act 2082 for FY 2082/83; Finance Act 2083 for FY 2083/84 (from 1 Shrawan 2083, mid-July 2026).\n\n**FY 2082/83 – resident individual (single), as published by practitioners:**\n| Taxable income (Rs) | Rate |\n|---|---|\n| First 500,000 | 1% (social security tax) |\n| Next 200,000 | 10% |\n| Next 300,000 | 20% |\n| Next 1,000,000 | 30% |\n| Next 3,000,000 | 36% |\n| Above 5,000,000 | 39% |\n\nFor couples (spouses electing joint assessment) the 1% band runs to Rs 600,000 and the later bands shift (verify the couple thresholds in the Finance Act 2082). Sources agree the personal slabs were unchanged from FY 2081/82.\n\n**Adjustments.** Women with only remuneration income get a 10% rebate on computed tax; SSF contributors are exempt from the 1% social security tax; deductions are allowed for retirement contributions, life and health insurance premiums within caps (verify current caps); remote-area allowances apply.\n\n**FY 2083/84 (current year).** Secondary sources report that the Finance Act 2083 merged the single and couple schedules, widened the 1% band to Rs 1,000,000, and replaced the upper rates with 20%, 27% and a 2% surcharge above Rs 4,000,000 (effective top rate 29%). Confirm on ird.gov.np before filing: income earned in FY 2082/83 is still assessed under the old table.\n\n**Filing steps.** Salaried individuals with only employment income from one employer may rely on employer TDS; others file an annual return within three months of fiscal year-end (by mid-October, extensions available), pay any balance and keep the tax clearance.\n\n**Pitfalls.** Several online calculators confuse the two years. Couple election needs both spouses' details; non-residents pay a flat rate, not the slabs (verify).",
+  "keywords": [
+   "income tax slabs",
+   "FY 2082/83",
+   "FY 2083/84",
+   "social security tax",
+   "39%",
+   "personal income tax"
+  ],
+  "sources": [
+   {
+    "title": "Notary Nepal – Tax rate in Nepal 2082/83",
+    "url": "https://notarynepal.com/blog/tax-rate-in-nepal-2082-83"
+   },
+   {
+    "title": "Law Alpine – Budget 2082/83 tax changes in Nepal",
+    "url": "https://lawalpine.com/blog/budget-2082-83-tax-changes-in-nepal"
+   }
+  ],
+  "related": [
+   "income-tax-act-2002",
+   "source-ird",
+   "term-business-tax",
+   "how-tds-withholding",
+   "how-tax-freelancers-remote-workers"
+  ]
+ },
+ {
+  "id": "how-tax-freelancers-remote-workers",
+  "title": "Tax for freelancers and remote workers earning in foreign currency",
+  "category": "procedure",
+  "period": "2023–present",
+  "year": null,
+  "summary": "Nepal-resident freelancers who export IT or other services and receive payment in foreign currency through Nepali banks are taxed at a concessional 5% final withholding rate within limits set by the Finance Act; companies exporting IT services get up to a 75% rebate. Foreign digital platforms selling to Nepali consumers pay a 2% digital services tax.",
+  "details": "**Governing law.** Income Tax Act 2058 and the annual Finance Acts (2082 and 2083); Value Added Tax Act 2052 (exports zero-rated); Foreign Exchange (Regulation) Act and NRB rules on receiving foreign currency.\n\n**Individuals.**\n- **Concessional rate:** practitioners describe a 5% final withholding tax on service-export income received in convertible foreign currency through formal banking channels, applying up to an annual cap (one source cites Rs 4,000,000; verify in the current Finance Act). Income above the cap, or from Nepali clients, is taxed under the normal slabs.\n- **Mechanics:** banks deduct the tax when converting the inward remittance, or the freelancer pays and files; register for PAN, keep invoices and contracts, and file an annual return.\n\n**Companies.**\n- IT service exports receive up to a 75% rebate on applicable income (sources differ on whether it is a rebate or exemption); IT services and hotels/tourism also enjoy concessional rates.\n- Start-ups with turnover below Rs 10 crore recognised by the IRD get a 100% income-tax holiday for five years under the 2083 Finance Act (as reported).\n- Export services are zero-rated for VAT and input credit can be claimed.\n\n**Foreign platforms.** A 2% digital services tax applies to non-resident providers of B2C digital services whose annual Nepal turnover exceeds Rs 3 million.\n\n**Steps for a freelancer.**\n1. Obtain a PAN (individual or as a private firm).\n2. Receive payment through a bank account, PayPal-to-bank or other NRB-permitted channel; avoid crypto and hundi.\n3. Keep the bank's foreign-exchange advice and the client contract.\n4. File the annual return by mid-October, claiming the concessional rate.\n5. Register for VAT if turnover from domestic sales crosses the VAT threshold (verify).\n\n**Pitfalls.** Payments received in cash or crypto do not qualify and may breach foreign-exchange law. Remote workers who are employees of foreign companies (not contractors) should check whether they are 'exporting a service' or earning foreign employment income; take advice.",
+  "keywords": [
+   "freelancer tax",
+   "remote work",
+   "IT export",
+   "5% tax",
+   "foreign currency income",
+   "digital services tax"
+  ],
+  "sources": [
+   {
+    "title": "Niti Partners – Nepal IT business incentives 2026",
+    "url": "https://nitipartners.com/nepal-it-business-incentives-2026/"
+   },
+   {
+    "title": "Notary Nepal – Tax rate in Nepal 2082/83",
+    "url": "https://notarynepal.com/blog/tax-rate-in-nepal-2082-83"
+   },
+   {
+    "title": "Law Alpine – Budget 2082/83 tax changes in Nepal",
+    "url": "https://lawalpine.com/blog/budget-2082-83-tax-changes-in-nepal"
+   }
+  ],
+  "related": [
+   "income-tax-act-2002",
+   "how-income-tax-slabs-2082-83",
+   "how-crypto-ban-works",
+   "vat-act-1996"
+  ]
+ },
+ {
+  "id": "how-tds-withholding",
+  "title": "Withholding tax (TDS) in Nepal: who deducts, common rates and deposit deadlines",
+  "category": "procedure",
+  "period": "2002–present",
+  "year": 2002,
+  "summary": "Employers and businesses that pay salaries, service fees, rent, interest, dividends or contract payments must deduct tax at source (TDS) and deposit it with the Inland Revenue Department, typically within 25 days after the month of deduction. Rates are set in the Income Tax Act and changed by Finance Acts.",
+  "details": "**Governing law.** Income Tax Act 2058, Chapter 17 (withholding: ss.87–90), s.95A (tax on disposal of interests in resident entities), and the annual Finance Act.\n\n**Who must withhold.** Resident employers and resident persons conducting a business who make payments covered by the Act, including companies, firms, NGOs and government offices.\n\n**Common categories (verify current rates before relying on them).**\n| Payment | Section | Commonly applied rate |\n|---|---|---|\n| Salary | s.87 | per the individual slabs |\n| Service fees, commissions, royalties | s.88 | 15% general; 1.5% to VAT-registered recipients |\n| Rent (in specified cases) | s.88 | 10% |\n| Interest and dividends | s.88 | 5% on dividends; interest rates vary by recipient |\n| Contract payments above the threshold | s.89 | 1.5% |\n| Non-resident recipients | s.88/89 | e.g. 15% on consultancy, 10% rent, 5% dividends (practitioner table) |\n\nPractitioners note that when a company tenant pays rent to an individual landlord, rental tax is normally collected by the local government, while 10% TDS applies where the law specifies (check the landlord's status and the current IRD guidance).\n\n**Steps.**\n1. Compute tax at the time of payment (or accrual).\n2. Deposit through the IRD's online system or bank within 25 days after the end of the month of deduction.\n3. File the e-TDS return and give the payee a certificate so they can claim credit.\n4. Keep records for audit.\n\n**Final versus advance.** Some withholdings are final (e.g. dividends, certain interest to individuals, the 5% concessional freelancer rate), meaning no further tax; others are advance tax creditable in the annual return.\n\n**Pitfalls.** Failure to withhold makes the payer liable for the tax plus interest and penalties; the IRD frequently audits service-fee and rent TDS. Capital gains on unlisted shares are collected through the company under s.95A.",
+  "keywords": [
+   "TDS",
+   "withholding tax",
+   "service fee 15%",
+   "1.5%",
+   "rent tax",
+   "e-TDS",
+   "IRD"
+  ],
+  "sources": [
+   {
+    "title": "Law Alpine – House rent law in Nepal",
+    "url": "https://lawalpine.com/blog/house-rent-law-in-nepal"
+   },
+   {
+    "title": "Notary Nepal – Tax rate in Nepal 2082/83",
+    "url": "https://notarynepal.com/blog/tax-rate-in-nepal-2082-83"
+   },
+   {
+    "title": "Niti Partners – Taxation of mergers and acquisitions in Nepal (2026)",
+    "url": "https://nitipartners.com/taxation-of-mergers-and-acquisitions-in-nepal-2026/"
+   }
+  ],
+  "related": [
+   "income-tax-act-2002",
+   "source-ird",
+   "how-income-tax-slabs-2082-83",
+   "how-tax-freelancers-remote-workers",
+   "how-transfer-shares-private-company"
+  ]
+ },
+ {
+  "id": "how-import-customs-clearance",
+  "title": "Importing goods: customs clearance, valuation and the Customs Regulations 2083",
+  "category": "procedure",
+  "period": "2007–present",
+  "year": 2026,
+  "summary": "Importers file a declaration through the Department of Customs' electronic system, usually through a licensed customs agent, pay duty, excise and VAT at the border, and clear goods through risk-based channels. New Customs Regulations 2083, published in May 2026, replaced the 2064 rules and introduced authorised business persons, advance rulings and transaction-value-first valuation.",
+  "details": "**Governing law.** Customs Act 2064 (2007); Customs Regulations 2083 (replacing the 2064 Regulations, which had been amended 16 times); the annual Finance Act and Customs Tariff (HS-code rates); VAT Act 2052 and Excise Duty Act 2058; import licensing and quarantine laws for regulated goods.\n\n**Steps.**\n1. **Register** the business with PAN/VAT and, for regulated goods, obtain import permits or recommendations (Department of Commerce, plant or animal quarantine, Drug Administration, etc.), now routed through the National Single Window.\n2. **Arrange foreign exchange** through a bank: letter of credit, documents against payment, or advance payment within NRB limits.\n3. **Lodge the customs declaration** electronically with commercial invoice, packing list, bill of lading or airway bill, certificate of origin and permits; a licensed customs agent normally files.\n4. **Risk selection:** the system routes the consignment to red, yellow, blue or green channels; green passes without physical inspection.\n5. **Assessment and payment:** customs duty, excise and VAT are assessed and paid before release.\n6. **Release** and transport; keep records for post-clearance audit.\n\n**What the 2083 Regulations changed.** Legal recognition for the National Single Window and electronic systems; 'authorised business person' status for traders with three consecutive years of compliance and no outstanding dues, giving immediate clearance; advance rulings from the Director General on classification and origin; Trade Facilitation Committees with private-sector members; post-clearance audits for up to four years; valuation primarily on transaction value, with comparable-goods methods only where doubt exists; informant rewards for gold and silver seizures set at 10% each for informant and seizing party.\n\n**Personal baggage.** Travellers' duty-free allowances are set by the Finance Act and Department notices (a press release was issued in 2082/83): check customs.gov.np before travelling.\n\n**Pitfalls.** Under-invoicing triggers revaluation and penalties; misdeclared HS codes are a common audit finding; goods for exhibition or projects may qualify for temporary admission or exemptions only with prior approval.",
+  "keywords": [
+   "customs",
+   "import",
+   "Customs Regulations 2083",
+   "National Single Window",
+   "valuation",
+   "customs agent"
+  ],
+  "sources": [
+   {
+    "title": "Ratopati – Two-decade-old customs regulations repealed: what's new (May 2026)",
+    "url": "https://english.ratopati.com/story/62113/two-decade-old-customs-regulations-repealed-whats-new"
+   }
+  ],
+  "related": [
+   "vat-act-1996",
+   "how-tds-withholding",
+   "nepal-rastra-bank-regulator"
+  ]
+ },
+ {
+  "id": "how-choose-court-arbitration-mediation",
+  "title": "Court, arbitration or mediation: choosing how to resolve a commercial dispute",
+  "category": "procedure",
+  "period": "1999–present",
+  "year": 2025,
+  "summary": "For contract disputes Nepali parties can litigate in the District Court (with commercial benches in some courts), arbitrate under the Arbitration Act 2055, or mediate. The 2081 amendments added fast-track arbitration, narrowed challenges to 'public policy' and required District Courts to enforce fast-track awards within 15 days, making arbitration more attractive for business contracts.",
+  "details": "**Governing law.** National Civil Procedure Code 2074 (court litigation); Arbitration Act 2055 (1999) as amended by the 2081 business-environment Act; Mediation Act 2068; New York Convention (Nepal is a party, with reservations) for foreign awards; Contract Act 2056.\n\n**Comparing the options.**\n| | Court | Arbitration | Mediation |\n|---|---|---|---|\n| Who decides | Judge | Arbitrators the parties choose | The parties themselves |\n| Speed | Slow; appeals to High Court and Supreme Court | Faster; fast-track route since 2025 | Fastest if both cooperate |\n| Confidentiality | Public | Private | Private |\n| Enforcement | Court decree | District Court enforces the award | Settlement recorded by court or enforced as a contract |\n| Cost | Court fee by claim value | Arbitrator and institution fees | Low |\n\n**2081 amendments to arbitration.** Fast-track arbitration was introduced; 'public interest' was removed as a ground to set aside awards, leaving 'public policy'; District Courts must enforce fast-track awards within 15 days; a High Court set-aside application stops enforcement only if the High Court grants a stay for prima facie corruption or fraud, or irreparable harm.\n\n**Drafting a clause.** Name the seat (Kathmandu or abroad), the rules (e.g. NEPCA, ICC, SIAC or UNCITRAL), the number of arbitrators, the language and whether fast track applies. For small claims and continuing relationships add a mediation step first.\n\n**What the courts have said.**\n- Arbitrators must be appointed by mutual agreement in the contract or a separate agreement and under the law and procedure that agreement names; the arbitration clause is severable from the main contract (NKP 2075, Decision No. 10138).\n- UNCITRAL Rules do not apply automatically as national law; they bind only as contract terms, and parties can narrow them (NKP 2067, Decision No. 8437).\n\n**When to choose court.** Urgent injunctions, disputes with non-signatories, property title and family matters, criminal elements, or when the other side is likely to ignore an award and has assets only in Nepal (enforcement still runs through courts).",
+  "keywords": [
+   "arbitration",
+   "mediation",
+   "litigation",
+   "dispute resolution clause",
+   "fast-track arbitration",
+   "Arbitration Act 2055"
+  ],
+  "sources": [
+   {
+    "title": "Pradhan & Associates – Act to amend some Nepal Acts relating to improving economic and business environment 2081",
+    "url": "https://pradhanlaw.com/publications/act-to-amend-some-nepal-acts-relating-to-improving-economic-and-business-environment-and-enhancing-investment-2081-2025-ad"
+   },
+   {
+    "title": "Supreme Court of Nepal – home page (cause lists, e-portal, online filing)",
+    "url": "https://supremecourt.gov.np/"
+   },
+   {
+    "title": "NKP Decision No. 10138 – arbitrator appointment by agreement; severability",
+    "url": "https://nkp.gov.np/full_detail/9190"
+   },
+   {
+    "title": "NKP Decision No. 8437 – UNCITRAL Rules apply only by agreement",
+    "url": "https://nkp.gov.np/full_detail/3529"
+   }
+  ],
+  "related": [
+   "arbitration-act-1999",
+   "arbitration-and-mediation",
+   "commercial-benches",
+   "how-use-mediation",
+   "civil-case-procedure",
+   "contract-act-2000"
+  ]
+ }
+]

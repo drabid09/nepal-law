@@ -24,7 +24,7 @@
     ],
     "related": [
       "admin-mohan-laxmi-maske-reasoned-decision-2010",
-      "admin-bir-bahadur-raut-hearing-before-dismissal-2011",
+      "lab-hearing-before-dismissal-8663",
       "judicial-review-in-nepal"
     ]
   },
@@ -54,37 +54,40 @@
     ],
     "related": [
       "admin-maulakalika-hydropower-natural-justice-2016",
-      "admin-bir-bahadur-raut-hearing-before-dismissal-2011"
+      "lab-hearing-before-dismissal-8663"
     ]
   },
   {
-    "id": "admin-bir-bahadur-raut-hearing-before-dismissal-2011",
-    "title": "Decision No. 8663 (NKP 2068): Dismissal from police service – a decision taken without a hearing is no decision and is void",
+    "id": "const-om-prakash-aryal-lokman-karki-first-challenge-2014",
+    "title": "Decision No. 9390 (NKP 2072): First challenge to Lokman Singh Karki's CIAA appointment – an inquiry commission's report cannot by itself disqualify a person from public office",
     "category": "case",
-    "period": "2068 BS (2011 AD)",
-    "year": 2011,
-    "summary": "A police havaldar was dismissed for absenting himself from army jungle-warfare training. A five-judge full bench held that however serious the charge, a person must be heard before it is proved, and dismissal ordered in breach of natural justice and the prescribed procedure is void.",
-    "details": "**Citation:** NKP 2068, Vol. 53, No. 7, Decision No. 8663 (decided 2068/05/08 BS; Full bench (पूर्ण इजलास)).\n\n**Parties:** Bir Bahadur Raut Ahir v. Government of Nepal, Ministry of Home Affairs and others. The petitioner joined Nepal Police in 2047 BS and was promoted to havaldar. Posted from Bara, he was sent in 2060 BS to the Royal Nepal Army's jungle-warfare school; his absence from that training led to dismissal. The joint bench split and a larger full bench decided the writ (उत्प्रेषणयुक्त परमादेश).\n\n**Issue:** Can a disciplined-force employee be dismissed without being heard, when the authority claims he could not be traced?\n\n**Holding:**\n- Where a decision harms a person's rights, giving a hearing beforehand is mandatory and natural. A decision taken without a hearing \"cannot take the place of a decision\" and gains no legal validity.\n- A decision that ignores natural justice may properly be called a biased decision.\n- The police message showed the summons was not served because no security unit was present at the address, not because the petitioner could not be found. He could therefore not be treated as missing or unreachable.\n- Unauthorised absence from training by a police officer is serious, but even a person facing the gravest charge must be heard before it is proved.\n- Dismissal, the final and harshest penalty, requires strict, letter-by-letter compliance with the service rules. A decision taken in breach of natural justice or due process is void (शून्य) in law.\n\n**Significance:** A full-bench (पूर्ण इजलास) statement that natural justice applies fully within disciplined forces, and that defective service of notice cannot be excused by the authority's own logistical failures.",
+    "period": "2071 BS (2014 AD)",
+    "year": 2014,
+    "summary": "In the first writ against Lokman Singh Karki's appointment as CIAA Chief Commissioner, the petitioner relied mainly on the Rayamajhi Commission's finding that Karki, as Chief Secretary, had taken part in suppressing the 2006 People's Movement. The Court held that an inquiry commission's report does not itself affect anyone's legal status or establish guilt, and that disqualifying someone on that basis without any prosecution would violate the Constitution.",
+    "details": "**Citation:** NKP 2072, Vol. 57, No. 4, Decision No. 9390 (decided 2071/06/08 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Om Prakash Aryal v. Office of the President and others, including the Constitutional Council and Lokman Singh Karki. The writ sought certiorari, mandamus, prohibition and quo warranto (अधिकारपृच्छा) against the Constitutional Council's recommendation and Karki's appointment. Karki was a former Chief Secretary whom the Rayamajhi High-Level Inquiry Commission had named in connection with the 2006 crackdown.\n\n**Bench:** Joint bench: Justices Gopal Parajuli and Om Prakash Mishra.\n\n**Holding (headnotes):**\n- An inquiry commission's decision or report does not directly affect anyone's rights or status. A commission cannot itself find anyone guilty. An accusation must be proved through judicial process.\n- The report had not even been made public, let alone formally acted on.\n- Where no prosecution has been brought before any competent judicial body, disqualifying a person from public office on the strength of an inquiry report would violate the Constitution.\n- Bringing a charge and proving it by judicial process are entirely different things. Only proof of an offence determines liability and creates disqualification.\n\n**Outcome:** On this ground the challenge failed, and Karki remained in office. The headnotes reflect the Court's rejection of the commission-report argument. Check the full text for how the other grounds were treated.\n\n**Significance and sequel:** The decision follows the special bench's 2007 ruling (Decision No. 7866) that the CA Election Act could not disqualify candidates on the basis of the same commission's report. Critics saw it as entrenching impunity for the 2006 repression. In 2017 a full bench, on a fresh petition by the same advocate (Decision No. 9710), quashed Karki's appointment on different grounds: lack of the required experience and of high moral character. Read together, the cases show that eligibility for constitutional office is justiciable, but that unproven accusations are not a ground of disqualification.",
     "keywords": [
-      "police",
-      "dismissal",
-      "natural justice",
-      "service of notice",
-      "disciplined forces",
-      "प्रहरी",
-      "बर्खास्त",
-      "प्राकृतिक न्याय",
-      "शून्य"
+      "Lokman Singh Karki",
+      "CIAA",
+      "Rayamajhi Commission",
+      "inquiry commission",
+      "quo warranto",
+      "presumption of innocence",
+      "constitutional appointments",
+      "जाँचबुझ आयोग",
+      "अधिकारपृच्छा",
+      "अख्तियार दुरुपयोग अनुसन्धान आयोग"
     ],
     "sources": [
       {
-        "title": "Nepal Kanoon Patrika – Decision No. 8663 (official full text, Nepali)",
-        "url": "https://nkp.gov.np/full_detail/738"
+        "title": "Nepal Kanoon Patrika – Decision No. 9390 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8433"
       }
     ],
     "related": [
-      "admin-mohan-laxmi-maske-reasoned-decision-2010",
-      "admin-maulakalika-hydropower-natural-justice-2016"
+      "const-om-prakash-aryal-lokman-karki-2017",
+      "const-kamlesh-dwivedi-ca-election-act-19-chha-2007",
+      "ciaa",
+      "constitutional-council"
     ]
   },
   {
@@ -644,7 +647,7 @@
     ],
     "related": [
       "admin-civil-service-ordinance-lapse-2008",
-      "const-madhav-basnet-fm-radio-news-2001",
+      "media-fm-radio-news-conditions-2001",
       "era-multiparty-constitutional-monarchy-1990-2006"
     ]
   },
@@ -710,69 +713,7 @@
     "related": [
       "source-election-commission",
       "directive-orders-mandamus-legislation",
-      "const-kalpit-parajuli-hate-speech-2017"
-    ]
-  },
-  {
-    "id": "const-kalpit-parajuli-hate-speech-2017",
-    "title": "Decision No. 9878 (NKP 2074): Hate speech by public office-holders – free expression carries responsibility; hate speech may be restricted by law, but restrictions must be proportionate to their aim",
-    "category": "case",
-    "period": "2074 BS (2017 AD)",
-    "year": 2017,
-    "summary": "Lawyers asked the Court to order a dedicated law against hate speech, especially by public office-holders. The Court held that expression is not absolute and that speech inciting hatred on grounds of caste, religion, language, gender, identity or region must be restrained by law. It found existing laws broadly adequate, dismissed the mandamus, and issued a directive to review and update them.",
-    "details": "**Citation:** NKP 2074, Vol. 59, No. 9, Decision No. 9878 (decided 2074/01/06 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Kalpit Parajuli and others v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others (Writ No. 072-WO-0394). The petition, under Articles 46 and 133(2)–(3) of the 2015 Constitution, argued that public office-holders' hate speech was spreading contempt and that no specific law addressed it.\n\n**Bench:** Joint bench: Justice Sapana Pradhan Malla (author), with Justice Sarada Prasad Ghimire concurring.\n\n**Holding (headnotes):**\n- Freedom of expression guaranteed by law and the Constitution is not absolute and comes with responsibility. It must be exercised without harming any person or community or injuring others' self-respect, especially in a multi-ethnic, multilingual and multi-religious society.\n- No freedom, including expression, can compromise pluralism, tolerance, peace and non-discrimination.\n- Expression that incites hatred on the basis of caste, religion, language, gender, identity or region must be reasonably restricted, by law.\n- Any restriction must have a rational nexus with its objective and cannot go beyond it.\n\n**Operative order (confirmed from the full text):** The prayer for a mandamus to enact a new law was dismissed (रिट निवेदन खारेज). Existing statutes, including the Public Offences Act, Defamation Act, Electronic Transactions Act and Political Parties Act, were held to address hate speech sufficiently. A directive order required the respondents to study the adequacy of current law in light of international practice and to amend and update it.\n\n**Significance:** This is the leading Nepali statement on the limits of expression under Article 17(2)(a) and its provisos. The Muluki Criminal Code 2074, which came into force the following year, strengthened offences on hostility between castes and communities. Critics warn that vague \"hate speech\" standards can be turned against dissent, which is why the Court's proportionality caveat matters.",
-    "keywords": [
-      "hate speech",
-      "freedom of expression",
-      "proportionality",
-      "public office-holders",
-      "directive order",
-      "घृणाजन्य अभिव्यक्ति",
-      "अभिव्यक्तिको स्वतन्त्रता",
-      "उचित बन्देज"
-    ],
-    "sources": [
-      {
-        "title": "Nepal Kanoon Patrika – Decision No. 9878 (official full text, Nepali)",
-        "url": "https://nkp.gov.np/full_detail/8929"
-      }
-    ],
-    "related": [
-      "const-bikash-lakai-khadka-right-to-reject-2014",
-      "const-madhav-basnet-fm-radio-news-2001",
-      "constitution-2015-fundamental-rights"
-    ]
-  },
-  {
-    "id": "const-madhav-basnet-fm-radio-news-2001",
-    "title": "Decision No. 7018 (NKP 2058): Ministry conditions on FM radio news – listeners' right to information and free expression bars ministerial control over independent radio news",
-    "category": "case",
-    "period": "2058 BS (2001 AD)",
-    "year": 2001,
-    "summary": "The Ministry of Information and Communication imposed conditions on FM radio stations: ministry-approved programme boards, advance submission of programmes, and a ban on independently gathered news. A special bench quashed those conditions as unreasonable restrictions on freedom of expression and the right to information. It left the underlying broadcasting rules in place.",
-    "details": "**Citation:** NKP 2058, Vol. 43, No. 7, Decision No. 7018 (decided 2058/04/11 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Advocate Madhav Kumar Basnet and others v. His Majesty's Government, Ministry of Information and Communication, and others. By decisions of 2057/9/18 and 2057/10/2 BS, the Ministry imposed four conditions on FM operators:\n- a programme board including a ministry representative, without whose consent nothing could air\n- programme details filed a week in advance, with ministry power to stop programmes\n- informational programmes limited to fields such as education, health and agriculture\n- no independently gathered national or international news; only material from official or government media\n\n**Bench:** Special bench: Justices Laxman Prasad Aryal, Kedar Nath Upadhyay and Top Bahadur Singh.\n\n**Holding (headnotes):**\n- Through mass media like radio, the public exercises free expression and the right to information on matters of public importance. Broadcasting must prioritise listeners' interests, and listeners have rights too.\n- Freedom of expression \"cannot function in a vacuum\". Citizens must be able to exchange views freely and receive information through free and impartial media.\n- The constitutional freedoms include every citizen's right to broadcast views by radio and to receive information and others' views by radio.\n- Section 7 of the National Broadcasting Act 2049 lets the government restrict particular programmes in the national interest only by Gazette notice, for at most six months at a time. Ministry-level conditions do not satisfy this.\n- Section 11 sets broadcasting priorities, including national and international affairs.\n\n**Operative order (confirmed from the full text):** The conditions were quashed by certiorari (\"बदर हुने ठहर्छ\"). Rules 8(ञ) and 9(झ) of the National Broadcasting Rules 2052 were not struck down.\n\n**Significance:** This decision secured independent FM news, a pillar of Nepal's community-radio movement. Its gains were tested again when the royal government banned FM news in 2005.",
-    "keywords": [
-      "FM radio",
-      "broadcasting",
-      "freedom of expression",
-      "right to information",
-      "certiorari",
-      "press freedom",
-      "रेडियो",
-      "सूचनाको हक",
-      "अभिव्यक्तिको स्वतन्त्रता",
-      "राष्ट्रिय प्रसारण ऐन"
-    ],
-    "sources": [
-      {
-        "title": "Nepal Kanoon Patrika – Decision No. 7018 (official full text, Nepali)",
-        "url": "https://nkp.gov.np/full_detail/1570"
-      }
-    ],
-    "related": [
-      "const-rabi-raj-bhandari-media-ordinance-2006",
-      "const-kalpit-parajuli-hate-speech-2017",
-      "right-to-information-act-2007"
+      "media-hate-speech-kalpit-parajuli-2017"
     ]
   },
   {
@@ -929,6 +870,824 @@
       "contempt-of-court-nepal",
       "house-dissolution-feb-2021",
       "const-govinda-kc-contempt-2020"
+    ]
+  },
+  {
+    "id": "admin-tu-answer-sheet-right-to-information-2011",
+    "title": "Decision No. 8594 (NKP 2068): Examinee's access to own answer sheet – a citizen has a right to information about themselves; a university must give an examinee a copy of their answer sheet",
+    "category": "case",
+    "period": "2068 BS (2011 AD)",
+    "year": 2011,
+    "summary": "The National Information Commission ordered Tribhuvan University to give a student a certified copy of his own answer sheets. TU challenged the order. The Court upheld the Commission, holding that citizens have a right to know about their own affairs, and issued a mandamus setting conditions for providing answer-sheet copies.",
+    "details": "**Citation:** NKP 2068, Vol. 53, No. 4, Decision No. 8594 (decided 2068/02/04 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Prof. Dr. Bhim Raj Adhikari, Registrar of Tribhuvan University and chair of its Central Examination Committee, v. National Information Commission and others. On 29 Shrawan 2066 (2009), the Commission ordered TU to give examinee Vijay Aryal certified copies of his BBS first-year answer sheets in Business Statistics and English. It held that they were not exempt under section 3(3) of the Right to Information Act 2064, and that section 30(2) entitles a person to information about themselves. TU sought certiorari and prohibition.\n\n**Bench:** Joint bench: Justices Balram K.C. and Awadhesh Kumar Yadav.\n\n**Holding (headnotes):**\n- In a democracy, people are entitled to know about every government action uncensored, as it is. Government learns of the people's response only through their informed opinions, so the public must be well informed.\n- TU's own rules give every examinee the right to retotalling. Every citizen has a constitutional right to seek information about their own matters (Article 27 of the Interim Constitution 2063).\n\n**Operative order (confirmed from the full text):** The Commission's order was not quashed. The Court issued a mandamus (परमादेश) requiring TU to provide answer-sheet copies on these conditions:\n- only the examinee, on their own admission card, may request their own sheet\n- TU sets fees and timelines\n- examiners' identities stay confidential\n- retotalling follows TU rules, and no external re-evaluation is allowed\n\n**Significance:** This is one of the first Supreme Court decisions enforcing the RTI Act 2064 against a public university. It established that examination records are not secret per se. Universities and the boards running school-leaving exams have since faced recurrent RTI requests for answer scripts.",
+    "keywords": [
+      "right to information",
+      "National Information Commission",
+      "Tribhuvan University",
+      "answer sheet",
+      "examination",
+      "mandamus",
+      "सूचनाको हक",
+      "राष्ट्रिय सूचना आयोग",
+      "उत्तरपुस्तिका"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8594 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/163"
+      }
+    ],
+    "related": [
+      "right-to-information-act-2007",
+      "admin-arti-secret-classification-2015",
+      "media-fm-radio-news-conditions-2001"
+    ]
+  },
+  {
+    "id": "admin-arti-secret-classification-2015",
+    "title": "Decision No. 9521 (NKP 2073): Government classification of information as secret – the right to information is regulated by law, but secrecy classifications must name the statutory ground and duration or they fall",
+    "category": "case",
+    "period": "2072 BS (2015 AD)",
+    "year": 2015,
+    "summary": "A right-to-information NGO challenged a Chief Secretary-led committee's 2011 decision classifying categories of public information as secret, and section 31 of the RTI Act. The special bench upheld section 31, which penalises misuse of information. It quashed the classification because it named neither the statutory exemption relied on nor the secrecy period, and ordered reclassification.",
+    "details": "**Citation:** NKP 2073, Vol. 58, No. 1, Decision No. 9521 (decided 2072/05/24 BS; Special bench (विशेष इजलास)).\n\n**Parties:** ARTI, the right-to-information organisation, through its chair Dr. Ram Krishna Timalsena, and others v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others (Case No. 068-WS-0043). The classification committee under section 27 of the Right to Information Act 2064, chaired by the Chief Secretary, decided on 2068/8/26 to classify categories of information as secret, effective 2068/10/1. The petitioners also sought to strike down section 31(1)–(2), which bars misuse of information obtained under the Act.\n\n**Bench:** Special bench (विशेष इजलास): Justices Girish Chandra Lal, Deepak Raj Joshee and Govinda Kumar Upadhyay.\n\n**Holding (headnotes):**\n- The right to information in Article 27 is not absolute. It is exercised as the law specifies, and public information must be used properly, not misused or used arbitrarily.\n- Section 31's purpose is to prevent misuse; it places no restriction on proper use. It does not conflict with the Interim Constitution 2063, so the prayer to void it fails.\n- Information may be classified secret only where one of the grounds in section 3(3)(a)–(e) exists. The committee must state which clause applies.\n- The committee's composition under section 27(1)(b)–(c) and its reasoning were not shown to comply with the Act.\n\n**Operative order (confirmed from the full text):** The 2068/8/26 decision and the implementing letter of 2068/10/1 were quashed by certiorari. A mandamus required reclassification under section 27(2)–(7), naming the section 3(3) clause and the duration for each item. Until then, information outside section 3(3)(a)–(e) must be provided on request.\n\n**Significance:** This is the leading decision limiting blanket secrecy under the RTI Act. Press reports at the time described the quashed list as covering about 140 categories of information.",
+    "keywords": [
+      "right to information",
+      "classification",
+      "secrecy",
+      "RTI Act 2064",
+      "section 3(3)",
+      "certiorari",
+      "सूचनाको हक",
+      "गोप्य",
+      "वर्गीकरण",
+      "सूचनाको हकसम्बन्धी ऐन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9521 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8564"
+      }
+    ],
+    "related": [
+      "right-to-information-act-2007",
+      "admin-tu-answer-sheet-right-to-information-2011"
+    ]
+  },
+  {
+    "id": "const-chandrakanta-gyawali-periodic-elections-2017",
+    "title": "Decision No. 9840 (NKP 2074): Holding the first elections under the 2015 Constitution – periodic elections are the basic condition of democracy; the state must enact the laws needed to complete the federal legislature",
+    "category": "case",
+    "period": "2074 BS (2017 AD)",
+    "year": 2017,
+    "summary": "Petitioners sought orders to ensure that local, provincial and federal elections were held by the Constitution's transitional deadline. The Court held that democracy without periodic elections is 'like a fish without water'. Since elections were already underway or scheduled, it confined its mandamus to the outstanding laws for the National Assembly and the presidential and vice-presidential elections.",
+    "details": "**Citation:** NKP 2074, Vol. 59, No. 7, Decision No. 9840 (decided 2074/05/19 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Dr. Chandrakanta Gyawali and others v. Prime Minister, Office of the Prime Minister and Council of Ministers, and others. Under Article 296 and the transitional provisions of the 2015 Constitution, elections for all three tiers had to be completed by Magh 7, 2074 (January 2018). The petitioners, under Articles 46 and 133(2)–(3), asked for mandamus to hold the elections on time and to enact enabling laws and set up the commissions involved.\n\n**Bench:** Joint bench: Justices Deepak Raj Joshee and Hari Krishna Karki.\n\n**Holding (headnotes):**\n- Periodic elections are the basic condition and character of democracy. \"Democracy without elections is like a fish without water.\" Elections are also a matter of citizens' rights and fundamental human rights.\n- Democracy means government accountable to the people through periodic elections, which are an unavoidable condition.\n- Citizens' confidence that elected representatives will address their expectations of peace, development and prosperity is their legitimate expectation (वैध अपेक्षा).\n- The House and provincial election bills were before Parliament and dates had been announced, so the Election Commission needed adequate time.\n- Under Article 83, the federal legislature consists of the House of Representatives and the National Assembly. The National Assembly is necessary for the legislature to be complete.\n\n**Operative order (confirmed from the full text):** A mandamus required the government to draft, table and promptly enact the National Assembly Member Election bill and the President and Vice-President Election bill. Other prayers were not granted: local elections were underway, House and provincial dates were announced, and the federal-commission request had become unnecessary.\n\n**Aftermath:** The House and provincial elections took place in November–December 2017 and the National Assembly was constituted in early 2018.",
+    "keywords": [
+      "periodic elections",
+      "democracy",
+      "National Assembly",
+      "mandamus",
+      "transition",
+      "legitimate expectation",
+      "आवधिक निर्वाचन",
+      "राष्ट्रिय सभा",
+      "परमादेश",
+      "वैध अपेक्षा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9840 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8891"
+      }
+    ],
+    "related": [
+      "source-election-commission",
+      "const-prem-chandra-rai-overseas-voting-2018",
+      "constitution-2015-federal-structure"
+    ]
+  },
+  {
+    "id": "const-prem-chandra-rai-overseas-voting-2018",
+    "title": "Decision No. 10039 (NKP 2075): Voting rights of Nepalis abroad – denying migrant workers abroad any means to vote offends the right to vote and equality",
+    "category": "case",
+    "period": "2074 BS (2018 AD)",
+    "year": 2018,
+    "summary": "A legal NGO sought arrangements for Nepali citizens working abroad to vote. The Court held that the constitutional right to vote includes the opportunity to vote. Excluding citizens abroad for foreign employment, while the state benefits from their remittances, violates equality and risks their political marginalisation. It ordered the government to make arrangements.",
+    "details": "**Citation:** NKP 2075, Vol. 60, No. 6, Decision No. 10039 (decided 2074/12/07 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Prem Chandra Rai, Executive Director of the Law and Policy Forum for Social Justice (LAPSOJ), v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others. The petition sought arrangements, such as out-of-country voting, for the millions of Nepalis abroad, mostly migrant workers, who were effectively disenfranchised because voting required presence at a home polling station.\n\n**Bench:** Joint bench: Justices Sapana Pradhan Malla and Purushottam Bhandari.\n\n**Holding (headnotes):**\n- Democracy runs on popular consent, and elections are how citizens express their will, both on who represents them and on what laws and policies are made.\n- The Constitution guarantees citizens the right to vote at all three tiers. This right must not be devalued, and it includes the opportunity to vote.\n- Giving citizens at home the opportunity while denying it to those abroad for employment is contrary to equality.\n- The state benefits from migrants' remittances, so denying them the vote because they are abroad is not just.\n- Because the economy failed to create jobs, people emigrated. Denying them the vote risks political marginalisation, and an election that excludes a large share of the population is incomplete.\n\n**Order:** The Court ordered the government to make the legal and practical arrangements for citizens abroad to exercise their right to vote. Readers should confirm the exact form of the order (directive or mandamus) in the full text.\n\n**Aftermath and critique:** Implementation has been slow. Out-of-country voting was not available in the 2022 general election, and overseas voting has stayed on the reform agenda, including that of the 2026 constitutional-amendment task force. The case is frequently cited to illustrate the enforcement gap of Nepali directive and mandamus orders.",
+    "keywords": [
+      "out-of-country voting",
+      "migrant workers",
+      "right to vote",
+      "equality",
+      "remittances",
+      "elections",
+      "मतदानको अधिकार",
+      "वैदेशिक रोजगार",
+      "प्रवासी मतदान"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10039 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/9091"
+      }
+    ],
+    "related": [
+      "const-chandrakanta-gyawali-periodic-elections-2017",
+      "constitutional-amendment-taskforce-2026",
+      "source-election-commission",
+      "const-bikash-lakai-khadka-right-to-reject-2014"
+    ]
+  },
+  {
+    "id": "const-cp-mainali-anti-defection-2012",
+    "title": "Decision No. 8745 (NKP 2069): Anti-defection law and the Constituent Assembly – the Constitution leaves it to the legislature to define what counts as defection",
+    "category": "case",
+    "period": "2068 BS (2012 AD)",
+    "year": 2012,
+    "summary": "The CPN (Marxist-Leninist) general secretary challenged the Political Party Defection Act's provision on when leaving a party is not defection, after a dispute over the party's proportional-representation CA members. The special bench held that Article 67(d) of the Interim Constitution left it to law to define defection. The statutory provision did not conflict with the Constitution merely because it imposed conditions the Constitution did not itself mention.",
+    "details": "**Citation:** NKP 2069, Vol. 54, No. 1, Decision No. 8745 (decided 2068/09/07 BS; Special bench (विशेष इजलास)).\n\n**Parties:** C.P. (Chandra Prakash) Mainali, General Secretary of the CPN (Marxist-Leninist) and leader of its Constituent Assembly party, v. Subas Chandra Nembang, Chair of the Constituent Assembly and Speaker of the Legislature-Parliament, and others. In the 2008 CA election the party won eight seats through the proportional list, and the Election Commission declared those members elected on 2065/1/26. A dispute then arose over members leaving or splitting from the party, and over whether their seats fell vacant.\n\n**Bench:** Special bench (विशेष इजलास): Justices Kalyan Shrestha, Prem Sharma and Tark Raj Bhatt.\n\n**Holding (headnotes):**\n- Article 67(d) of the Interim Constitution 2063 provides that a CA member's seat falls vacant if the member is found, as provided by law, to have defected. The Constitution thereby delegates to the legislature the power to decide what does and does not count as defection.\n- Section 5(1)(d) of the Political Party Defection Act 2054 cannot be said to conflict with Article 67(d) merely because it sets conditions or limits the Article does not spell out.\n\n**Outcome:** The headnotes indicate that the constitutional challenge failed. The published headnotes do not record what happened to the individual members' seats.\n\n**Significance:** The Court has generally deferred to Parliament on the design of anti-defection rules. The issue returned under the 2015 Constitution, through repeated amendments to the Political Parties Act 2073 lowering the split threshold (notably the 2021 ordinance), which were criticised as tailored to particular party splits.\n\n**Note:** The headnotes are short (two paragraphs).",
+    "keywords": [
+      "anti-defection",
+      "floor crossing",
+      "political parties",
+      "Constituent Assembly",
+      "proportional representation",
+      "delegated legislation",
+      "दल त्याग",
+      "दल त्याग ऐन",
+      "संविधानसभा सदस्यता"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8745 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/219"
+      }
+    ],
+    "related": [
+      "constituent-assembly-i-2008-2012",
+      "inclusion-and-proportional-representation",
+      "how-a-bill-becomes-law"
+    ]
+  },
+  {
+    "id": "admin-nawaraj-silwal-igp-appointment-2017",
+    "title": "Decision No. 9723 (NKP 2073): Appointment of the Inspector General of Police – the government's power to choose a security chief is not absolute; seniority, recorded performance and reasons are reviewable",
+    "category": "case",
+    "period": "2073 BS (2017 AD)",
+    "year": 2017,
+    "summary": "The Cabinet appointed DIG Jaya Bahadur Chand as Inspector General of Police over more senior and better-rated officers. A larger full bench quashed the appointment. It held that the government's discretion under the Police Regulations is bounded by seniority, documented performance, legitimate expectation and the duty to record reasons. It ordered the government to appoint the most meritorious serving DIG.",
+    "details": "**Citation:** NKP 2073, Vol. 58, No. 12, Decision No. 9723 (decided 2073/12/08 BS; Larger full bench (बृहत् पूर्ण इजलास)).\n\n**Parties:** DIG Nawaraj Silwal, then at the Central Investigation Bureau, v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others. A connected public-interest petition was filed by Advocate Kapil Dev Dhakal, alleging that people outside the law had interfered in the Cabinet's choice. The Cabinet appointed Chand by decision of 2073/11/1 (February 2017).\n\n**Bench:** Larger full bench (बृहत् पूर्ण इजलास): Justices Hari Krishna Karki, Ishwar Prasad Khatiwada, Anand Mohan Bhattarai and Anil Kumar Sinha.\n\n**Holding (headnotes):**\n- The IGP is promoted from among Additional IGPs or, if there are none, from DIGs. The relevant factors include seniority and performance evaluation.\n- Rule 41 of the Police Regulations 2071 says the post goes to the candidate the government \"considers suitable\". Under separation of powers, appointing security chiefs is primarily an executive function.\n- But promotion also engages candidates' rights and legitimate expectation (वैध अपेक्षा), together with good governance, the rule of law and accountable, limited government.\n- The Regulations aim at leadership by the \"most qualified\", not merely a \"qualified\", person. The power to appoint is not absolute or unquestionable.\n- Government decisions contrary to legal conditions and procedure are naturally subject to judicial review. Remedying procedurally flawed decisions is the Court's ordinary work.\n\n**Operative order (confirmed from the full text):** The 2073/11/1 decision was quashed by certiorari. A mandamus required appointment of the most meritorious serving DIG, measured by the highest average performance score over the last four fiscal years, with reasons recorded. The Court found Silwal senior and first on that measure but left the appointment to the government.\n\n**Aftermath:** The government then appointed a different officer, Prakash Aryal, rather than Silwal. Silwal later entered politics. Critics saw the judgment as judicial micro-management of security appointments; supporters saw it as a check on politicised selection.",
+    "keywords": [
+      "Inspector General of Police",
+      "appointment",
+      "promotion",
+      "legitimate expectation",
+      "discretion",
+      "certiorari",
+      "प्रहरी महानिरीक्षक",
+      "बढुवा",
+      "वैध अपेक्षा",
+      "स्वविवेक"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9723 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8819"
+      }
+    ],
+    "related": [
+      "const-om-prakash-aryal-lokman-karki-2017",
+      "admin-mohan-laxmi-maske-reasoned-decision-2010",
+      "judicial-review-in-nepal"
+    ]
+  },
+  {
+    "id": "const-sunil-babu-pant-citizenship-gender-other-2017",
+    "title": "Decision No. 9875 (NKP 2074): Citizenship certificates reflecting gender identity – gender identity is a matter of personal self-determination; citizenship records must be amendable to 'other'",
+    "category": "case",
+    "period": "2073 BS (2017 AD)",
+    "year": 2017,
+    "summary": "LGBTI petitioners whose requests to amend their citizenship certificates had gone unanswered sought mandamus. The Court held that living with dignity in one's own identity is a basic human right and that gender identity rests on self-perception, not biological sex. It ordered that their certificates, and documents that follow them, be amended to 'other', and directed legal reform to prevent discrimination.",
+    "details": "**Citation:** NKP 2074, Vol. 59, No. 9, Decision No. 9875 (decided 2073/10/10 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Sunil Babu Pant, founder-president of the Blue Diamond Society (नील हीरा समाज) and former Constituent Assembly member, and others, including Yam Bahadur Rana Anik, v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others. Anik had applied to the Rupandehi District Administration Office for an amended citizenship copy reflecting his gender identity, without result. Under the 2007 *Sunil Babu Pant* judgment and the Directive of 2069 BS, citizenship with \"other\" in the sex column was available on first issue, but amendment of existing certificates was not provided for.\n\n**Bench:** Joint bench: Justices Deepak Kumar Karki and Hari Krishna Karki.\n\n**Holding (headnotes):**\n- Living with self-respect in one's identity is a basic human right, including for people of diverse gender identity and sexual orientation.\n- Acquiring a gender identity according to one's self-perception (स्वअनुभूति) belongs to personal self-determination. It is not for others, society, the state or the law to fix by biological sex.\n- The Constitution, the Citizenship Act 2063, its Rules and the 2069 Directive recognise a third gender.\n- Forcing gender minorities to carry identity documents contrary to their identity injures dignity and pushes them into a fearful, invisible life.\n- Because people may realise or express their gender identity later in life, the right to amend a citizenship certificate issued on the basis of physical sex must be secured by law.\n\n**Operative order (confirmed from the full text):** A mandamus allowed the petitioners to amend their certificates to \"other\" (अन्य), with educational and other documents to follow. Directive orders required legal amendments, a separate record to prevent misuse, and inter-agency coordination against discrimination.\n\n**Significance:** This decision is the citizenship-records counterpart of the 2007 *Pant* ruling. It was later extended by *Rukshana Kapali* (2023/2024), which recognised binary self-identification (\"female\" or \"male\") without medical proof.",
+    "keywords": [
+      "citizenship",
+      "gender identity",
+      "third gender",
+      "self-determination",
+      "LGBTI",
+      "mandamus",
+      "नागरिकता",
+      "लैङ्गिक पहिचान",
+      "तेस्रो लिङ्गी",
+      "अन्य"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9875 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8926"
+      }
+    ],
+    "related": [
+      "sunil-babu-pant-2007",
+      "rukshana-kapali-gender-recognition-2023",
+      "citizenship-act-2006"
+    ]
+  },
+  {
+    "id": "const-bal-krishna-neupane-citizenship-teams-2001",
+    "title": "Decision No. 7019 (NKP 2058): Citizenship distribution teams in the Terai (1997) – a power the statute vests in the CDO cannot be re-delegated by a general law or an executive directive",
+    "category": "case",
+    "period": "2058 BS (2001 AD)",
+    "year": 2001,
+    "summary": "In 1997, government teams issued over 34,000 citizenship certificates in a few weeks across 20 Terai and inner-Madhesh districts under an executive work directive. A special bench held that the Citizenship Act 2020 vests the power in the Chief District Officer. That power could not be re-delegated to team officers outside his command under the general Local Administration Act, and the power to grant marital naturalised citizenship was expressly non-delegable. Certificates so issued lacked legal recognition.",
+    "details": "**Citation:** NKP 2058, Vol. 43, No. 7, Decision No. 7019 (decided 2058/04/08 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Advocate Bal Krishna Neupane v. His Majesty's Government, Council of Ministers Secretariat, and others. A notice in *Gorkhapatra* of 2054/1/31 by a one-member Citizenship Monitoring and Evaluation Committee reported that teams sent to 20 districts of the Terai and inner Madhesh had distributed citizenship to 34,090 people in two or three weeks. They acted under the Citizenship Distribution Team Work Directive 2053.\n\n**Bench:** Special bench: Justices Laxman Prasad Aryal, Govinda Bahadur Shrestha and Kedar Prasad Giri.\n\n**Holding (headnotes):**\n- The Nepal Citizenship Act 2020 and Rules 2049 expressly give the Chief District Officer power to issue citizenship. Whether he may delegate it must be found in that Act and those Rules themselves.\n- A power conferred by a special law such as the Citizenship Act cannot be re-delegated under a general law such as the Local Administration Act 2028 to team officers not under the CDO's command.\n- The legislature made the power to grant marital naturalised citizenship to foreign women married to Nepali men expressly non-delegable. The Home Ministry could not delegate it.\n- Delegating the power to issue citizenship to teams led by officers other than those authorised by law, under the disputed directive, was plainly unlawful.\n\n**Operative order (from the full text):** The Court held that the directive was inconsistent with the Constitution and law, and that certificates issued under it could not acquire legal recognition. It did not order individual cancellations. A mandamus required the government to issue citizenship in future only within the constitutional and legal framework. The NKP text is partly garbled; check the precise wording.\n\n**Significance and critique:** This is a leading delegated-power decision (प्रत्यायोजित अधिकार). Politically it was explosive: Madhesi groups saw it as casting doubt on tens of thousands of Terai residents' citizenship. Citizenship by birth was later addressed by the 2006 Citizenship Act and its mass-distribution drive.",
+    "keywords": [
+      "citizenship",
+      "delegation",
+      "Chief District Officer",
+      "Terai",
+      "Madhesh",
+      "naturalisation",
+      "नागरिकता",
+      "प्रत्यायोजन",
+      "प्रमुख जिल्ला अधिकारी",
+      "नागरिकता वितरण टोली"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7019 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/1574"
+      }
+    ],
+    "related": [
+      "citizenship-act-2006",
+      "citizenship-by-descent-and-gender-discrimination",
+      "promulgation-2015-and-madhesh-protests",
+      "admin-delegated-legislation-limits"
+    ]
+  },
+  {
+    "id": "const-ramesh-nath-pandey-preventive-detention-2006",
+    "title": "Decision No. 7645 (NKP 2063): Preventive detention of the royal government's foreign minister – detention orders that merely recite the statute in omnibus language are unlawful; specific, sufficient grounds are required",
+    "category": "case",
+    "period": "2063 BS (2006 AD)",
+    "year": 2006,
+    "summary": "After the April 2006 People's Movement, the restored government detained Ramesh Nath Pandey, foreign minister in King Gyanendra's cabinet, under the Public Security Act. A five-judge larger full bench ordered his release. Detention orders must rest on specific, adequate grounds and the detaining authority's own reasoned satisfaction. Lumping 'sovereignty, integrity or public peace and order' together in an omnibus order will not do.",
+    "details": "**Citation:** NKP 2063, Vol. 48, No. 2, Decision No. 7645 (decided 2063/02/21 BS; Larger full bench (बृहत् पूर्ण इजलास)).\n\n**Parties:** Tika Ram Adhikari, on behalf of Ramesh Nath Pandey (62), then detained at Pahara Gan, Tripureshwor, v. Office of the Prime Minister and Council of Ministers and others. Pandey, a long-time journalist, former National Assembly member and foreign minister in the King-chaired cabinet, was detained on 2063/1/29 (May 2006) under the Public Security Act 2046. The petitioner said Pandey had been sitting at home with no political activity.\n\n**Bench:** Larger full bench (बृहत् पूर्ण इजलास): Chief Justice Dilip Kumar Poudel and Justices Min Bahadur Rayamajhi, Ram Nagina Singh, Anup Raj Sharma and Khil Raj Regmi.\n\n**Holding (headnotes):**\n- The constitutional and statutory rules on preventive detention (निवारक नजरबन्द), and the Court's precedents, remain unchanged. The 2063/1/11 royal proclamation and the changed political situation do not alter how they apply.\n- Merely quoting the statutory phrase in a detention order is not enough. The grounds and reasons relied on must be shown to be proper and sufficient.\n- Detention requires, among other things, the local authority's own conclusion that there are proper and sufficient grounds to prevent the person from acts likely to immediately disturb sovereignty, integrity or public peace and order.\n- \"Sovereignty\", \"integrity\" and \"peace and order\" denote distinct situations. Detention cannot rest on omnibus language combining them.\n\n**Operative order (confirmed from the full text):** Habeas corpus was issued and Pandey was ordered released. The 2063/1/29 detention order and warrant were held unlawful.\n\n**Significance:** This is a leading modern preventive-detention ruling. It was notable because the Court applied the same safeguards to an official of the fallen royal regime as it had to opponents of that regime. It is cited for the requirement of specific grounds and independent satisfaction.",
+    "keywords": [
+      "preventive detention",
+      "habeas corpus",
+      "Public Security Act",
+      "2006 People's Movement",
+      "royal government",
+      "निवारक नजरबन्द",
+      "बन्दीप्रत्यक्षीकरण",
+      "सार्वजनिक सुरक्षा ऐन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7645 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/3136"
+      }
+    ],
+    "related": [
+      "habeas-corpus-in-practice",
+      "era-multiparty-constitutional-monarchy-1990-2006",
+      "krishna-bahadur-magar-military-court-2018"
+    ]
+  },
+  {
+    "id": "const-chari-bahadur-gahatraj-christian-burial-2011",
+    "title": "Decision No. 8707 (NKP 2068): Christian burial land and secularism – secularism does not oblige the state to provide burial grounds to each faith, but the state must protect last rites",
+    "category": "case",
+    "period": "2068 BS (2011 AD)",
+    "year": 2011,
+    "summary": "Christian petitioners sought an order directing the state to allot burial land after burials in the Sleshmantak forest near Pashupati were obstructed. The Court explained that secularism means state separation from, and neutrality among, religions. It held that the state has no constitutional or legal duty to provide burial land to each religious community, and dismissed the writ. It added that the state must protect communities performing last rites at sites they arrange themselves.",
+    "details": "**Citation:** NKP 2068, Vol. 53, No. 10, Decision No. 8707 (decided 2068/02/01 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Chari Bahadur Gahatraj, general secretary of the Christian Suggestion Committee for the New Constitution, Nepal, and others v. Council of Ministers, Office of the Prime Minister and Council of Ministers, and others. The petitioners relied on the Interim Constitution's declaration of a secular state, the right to religion, and the ICCPR (binding under section 9(1) of the Nepal Treaty Act 2047). They sought mandamus to designate burial land for Christians in the Kathmandu Valley and elsewhere, and an interim order against interference with burials in the Sleshmantak forest (Pashupati area).\n\n**Bench:** Joint bench: Justices Prakash Wasti and Kamal Narayan Das.\n\n**Holding (headnotes):**\n- In a secular state (धर्मनिरपेक्ष राज्य), government is expected to stay separate from religion. That does not remove its administrative responsibility to protect places of historical and religious importance. Managing Pashupati's heritage through the Pashupati Area Development Trust is not contrary to secularism.\n- Secularism means state neutrality toward religions.\n- Protecting citizens' freedoms is the state's job. If it withdrew protection from people performing a necessary social rite such as funerals, the right to religion would be unprotected.\n- Except where it would interfere with other religions, or at religious, historical, archaeological, environmental or security-sensitive sites, religious communities may perform rites at places they arrange themselves.\n- Choosing a religion is a personal right, so managing its consequences, including places of worship and cemeteries, is the adherents' own responsibility.\n\n**Operative order (confirmed from the full text):** The writ was dismissed, and the interim order lapsed. The Court noted the government's commitment to form a multi-party committee and arrange a temporary burial site.\n\n**Significance and critique:** This is the leading decision on what secularism requires of the state. Minority groups criticised it for treating majority-religion heritage management as neutral while leaving minorities to fend for themselves. The burial-land question remains unresolved in the Kathmandu Valley.",
+    "keywords": [
+      "secularism",
+      "religion",
+      "Christian",
+      "burial",
+      "Pashupati",
+      "Sleshmantak",
+      "धर्मनिरपेक्ष",
+      "धर्मसम्बन्धी हक",
+      "चिहान",
+      "पशुपति"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8707 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/1238"
+      }
+    ],
+    "related": [
+      "secularism-in-nepal-constitution",
+      "const-om-prakash-aryal-cow-slaughter-2008",
+      "federal-secular-republic-movement"
+    ]
+  },
+  {
+    "id": "const-om-prakash-aryal-cow-slaughter-2008",
+    "title": "Decision No. 8009 (NKP 2065): Cow slaughter law under a secular Interim Constitution – protecting the cow as the national animal is not inconsistent with secularism; courts cannot create offences or alter penalties",
+    "category": "case",
+    "period": "2065 BS (2008 AD)",
+    "year": 2008,
+    "summary": "A human rights organisation challenged the Muluki Ain's cattle provisions, including the clause excusing the killing of a person who, despite warning, uses a weapon to slaughter cattle, and the penalties for cow slaughter. A special bench held that the cow is the national animal under the secular Interim Constitution and that criminalising its slaughter does not violate fundamental rights. It held that defining offences and fixing penalties belongs to the legislature.",
+    "details": "**Citation:** NKP 2065, Vol. 50, No. 9, Decision No. 8009 (decided 2065/05/19 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Advocate Om Prakash Aryal, chair of the Human Rights Service Centre (HURISEC), v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others. The petition, under Articles 32 and 107(1)–(2) of the Interim Constitution 2063, targeted section 4 of the Muluki Ain chapter on quadrupeds (चौपायाको महल). It provided that a person who kills on the spot someone who, despite warning, uses a weapon to slaughter cattle bears no liability. The petition argued this licensed killing, against the right to life (Article 12(1)) and ICCPR Article 6(1). It also challenged the scheme of punishment for cattle slaughter.\n\n**Bench:** Special bench: Justices Anup Raj Sharma, Balram K.C. and Ram Kumar Prasad Shah.\n\n**Holding (headnotes):**\n- The cow is not only a symbolic animal of Hinduism. The Interim Constitution, which embraced secularism, itself names it the national animal. Making offences against animals punishable is therefore not unconstitutional and does not violate fundamental rights.\n- A court cannot declare conduct a crime, decriminalise it, or amend penalties up or down. That would breach the separation of powers.\n- No religion or community, even in a secular state, can claim a right to kill cattle. Once the state criminalises killing or attempting to kill cattle, the penalty is for the legislature.\n- What punishment to set for which offence is the legislature's prudent judgement, and it may adjust penalties over time.\n\n**Outcome:** The headnotes indicate that the challenge failed. The published headnotes do not separately analyse the self-help killing clause; read the full text for how the Court addressed it.\n\n**Significance:** This decision shows that Nepali secularism coexists with special protection for the cow. The 2015 Constitution retains the cow as national animal (Article 9) and defines secularism as including protection of \"religion and culture practised since ancient times\" (Article 4 explanation). The Muluki Criminal Code 2074 continues to punish cattle slaughter.",
+    "keywords": [
+      "cow slaughter",
+      "secularism",
+      "national animal",
+      "separation of powers",
+      "right to life",
+      "Muluki Ain",
+      "गाई",
+      "राष्ट्रिय जनावर",
+      "धर्मनिरपेक्षता",
+      "चौपायाको महल"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8009 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/2489"
+      }
+    ],
+    "related": [
+      "secularism-in-nepal-constitution",
+      "const-chari-bahadur-gahatraj-christian-burial-2011",
+      "muluki-ain-1854"
+    ]
+  },
+  {
+    "id": "const-shree-krishna-subedi-private-school-fees-2012",
+    "title": "Decision No. 8849 (NKP 2069): Private school fees and textbook sales – citizens may litigate the right to education; regulators must control private schools that make education unaffordable",
+    "category": "case",
+    "period": "2069 BS (2012 AD)",
+    "year": 2012,
+    "summary": "Human rights advocates complained that private schools were forcing parents to buy books and materials from the school and pay expensive fees in breach of the Education Act and Regulations. The Court accepted their standing to raise the right to education. It held that jurisdictional or legal error by public authorities is reviewable, and that government bodies must effectively regulate private schools as education slips beyond ordinary people's reach.",
+    "details": "**Citation:** NKP 2069, Vol. 54, No. 6, Decision No. 8849 (decided 2069/02/10 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Shree Krishna Subedi, Executive Director of INHURED International, and others v. Government of Nepal and others. With the new academic year, private schools across the country were said to be selling textbooks directly, pressuring parents and pupils into high charges and compulsory purchases of educational materials. The petitioners said this was contrary to the Education Act 2028, the Education Regulations 2059 and other law.\n\n**Bench:** Joint bench: Justices Tahir Ali Ansari and Baidhyanath Upadhyay.\n\n**Holding (headnotes):**\n- The petitioners' concern for the unobstructed enforcement of citizens' constitutional and legal right to education cannot be dismissed. They had standing (हकदैया) to show concern for the fundamental right to education.\n- Where a public office-holder, the government or a government body makes a decision with jurisdictional error or legal error that affects a person's legal rights, the Court may intervene.\n- With many private primary and secondary schools in operation, education was felt to be getting more expensive daily and moving beyond people's reach. The responsible government bodies under the Education Act 2028 and Education Regulations 2059 must regulate effectively.\n\n**Outcome:** From the headnotes, the Court directed the regulators to act. The precise form of order (mandamus or directive) and its terms are not reproduced in the headnotes, so consult the full text.\n\n**Significance:** This is an early statement that the right to education (then Article 17 of the Interim Constitution, now Article 31 of the 2015 Constitution) has a regulatory dimension against private providers. Fee regulation of private schools has remained contested, including in the School Education Bill debates of 2023–2026.",
+    "keywords": [
+      "right to education",
+      "private schools",
+      "school fees",
+      "Education Act 2028",
+      "regulation",
+      "standing",
+      "शिक्षाको हक",
+      "निजी विद्यालय",
+      "शुल्क",
+      "शिक्षा ऐन"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8849 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/462"
+      }
+    ],
+    "related": [
+      "constitution-2015-fundamental-rights",
+      "pending-bills-2026",
+      "public-interest-litigation-nepal"
+    ]
+  },
+  {
+    "id": "const-koshish-mental-health-2024",
+    "title": "Decision No. 11433 (NKP 2082): Right to mental health – socio-economic rights may be realised progressively, but the state cannot claim perpetual inaction; mental health must have parity with physical health",
+    "category": "case",
+    "period": "2081 BS (2024 AD)",
+    "year": 2024,
+    "summary": "KOSHISH, a mental-health self-help organisation, sought structural reform of mental health services. The Court restated the state's duties to respect, protect and fulfil the right to health. It held that progressive realisation does not license continued inaction, and issued wide-ranging orders: a federal mental health division, provincial and district units, a revised policy, a dedicated law, parity of budget and staff, and services in all health facilities.",
+    "details": "**Citation:** NKP 2082, Vol. 67, No. 5, Decision No. 11433 (decided 2081/08/17 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** KOSHISH National Mental Health Self-help Organisation, through its director, and Matrika Devkota, on behalf of themselves and similarly placed citizens, v. Government of Nepal and others. The petitioners sought:\n- revision of the National Mental Health Policy 2053\n- a mental health division under the Department of Health Services, with provincial sections and district or local units\n- a dedicated mental health law, which an earlier (2066 BS) Supreme Court directive had already called for\n\n**Bench:** Joint bench: Justices Hari Prasad Phuyal and Nripadhwaj Niraula.\n\n**Holding (headnotes):**\n- Under the duty to respect, the state must not interfere with the enjoyment of the right to health. Under the duty to protect, it must prevent third-party interference. Under the duty to fulfil, it must take legal and other measures.\n- Private health institutions contribute significantly, but health care must be treated like a public service and remain affordable for people of limited means.\n- The state must make every effort to ensure public access to socio-economic rights, including mental health, to reform existing structures, and to have the legislature enact a specific mental health law.\n- Some fundamental rights may not be immediately realisable. But that does not entitle the state to continuous inaction (निरन्तर अकर्मण्यता).\n- Mental health must be prioritised alongside physical health and included within the right to emergency treatment. Mental health services must exist in health institutions at every tier.\n\n**Operative order (confirmed from the full text):** Mandamus-style directions covered:\n- a federal division, provincial sections and district units\n- a new policy and a dedicated law reserving a minimum share of the health budget\n- multidisciplinary staff and inpatient, outpatient and emergency care at all levels\n- links to insurance and disability cards\n- affordable private care\n- anti-stigma measures, fewer coercive practices and supported decision-making\n- a six-month progress report on the 2066 directive\n\n**Significance:** This is one of the most detailed socio-economic-rights orders under the 2015 Constitution (Article 35, right to health).",
+    "keywords": [
+      "mental health",
+      "right to health",
+      "progressive realisation",
+      "socio-economic rights",
+      "mandamus",
+      "disability",
+      "मानसिक स्वास्थ्य",
+      "स्वास्थ्यको हक",
+      "परमादेश"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 11433 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/10528"
+      }
+    ],
+    "related": [
+      "constitution-2015-fundamental-rights",
+      "prakash-mani-sharma-drinking-water-2001",
+      "directive-orders-mandamus-legislation"
+    ]
+  },
+  {
+    "id": "admin-ganesh-chapagain-local-judicial-committee-2019",
+    "title": "Decision No. 10363 (NKP 2076): Jurisdiction of municipal judicial committees – local judicial committees have only the limited jurisdiction section 47 of the Local Government Operation Act gives them",
+    "category": "case",
+    "period": "2076 BS (2019 AD)",
+    "year": 2019,
+    "summary": "A municipal judicial committee summoned a man to return land that he had sold years earlier and no longer owned, in a dispute over a debt. The Court held that section 47 of the Local Government Operation Act 2074 confines a judicial committee's adjudicatory and mediation jurisdiction, which cannot be exercised without limit. Proceeding without jurisdiction was unlawful.",
+    "details": "**Citation:** NKP 2076, Vol. 61, No. 9, Decision No. 10363 (decided 2076/03/22 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Ganesh Prasad Chapagain v. Bhadrapur Municipality Office, Jhapa, and others. The petitioner had bought a plot in old Prithvinagar VDC in 2054 BS and sold it in 2067 BS, after which it passed through several further sales. Basanta Kumari Bishwakarma then complained to the municipality's judicial committee (न्यायिक समिति) that her late husband had borrowed Rs 80,000 from the petitioner in connection with that land. She sought its return, and the committee issued notice and began proceedings against him. He sought certiorari and prohibition (उत्प्रेषण / प्रतिषेध).\n\n**Bench:** Joint bench: Justices Tej Bahadur K.C. and Sushma Lata Mathema.\n\n**Holding (headnotes):**\n- Section 47 of the Local Government Operation Act 2074 limits the judicial committee's jurisdiction to adjudicate and mediate disputes. It cannot be used in an unlimited way.\n- Summoning the petitioner and proceeding to make him return land that had been sold and transferred, and was no longer his, was without jurisdiction and contrary to law.\n\n**Outcome:** The headnotes indicate that the committee's proceedings were held unlawful for want of jurisdiction. The published headnotes do not reproduce the exact operative wording.\n\n**Significance:** Article 217 of the 2015 Constitution created judicial committees, chaired by the deputy mayor or vice-chair, in all 753 local units. Section 47 lists the disputes they may decide (such as boundary, water, wages, maintenance and minor tort matters) and those they may only mediate. This much-viewed decision, one of the earliest Supreme Court rulings on these committees, is regularly cited to stop them from straying into title disputes and debt recovery reserved for the courts. Critics of the committees point to non-lawyer members and inconsistent procedure; supporters stress access to justice.",
+    "keywords": [
+      "judicial committee",
+      "local government",
+      "jurisdiction",
+      "Local Government Operation Act 2074",
+      "section 47",
+      "prohibition",
+      "न्यायिक समिति",
+      "स्थानीय सरकार सञ्चालन ऐन",
+      "अधिकारक्षेत्र",
+      "प्रतिषेध"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10363 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/9429"
+      }
+    ],
+    "related": [
+      "judicial-committees-local-level",
+      "constitution-2015-federal-structure",
+      "admin-sabin-lal-shrestha-parallel-writ-jurisdiction-2021"
+    ]
+  },
+  {
+    "id": "admin-amar-bahadur-shah-psc-merit-inclusion-2016",
+    "title": "Decision No. 9754 (NKP 2074): Public Service Commission exams for inclusive-quota candidates – inclusion is fundamental, but positive discrimination cannot displace the merit system; quota candidates may be required to sit the same examinations",
+    "category": "case",
+    "period": "2073 BS (2016 AD)",
+    "year": 2016,
+    "summary": "Reserved-group candidates challenged the Public Service Commission's switch to a joint examination system that required them to pass the first-stage aptitude paper, from which they had previously been exempt. The Court held that the merit system is the defining feature of the civil service and the Commission its guardian. Positive discrimination is part of equality but not absolute. The writ was dismissed.",
+    "details": "**Citation:** NKP 2074, Vol. 59, No. 1, Decision No. 9754 (decided 2073/05/08 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Amar Bahadur Shah and others, candidates in the inclusive (समावेशी) group, v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others, including the Public Service Commission (लोक सेवा आयोग). The petitioners sat the government attorney group examination on 2070/05/15–17. Previously, listed inclusive-group candidates for section officer (non-technical) posts went straight to the second-stage written exam without the first-paper administrative aptitude test. The Commission's joint and integrated system, announced in 2070, ended that exemption.\n\n**Bench:** Joint bench: Justices Anil Kumar Sinha and Prakash Man Singh Raut.\n\n**Holding (headnotes):**\n- The merit system (योग्यता प्रणाली) is the main feature of the civil service, and the Public Service Commission has guarded it since its founding.\n- Inclusion is a basic principle promoting the rule of law and democracy. Bringing excluded genders, castes, classes and communities into the mainstream of governance is undisputed.\n- Under a joint exam with one question paper, inclusive-group candidates not recommended in the open category compete for reserved seats. That process does not violate inclusion.\n- Positive discrimination treats equals equally and unequals unequally. Formal equality alone does not achieve substantive equality (सारभूत समानता).\n- But positive discrimination cannot apply absolutely. No country that has adopted inclusion has dispensed with examinations for entry into the civil service.\n\n**Outcome (confirmed from the full text):** The writ was dismissed. No legal error was found, and the examinations and appointments were already complete.\n\n**Significance:** This is the leading authority balancing Article 42 inclusion rights and the reserved quotas in section 7(7) of the Civil Service Act against merit. It is often read with Decision No. 8765 (TU reservation).",
+    "keywords": [
+      "Public Service Commission",
+      "merit system",
+      "inclusion",
+      "reservation",
+      "positive discrimination",
+      "civil service",
+      "लोक सेवा आयोग",
+      "योग्यता प्रणाली",
+      "समावेशी",
+      "सकारात्मक विभेद"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9754 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8762"
+      }
+    ],
+    "related": [
+      "inclusion-and-proportional-representation",
+      "const-narayan-jha-tu-reservation-2012",
+      "const-dalit-ngo-federation-judicial-appointments-2020"
+    ]
+  },
+  {
+    "id": "const-dalit-ngo-federation-judicial-appointments-2020",
+    "title": "Decision No. 10444 (NKP 2077): Inclusion of Dalits in judicial appointments – the Constitution requires inclusion in the judiciary but not fixed quotas; merit and competence remain the primary basis",
+    "category": "case",
+    "period": "2076 BS (2020 AD)",
+    "year": 2020,
+    "summary": "Dalit advocates challenged the Judicial Council's 2019 recommendation of 23 judges for the Supreme Court and High Courts because it included no Dalit. The Court affirmed that weaker groups must be included in all state organs and that judicial appointments should reflect society. It held that neither the Constitution nor the Judicial Council Act mandates quotas for judgeships, that merit and seniority come first, and dismissed the writ.",
+    "details": "**Citation:** NKP 2077, Vol. 62, No. 2, Decision No. 10444 (decided 2076/11/29 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Advocate Bhakta Bishwakarma and others, for the Dalit NGO Federation, and in a connected writ Advocate Uttam Bahadur Shrestha, v. Judicial Council and others (Writ Nos. 075-WO-1005 and 075-WO-1013). On 2075/12/19 (April 2019), the Council recommended five Supreme Court and eighteen High Court judges. The petitioners invoked proportional inclusion and the Dalit rights in Article 40 of the 2015 Constitution, and sought certiorari, a mandamus for inclusive future appointments and an interim order.\n\n**Bench:** Joint bench: Justice Tej Bahadur K.C. (author), with Justice Bam Kumar Shrestha concurring.\n\n**Holding (headnotes):**\n- The Constitution strongly supports weaker groups, especially Dalits, Adivasis and women. They should take part inclusively in all organs and sectors of the state, from law-making onward.\n- Judicial appointments should follow both the principle that the bench should reflect society and the principle of merit.\n- Because each gender, class and caste contains many sub-groups, every inclusive group cannot be represented in every round of appointments. Merit must be prioritised when appointing from those groups.\n- The main basis for judgeships is seniority and competence for those from the service, and professional competence, merit and professional conduct for those from the bar and academia.\n- The judiciary is strengthened by appointing trained, competent people, especially at district and High Court level.\n\n**Outcome (confirmed from the full text):** The writ was dismissed. The Court held that the Constitution and the Judicial Council Act 2073 require inclusion but no fixed quota. The recommendation had included women, Adivasi Janajati, Madhesi and Muslim candidates, and Dalits had been recommended before.\n\n**Critique:** Dalit-rights advocates argue that \"merit first\" entrenches existing hierarchies in a bar where Dalits are severely under-represented. The decision leaves inclusion in the judiciary to the Judicial Council's discretion.",
+    "keywords": [
+      "judicial appointments",
+      "Dalit",
+      "inclusion",
+      "Judicial Council",
+      "merit",
+      "reservation",
+      "दलित",
+      "समावेशी",
+      "न्याय परिषद्",
+      "न्यायाधीश नियुक्ति"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 10444 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/9510"
+      }
+    ],
+    "related": [
+      "judicial-council",
+      "admin-amar-bahadur-shah-psc-merit-inclusion-2016",
+      "inclusion-and-proportional-representation",
+      "anti-untouchability-movement"
+    ]
+  },
+  {
+    "id": "admin-sharmila-maharjan-rules-contrary-to-act-2017",
+    "title": "Decision No. 9886 (NKP 2074): Civil Service Rules narrowing promotion eligibility – delegated legislation is flexible but controlled; rules cannot narrow what the parent Act grants",
+    "category": "case",
+    "period": "2073 BS (2017 AD)",
+    "year": 2017,
+    "summary": "Typist-grade civil servants were excluded from promotion lists under a Civil Service Rules provision demanding more than the Civil Service Act's eligibility requirement. The Court held that delegated legislation is flexible but controlled law that can never contradict its parent Act. Neither the Act nor the Rules is the 'special' law that can override the other in such a conflict, so the exclusion and the advertisement based on it could not be treated as lawful.",
+    "details": "**Citation:** NKP 2074, Vol. 59, No. 10, Decision No. 9886 (decided 2073/12/20 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Sharmila Maharjan, typist nayab subba at the Special Court, and other non-gazetted first-class typists v. Public Service Commission, Central Office, and others. The petitioners had served more than five years at the same level and held certificate-level qualifications. Section 21 of the Civil Service Act 2049 requires a promotion candidate to hold the minimum education needed for the post one grade below the post sought. Rule 88(3) of the Civil Service Rules 2050 imposed a stricter requirement, and the Commission's advertisement excluded them.\n\n**Bench:** Joint bench: Justice Sapana Pradhan Malla (named in the published header).\n\n**Holding (headnotes):**\n- Delegated legislation (प्रत्यायोजित विधायन) is flexible to amend but is controlled law. It can never be made contrary to its parent law (जनक कानून).\n- Section 21 of the Act clearly sets the minimum education for promotion candidates. Rule 88(3) cannot narrow what the parent law provides.\n- The Civil Service Act cannot be treated as a general law and the Rules as a special law so that the Rules prevail. A rule contrary to the Act's qualification, and an advertisement excluding the petitioners under it, cannot be regarded as lawful.\n\n**Outcome:** The headnotes indicate that the petitioners succeeded against the advertisement. The precise relief (certiorari, prohibition or mandamus) is not reproduced in the headnotes.\n\n**Significance:** This is a clear modern restatement of the *ultra vires* rule for subordinate legislation, frequently cited in service litigation. It belongs to a line of authority running from Decision No. 7560 (2005, insurance agents' code of conduct) to the present (see the concept entry on delegated legislation).",
+    "keywords": [
+      "delegated legislation",
+      "ultra vires",
+      "Civil Service Rules",
+      "promotion",
+      "parent Act",
+      "प्रत्यायोजित विधायन",
+      "जनक कानून",
+      "निजामती सेवा नियमावली",
+      "बढुवा"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9886 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8937"
+      }
+    ],
+    "related": [
+      "admin-delegated-legislation-limits",
+      "admin-civil-service-ordinance-lapse-2008",
+      "hierarchy-of-laws"
+    ]
+  },
+  {
+    "id": "const-binod-dhungel-fm-news-ban-2006",
+    "title": "Decision No. 7660 (NKP 2063): Royal government's FM news ban after 1 February 2005 – a rule that goes beyond its parent Act and restricts professional freedom is void",
+    "category": "case",
+    "period": "2063 BS (2006 AD)",
+    "year": 2006,
+    "summary": "After the King's takeover and emergency of 1 February 2005, the Ministry barred FM stations from broadcasting news and directed them to air entertainment only, relying on rule 8(ch) of the National Broadcasting Rules. A special bench declared rule 8(ch) void for conflicting with section 7 of the National Broadcasting Act and the freedom of profession, and quashed the Ministry's directive.",
+    "details": "**Citation:** NKP 2063, Vol. 48, No. 3, Decision No. 7660 (decided 2063/01/21 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Binod Dhungel, authorised by the Federation of Nepali Journalists and editor at Communication Corner, a producer of FM content, v. His Majesty's Government, Office of the Prime Minister and Council of Ministers, and others. After the royal proclamation and state of emergency of 2061/10/19 (1 February 2005), the Ministry published a Gazette notice on 2061/10/20 under section 7 of the National Broadcasting Act 2049. It banned, for six months, material deemed to encourage terrorism or to oppose the proclamation. Ministry letters of 2061/10/21 and 2061/10/26 then told all FM stations to broadcast only entertainment, citing rule 8(ch) of the National Broadcasting Rules 2052.\n\n**Bench:** Special bench: Justices Anup Raj Sharma, Khil Raj Regmi and Pawan Kumar Ojha.\n\n**Holding (headnotes):**\n- Under the administrative-law doctrine of judicial review of delegated legislation, rules made under delegated power must conform to the Constitution and to their parent Act.\n- Rules may provide procedure to implement an Act's substantive provisions. They cannot regulate matters the Act never contemplated.\n- Section 7 lets the government restrict particular programmes on a specific subject, event or area, in the national interest, only by Gazette notice and for at most six months at a time.\n\n**Operative order (confirmed from the full text):** Rule 8(ch) was declared void (अमान्य र बदर) from the date of the decision under Article 88(1), as contrary to section 7 and to the freedom of profession (Article 12(2)(e)). The Ministry's directive of 2061/10/21 was quashed by certiorari. The 2061/10/20 Gazette notice was not ruled on because its six months had expired, and section 7 itself was not challenged.\n\n**Significance:** Decided on 2063/01/21 (4 May 2006), days after the People's Movement restored Parliament, the ruling completed the legal dismantling of the royal media regime. It builds on the 2001 FM decision (Decision No. 7018).",
+    "keywords": [
+      "FM radio",
+      "news ban",
+      "royal takeover",
+      "delegated legislation",
+      "ultra vires",
+      "press freedom",
+      "Federation of Nepali Journalists",
+      "राष्ट्रिय प्रसारण नियमावली",
+      "प्रत्यायोजित विधायन",
+      "अमान्य र बदर"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7660 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/3238"
+      }
+    ],
+    "related": [
+      "media-fm-radio-news-conditions-2001",
+      "const-rabi-raj-bhandari-media-ordinance-2006",
+      "admin-delegated-legislation-limits",
+      "states-of-emergency-in-nepal"
+    ]
+  },
+  {
+    "id": "const-narayan-jha-tu-reservation-2012",
+    "title": "Decision No. 8765 (NKP 2069): Tribhuvan University reservation rules – reservation is legitimate only until disadvantaged groups can compete equally; quota rules must serve substantive equality",
+    "category": "case",
+    "period": "2068 BS (2012 AD)",
+    "year": 2012,
+    "summary": "An advocate challenged Tribhuvan University's 2009 rules reserving teaching and staff posts for inclusive groups. A special bench upheld reservation as positive discrimination for groups left behind, valid only until they can compete on equal terms. It struck down three sub-clauses: a 33% women's sub-quota within each group, filling a women's seat with a man, and removing inclusive candidates who also passed the open competition from the open list. It directed TU to exclude the 'creamy layer'.",
+    "details": "**Citation:** NKP 2069, Vol. 54, No. 2, Decision No. 8765 (decided 2068/10/19 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Advocate Narayan Jha v. Tribhuvan University Assembly, Kirtipur, and others (Writ No. 2067-WS-0033). By decision of 2066/8/22, the TU Assembly added rules 6.3(2)–(8) to the TU Teachers and Staff Service Rules 2050, reserving posts for inclusive groups. The petitioner argued that they conflicted with Articles 13, 18 and 21 of the Interim Constitution 2063.\n\n**Bench:** Special bench (विशेष इजलास): Justices Ram Kumar Prasad Shah, Prakash Wasti and Prof. Dr. Bharat Bahadur Karki.\n\n**Holding (headnotes):**\n- Positive discrimination (सकारात्मक विभेद) for groups not included in the mainstream may continue only until, through social justice and empowerment, they can compete equally with others.\n- Empowerment and reservation (आरक्षण) are legitimate tools to bring economically, socially, educationally or culturally disadvantaged groups into national life.\n- Women already have a separate 33% reservation as a class, so other groups (Adivasi, Madhesi, Dalit and others) must be treated with that in view.\n- Moving a reserved seat to another reserved group when no candidate from one group passes supports substantive equality and is not unconstitutional.\n- Recommending candidates who pass in both open and inclusive competition only through the inclusive track does not serve the Constitution. They should be counted in the open category.\n\n**Operative order (confirmed from the full text):** The writ was partly allowed. Rule 6.3(8)(kha) (33% women's sub-quota within each group), rule 6.3(8)(cha), and the first sentence of rule 6.3(8)(ga) were declared void. The 50% inclusive quota and the other provisions were upheld. A directive required TU to align its group definitions with the Civil Service Act and Rules and to exclude the creamy layer.\n\n**Significance:** This is the leading special-bench decision on the design of reservation schemes, and an early judicial endorsement of the creamy-layer idea in Nepal.",
+    "keywords": [
+      "reservation",
+      "positive discrimination",
+      "Tribhuvan University",
+      "inclusion",
+      "creamy layer",
+      "substantive equality",
+      "आरक्षण",
+      "सकारात्मक विभेद",
+      "समावेशी",
+      "सारभूत समानता"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8765 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/272"
+      }
+    ],
+    "related": [
+      "admin-amar-bahadur-shah-psc-merit-inclusion-2016",
+      "inclusion-and-proportional-representation",
+      "const-dnf-pashupati-priests-equality-2008"
+    ]
+  },
+  {
+    "id": "const-dnf-pashupati-priests-equality-2008",
+    "title": "Decision No. 7961 (NKP 2065): Eligibility rules for Pashupatinath priests – equality is substantive, but it cannot be applied absolutely to override established religious tradition at a temple",
+    "category": "case",
+    "period": "2064 BS (2008 AD)",
+    "year": 2008,
+    "summary": "The Dalit NGO Federation challenged the Pashupati Area Development Trust rules, which required Pashupatinath's priests to be born-Hindu Brahmin men learned in the Vedas and Sanskrit and married within their caste, as discriminatory against women and non-Brahmins. A special bench explained substantive equality and special protection for disadvantaged groups. It held, however, that equality cannot be interpreted absolutely so as to impair the temple's traditional religious practice, and that the challenge failed.",
+    "details": "**Citation:** NKP 2065, Vol. 50, No. 5, Decision No. 7961 (decided 2064/12/14 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Dalit NGO Federation (DNF), through acting chair Tek Bahadur Raika (Auji), and others v. Government of Nepal, Office of the Prime Minister and Council of Ministers, and others. Rule 3(1) of the Pashupati Area Development Trust (Working Arrangement) Rules 2054 required the main priest to be a Hindu by birth, Veda-learned, of good conduct, versed in scripture and Sanskrit, a graduate and a Brahmin married within his caste. It disqualified widowers and men with more than one wife. The petitioners said this excluded women and non-Brahmins, contrary to the 1990 Constitution's preamble and Article 11, and to ratified treaties.\n\n**Bench:** Special bench: Justices Khil Raj Regmi, Ram Kumar Prasad Shah and Gauri Dhakal.\n\n**Holding (headnotes):**\n- Without substantive equality, equality is bare theory and formality. Sub-doctrines such as protective discrimination arose to achieve it.\n- Communities differ in customs, traditions and problems, so diversity cannot always be addressed by identical laws and treatment. Separate legal arrangements and protection may be indispensable.\n- Equality cannot be interpreted absolutely so as to harm the right to preserve and practise the traditional values and dignity of the Pashupatinath temple.\n- Exercising one's right must not injure another's, so fundamental rights must be balanced. Conducting worship by traditional religious custom is a special matter for the religious community concerned.\n- The equality clause itself authorises special protection for women, Dalits, Adivasi Janajati, Madhesi, disadvantaged groups, children, the elderly and persons with disabilities.\n\n**Outcome:** The headnotes indicate that rule 3(1) was not struck down. The final wording is in the full text.\n\n**Critique:** Commentators contrast this deference to temple tradition with the Court's activism on untouchability and gender elsewhere. Read with *Gahatraj* (Decision No. 8707), it shows how Nepali secularism accommodates Hindu institutional practice.",
+    "keywords": [
+      "equality",
+      "Pashupatinath",
+      "priests",
+      "caste",
+      "religious tradition",
+      "Dalit",
+      "substantive equality",
+      "पशुपतिनाथ",
+      "पुजारी",
+      "समानता",
+      "दलित"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7961 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/2465"
+      }
+    ],
+    "related": [
+      "secularism-in-nepal-constitution",
+      "const-chari-bahadur-gahatraj-christian-burial-2011",
+      "const-narayan-jha-tu-reservation-2012",
+      "anti-untouchability-movement"
+    ]
+  },
+  {
+    "id": "admin-prithvi-pande-mutual-legal-assistance-2016",
+    "title": "Decision No. 9667 (NKP 2073): Mutual legal assistance to Australia in the banknote-printing bribery inquiry – cooperating with a foreign anti-corruption investigation under the Mutual Legal Assistance Act is not a threat to sovereignty",
+    "category": "case",
+    "period": "2073 BS (2016 AD)",
+    "year": 2016,
+    "summary": "Prominent bankers challenged directions to Nepali banks to supply their account details to Australia's Attorney-General's Department. Australia had asked under mutual legal assistance in an investigation into bribery over the printing of Nepal's banknotes. The Court held that sovereignty cannot be invoked self-servingly to shield individuals. Helping uncover corruption through reciprocal legal assistance is not treason but a treaty and statutory obligation.",
+    "details": "**Citation:** NKP 2073, Vol. 58, No. 9, Decision No. 9667 (decided 2073/04/23 BS; Joint (division) bench (संयुक्त इजलास)).\n\n**Parties:** Prithvi Bahadur Pande, chair of Nepal Investment Bank, and Upendra Keshari Poudyal, former Chief Currency Officer of Nepal Rastra Bank, and others v. Kathmandu District Court and others. A Nepal Rastra Bank letter of 2071/8/15, relying on a Ministry of Law letter of 2071/7/30 and a Kathmandu District Court order of 2071/7/17, directed all banks to provide account details of the petitioners and others to Australia's Attorney-General's Department. The request arose from Australian investigations into alleged bribery and money laundering in banknote-printing contracts (the Securency/Note Printing Australia affair).\n\n**Bench:** Joint bench (the published header names Justice Ishwar Prasad Khatiwada).\n\n**Holding (headnotes):**\n- Sovereignty is of the highest importance, and nothing contrary to it is acceptable. But no one may interpret sovereignty to suit themselves in order to evade investigation.\n- Providing mutual legal assistance to find the truth about alleged corruption in printing Nepal's currency cannot be called treason (राष्ट्रघात). It is reciprocity for controlling crime.\n- Australia's request concerned criminal offences of corruption and money laundering. It met the threshold in section 4(b) of the Mutual Legal Assistance Act 2070.\n- Both Nepal and Australia are bound by UN conventions to give mutual legal assistance, and Nepali law requires it.\n- Complying with anti-corruption conventions to maintain public integrity is Nepal's own obligation.\n\n**Outcome:** The headnotes indicate that the challenge failed and that the assistance could proceed. The final wording is in the full text.\n\n**Significance:** This is the leading Nepali decision on the Mutual Legal Assistance Act 2070 and on the relationship between bank secrecy, sovereignty and international anti-corruption cooperation (UNCAC).",
+    "keywords": [
+      "mutual legal assistance",
+      "sovereignty",
+      "corruption",
+      "money laundering",
+      "bank secrecy",
+      "Australia",
+      "banknote printing",
+      "UNCAC",
+      "पारस्परिक कानूनी सहायता",
+      "सार्वभौमसत्ता",
+      "भ्रष्टाचार"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9667 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8710"
+      }
+    ],
+    "related": [
+      "ciaa",
+      "admin-ishwar-adhikari-nrb-directive-standing-2007"
+    ]
+  },
+  {
+    "id": "admin-delegated-legislation-limits",
+    "title": "Delegated legislation (प्रत्यायोजित विधायन) and its limits in Supreme Court case law",
+    "category": "concept",
+    "period": "2062 BS (2005 AD)",
+    "year": null,
+    "summary": "Nepali courts review rules, regulations, directives and codes of conduct against their parent Acts and the Constitution. The settled principles are that delegated legislation may fill in procedure but cannot add conditions or restrictions the Act did not authorise, cannot narrow rights the Act grants, and cannot be re-delegated beyond what the statute allows. Offending provisions are declared void.",
+    "details": "**Citation:** NKP 2062, Vol. 47, No. 7, Decision No. 7560 (decided 2062/01/15 BS; Special bench (विशेष इजलास)).\n\n**Anchor decision:** Bijay Kumar Karna v. Ministry of Finance and others, decided 2062/01/15 BS by a special bench (Justices Anup Raj Sharma, Arjun Prasad Singh and Harijang Sijapati). The petitioner, an insurance agent of Life Insurance Corporation and an assistant manager at United Insurance, was asked to explain himself under clause 2.11 of the Insurance Agents' Code of Conduct issued by the Insurance Board.\n\n**Holding in the anchor case (headnotes):**\n- Where a person exercising delegated power keeps adding conditions or restrictions the parent Act did not prescribe, through rules or a code of conduct, that runs against the spirit of the Constitution.\n- Clause 2.11 deprived persons qualified under section 32 of the Insurance Act 2049 of the equal opportunity to be agents. It was declared void (अमान्य र बदर).\n- The explanation letter therefore had no basis, and mandamus issued as prayed.\n\n**The wider line of authority:**\n- *Binod Dhungel v. HMG* (Decision No. 7660, 2006): rules may supply procedure to implement an Act but cannot regulate matters the Act never contemplated. Rule 8(ch) of the National Broadcasting Rules was struck down.\n- *Sharmila Maharjan v. PSC* (Decision No. 9886, 2017): delegated legislation is \"flexible but controlled\". Rules cannot narrow the parent Act's eligibility criteria, and the Rules are not a \"special law\" that can override the Act.\n- *Bal Krishna Neupane v. HMG* (Decision No. 7019, 2001): a power a special statute vests in a named officer cannot be re-delegated through a general statute or an executive directive.\n- *Ishwar Prasad Adhikari v. NRB* (Decision No. 7867, 2007): directives issued under statutory authority have the force of law, while purely administrative directives do not.\n\n**Why it matters:** Much of Nepal's regulatory law lives in rules (नियमावली), by-laws (विनियमावली), directives (निर्देशिका) and procedures (कार्यविधि), and the 2015 Constitution's federal structure has multiplied them. These cases supply the test practitioners use: is there a parent provision, does the instrument stay within it, and does it respect fundamental rights?",
+    "keywords": [
+      "delegated legislation",
+      "ultra vires",
+      "rules",
+      "directives",
+      "subordinate legislation",
+      "judicial review",
+      "प्रत्यायोजित विधायन",
+      "नियमावली",
+      "निर्देशिका",
+      "अमान्य र बदर"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7560 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/2448"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7660 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/3238"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 9886 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/8937"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7019 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/1574"
+      },
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 7867 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/3869"
+      }
+    ],
+    "related": [
+      "hierarchy-of-laws",
+      "admin-sharmila-maharjan-rules-contrary-to-act-2017",
+      "const-binod-dhungel-fm-news-ban-2006",
+      "const-bal-krishna-neupane-citizenship-teams-2001",
+      "admin-ishwar-adhikari-nrb-directive-standing-2007"
+    ]
+  },
+  {
+    "id": "const-kedar-karki-koshi-chief-minister-2024",
+    "title": "Decision No. 11358 (NKP 2081): Koshi Province Chief Minister and the confidence vote – a chief minister appointed under Article 168(5) must keep a majority and seek a confidence vote when support is withdrawn",
+    "category": "case",
+    "period": "2081 BS (2024 AD)",
+    "year": 2024,
+    "summary": "Koshi Province's Chief Minister Kedar Karki, appointed under the last-resort Article 168(5), lost the support of 52 members. The Provincial Assembly directed him to seek a confidence vote, and when he did not, the Province Chief appointed Hikmat Kumar Karki. A full bench held that a 168(5) chief minister is bound by the same majority and confidence-vote rules as any other, and dismissed his writ.",
+    "details": "**Citation:** NKP 2081, Vol. 66, No. 10, Decision No. 11358 (decided 2081/03/11 BS; Full bench (पूर्ण इजलास)).\n\n**Parties:** Kedar Karki, Chief Minister of Koshi Province, v. Office of the Province Chief, Koshi Province, and others. Karki was appointed on 2080/06/25 (October 2023) under Article 168(5) of the 2015 Constitution, with 47 members' support, after attempts to form a government under clauses (1)–(3) failed. On 2080/12/26, 52 members withdrew support. On 2081/01/07 the Assembly passed a resolution directing him to take a vote of confidence. On 2081/01/26 the Province Chief called for claims, and on 2081/01/27 appointed Hikmat Kumar Karki, who won a confidence vote with 57 members. Kedar Karki sought certiorari against these steps and mandamus to continue in office. Interim relief was refused.\n\n**Bench:** Full bench (पूर्ण इजलास): Justices Kumar Regmi, Dr. Nahakul Subedi and Abdul Aziz Musalman.\n\n**Holding (headnotes):**\n- Except for the leader of a majority party, every chief minister appointed under Article 168 must win a confidence vote within 30 days of appointment. This is mandatory.\n- Under Article 188(2), any chief minister must also prove confidence within 30 days if the party they represent splits or a coalition partner withdraws support.\n- A chief minister who feels confidence is lost, or who has in fact lost the majority, may or must seek a vote under Article 188(1) or (2).\n- Article 168(5) is an exceptional route open to any member who can command a majority when ordinary formation fails. A chief minister appointed under it is not exempt from the majority requirement.\n- Such a government must, like any other, keep a majority to pass the budget, bills and the motion of thanks.\n\n**Outcome (confirmed from the full text):** The writ was dismissed (\"प्रस्तुत रिट निवेदन खारेज हुने ठहर्छ\"). The office had fallen vacant under Article 169(1)(b) when the 30 days lapsed without a vote.\n\n**Significance:** This is a key federalism decision on provincial government formation, closing the argument that a 168(5) government enjoys a protected term. It contrasts with the 2021 federal case, in which the Court itself ordered an appointment under Article 76(5).",
+    "keywords": [
+      "provincial government",
+      "Chief Minister",
+      "vote of confidence",
+      "Article 168(5)",
+      "Article 188",
+      "Koshi Province",
+      "federalism",
+      "मुख्यमन्त्री",
+      "विश्वासको मत",
+      "प्रदेश सरकार",
+      "धारा १६८"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 11358 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/10453"
+      }
+    ],
+    "related": [
+      "constitution-2015-federal-structure",
+      "house-dissolution-july-2021-deuba",
+      "house-dissolutions-2020-2021-supreme-court"
+    ]
+  },
+  {
+    "id": "const-bhuwan-niraula-military-courts-2011",
+    "title": "Decision No. 8692 (NKP 2068): Military courts under the Army Act 2063 – military courts are judicial bodies bound by fair-trial and independence standards; the Army Act's military justice system must be reformed",
+    "category": "case",
+    "period": "2068 BS (2011 AD)",
+    "year": 2011,
+    "summary": "Advocates challenged the military-court provisions of the Army Act 2063, in which investigation, prosecution, defence, adjudication and appeal all sat inside the military chain of command. A special bench held that specialised courts, including military courts, are constitutionally permissible but are judicial bodies that must meet fair-trial and judicial-independence standards. It struck nothing down, but directed a task force within six months to reform military justice.",
+    "details": "**Citation:** NKP 2068, Vol. 53, No. 10, Decision No. 8692 (decided 2068/03/16 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Advocate Bhuwan Prasad Niraula and others v. Constituent Assembly and Legislature-Parliament and others (Writ No. 065-WS-0010). The petition challenged sections 67, 68, 73, 81, 82, 84, 98, 100, 108–110, 115(1) and 119 of the Army Act 2063. It invoked the Interim Constitution's guarantees of equality, fair hearing and counsel (Articles 13(1), 24(2), 24(9)) and judicial independence (Articles 100–101).\n\n**Bench:** Special bench (the published header names Justices Kalyan Shrestha and Krishna Prasad Upadhyay).\n\n**Holding (headnotes):**\n- International standards allow specialised courts and tribunals, and the Constitution itself contemplates them. Military courts may be established to administer military justice.\n- The Army Act itself treats military courts as judicial bodies. Because they decide cases, they are judicial bodies within Article 100 and must honour its values.\n- The Court should examine the Act's military-justice provisions and help bring them in line with modern democracy, constitutionalism and the rule of law.\n- Military discipline and the special character of military service cannot be ignored, so the provisions must not be viewed one-sidedly.\n- Investigation, prosecution and defence must also be effective and free from direct interference by military officers.\n\n**Operative order (confirmed from the full text):** No provision was declared void, to avoid a vacuum. The Court held, however, that military authorities cannot approve or reverse military-court verdicts and that at least one tier of judicial appellate review is required. A directive order required a task force of legal experts, military personnel, civil society and human-rights representatives within six months to review and reform the military-justice provisions. The Judgment Execution Directorate was to monitor.\n\n**Significance:** This decision is the foundation for the 2018 *Krishna Bahadur Magar* ruling confining military courts to Army Act offences. Military-justice reform remains incomplete.",
+    "keywords": [
+      "military courts",
+      "Army Act 2063",
+      "fair trial",
+      "judicial independence",
+      "Nepal Army",
+      "directive order",
+      "सैनिक अदालत",
+      "सैनिक ऐन",
+      "स्वच्छ सुनुवाइ",
+      "निर्देशनात्मक आदेश"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8692 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/1193"
+      }
+    ],
+    "related": [
+      "krishna-bahadur-magar-military-court-2018",
+      "const-advocacy-forum-cdo-judicial-powers-2011",
+      "directive-orders-mandamus-legislation"
+    ]
+  },
+  {
+    "id": "const-sunil-ranjan-singh-national-dress-2011",
+    "title": "Decision No. 8645 (NKP 2068): Definition of 'Nepali dress' for state ceremonies – prescribing dress for state ceremonies is executive policy; a majority dismissed the challenge over a dissent on cultural equality",
+    "category": "case",
+    "period": "2068 BS (2011 AD)",
+    "year": 2011,
+    "summary": "A Madhesi advocate challenged the Home Ministry's 2010 notice defining 'Nepali dress' for state ceremonies under rule 38 of the Decoration Rules 2065, arguing that it excluded Madhesi and other communities' dress. A special bench majority held that the state may prescribe ceremonial dress, that the executive may change it, and that the petitioner lacked standing. It dismissed the writ. Justice Girish Chandra Lal dissented and would have quashed the definition.",
+    "details": "**Citation:** NKP 2068, Vol. 53, No. 7, Decision No. 8645 (decided 2068/05/01 BS; Special bench (विशेष इजलास)).\n\n**Parties:** Advocate Sunil Ranjan Singh v. Office of the Prime Minister and Council of Ministers and others. A Home Ministry notice in the Nepal Gazette of 2067/5/7 defined \"Nepali dress\" for officials and decoration-holders attending state ceremonies, relying on rule 38 of the Decoration Rules 2065. The petitioner argued that Madhesi and other communities have their own dress, language and culture, and that the definition violated equality (Article 13) and the cultural rights in Article 17(3) of the Interim Constitution 2063. He invoked the Constitution's commitment to progressive restructuring of the state.\n\n**Bench:** Special bench: Justices Prem Sharma (majority), Prof. Dr. Bharat Bahadur Karki (concurring) and Girish Chandra Lal (dissenting).\n\n**Holding (headnotes, majority):**\n- The state may prescribe particular dress for the identity of officials attending state ceremonies, festivals and celebrations, and for the dignity of those events.\n- Civil servants, army, police and Armed Police Force officers and other decoration-holders must be told what dress and decorations to wear at state events.\n- The challenge to rule 38 as contrary to Articles 13 and 17(3) was brought under Article 107(1).\n- Prescribed ceremonial dress is not unchangeable forever. The executive inherently has power to change it as needed.\n\n**Outcome (confirmed from the full text):** The writ was dismissed by majority (\"रिट निवेदन खारेज हुने ठहर्छ\"), on standing and policy-discretion grounds. Justice Lal would have quashed the definition of \"Nepali dress\" ab initio by certiorari and issued a mandamus for a constitution-compliant rule.\n\n**Significance:** This is a revealing decision on identity politics after the Madhesh movement, decided amid wider controversy over Madhesi leaders' use of their own dress and language in official settings. The dissent anticipates the 2015 Constitution's stronger commitments to cultural diversity (Articles 32 and 50).",
+    "keywords": [
+      "national dress",
+      "Madhesi",
+      "cultural rights",
+      "equality",
+      "state ceremonies",
+      "dissent",
+      "locus standi",
+      "राष्ट्रिय पोशाक",
+      "मधेशी",
+      "सांस्कृतिक अधिकार",
+      "विभूषण नियमावली"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika – Decision No. 8645 (official full text, Nepali)",
+        "url": "https://nkp.gov.np/full_detail/665"
+      }
+    ],
+    "related": [
+      "promulgation-2015-and-madhesh-protests",
+      "inclusion-and-proportional-representation",
+      "const-dnf-pashupati-priests-equality-2008"
     ]
   }
 ]

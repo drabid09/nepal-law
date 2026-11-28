@@ -1,34 +1,35 @@
-/* Nepal Law Assistant – vanilla JS, no build step.
-   Two answer modes: local retrieval over kb.json, or Claude synthesis with the user's own key. */
+/* Nepal Law · personal research desk. Vanilla JS, no build step, no API: every answer comes from
+   the knowledge base in this folder (curated notes, Nepal Kanoon Patrika decisions, Supreme Court
+   upload register, legal headlines). */
 (() => {
   'use strict';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const DEV = s => String(s ?? '').replace(/[०-९]/g, d => '०१२३४५६७८९'.indexOf(d));
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const hash = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); };
 
-  // ---------- tiny markdown renderer ----------
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // ---------- markdown ----------
   function inline(s) {
     s = esc(s);
     s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
     s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
     s = s.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g, '$1<em>$2</em>');
-    s = s.replace(/(^|[^_\w])_([^_\n]+)_(?!\w)/g, '$1<em>$2</em>');
     s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
     s = s.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
     return s;
   }
   function md(src) {
     const lines = String(src || '').replace(/\r/g, '').split('\n');
-    let out = '', i = 0;
-    const para = [];
+    let out = '', i = 0; const para = [];
     const flush = () => { if (para.length) { out += '<p>' + inline(para.join(' ')) + '</p>'; para.length = 0; } };
     while (i < lines.length) {
-      const l = lines[i];
-      if (/^```/.test(l)) { flush(); let code = []; i++; while (i < lines.length && !/^```/.test(lines[i])) code.push(lines[i++]); i++; out += '<pre><code>' + esc(code.join('\n')) + '</code></pre>'; continue; }
-      let m;
-      if ((m = l.match(/^(#{1,4})\s+(.*)/))) { flush(); const n = m[1].length + 1; out += `<h${n}>${inline(m[2])}</h${n}>`; i++; continue; }
-      if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) { flush(); out += '<hr>'; i++; continue; }
-      if (/^\s*>/.test(l)) { flush(); let q = []; while (i < lines.length && /^\s*>/.test(lines[i])) q.push(lines[i++].replace(/^\s*>\s?/, '')); out += '<blockquote>' + md(q.join('\n')) + '</blockquote>'; continue; }
-      if (/^\s*[-*+]\s+/.test(l)) { flush(); out += '<ul>'; while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) { let item = lines[i++].replace(/^\s*[-*+]\s+/, ''); while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*[-*+]\s+/.test(lines[i])) item += ' ' + lines[i++].trim(); out += '<li>' + inline(item) + '</li>'; } out += '</ul>'; continue; }
-      if (/^\s*\d+[.)]\s+/.test(l)) { flush(); out += '<ol>'; while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { let item = lines[i++].replace(/^\s*\d+[.)]\s+/, ''); while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*\d+[.)]\s+/.test(lines[i])) item += ' ' + lines[i++].trim(); out += '<li>' + inline(item) + '</li>'; } out += '</ol>'; continue; }
+      const l = lines[i]; let m;
+      if ((m = l.match(/^(#{1,4})\s+(.*)/))) { flush(); const n = Math.min(4, m[1].length + 2); out += `<h${n}>${inline(m[2])}</h${n}>`; i++; continue; }
+      if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) { flush(); i++; continue; }
+      if (/^\s*>/.test(l)) { flush(); const q = []; while (i < lines.length && /^\s*>/.test(lines[i])) q.push(lines[i++].replace(/^\s*>\s?/, '')); out += '<blockquote>' + md(q.join('\n')) + '</blockquote>'; continue; }
+      if (/^\s*[-*+]\s+/.test(l)) { flush(); out += '<ul>'; while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) { let it = lines[i++].replace(/^\s*[-*+]\s+/, ''); while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*[-*+]\s+/.test(lines[i])) it += ' ' + lines[i++].trim(); out += '<li>' + inline(it) + '</li>'; } out += '</ul>'; continue; }
+      if (/^\s*\d+[.)]\s+/.test(l)) { flush(); out += '<ol>'; while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { let it = lines[i++].replace(/^\s*\d+[.)]\s+/, ''); while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*\d+[.)]\s+/.test(lines[i])) it += ' ' + lines[i++].trim(); out += '<li>' + inline(it) + '</li>'; } out += '</ol>'; continue; }
       if (/^\s*\|.*\|\s*$/.test(l) && i + 1 < lines.length && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) {
         flush(); const cells = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()));
         out += '<table><thead><tr>' + cells(l).map(c => `<th>${c}</th>`).join('') + '</tr></thead><tbody>'; i += 2;
@@ -38,12 +39,25 @@
       if (!l.trim()) { flush(); i++; continue; }
       para.push(l.trim()); i++;
     }
-    flush();
-    return out;
+    flush(); return out;
   }
+  const plain = s => String(s || '').replace(/\*\*|__|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/^#+\s*/gm, '').trim();
 
-  // ---------- retrieval engine ----------
-  const STOP = new Set('a an the of in on at to for and or is are was were be been by with from as that this it its into about what which who whom how why when where does do did can could would should will shall me my i you your we our they their them there here has have had not no than then so such if but also any some more most very just like over under between per via tell explain give show list describe law laws nepal nepali nepal\'s'.split(' '));
+  // ---------- profile & preferences ----------
+  const PROFILE_FALLBACK = { honorific: 'Advocate', name: 'Rochak Dhungel', role: 'Co-Founder, Kanooni Astra', firm: 'Kanooni Astra', firmTagline: '', firmUrl: 'https://kanooniastra.com', profileUrl: '', photo: '', location: 'Kathmandu, Nepal', email: '', bio: '', education: [], experience: [], practice: [], focus: 'corporate', accent: '#D10000', theme: 'auto' };
+  const PROFILE_KEYS = Object.keys(PROFILE_FALLBACK);
+  const ARRAY_KEYS = ['education', 'experience', 'practice'];
+  let DEFAULTS = { ...PROFILE_FALLBACK };
+  const PREF_KEY = 'nl.profile';
+  const loadOverrides = () => { try { const o = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch { return {}; } };
+  const saveOverrides = o => { try { localStorage.setItem(PREF_KEY, JSON.stringify(o)); return true; } catch { return false; } };
+  const currentProfile = () => { const o = loadOverrides(), p = { ...DEFAULTS }; for (const k of PROFILE_KEYS) if (k in o) p[k] = o[k]; return p; };
+  let P = currentProfile();
+  const initials = n => String(n || '?').split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+  const firstName = n => String(n || '').split(/\s+/)[0] || '';
+
+  // ---------- curated knowledge base ----------
+  const STOP = new Set('a an the of in on at to for and or is are was were be been by with from as that this it its into about what which who whom how why when where does do did can could would should will shall me my i you your we our they their them there here has have had not no than then so such if but also any some more most very just like over under between per via tell explain give show list describe law laws nepal nepali please need want know get let us much many'.split(' '));
   const SYN = {
     constitution: ['samvidhan', 'constitutional'], samvidhan: ['constitution'],
     inheritance: ['ansha', 'partition', 'succession', 'property'], ansha: ['partition', 'inheritance'], partition: ['ansha', 'inheritance'],
@@ -81,305 +95,58 @@
     abortion: ['reproductive', 'lakshmi', 'dhikta'], chhaupadi: ['menstruation', 'women', 'penal'],
     sentencing: ['punishment', 'sentence', 'penal'], death: ['capital', 'punishment', 'abolition']
   };
+  Object.assign(SYN, {
+    restaurant: ['hotel', 'hospitality', 'food', 'liquor', 'tourism', 'cafe'], restaurants: ['restaurant'], cafe: ['restaurant'], hotel: ['hospitality', 'tourism', 'restaurant'], hospitality: ['hotel', 'restaurant', 'tourism'],
+    trademark: ['intellectual', 'brand', 'patent', 'mark'], brand: ['trademark'], ip: ['intellectual', 'trademark', 'patent', 'copyright'], patent: ['intellectual', 'trademark', 'design'], copyright: ['intellectual'],
+    compliance: ['annual', 'return', 'agm', 'audit', 'ocr', 'filing'], licence: ['license', 'permit', 'registration'], license: ['licence', 'permit'], permit: ['licence', 'license'],
+    franchise: ['brand', 'licensing', 'royalty'], shareholder: ['share', 'company'], director: ['company', 'board'], liquidation: ['winding', 'closure', 'company'], 'wind up': ['liquidation'],
+    cheque: ['dishonour', 'bounce', 'negotiable'], bounce: ['cheque', 'dishonour'], loan: ['bank', 'debt', 'recovery'], debt: ['recovery', 'loan'], salary: ['wage', 'labour'], wage: ['labour', 'minimum'],
+    fdi: ['foreign', 'investment', 'fitta'], investor: ['investment', 'foreign'], vat: ['tax', 'value'], gst: ['vat']
+  });
   const stem = w => w.length > 4 ? w.replace(/(ations?|ings?|ies|es|s|ed|ly)$/, m => m === 'ies' ? 'y' : '') : w;
   const tokenize = s => String(s || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9ऀ-ॿ\s-]/g, ' ').split(/[\s-]+/).filter(w => w && !STOP.has(w)).map(stem);
-
-  const KB = { entries: [], byId: new Map(), idf: new Map(), docs: [], avgLen: 1, meta: {} };
+  const KB = { entries: [], byId: new Map(), idf: new Map(), docs: [], avgLen: 1, meta: {}, news: [], newsMeta: {} };
   function buildIndex() {
     const df = new Map();
     KB.docs = KB.entries.map(e => {
-      const tf = new Map();
-      const add = (text, w) => { for (const t of tokenize(text)) tf.set(t, (tf.get(t) || 0) + w); };
-      add(e.title, 6); add((e.keywords || []).join(' '), 5); add(e.summary, 2.5); add(e.details, 1); add(e.category, 2); add(e.period, 1);
+      const tf = new Map(); const add = (t, w) => { for (const x of tokenize(t)) tf.set(x, (tf.get(x) || 0) + w); };
+      add(e.title, 6); add((e.keywords || []).join(' '), 5); add(e.summary, 2.5); add(e.details, 1); add(e.category, 2);
       let len = 0; for (const v of tf.values()) len += v;
       for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
       return { tf, len };
     });
-    const N = KB.docs.length;
-    KB.avgLen = KB.docs.reduce((a, d) => a + d.len, 0) / Math.max(1, N);
+    const N = KB.docs.length; KB.avgLen = KB.docs.reduce((a, d) => a + d.len, 0) / Math.max(1, N);
     for (const [t, n] of df) KB.idf.set(t, Math.log(1 + (N - n + 0.5) / (n + 0.5)));
   }
   function expand(query) {
-    const q = query.toLowerCase();
-    const terms = new Map();
-    for (const t of tokenize(query)) terms.set(t, Math.max(terms.get(t) || 0, 1));
-    for (const [k, vs] of Object.entries(SYN)) {
-      if (k.includes(' ') ? q.includes(k) : tokenize(k).some(t => terms.has(t))) for (const v of vs) { const s = stem(v); if (!terms.has(s)) terms.set(s, 0.45); }
-    }
+    const q = query.toLowerCase(), terms = new Map();
+    for (const t of tokenize(query)) terms.set(t, 1);
+    for (const [k, vs] of Object.entries(SYN)) if (k.includes(' ') ? q.includes(k) : tokenize(k).some(t => terms.has(t))) for (const v of vs) { const s = stem(v); if (!terms.has(s)) terms.set(s, 0.45); }
     return terms;
   }
-  function search(query, k = 8) {
-    const terms = expand(query);
-    const years = (query.match(/\b(1[89]\d\d|20\d\d)\b/g) || []).map(Number);
-    const k1 = 1.4, b = 0.6;
-    const scored = KB.entries.map((e, i) => {
-      const d = KB.docs[i]; let s = 0;
-      for (const [t, w] of terms) {
-        const f = d.tf.get(t); if (!f) continue;
-        const idf = KB.idf.get(t) || 0;
-        s += w * idf * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / KB.avgLen));
-      }
-      for (const y of years) { if (e.year === y) s *= 1.5; else if ((e.period || '').includes(String(y))) s *= 1.25; }
-      if (s > 0 && P.focus !== 'general') s *= focusBoost(e);
-      return { e, s };
-    }).filter(x => x.s > 0).sort((a, b) => b.s - a.s);
-    return scored.slice(0, k);
-  }
-
-  // ---------- state & DOM ----------
-  const $ = id => document.getElementById(id);
-  const messagesEl = $('messages'), input = $('input'), form = $('chatForm'), sendBtn = $('sendBtn');
-  const history = []; // {role, content} plain text, for AI mode
-  const STARTERS_FALLBACK = [
-    'Give me a timeline of Nepal\'s constitutions from 1948 to 2015.',
-    'How does a writ petition work at the Supreme Court, and what are the five writs?',
-    'What are the steps to register a company in Nepal?',
-    'Explain the 2017 Civil Code\'s rules on partition (ansha) and inheritance.',
-    'Which landmark cases shaped women\'s rights in Nepal?',
-    'How are Supreme Court cases cited (NKP) and where can I find them online?'
-  ];
-
-  // ---------- profile & preferences: docs/profile.json defaults, overridden per browser ----------
-  const PROFILE_FALLBACK = { honorific: 'Advocate', name: 'Rochak Dhungel', role: 'Co-Founder, Kanooni Astra', firm: 'Kanooni Astra', firmTagline: '', firmUrl: 'https://kanooniastra.com', profileUrl: '', photo: '', location: 'Kathmandu, Nepal', email: '', bio: '', education: [], experience: [], practice: [], starters: [], focus: 'corporate', accent: '#D10000', theme: 'auto' };
-  const PROFILE_KEYS = Object.keys(PROFILE_FALLBACK);
-  let PROFILE_DEFAULTS = { ...PROFILE_FALLBACK };
-  const PREF_KEY = 'nl.profile';
-  function loadOverrides() { try { const o = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch { return {}; } }
-  function saveOverrides(o) { try { localStorage.setItem(PREF_KEY, JSON.stringify(o)); return true; } catch { return false; } }
-  function currentProfile() { const o = loadOverrides(), p = { ...PROFILE_DEFAULTS }; for (const k of PROFILE_KEYS) if (k in o) p[k] = o[k]; return p; }
-  let P = currentProfile();
-  const starters = () => (P.starters && P.starters.length ? P.starters : STARTERS_FALLBACK);
-  const initials = n => String(n || '?').split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
-  const firstName = n => String(n || '').split(/\s+/)[0] || '';
-
-  // Focus: what to rank first. Corporate = companies, commerce, hospitality, IP, tax, labour.
   const CORP_RE = /corporate|compan|commercial|restaurant|hospitality|hotel|tourism|trademark|patent|intellectual|copyright|compliance|contract|tax|vat|fdi|foreign investment|labou?r|employment|bank|securit|insolven|arbitration|consumer|franchise|licen[cs]|business|startup|share|director|insurance|cooperative|procurement|cheque|debt|fintech|e-commerce/i;
   const LIT_RE = /court|writ|procedure|appeal|evidence|bail|criminal|judgment|precedent|limitation|habeas|remedy/i;
-  const NKP_CORP_RE = /लेनदेन|कम्पनी|करार|बैंक|बैङ्क|वित्तीय|आयकर|मूल्य अभिवृद्धि|अन्तःशुल्क|राजस्व|भन्सार|बीमा|ट्रेडमार्क|ट्रेड मार्क|व्यापारिक चिह्न|पेटेन्ट|प्रतिलिपि|श्रम|कामदार|बोलपत्र|ठेक्का|चेक|सेयर|शेयर|मध्यस्थ|उपभोक्ता|होटल|रेष्टुरेन्ट|रेस्टुरेन्ट|सहकारी|ऋण|कर्जा|असुल|बिगो|घरबहाल|लगानी|धितो|तमसुक|दामासाही|विदेशी विनिमय|कारोबार/;
   function focusBoost(e) {
     if (P.focus === 'corporate' && (/^(corp|com|lab|how)-/.test(e.id) || CORP_RE.test(e.id + ' ' + e.title + ' ' + (e.keywords || []).join(' ')))) return 1.35;
-    if (P.focus === 'litigation' && (e.category === 'case' || e.category === 'court' || LIT_RE.test(e.title + ' ' + (e.keywords || []).join(' ')))) return 1.3;
+    if (P.focus === 'litigation' && (e.category === 'case' || e.category === 'court' || LIT_RE.test(e.title))) return 1.3;
     return 1;
   }
-
-  const settings = {
-    get mode() { try { return localStorage.getItem('nl.mode') || 'local'; } catch { return 'local'; } },
-    set mode(v) { try { localStorage.setItem('nl.mode', v); } catch {} },
-    get key() { try { return localStorage.getItem('nl.key') || ''; } catch { return ''; } },
-    set key(v) { try { v ? localStorage.setItem('nl.key', v) : localStorage.removeItem('nl.key'); } catch {} },
-    get web() { try { return localStorage.getItem('nl.web') !== 'off'; } catch { return true; } },
-    set web(v) { try { localStorage.setItem('nl.web', v ? 'on' : 'off'); } catch {} },
-    get model() { try { return localStorage.getItem('nl.model') || 'claude-opus-5-5'; } catch { return 'claude-opus-5-5'; } },
-    set model(v) { try { localStorage.setItem('nl.model', v); } catch {} }
-  };
-
-  function addMsg(role, html) {
-    const div = document.createElement('div');
-    div.className = 'msg ' + role;
-    div.innerHTML = `<div class="who">${role === 'user' ? esc(initials(P.name)) : 'NL'}</div><div class="bubble">${html}</div>`;
-    messagesEl.appendChild(div);
-    messagesEl.scrollTop = messagesEl.scrollHeight;
-    return div.querySelector('.bubble');
-  }
-  const catChip = c => `<span class="chip c-${esc(c)}">${esc(c)}</span>`;
-  const yearChip = e => e.period ? `<span class="chip blue">${esc(e.period)}</span>` : '';
-
-  function entryHtml(e, full) {
-    const sources = (e.sources || []).filter(s => s && s.title).map(s => s.url ? `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>` : `<li>${esc(s.title)}</li>`).join('');
-    const related = (e.related || []).map(id => KB.byId.get(id)).filter(Boolean).map(r => `<button data-open="${esc(r.id)}">${esc(r.title)}</button>`).join('');
-    return `<div class="entry-head"><h3>${esc(e.title)}</h3>${catChip(e.category)}${yearChip(e)}</div>
-      <p><strong>${inline(e.summary)}</strong></p>
-      ${full ? md(e.details) : `<details class="more"><summary>Read the full entry</summary>${md(e.details)}</details>`}
-      ${sources ? `<div class="meta sources"><b>Sources</b><ul>${sources}</ul></div>` : ''}
-      ${related ? `<div class="meta"><b>Related</b><div class="related">${related}</div></div>` : ''}`;
+  function search(query, k = 8, opts = {}) {
+    const terms = expand(query), years = (query.match(/\b(1[89]\d\d|20\d\d)\b/g) || []).map(Number), k1 = 1.4, b = 0.6;
+    return KB.entries.map((e, i) => {
+      if (opts.noNews && e.category === 'news') return { e, s: 0 };
+      const d = KB.docs[i]; let s = 0;
+      for (const [t, w] of terms) { const f = d.tf.get(t); if (!f) continue; s += w * (KB.idf.get(t) || 0) * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / KB.avgLen)); }
+      for (const y of years) { if (e.year === y) s *= 1.5; else if ((e.period || '').includes(String(y))) s *= 1.25; }
+      if (s > 0 && P.focus !== 'general') s *= focusBoost(e);
+      if (s > 0 && opts.howTo && (e.category === 'procedure' || /^(corp|how)-/.test(e.id))) s *= 1.35;
+      if (e.category === 'news') s *= 0.7;
+      return { e, s };
+    }).filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, k);
   }
 
-  // ---------- local answer ----------
-  function localAnswer(q) {
-    const ql = q.trim().toLowerCase();
-    if (/^(hi|hello|hey|namaste|namaskar)\b/.test(ql) && ql.length < 25) {
-      return `<p>Namaste. Ask me anything about Nepal's law: its constitutional history, the Muluki Ain and the 2017 codes, how courts and writs work, landmark cases, current reforms, or where legal-tech could help. Try one of the starter questions on the left.</p>`;
-    }
-    if (/timeline|chronolog|history of nepal|constitutional history|all (the )?constitutions/.test(ql)) {
-      const cats = /constitution/.test(ql) ? ['constitution', 'era'] : ['era', 'constitution', 'code', 'reform', 'case'];
-      const items = KB.entries.filter(e => e.year && cats.includes(e.category)).sort((a, b) => a.year - b.year);
-      return `<h3>Timeline</h3><ol>${items.map(e => `<li><b>${e.year}</b> – <button class="linklike" data-open="${esc(e.id)}">${esc(e.title)}</button>: ${inline(e.summary)}</li>`).join('')}</ol><p class="meta">Open the Timeline tab for the full chronology, or switch to AI synthesis for a narrative.</p>`;
-    }
-    const hits = search(q, 6);
-    if (!hits.length || hits[0].s < 1.5) {
-      return `<p>I could not find a close match in the knowledge base for that. Try rephrasing with a statute, court, case or topic name, or browse the Explore tab. Categories covered: ${[...new Set(KB.entries.map(e => e.category))].map(catChip).join(' ')}</p>`;
-    }
-    const [best, ...rest] = hits;
-    const others = rest.filter(h => h.s > best.s * 0.25).slice(0, 4);
-    let html = `<p class="meta" style="border:0;padding:0;margin:0 0 8px">${best.e.category === 'news' ? 'Most relevant recent headline (press feed, unverified):' : 'Best match in the knowledge base:'}</p>` + entryHtml(best.e, false);
-    if (others.length) html += `<div class="meta"><b>Also relevant</b><ul>${others.map(h => `<li><button class="linklike" data-open="${esc(h.e.id)}">${esc(h.e.title)}</button> – ${inline(h.e.summary.split(/(?<=\.)\s/)[0])}</li>`).join('')}</ul></div>`;
-    html += `<p class="meta">Want viewpoints, comparisons and ideas rather than the raw entries? Switch to <b>AI synthesis</b> in the sidebar.</p>`;
-    return html;
-  }
-
-  // ---------- AI answer (Claude, user's own key) ----------
-  function systemPrompt() {
-    const who = `${P.honorific ? P.honorific + ' ' : ''}${P.name}${P.role ? ', ' + P.role : ''}`;
-    const focus = P.focus === 'corporate'
-      ? `${P.name} is a corporate and commercial lawyer${(P.practice || []).length ? ' whose practice covers ' + P.practice.join(', ') : ''}. Unless the question is plainly about something else, frame answers for business clients such as companies, restaurants and hospitality businesses, and investors: the governing law, the steps, the documents and authorities involved, deadlines and fees where the sources give them, risks, and a short practice tip.`
-      : P.focus === 'litigation'
-        ? `Frame answers for litigation: jurisdiction, procedure, remedies, evidence, limitation, and the leading Supreme Court decisions.`
-        : '';
-    return `You are "Nepal Law", a personal research desk on the law of Nepal. You are working with ${who}. ${focus} Today's date is ${new Date().toISOString().slice(0, 10)}.
-
-You answer from a curated knowledge base of entries on Nepal's constitutional history, codes and statutes, courts and institutions, landmark cases, current affairs and legal-tech. Relevant entries are supplied inside <retrieved_entries> tags with each user turn.
-
-How to answer:
-- Ground every factual claim in the retrieved entries. Name the entry you rely on in square brackets, e.g. [Constitution of Nepal 2015]. If the entries do not cover something, say so plainly and, if you add general knowledge, mark it as "from general knowledge, verify".
-- Give viewpoints, not just facts: critiques, competing readings, reform debates, practical implications, and ideas a practising lawyer can use with clients when the question invites it.
-- Use Nepali terms in parentheses where lawyers use them (ansha, jaheri, thunchhek, Muluki Ain, NKP). Give years in AD, with Bikram Sambat (BS) where the entry does.
-- Prefer a short opening answer, then structured detail with headings or bullets. Keep it under about 500 words unless the question needs more.
-- Entries flag what could not be verified; carry those flags through rather than smoothing them over.
-- Answer in the language of the question: English for English, Nepali (Devanagari) for Nepali. Keep statute and case names in both scripts the first time.
-- <published_decisions> are real Supreme Court decisions from Nepal Kanoon Patrika with their headnotes in Nepali. Cite them by decision number and citation (e.g. "निर्णय नं. ११५२०, ने.का.प. २०८२"), translate or paraphrase the headnote faithfully, and never invent a holding that the headnote does not state.
-- Entries of category "news" are recent headlines from the press feed, not verified research: treat them as leads and say so.
-- If a web search tool is available, use it when the question concerns something after the knowledge base's build date, when the entries flag a fact as unverified, or when the user asks what is current. Say what you found and the date of the source. Prefer lawcommission.gov.np, supremecourt.gov.np, parliament.gov.np and reputable Nepali press.
-- This is reference and ideas, not legal advice. Only when giving procedural or case-specific guidance, end with one short line advising confirmation with a licensed Nepali advocate and the official text.`;
-  }
-  function contextBlock(hits) {
-    return hits.map(h => `<entry id="${h.e.id}" category="${h.e.category}" period="${h.e.period || ''}">\n<title>${h.e.title}</title>\n<summary>${h.e.summary}</summary>\n<details>\n${h.e.details}\n</details>\n<sources>${(h.e.sources || []).map(s => s.title + (s.url ? ' – ' + s.url : '')).join('; ')}</sources>\n</entry>`).join('\n\n');
-  }
-  async function aiAnswer(q, bubble, rq = q) {
-    const key = settings.key.trim();
-    if (!key) { bubble.innerHTML = '<p class="err">Add your Anthropic API key in the sidebar to use AI synthesis, or switch back to Knowledge base mode.</p>'; return; }
-    const hits = search(rq, 8);
-    await nkpLoad();
-    const nkpHits = nkpSearch(rq, 6).filter(h => h.s >= 2);
-    const nkpRecs = (await Promise.all(nkpHits.map(h => nkpRecord(h.it[0])))).filter(Boolean);
-    const model = settings.model;
-    const nkpBlock = nkpRecs.map(r => `<decision no="${r.no}" citation="${nkpCite(r)}" date_bs="${r.date_bs || ''}" type="${r.type}" url="${r.url}">\n<subject>${r.subject}</subject>\n<bench>${r.bench || ''}; ${(r.judges || []).join(', ')}</bench>\n<parties>${(r.parties || []).join(' | ')}</parties>\n<headnotes>\n${(r.headnotes || []).join('\n\n')}\n</headnotes>\n<laws>${(r.laws || []).join('; ')}</laws>\n<precedents>${(r.precedents || []).join('; ')}</precedents>\n</decision>`).join('\n\n');
-    const userContent = `<retrieved_entries>\n${contextBlock(hits)}\n</retrieved_entries>\n\n<published_decisions source="Nepal Kanoon Patrika, nkp.gov.np">\n${nkpBlock || '(none matched)'}\n</published_decisions>\n\nQuestion: ${q}`;
-    const messages = [...history.slice(-10), { role: 'user', content: userContent }];
-    const body = { model, max_tokens: 16000, stream: true, system: systemPrompt(), messages, output_config: { effort: 'medium' } };
-    if (settings.web) body.tools = [{ type: 'web_search_20260209', name: 'web_search', max_uses: 4 }];
-    const headers = { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2026-10-21', 'anthropic-dangerous-direct-browser-access': 'true' };
-    if (model !== 'claude-haiku-5-5') { body.fallbacks = 'default'; headers['anthropic-beta'] = 'server-side-fallback-2026-07-01'; }
-    bubble.innerHTML = `<p class="typing">Reading ${hits.length} entries and thinking…</p>`;
-    let text = '', stopReason = null, refusal = null; const cites = new Map(); let searching = false;
-    try {
-      const res = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers, body: JSON.stringify(body) });
-      if (!res.ok) { let msg = res.status + ' ' + res.statusText; try { const j = await res.json(); msg = j.error?.message || msg; } catch {} throw new Error(msg); }
-      const reader = res.body.getReader(), dec = new TextDecoder(); let buf = '';
-      while (true) {
-        const { value, done } = await reader.read(); if (done) break;
-        buf += dec.decode(value, { stream: true });
-        const parts = buf.split('\n\n'); buf = parts.pop();
-        for (const part of parts) {
-          const line = part.split('\n').find(l => l.startsWith('data:')); if (!line) continue;
-          let ev; try { ev = JSON.parse(line.slice(5)); } catch { continue; }
-          if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') { text += ev.delta.text; bubble.innerHTML = md(text); messagesEl.scrollTop = messagesEl.scrollHeight; }
-          else if (ev.type === 'content_block_delta' && ev.delta?.type === 'citations_delta' && ev.delta.citation?.url) { cites.set(ev.delta.citation.url, ev.delta.citation.title || ev.delta.citation.url); }
-          else if (ev.type === 'content_block_start' && ev.content_block?.type === 'server_tool_use') { searching = true; bubble.innerHTML = md(text) + '<p class="typing">Searching the web…</p>'; }
-          else if (ev.type === 'message_delta') { stopReason = ev.delta?.stop_reason || stopReason; if (ev.delta?.stop_details?.type === 'refusal') refusal = ev.delta.stop_details; }
-          else if (ev.type === 'error') throw new Error(ev.error?.message || 'stream error');
-        }
-      }
-      if (stopReason === 'refusal') text += `\n\n> The model declined to continue this answer${refusal?.explanation ? ': ' + refusal.explanation : ''}. Try rephrasing.`;
-      if (stopReason === 'max_tokens') text += '\n\n> (Answer cut off at the length limit.)';
-      if (stopReason === 'pause_turn') text += '\n\n> (The web search ran out of time before the answer finished. Ask again to continue.)';
-      if (cites.size) text += '\n\n**Web sources**\n' + [...cites].map(([u, t]) => `- [${t.replace(/[\[\]]/g, '')}](${u})`).join('\n');
-      bubble.innerHTML = md(text) + `<div class="meta">Grounded in: ${hits.map(h => `<button class="linklike" data-open="${esc(h.e.id)}">${esc(h.e.title)}</button>`).join(' · ')}${nkpRecs.length ? '<br>Decisions: ' + nkpRecs.map(r => `<button class="linklike" data-nkp="${r.no}">निर्णय नं. ${r.no} ${esc(r.subject)}</button>`).join(' · ') : ''}<br>Model: ${esc(model)}</div>`;
-      history.push({ role: 'user', content: q }, { role: 'assistant', content: text || '(no answer)' });
-    } catch (err) {
-      bubble.innerHTML = `<p class="err">Request failed: ${esc(err.message)}</p><p>Check the key, your credit balance, and that the browser can reach api.anthropic.com. Falling back to the knowledge base:</p>` + localAnswer(q);
-    }
-  }
-
-  // ---------- chat flow ----------
-  async function ask(q, opts = {}) {
-    q = q.trim(); if (!q) return;
-    const rq = opts.retrieve || q, shown = opts.label || q;
-    addMsg('user', `<p>${esc(shown)}</p>`);
-    input.value = ''; autosize();
-    sendBtn.disabled = true;
-    const bubble = addMsg('bot', '<p class="typing">…</p>');
-    try {
-      if (settings.mode === 'ai') await aiAnswer(q, bubble, rq);
-      else { if (!NKP.items.length) { bubble.innerHTML = '<p class="typing">Loading the archive of Supreme Court decisions (first time only)…</p>'; await nkpLoad(); } bubble.innerHTML = localAnswer(rq) + nkpSection(rq); }
-    } finally { sendBtn.disabled = false; messagesEl.scrollTop = messagesEl.scrollHeight; input.focus(); }
-  }
-  form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
-  input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); } });
-  function autosize() { input.style.height = 'auto'; input.style.height = Math.min(160, input.scrollHeight) + 'px'; }
-  input.addEventListener('input', autosize);
-  $('clearBtn').addEventListener('click', () => { messagesEl.innerHTML = ''; history.length = 0; welcome(); });
-
-  // open entry buttons anywhere
-  document.addEventListener('click', e => {
-    const b = e.target.closest('[data-open]'); if (!b) return;
-    const entry = KB.byId.get(b.dataset.open); if (entry) openDetail(entry);
-  });
-  function openDetail(e) { $('detailBody').innerHTML = `<div class="bubble">${entryHtml(e, true)}</div>`; $('detail').classList.remove('hidden'); $('detailClose').focus(); }
-  $('detailClose').addEventListener('click', () => $('detail').classList.add('hidden'));
-  $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('detail').classList.add('hidden'); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') $('detail').classList.add('hidden'); });
-
-  // ---------- views ----------
-  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === t));
-    document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + t.dataset.view));
-    $('viewTitle').textContent = t.textContent;
-    $('sidebar').classList.remove('open');
-    if (t.dataset.view === 'explore') renderExplore();
-    if (t.dataset.view === 'timeline') renderTimeline();
-    if (t.dataset.view === 'latest') renderLatest();
-    if (t.dataset.view === 'cases') renderCases(true);
-    if (t.dataset.view === 'home') renderHome();
-    if (t.dataset.view === 'customize') fillCustomize();
-  }));
-  const go = v => { const t = document.querySelector(`.tab[data-view="${v}"]`); if (t) t.click(); };
-  $('menuBtn').addEventListener('click', () => $('sidebar').classList.toggle('open'));
-
-  function renderExplore() {
-    const q = $('exploreSearch').value.trim(), cat = $('exploreCat').value;
-    let list = KB.entries;
-    if (cat) list = list.filter(e => e.category === cat);
-    if (q) { const ids = new Set(search(q, 60).map(h => h.e.id)); list = list.filter(e => ids.has(e.id)); }
-    else list = [...list].sort((a, b) => (a.year || 9999) - (b.year || 9999) || a.title.localeCompare(b.title));
-    $('exploreList').innerHTML = list.map(e => `<div class="card" data-open="${esc(e.id)}"><div class="row">${catChip(e.category)}${yearChip(e)}</div><h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p></div>`).join('') || '<p style="padding:16px">No entries match.</p>';
-  }
-  $('exploreSearch').addEventListener('input', renderExplore);
-  $('exploreCat').addEventListener('change', renderExplore);
-  function renderTimeline() {
-    const items = KB.entries.filter(e => e.year && e.category !== 'news').sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
-    $('timeline').innerHTML = items.map(e => `<div class="tl-item"><div class="year">${e.year}</div><div class="body" data-open="${esc(e.id)}"><div class="row">${catChip(e.category)}</div><h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p></div></div>`).join('');
-  }
-
-  function renderLatest() {
-    const items = KB.news || [];
-    const gen = KB.newsMeta?.generated ? new Date(KB.newsMeta.generated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-    $('latest').innerHTML = `<p class="lede">Headlines from Nepali press feeds mentioning courts, statutes, bills and legal institutions. Refreshed automatically every week${gen ? ' (last: ' + esc(gen) + ')' : ''}. These are leads, not verified entries.</p>` +
-      (items.length ? items.map(n => `<a class="news" href="${esc(n.url)}" target="_blank" rel="noopener"><div class="news-meta">${esc(n.published || '')} · ${esc(n.source)}</div><h3>${esc(n.title)}</h3>${n.summary ? `<p>${esc(n.summary)}</p>` : ''}</a>`).join('') : '<p>No headlines loaded yet.</p>');
-  }
-
-  // ---------- settings UI ----------
-  function syncModeUI() {
-    const m = settings.mode;
-    document.querySelectorAll('input[name=mode]').forEach(r => r.checked = r.value === m);
-    $('aiSettings').classList.toggle('hidden', m !== 'ai');
-  }
-  document.querySelectorAll('input[name=mode]').forEach(r => r.addEventListener('change', () => { settings.mode = r.value; syncModeUI(); }));
-  $('apiKey').value = settings.key; $('apiKey').addEventListener('change', () => settings.key = $('apiKey').value.trim());
-  $('model').value = settings.model; $('model').addEventListener('change', () => settings.model = $('model').value);
-  $('webSearch').checked = settings.web; $('webSearch').addEventListener('change', () => settings.web = $('webSearch').checked);
-  syncModeUI();
-  function renderStarters() { $('starters').innerHTML = starters().map(s => `<button type="button">${esc(s)}</button>`).join(''); }
-  $('starters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; document.querySelector('.tab[data-view=chat]').click(); ask(b.textContent); });
-
-  function welcome() {
-    const focusText = P.focus === 'corporate' ? 'corporate and commercial work: companies, restaurants and hospitality, contracts, trademarks and patents, tax, labour and disputes' : P.focus === 'litigation' ? 'litigation: procedure, remedies and the leading Supreme Court decisions' : 'every area of Nepal law';
-    addMsg('bot', `<p><b>Namaste${P.name ? ', ' + esc(firstName(P.name)) : ''}.</b> This desk is set up for ${focusText}. Behind it sit the curated knowledge base and ${NKP.meta ? NKP.meta.count.toLocaleString() : 'over ten thousand'} published Supreme Court decisions from Nepal Kanoon Patrika.</p><p>Ask a question or pick a quick question on the left. <b>Knowledge base</b> mode shows matching entries and decisions instantly; <b>AI synthesis</b> mode has Claude read them and write a reasoned answer.</p>`);
-  }
-
-
-  // ---------- NKP archive: every published Supreme Court decision (nkp.gov.np) ----------
+  // ---------- Nepal Kanoon Patrika: every published Supreme Court decision ----------
   const NKP = { items: [], docs: [], idf: new Map(), avgLen: 1, meta: null, shards: new Map(), ready: null, byNo: new Map() };
-  // English query words -> Nepali terms used in NKP subjects and headnotes
   const NEP = {
     rape: ['जबरजस्ती', 'करणी'], sexual: ['करणी', 'यौन'], murder: ['कर्तव्य', 'ज्यान'], homicide: ['कर्तव्य', 'ज्यान'], kill: ['ज्यान'], attempt: ['उद्योग'],
     writ: ['उत्प्रेषण', 'परमादेश', 'रिट'], habeas: ['बन्दीप्रत्यक्षीकरण'], mandamus: ['परमादेश'], certiorari: ['उत्प्रेषण'], prohibition: ['प्रतिषेध'], warranto: ['अधिकारपृच्छा'],
@@ -392,33 +159,37 @@ How to answer:
     election: ['निर्वाचन'], constitution: ['संविधान'], parliament: ['संसद'], ordinance: ['अध्यादेश'], government: ['सरकार'], minister: ['मन्त्री'], police: ['प्रहरी'], army: ['सेना'], judge: ['न्यायाधीश'], lawyer: ['अधिवक्ता'], court: ['अदालत'], contempt: ['अवहेलना'], defamation: ['बेइज्जती'], privacy: ['गोपनीयता'], information: ['सूचना'], expression: ['अभिव्यक्ति'], press: ['पत्रकार', 'प्रेस'], environment: ['वातावरण'], pollution: ['प्रदूषण'], health: ['स्वास्थ्य'], hospital: ['अस्पताल'], medical: ['चिकित्सा', 'उपचार'], disability: ['अपाङ्ग'], women: ['महिला'], woman: ['महिला'], daughter: ['छोरी'], widow: ['विधवा'], public: ['सार्वजनिक'], interest: ['सरोकार'],
     bail: ['धरौटी', 'थुनछेक'], detention: ['थुना', 'नजरबन्द'], evidence: ['प्रमाण'], confession: ['साबिती', 'बयान'], witness: ['साक्षी'], appeal: ['पुनरावेदन'], review: ['पुनरावलोकन', 'दोहोर्‍याई'], limitation: ['हदम्याद'], jurisdiction: ['क्षेत्राधिकार'], sentence: ['सजाय'], punishment: ['सजाय'], fine: ['जरिवाना'], prison: ['कैद'], acquittal: ['सफाइ'], conviction: ['कसुर'], offence: ['कसुर', 'अपराध'], crime: ['अपराध', 'कसुर'], precedent: ['नजिर'], interim: ['अन्तरिम'], order: ['आदेश'], execution: ['कार्यान्वयन']
   };
+  Object.assign(NEP, {
+    restaurant: ['होटल', 'रेष्टुरेन्ट', 'रेस्टुरेन्ट', 'खाद्य'], hotel: ['होटल'], hospitality: ['होटल', 'पर्यटन'], tourism: ['पर्यटन'], liquor: ['मदिरा', 'रक्सी', 'अन्तःशुल्क'], food: ['खाद्य'],
+    licence: ['इजाजत', 'अनुमतिपत्र'], license: ['इजाजत', 'अनुमतिपत्र'], permit: ['अनुमति', 'इजाजत'], patent: ['पेटेन्ट'], design: ['डिजाइन'], director: ['सञ्चालक'], shareholder: ['सेयरधनी', 'शेयरधनी'],
+    investment: ['लगानी'], fdi: ['विदेशी', 'लगानी'], lease: ['बहाल', 'भाडा'], wage: ['पारिश्रमिक', 'तलब'], salary: ['तलब'], gratuity: ['उपदान'], brand: ['ट्रेडमार्क'], business: ['व्यापार', 'व्यवसाय', 'कारोबार'], partnership: ['साझेदारी'], excise: ['अन्तःशुल्क']
+  });
   const NSTOP = new Set(['समेत', 'को', 'का', 'की', 'ले', 'लाई', 'मा', 'बाट', 'र', 'छ', 'हो', 'भन्ने', 'गरी', 'गरेको', 'भएको', 'हुने', 'नै', 'पनि', 'यो', 'त्यो', 'सो', 'उक्त', 'भनी', 'गर्ने', 'गरिएको', 'तथा', 'वा', 'मुद्दा', 'श्री', 'निज', 'हुन', 'गर्न', 'भई', 'गरे', 'अन्य', 'जो', 'चाहिने', 'गरिपाऊँ', 'गरिपाउँ', 'लगायत', 'सहित']);
   const ntok = s => String(s || '').toLowerCase().replace(/[।,;:()\[\]"'“”‘’\-–\/.?!#]/g, ' ').split(/\s+/).filter(Boolean)
     .map(w => (w.length > 4 && /[ऀ-ॿ]/.test(w)) ? w.replace(/(हरूको|हरूका|हरूले|हरूलाई|हरूमा|हरू|हरु|समेत|सम्म|देखि|बाट|लाई|ले|को|का|की)$/, '') : w)
     .filter(w => w.length > 1 && !NSTOP.has(w) && !STOP.has(w)).map(w => /^[a-z0-9]+$/.test(w) ? stem(w) : w);
+  const NKP_CORP_RE = /लेनदेन|कम्पनी|करार|बैंक|बैङ्क|वित्तीय|आयकर|मूल्य अभिवृद्धि|अन्तःशुल्क|राजस्व|भन्सार|बीमा|ट्रेडमार्क|ट्रेड मार्क|व्यापारिक चिह्न|पेटेन्ट|प्रतिलिपि|श्रम|कामदार|बोलपत्र|ठेक्का|चेक|सेयर|शेयर|मध्यस्थ|उपभोक्ता|होटल|रेष्टुरेन्ट|रेस्टुरेन्ट|सहकारी|ऋण|कर्जा|असुल|बिगो|घरबहाल|लगानी|धितो|तमसुक|दामासाही|विदेशी विनिमय|कारोबार/;
   function nkpBuild() {
     const df = new Map();
     NKP.docs = NKP.items.map(it => {
-      const tf = new Map();
-      const add = (t, w) => { for (const x of ntok(t)) tf.set(x, (tf.get(x) || 0) + w); };
+      const tf = new Map(); const add = (t, w) => { for (const x of ntok(t)) tf.set(x, (tf.get(x) || 0) + w); };
       add(it[2], 5); add(it[8], 1); add(it[6], 1.5); add(it[7], 0.5);
       let len = 0; for (const v of tf.values()) len += v;
       for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
       return { tf, len, subj: new Set(ntok(it[2])) };
     });
     const N = NKP.docs.length; NKP.avgLen = NKP.docs.reduce((a, d) => a + d.len, 0) / Math.max(1, N);
-    NKP.idf = new Map(); for (const [t, n] of df) NKP.idf.set(t, Math.log(1 + (N - n + 0.5) / (n + 0.5)));
+    for (const [t, n] of df) NKP.idf.set(t, Math.log(1 + (N - n + 0.5) / (n + 0.5)));
   }
   function nkpTerms(query) {
     const terms = new Map();
-    for (const t of ntok(query)) terms.set(t, 1);
+    for (const t of ntok(query)) if (/[ऀ-ॿ]/.test(t)) terms.set(t, 1);
     for (const w of query.toLowerCase().split(/[^a-z]+/)) { const k = w.replace(/s$/, ''); for (const key of [w, k]) if (NEP[key]) for (const v of NEP[key]) terms.set(v, Math.max(terms.get(v) || 0, 0.9)); }
     return terms;
   }
   function nkpSearch(query, k = 8, filter) {
     if (!NKP.items.length) return [];
-    const terms = nkpTerms(query); const years = (query.match(/\b(20[0-8]\d)\b/g) || []).map(Number);
-    const k1 = 1.4, b = 0.5, out = [];
+    const terms = nkpTerms(query), years = (query.match(/\b(20[0-8]\d)\b/g) || []).map(Number), k1 = 1.4, b = 0.5, out = [];
     for (let i = 0; i < NKP.items.length; i++) {
       const it = NKP.items[i]; if (filter && !filter(it)) continue;
       const d = NKP.docs[i]; let s = 0;
@@ -430,15 +201,13 @@ How to answer:
       if (P.focus === 'corporate' && NKP_CORP_RE.test(it[2])) s *= 1.3;
       out.push({ it, s });
     }
-    out.sort((a, b) => b.s - a.s); return out.slice(0, k);
+    return out.sort((a, b) => b.s - a.s).slice(0, k);
   }
-  async function nkpLoad() {
+  function nkpLoad() {
     if (NKP.ready) return NKP.ready;
     NKP.ready = fetch('nkp/index.json').then(r => r.ok ? r.json() : null).then(d => {
       if (!d) return; NKP.meta = d.meta; NKP.items = d.items; for (const it of NKP.items) NKP.byNo.set(it[0], it); nkpBuild();
-      const el = $('stats'); if (el && NKP.meta) el.innerHTML += `<br><b>${NKP.meta.count.toLocaleString()}</b> published Supreme Court decisions (NKP)`;
-      const ys = $('casesYear'); if (ys) ys.innerHTML = '<option value="">All years (BS)</option>' + [...NKP.meta.years].reverse().map(y => `<option value="${y}">${y} BS</option>`).join('');
-      renderHome();
+      updateCounts(); if (activeView() === 'home') renderHome(); if (activeView() === 'cases') renderCases(true);
     }).catch(() => {});
     return NKP.ready;
   }
@@ -446,191 +215,489 @@ How to answer:
     const it = NKP.byNo.get(no); if (!it) return null;
     const y = it[3] || 0;
     if (!NKP.shards.has(y)) NKP.shards.set(y, fetch(`nkp/y${y}.json`).then(r => r.json()).catch(() => ({})));
-    const shard = await NKP.shards.get(y); return shard[String(no)] || null;
+    return (await NKP.shards.get(y))[String(no)] || null;
   }
-  const nkpCite = r => `ने.का.प. ${r.bs_year || ''}${r.vol ? ', भाग ' + r.vol : ''}${r.issue ? ', अंक ' + r.issue : ''}${r.month ? ' (' + r.month + ')' : ''}, निर्णय नं. ${r.no}`;
-  function nkpRowHtml(it) {
-    return `<button class="case" data-nkp="${it[0]}"><div class="case-meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span> निर्णय नं. ${it[0]} · ${esc(it[5] || '')} BS${it[7] ? ' · ' + esc(it[7]) : ''}</div><h3>${esc(it[2])}</h3>${it[8] ? `<p>${esc(it[8])}…</p>` : ''}</button>`;
-  }
-  function nkpHtml(r) {
-    const list = arr => arr && arr.length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-    return `<div class="entry-head"><h3>निर्णय नं. ${r.no} – ${esc(r.subject)}</h3><span class="chip c-${esc(r.type)}">${esc(r.type)}</span>${r.ad_year ? `<span class="chip blue">${r.ad_year} AD</span>` : ''}</div>
-      <p class="meta" style="border:0;padding:0;margin:0 0 10px"><b>${esc(nkpCite(r))}</b><br>फैसला मिति ${esc(r.date_bs || '')} · ${esc(r.bench || '')}${r.case_nos && r.case_nos.length ? ' · ' + r.case_nos.map(esc).join(', ') : ''}</p>
-      ${r.judges && r.judges.length ? `<p><b>इजलास:</b> ${r.judges.map(esc).join(', ')}</p>` : ''}
+  const nkpCite = r => `ने.का.प. ${r.bs_year || ''}${r.vol ? ', भाग ' + r.vol : ''}${r.issue ? ', अंक ' + r.issue : ''}, निर्णय नं. ${r.no}`;
+  const nkpRow = it => `<button class="row" data-nkp="${it[0]}"><div class="meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span>Decision ${it[0]} · ${esc(it[5] || '')} BS${it[7] ? ' · ' + esc(it[7]) : ''}</div><h3>${esc(it[2])}</h3>${it[8] ? `<p>${esc(it[8])}…</p>` : ''}</button>`;
+  function nkpDoc(r) {
+    const list = a => a && a.length ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    return `<div class="doc"><div class="tags"><span class="chip c-${esc(r.type)}">${esc(r.type)}</span>${r.ad_year ? `<span class="chip year">${r.ad_year}</span>` : ''}<span class="chip">Supreme Court · NKP</span></div>
+      <h2>Decision ${r.no}: ${esc(r.subject)}</h2>
+      <p class="cite">${esc(nkpCite(r))} · decided ${esc(r.date_bs || '')} BS${r.bench ? ' · ' + esc(r.bench) : ''}${r.case_nos && r.case_nos.length ? ' · ' + r.case_nos.map(esc).join(', ') : ''}</p>
+      ${r.judges && r.judges.length ? `<p><b>Bench:</b> ${r.judges.map(esc).join(', ')}</p>` : ''}
       ${r.parties && r.parties.length ? `<div class="parties">${r.parties.map(p => `<div>${esc(p)}</div>`).join('')}</div>` : ''}
-      ${r.headnotes && r.headnotes.length ? `<h4>नजिर / सिद्धान्त</h4>${r.headnotes.map((h, i) => `<blockquote>${esc(h)}${r.headnote_refs && r.headnote_refs[i] ? ` <small>(${esc(r.headnote_refs[i])})</small>` : ''}</blockquote>`).join('')}` : '<p class="meta">No headnote was published for this decision.</p>'}
-      ${r.laws && r.laws.length ? `<h4>सम्बद्ध कानून</h4>${list(r.laws)}` : ''}
-      ${r.precedents && r.precedents.length ? `<h4>अवलम्बित नजिर</h4>${list(r.precedents)}` : ''}
-      ${r.counsel && r.counsel.length ? `<h4>कानून व्यवसायी</h4>${list(r.counsel)}` : ''}
-      ${r.lower_courts && r.lower_courts.length ? `<p><b>तल्लो तह:</b> ${r.lower_courts.map(esc).join('; ')}</p>` : ''}
-      ${r.excerpt ? `<details class="more"><summary>फैसलाको सुरुका अंश (${(r.judgment_chars || 0).toLocaleString()} characters in full)</summary><p>${esc(r.excerpt)}…</p></details>` : ''}
-      <div class="meta sources"><b>Source</b><ul><li><a href="${esc(r.url)}" target="_blank" rel="noopener">Full judgment on nkp.gov.np (Nepal Kanoon Patrika, Supreme Court of Nepal)</a></li></ul></div>`;
+      ${r.headnotes && r.headnotes.length ? `<h3>Principle (नजिर)</h3>${r.headnotes.map((h, i) => `<blockquote>${esc(h)}${r.headnote_refs && r.headnote_refs[i] ? ` <small>(${esc(r.headnote_refs[i])})</small>` : ''}</blockquote>`).join('')}` : '<p class="cite">No headnote was published for this decision.</p>'}
+      ${r.laws && r.laws.length ? `<h3>Law applied</h3>${list(r.laws)}` : ''}
+      ${r.precedents && r.precedents.length ? `<h3>Precedents relied on</h3>${list(r.precedents)}` : ''}
+      ${r.counsel && r.counsel.length ? `<h3>Counsel</h3>${list(r.counsel)}` : ''}
+      ${r.excerpt ? `<h3>Opening of the judgment</h3><p>${esc(r.excerpt)}…</p>` : ''}
+      <div class="sources"><a href="${esc(r.url)}" target="_blank" rel="noopener">Read the full judgment on nkp.gov.np ↗</a></div></div>`;
   }
   async function openNkp(no) {
-    $('detailBody').innerHTML = '<div class="bubble"><p class="typing">Loading decision…</p></div>'; $('detail').classList.remove('hidden');
+    showDetail('<p class="cite">Loading…</p>');
     const r = await nkpRecord(no);
-    $('detailBody').innerHTML = `<div class="bubble">${r ? nkpHtml(r) : '<p class="err">Could not load this decision.</p>'}</div>`;
+    showDetail(r ? nkpDoc(r) : '<p>Could not load this decision.</p>');
   }
-  document.addEventListener('click', e => { const b = e.target.closest('[data-nkp]'); if (b) openNkp(Number(b.dataset.nkp)); });
-  function nkpSection(q) {
-    const hits = nkpSearch(q, 6); if (!hits.length || hits[0].s < 2) return '';
-    return `<div class="meta"><b>Published Supreme Court decisions (Nepal Kanoon Patrika)</b><div class="cases-inline">${hits.map(h => nkpRowHtml(h.it)).join('')}</div><span>Open the Cases tab to search all ${NKP.meta ? NKP.meta.count.toLocaleString() : ''} decisions by year and type.</span></div>`;
-  }
-  // Cases tab
-  let casesShown = 0, casesList = [];
-  function renderCases(reset = true) {
-    if (!NKP.items.length) { $('casesList').innerHTML = '<p class="meta">Loading the decision archive…</p>'; nkpLoad().then(() => renderCases()); return; }
-    const q = $('casesSearch').value.trim(), y = $('casesYear').value, t = $('casesType').value;
-    const filter = it => (!y || String(it[3]) === y) && (!t || (t === 'corp' ? NKP_CORP_RE.test(it[2]) : it[6] === t));
-    if (reset) { casesShown = 0; casesList = q ? nkpSearch(q, 400, filter).map(h => h.it) : NKP.items.filter(filter).slice().sort((a, b) => b[0] - a[0]); }
-    const next = casesList.slice(casesShown, casesShown + 60); casesShown += next.length;
-    const html = next.map(it => nkpRowHtml(it)).join('');
-    if (reset) $('casesList').innerHTML = `<p class="meta" style="border:0;padding:0">${casesList.length.toLocaleString()} decision${casesList.length === 1 ? '' : 's'}${q ? ' matching “' + esc(q) + '”' : ''}</p>` + html; else $('casesList').insertAdjacentHTML('beforeend', html);
-    $('casesMore').classList.toggle('hidden', casesShown >= casesList.length);
-  }
-  $('casesSearch').addEventListener('input', () => renderCases(true));
-  $('casesYear').addEventListener('change', () => renderCases(true));
-  $('casesType').addEventListener('change', () => renderCases(true));
-  $('casesMore').addEventListener('click', () => renderCases(false));
 
+  // ---------- Supreme Court upload register (every judgment uploaded since 2078 BS) ----------
+  const SC = { items: [], meta: null, ready: null, metaReady: null };
+  const SC_TYPE = { CR: 'criminal', CI: 'civil', WO: 'writ', WH: 'writ', WS: 'writ', WF: 'writ', WC: 'writ', RB: 'review', RC: 'review', RE: 'review', RV: 'review', NF: 'review', FN: 'review', RI: 'writ' };
+  const SC_CORP_RE = /बैंक|बैङ्क|फाइनान्स|फाईनान्स|कम्पनी|प्रा\.?\s*लि|प्रा\. ?लि|लिमिटेड|लि\.|इन्स्योरेन्स|इन्सुरेन्स|बीमा|सहकारी|होटल|उद्योग|ट्रेडर्स|ट्रेडिङ|इन्टरनेशनल|इन्टरनेसनल|ग्रुप|कर्पोरेशन|राजस्व|कर कार्यालय|करदाता|भन्सार|टेलिकम|एयरलाइन्स|सेन्टर|मार्केटिङ/;
+  const scType = no => SC_TYPE[(String(no).match(/-([A-Z]{2})-/) || [])[1]] || 'other';
+  const fmtBs = d => { d = String(d || ''); return d.length === 8 ? `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6)}` : d; };
+  function scMeta() { if (!SC.metaReady) SC.metaReady = fetch('sc/meta.json').then(r => r.ok ? r.json() : null).then(m => { SC.meta = m; updateCounts(); if (activeView() === 'home') renderHome(); }).catch(() => {}); return SC.metaReady; }
+  function scLoad() {
+    if (SC.ready) return SC.ready;
+    SC.ready = fetch('sc/index.json').then(r => r.ok ? r.json() : null).then(d => { if (!d) return; SC.items = d.items; SC.meta = d.meta; }).catch(() => {});
+    return SC.ready;
+  }
+  const normNo = s => DEV(s).toUpperCase().replace(/\s+/g, '').replace(/[–—]/g, '-');
+  function scSearch(q, filter, k = 400) {
+    const nq = normNo(q), out = [];
+    const isNo = /^\d{2,4}-[A-Z]{2}(-\d{0,5})?$/.test(nq) || /^\d{3,4}-[A-Z]{0,2}$/.test(nq);
+    const words = q.trim().split(/\s+/).filter(w => w.length > 1);
+    for (const it of SC.items) {
+      if (filter && !filter(it)) continue;
+      if (!q.trim()) { out.push(it); continue; }
+      if (isNo ? it[0].startsWith(nq) || it[0] === nq : words.every(w => (it[4] + ' ' + it[5] + ' ' + it[0]).includes(w))) out.push(it);
+      if (out.length >= k && q.trim()) break;
+    }
+    return out;
+  }
+  const scWord = it => `https://supremecourt.gov.np/lic/viewWord.php?case_id=${it[1]}&hearing_date=${it[3]}`;
+  const scPdf = it => `https://supremecourt.gov.np/lic/viewpdf.php?case_id=${it[1]}&hearing_date=${it[3]}`;
+  const scRow = it => `<div class="row"><div class="meta"><span class="chip c-${scType(it[0])}">${scType(it[0])}</span>${esc(it[0])} · decided ${esc(fmtBs(it[3]))} BS · registered ${esc(fmtBs(it[2]))}</div><h3>${esc(it[4])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(it[5])}</h3><p>${it[6] ? `<a href="${scWord(it)}" target="_blank" rel="noopener">Full judgment ↗</a>` : ''}${it[6] && it[7] ? ' · ' : ''}${it[7] ? `<a href="${scPdf(it)}" target="_blank" rel="noopener">PDF ↗</a>` : ''}</p></div>`;
 
-  // ---------- Home: the profile page ----------
+  // ---------- library: acts, regulations, important decisions, bulletins ----------
+  const LIB = { items: [], meta: null, ready: null };
+  const LIB_LABEL = { act: 'Act', regulation: 'Regulation', ordinance: 'Ordinance', order: 'Order', policy: 'Policy', treaty: 'Treaty', directive: 'Directive', procedure: 'Procedure', code: 'Code', constitution: 'Constitution', document: 'Document', 'important decision': 'Important decision', bulletin: 'Bulletin' };
+  function libLoad() { if (!LIB.ready) LIB.ready = fetch('library.json').then(r => r.ok ? r.json() : null).then(d => { if (d) { LIB.items = d.items; LIB.meta = d.meta; updateCounts(); } }).catch(() => {}); return LIB.ready; }
+  function libSearch(q, k = 6) {
+    const terms = [...nkpTerms(q).keys()].filter(t => t.length > 1), raw = q.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/).filter(w => w.length > 2 && !STOP.has(w));
+    if (!terms.length && !raw.length) return [];
+    const out = [];
+    for (const it of LIB.items) {
+      const hay = (it[1] + ' ' + it[5] + ' ' + it[2]).toLowerCase(); let s = 0;
+      for (const t of terms) if (hay.includes(t)) s += /[ऀ-ॿ]/.test(t) ? 2 : 1;
+      for (const w of raw) if (hay.includes(w)) s += 1;
+      if (/ऐन|नियमावली|संहिता/.test(it[1]) && /\b(act|rule|regulation|code|law)s?\b/i.test(q)) s += 0.5;
+      if (s >= 2) out.push({ it, s });
+    }
+    return out.sort((a, b) => b.s - a.s).slice(0, k);
+  }
+  const libRow = it => `<div class="row"><div class="meta"><span class="chip c-${it[0] === 'bulletin' || it[0] === 'important decision' ? 'case' : 'act'}">${esc(LIB_LABEL[it[0]] || it[0])}</span>${esc(it[2] || '')}</div><h3>${esc(it[1])}</h3><p>${it[4] ? `<a href="${esc(it[4])}" target="_blank" rel="noopener">Official text ↗</a> · ` : ''}<a href="${esc(it[3])}" target="_blank" rel="noopener">Source page ↗</a>${it[5] && it[0] === 'important decision' ? ' · ' + esc(it[5]) : ''}</p></div>`;
+
+  // ---------- counts ----------
+  function totals() {
+    const notes = KB.entries.filter(e => e.category !== 'news').length, nkp = NKP.meta ? NKP.meta.count : 0, sc = SC.meta ? SC.meta.count : 0, news = KB.news.length, lib = LIB.meta ? LIB.meta.count : 0;
+    return { notes, nkp, sc, news, lib, all: notes + nkp + sc + news + lib };
+  }
+  function updateCounts() {
+    const t = totals();
+    $('kbCount').textContent = t.all ? `Knowledge base · ${t.all.toLocaleString()} items` : 'Knowledge base';
+  }
+
+  // ---------- views ----------
+  const activeView = () => (document.querySelector('.tab.active') || {}).dataset?.view || 'home';
+  function go(v) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === v));
+    document.querySelectorAll('.view').forEach(s => s.classList.toggle('active', s.id === 'view-' + v));
+    const r = { home: renderHome, explore: renderExplore, timeline: renderTimeline, latest: renderLatest, cases: () => renderCases(true), customize: fillCustomize }[v];
+    if (r) r();
+    if (v === 'chat') setTimeout(() => $('input').focus(), 50);
+    try { history.replaceState(null, '', v === 'home' ? location.pathname : '#' + v); } catch {}
+  }
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => go(t.dataset.view)));
+  document.querySelector('[data-goto="home"]').addEventListener('click', e => { e.preventDefault(); go('home'); });
+
+  // detail sheet
+  function showDetail(html) { $('detailBody').innerHTML = html; $('detail').classList.remove('hidden'); }
+  const hideDetail = () => $('detail').classList.add('hidden');
+  $('detailClose').addEventListener('click', hideDetail);
+  $('detail').addEventListener('click', e => { if (e.target === $('detail')) hideDetail(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hideDetail(); });
+  function entryDoc(e) {
+    const sources = (e.sources || []).filter(s => s && s.title).map(s => s.url ? `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>` : `<li>${esc(s.title)}</li>`).join('');
+    const related = (e.related || []).map(id => KB.byId.get(id)).filter(Boolean).map(r => `<button data-open="${esc(r.id)}">${esc(r.title)}</button>`).join('');
+    return `<div class="doc"><div class="tags"><span class="chip c-${esc(e.category)}">${esc(e.category)}</span>${e.period ? `<span class="chip year">${esc(e.period)}</span>` : ''}</div>
+      <h2>${esc(e.title)}</h2><p class="lede">${inline(e.summary)}</p>${md(e.details)}
+      ${sources ? `<div class="sources"><b>Sources</b><ul>${sources}</ul></div>` : ''}
+      ${related ? `<div class="sources"><b>Related</b><div class="related">${related}</div></div>` : ''}</div>`;
+  }
+  document.addEventListener('click', e => {
+    const o = e.target.closest('[data-open]'); if (o) { const en = KB.byId.get(o.dataset.open); if (en) showDetail(entryDoc(en)); return; }
+    const n = e.target.closest('[data-nkp]'); if (n) { openNkp(Number(n.dataset.nkp)); return; }
+  });
+
+  // ---------- conversation ----------
+  const messagesEl = $('messages'), input = $('input'), form = $('chatForm'), sendBtn = $('sendBtn'), scrollEl = $('chatScroll');
+  const convo = { topic: '', label: '', best: null, hits: [], nkp: [], offered: null };
+  const ASPECTS = [
+    { re: /\b(fees?|cost|costs|charges?|price|how much|amount|rs\.?|npr|tax rate)\b|शुल्क|दस्तुर/i, label: 'fees and costs', find: /\b(fee|fees|cost|rs\.?|npr|rupees?|charge|lakh|crore|per cent|%|stamp duty|levy|rate)\b|रु\.?|शुल्क|दस्तुर/i },
+    { re: /\b(time|timeline|how long|deadline|days?|months?|when|duration|limitation)\b|म्याद|हदम्याद/i, label: 'timing and deadlines', find: /\b(\d+\s*(days?|months?|years?|weeks?)|within|deadline|by the end|before|annual|renew|expir|limitation|period)\b|म्याद/i },
+    { re: /\b(documents?|papers?|paperwork|forms?|what do i need|requirements?|checklist)\b|कागजात/i, label: 'documents', find: /\b(document|certificate|copy|copies|form|application|attach|submit|citizenship|pan|moa|aoa|registration certificate|lease|letter)\b|कागजात/i },
+    { re: /\b(penalt|fine|punish|sanction|consequence|offen[cs]e|liabilit)/i, label: 'penalties and liability', find: /\b(penalt|fine|imprison|punish|liab|sanction|offen[cs]e|seal|cancel|revok)/i },
+    { re: /\b(who|which office|where|authority|department|regulator|apply)\b/i, label: 'the authority', find: /\b(department|office|ministry|board|authority|registrar|municipality|ward|court|commission|bank|council)\b/i },
+    { re: /\b(case|cases|precedent|court said|ruling|decisions?)\b/i, label: 'cases', find: null }
+  ];
+  function aspectAnswer(aspect, entries) {
+    const found = [];
+    for (const e of entries) {
+      const sents = plain(String(e.details || '').replace(/\n+/g, ' ')).split(/(?<=[.!?])\s+(?=[A-Z"(])/);
+      for (const x of sents) if (aspect.find.test(x) && x.length > 30 && x.length < 420 && !found.some(f => f.s === x)) found.push({ s: x, e });
+      if (found.length >= 6) break;
+    }
+    return found.slice(0, 5);
+  }
+  const isNe = s => /[ऀ-ॿ]/.test(s);
+  const scrollDown = () => { scrollEl.scrollTop = scrollEl.scrollHeight; };
+  function addUser(text) { $('chatEmpty').classList.add('hidden'); const d = document.createElement('div'); d.className = 'msg user'; d.innerHTML = `<div class="bubble">${esc(text)}</div>`; messagesEl.appendChild(d); scrollDown(); }
+  function addBot() { const d = document.createElement('div'); d.className = 'msg bot'; d.innerHTML = '<div class="bubble"><span class="typing"><i></i><i></i><i></i></span></div>'; messagesEl.appendChild(d); scrollDown(); return d.querySelector('.bubble'); }
+  async function reveal(bubble, blocks, followups) {
+    await sleep(380 + Math.min(700, blocks.join('').length / 12));
+    bubble.innerHTML = '';
+    for (const b of blocks) { if (!b) continue; bubble.insertAdjacentHTML('beforeend', b); scrollDown(); await sleep(110); }
+    if (followups && followups.length) { bubble.insertAdjacentHTML('beforeend', `<div class="followups">${followups.map(f => `<button data-say="${esc(f.say)}"${f.rq ? ` data-rq="${esc(f.rq)}"` : ''}>${esc(f.label)}</button>`).join('')}</div>`); scrollDown(); }
+  }
+  messagesEl.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) ask(b.dataset.say, b.dataset.rq ? { retrieve: b.dataset.rq } : {}); });
+
+  function keyPoints(details, summary) {
+    const lines = String(details || '').split('\n');
+    let pts = lines.filter(l => /^\s*([-*+]|\d+[.)])\s+/.test(l)).map(l => l.replace(/^\s*([-*+]|\d+[.)])\s+/, '').trim()).filter(l => l.length > 25);
+    if (pts.length >= 2) return pts.slice(0, 4);
+    const sents = plain(lines.filter(l => !/^\s*[#|>]/.test(l)).join(' ')).split(/(?<=[.!?])\s+(?=[A-Z"(])/).map(s => s.trim()).filter(s => s.length > 50 && s.length < 320);
+    const sumStart = plain(summary).slice(0, 40);
+    const scored = sents.filter(s => !s.startsWith(sumStart)).map((s, i) => ({ s, w: (/\d/.test(s) ? 2 : 0) + (/\b(must|required|within|days|fee|section|registr|apply|court|held|ruled|deadline|penalt|licen[cs]e|permit|approval|file|submit)\w*/i.test(s) ? 2 : 0) - i * 0.15 }));
+    return scored.sort((a, b) => b.w - a.w).slice(0, 3).map(x => x.s);
+  }
+  function practiceTip(details) {
+    const m = String(details || '').match(/(?:\*\*)?(?:practice tip|in practice|practical note|tip)(?:\*\*)?\s*[:.—-]\s*(?:\*\*)?\s*([^\n]{40,400})/i);
+    return m ? plain(m[1]) : '';
+  }
+  const opener = q => {
+    if (isNe(q)) return 'यसबारे छोटकरीमा:';
+    const t = q.trim().toLowerCase();
+    if (/^how\b/.test(t)) return pick(t, ['Here’s how it works.', 'Here’s the process, in short.']);
+    if (/^(what|which)\b/.test(t)) return pick(t, ['Here’s the short version.', 'In short:']);
+    if (/^(can|is|are|does|do|should|must|may|will)\b/.test(t)) return pick(t, ['Let me walk you through it.', 'Short answer first, then the detail.']);
+    if (/^(why)\b/.test(t)) return 'Here’s the reasoning.';
+    return pick(t, ['Here’s what I found.', 'Here’s what the knowledge base says.']);
+  };
+  const pick = (seed, arr) => arr[hash(seed) % arr.length];
+
+  async function respond(q, rq) {
+    const t = q.trim(), tl = t.toLowerCase(), name = firstName(P.name);
+    // small talk
+    if (/^(hi|hello|hey|namaste|namaskar|good (morning|afternoon|evening))\b/.test(tl) && t.length < 40)
+      return { blocks: [`<p>Namaste${name ? ', ' + esc(name) : ''}! What are you working on today? I can explain a law or a procedure, look up a Supreme Court case by number or party, or pull the decisions on a topic.</p>`] };
+    if (/^(thanks|thank you|thank u|dhanyabad|dhanyavad|धन्यवाद|great|perfect|nice|cool)\b/.test(tl) && t.length < 40)
+      return { blocks: ['<p>Happy to help. Anything else on this, or something new?</p>'] };
+    if (/(who are you|what can you do|what do you know|how do you work|^help$)/.test(tl)) {
+      const x = totals();
+      return { blocks: [`<p>I’m your research desk for Nepal law. I answer from a knowledge base of <b>${x.all.toLocaleString()}</b> items: ${x.notes.toLocaleString()} written notes on laws, procedures and practice, ${x.nkp.toLocaleString()} published Supreme Court decisions from Nepal Kanoon Patrika, ${x.sc.toLocaleString()} Supreme Court judgments uploaded since 2078 BS, ${x.lib.toLocaleString()} laws and official court publications, and the week’s legal headlines.</p>`, `<p>Ask in plain English or Nepali. You can follow up with “tell me more” or “show me the cases”, or type a case number like <code>079-CI-0473</code>.</p>`] };
+    }
+    // follow-ups that act on the last topic
+    if (convo.offered && /^(yes|yeah|yep|sure|ok|okay|please|go ahead|हो|हुन्छ)\b/.test(tl) && t.length < 30) return respond(convo.offered.say, convo.offered.rq);
+    if (/^(tell me more|more|more detail|go deeper|details?|full note|explain more|elaborate|थप)\b/.test(tl) && convo.best) {
+      const e = convo.best; convo.offered = { say: 'show me the cases', rq: convo.topic };
+      return { blocks: [`<p>Here’s the full note on <b>${esc(e.title)}</b>.</p>`, md(e.details), sourcesLine([e])], followups: [{ label: 'Show the Supreme Court cases', say: 'show me the cases' }] };
+    }
+    if ((/^(show|list|give|see|pull)?\s*(me\s+)?(the\s+)?(relevant\s+|related\s+|more\s+)?(cases|judgments|decisions|precedents|rulings)(\s+on this)?\s*(please)?[?.!]*$/.test(tl) || /what (did|does|has) the (supreme )?court sa(y|id)/.test(tl)) && convo.topic) {
+      await nkpLoad(); const hits = nkpSearch(convo.topic, 8);
+      if (!hits.length) return { blocks: ['<p>I couldn’t find published decisions that match this topic closely. Try the Cases tab with a Nepali keyword.</p>'] };
+      convo.offered = null;
+      return { blocks: [`<p>Here are the published Supreme Court decisions closest to <b>${esc(convo.label || convo.topic)}</b>. Tap one to read its principle and open the full judgment.</p>`, `<div class="rows">${hits.map(h => nkpRow(h.it)).join('')}</div>`], followups: [{ label: 'Search all cases', say: 'open cases' }] };
+    }
+    if (tl === 'open cases') { $('casesSearch').value = convo.topic || ''; go('cases'); return { blocks: ['<p>Opened the Cases tab with this topic.</p>'] }; }
+    // case number
+    const cn = normNo(t).match(/\b(\d{2,4})-([A-Z]{2})-(\d{3,5})\b/);
+    if (cn) {
+      const no = `${cn[1].padStart(3, '0').slice(-3)}-${cn[2]}-${cn[3].padStart(4, '0')}`;
+      await Promise.all([scLoad(), nkpLoad()]);
+      const sc = SC.items.filter(it => it[0] === no);
+      const nk = NKP.items.filter(it => false);
+      const blocks = [];
+      if (sc.length) blocks.push(`<p>Found <b>${esc(no)}</b> in the Supreme Court’s judgment register.</p>`, `<div class="rows">${sc.map(scRow).join('')}</div>`);
+      const nkHits = nkpSearch(no, 3).filter(h => h.s > 8);
+      if (nkHits.length) blocks.push('<p>It may also be reported in Nepal Kanoon Patrika:</p>', `<div class="rows">${nkHits.map(h => nkpRow(h.it)).join('')}</div>`);
+      if (!blocks.length) blocks.push(`<p>I couldn’t find <b>${esc(no)}</b>. The register covers judgments uploaded since 2078 BS, and Nepal Kanoon Patrika covers published decisions. Older unpublished judgments are only on the court’s own portal, which needs a CAPTCHA.</p>`);
+      return { blocks };
+    }
+    // NKP decision number
+    const dn = DEV(t).match(/(?:decision|nirnay|निर्णय|nkp)\s*(?:no\.?|number|नं\.?|#)?\s*(\d{2,5})\b/i);
+    if (dn) {
+      await nkpLoad(); const it = NKP.byNo.get(Number(dn[1]));
+      if (it) { const r = await nkpRecord(it[0]); convo.topic = it[2];
+        return { blocks: [`<p>Decision ${it[0]} is <b>${esc(it[2])}</b>, decided ${esc(it[5] || '')} BS.</p>`, r && r.headnotes && r.headnotes.length ? `<blockquote>${esc(r.headnotes[0])}</blockquote>` : '', `<div class="rows">${nkpRow(it)}</div>`], followups: [{ label: 'Similar decisions', say: 'show me the cases' }] }; }
+      return { blocks: [`<p>I don’t have decision ${esc(dn[1])} in the Nepal Kanoon Patrika archive.</p>`] };
+    }
+    // party search
+    const pm = t.match(/(?:cases?|judgments?|decisions?|मुद्दा)\s+(?:involving|against|by|of|with|filed by|for|between)\s+(.+)/i) || t.match(/^(.+?)\s+(?:v\.?|vs\.?|versus|विरुद्ध)\s+(.+)$/i);
+    if (pm) {
+      const who = (pm[2] ? pm[1] + ' ' + pm[2] : pm[1]).replace(/[?.!]+$/, '').trim();
+      await scLoad(); const sc = scSearch(who, null, 12);
+      await nkpLoad(); const nk = nkpSearch(who, 5).filter(h => h.s > 3);
+      const blocks = [];
+      if (sc.length) blocks.push(`<p>Here are judgments in the Supreme Court register naming <b>${esc(who)}</b>${sc.length >= 12 ? ' (first 12)' : ''}.</p>`, `<div class="rows">${sc.map(scRow).join('')}</div>`);
+      if (nk.length) blocks.push('<p>And the closest published decisions:</p>', `<div class="rows">${nk.map(h => nkpRow(h.it)).join('')}</div>`);
+      if (!blocks.length) blocks.push(`<p>I couldn’t find judgments naming <b>${esc(who)}</b>. Party names in the court register are written in Nepali, so try the name in Devanagari, for example <code>नेपाल टेलिकम</code>.</p>`);
+      return { blocks };
+    }
+    // timeline
+    if (/timeline|chronolog|constitutional history|all (the )?constitutions/.test(tl)) {
+      const items = KB.entries.filter(e => e.year && ['constitution', 'era'].includes(e.category)).sort((a, b) => a.year - b.year);
+      return { blocks: ['<p>Here’s Nepal’s constitutional story at a glance.</p>', `<ul>${items.map(e => `<li><b>${e.year}</b> · <button class="linklike" data-open="${esc(e.id)}">${esc(e.title)}</button></li>`).join('')}</ul>`, '<p class="muted">The Timeline tab has the full chronology.</p>'] };
+    }
+    // general question
+    let query = rq || t;
+    const short = t.split(/\s+/).length <= 7 && /^(and|what about|how about|also|fees?|cost|costs|how much|time|timeline|how long|deadline|documents?|penalt|who|where|when|which office|tax|in nepali)\b/.test(tl);
+    if (short && convo.topic && !rq) {
+      const aspect = ASPECTS.find(a => a.re.test(tl));
+      if (aspect && aspect.find && convo.best) {
+        const pool = [convo.best, ...convo.hits.filter(e => e !== convo.best)];
+        const found = aspectAnswer(aspect, pool);
+        if (found.length) {
+          const from = [...new Set(found.map(f => f.e))];
+          return { blocks: [`<p class="lead">On ${esc(aspect.label)} for <b>${esc(convo.label)}</b>, here’s what the notes say.</p>`, `<ul>${found.map(f => `<li>${inline(f.s)}</li>`).join('')}</ul>`, `<p class="muted">Figures change, so confirm current amounts with the office concerned. ${sourcesLine(from).replace(/^<p class="muted">|<\/p>$/g, '')}</p>`], followups: [{ label: 'Tell me more', say: 'tell me more' }, { label: 'Show the cases', say: 'show me the cases' }] };
+        }
+        query = convo.topic + ' ' + t;
+        const extra = search(query, 6, { noNews: true }).filter(h => h.e !== convo.best && h.s > 1.5);
+        const more = aspectAnswer(aspect, extra.map(h => h.e));
+        if (more.length) return { blocks: [`<p class="lead">The main note on <b>${esc(convo.label)}</b> doesn’t spell out ${esc(aspect.label)}, but related notes do:</p>`, `<ul>${more.map(f => `<li>${inline(f.s)}</li>`).join('')}</ul>`, sourcesLine([...new Set(more.map(f => f.e))])] };
+        return { blocks: [`<p>The notes on <b>${esc(convo.label)}</b> don’t give ${esc(aspect.label)}. The responsible office or a current practitioner guide is the best place to confirm that.</p>`], followups: [{ label: 'Tell me more', say: 'tell me more' }] };
+      }
+      query = convo.topic + ' ' + t;
+    }
+    const hits = search(query, 6, { howTo: /^(how|steps?|process|procedure|register|open|start|set up|get|apply|file)\b|\bhow (do|can|to)\b/.test(tl) });
+    await nkpLoad(); const nk = nkpSearch(query, 4).filter(h => h.s >= 2.5);
+    const best = hits[0] && hits[0].s >= 1.5 ? hits[0] : null;
+    if (!best && !nk.length) {
+      return { blocks: [`<p>I don’t have a good answer to that yet${name ? ', ' + esc(name) : ''}. Could you put it another way? Naming the law, the authority or the transaction usually helps, for example “restaurant liquor licence”, “trademark renewal” or “cheque bounce remedy”.</p>`] };
+    }
+    convo.topic = short && convo.topic ? convo.topic : (rq || t);
+    convo.nkp = nk.map(h => h.it);
+    const blocks = [], followups = [];
+    if (best) {
+      const e = best.e; convo.best = e; convo.label = e.title; convo.hits = hits.map(h => h.e).filter(x => x.category !== 'news');
+      blocks.push(`<p class="lead">${esc(opener(t))} ${inline(e.summary)}</p>`);
+      const pts = keyPoints(e.details, e.summary);
+      if (pts.length) blocks.push(`<p class="section-title" style="margin-top:6px">What matters</p><ul>${pts.map(p => `<li>${inline(p)}</li>`).join('')}</ul>`);
+      const tip = practiceTip(e.details);
+      if (tip) blocks.push(`<p><b>In practice:</b> ${inline(tip)}</p>`);
+      const second = hits.slice(1).find(h => h.s > best.s * 0.5 && h.e.category !== 'news');
+      if (second) blocks.push(`<p>Also worth reading: <button class="linklike" data-open="${esc(second.e.id)}">${esc(second.e.title)}</button>. ${inline(plain(second.e.summary).split(/(?<=\.)\s/)[0])}</p>`);
+      const news = hits.find(h => h.e.category === 'news' && h.s > best.s * 0.4);
+      if (news) blocks.push(`<p class="muted">In the news: <a href="${esc(news.e.sources[0].url)}" target="_blank" rel="noopener">${esc(news.e.title)}</a> (${esc(news.e.period)})</p>`);
+      followups.push({ label: 'Tell me more', say: 'tell me more' });
+    } else {
+      convo.best = null; convo.label = t; convo.hits = [];
+      blocks.push(`<p class="lead">I don’t have a written note on that yet, but the Supreme Court has dealt with it. These published decisions are the closest:</p>`);
+    }
+    await libLoad(); const lib = libSearch(query, 3);
+    if (lib.length && best) blocks.push(`<div class="section"><p class="section-title">Official texts</p><div class="rows">${lib.map(h => libRow(h.it)).join('')}</div></div>`);
+    if (nk.length) {
+      blocks.push(`<div class="section"><p class="section-title">What the Supreme Court has said</p><div class="rows">${nk.slice(0, best ? 3 : 4).map(h => nkpRow(h.it)).join('')}</div></div>`);
+      followups.push({ label: 'More cases', say: 'show me the cases' });
+    }
+    if (best) {
+      blocks.push(sourcesLine(hits.filter(h => h.e.category !== 'news').slice(0, 3).map(h => h.e)));
+      for (const id of (best.e.related || []).slice(0, 2)) { const r = KB.byId.get(id); if (r) followups.push({ label: r.title.length > 48 ? r.title.slice(0, 46) + '…' : r.title, say: r.title }); }
+      convo.offered = { say: 'tell me more' };
+      blocks.push(`<p class="muted">${pick(t, ['Want the full note, or the cases behind it?', 'Shall I go deeper, or pull the decisions?', 'Ask a follow-up any time, for example the fees, the timeline or the documents.'])}</p>`);
+    }
+    return { blocks, followups };
+  }
+  const sourcesLine = es => es.length ? `<p class="muted">From ${es.map(e => `<button class="linklike" data-open="${esc(e.id)}">${esc(e.title)}</button>`).join(' · ')}</p>` : '';
+
+  let busy = false;
+  async function ask(q, opts = {}) {
+    q = String(q || '').trim(); if (!q || busy) return;
+    if (activeView() !== 'chat') go('chat');
+    busy = true; sendBtn.disabled = true;
+    addUser(opts.label || q); input.value = ''; autosize();
+    const bubble = addBot();
+    try {
+      if (!KB.entries.length) await KB.ready;
+      const r = await respond(q, opts.retrieve);
+      await reveal(bubble, r.blocks, r.followups);
+    } catch (err) { bubble.innerHTML = `<p>Something went wrong reading the knowledge base (${esc(err.message)}). Please try again.</p>`; }
+    finally { busy = false; sendBtn.disabled = false; input.focus(); }
+  }
+  form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); } });
+  function autosize() { input.style.height = 'auto'; input.style.height = Math.min(160, input.scrollHeight) + 'px'; }
+  input.addEventListener('input', autosize);
+  $('clearBtn').addEventListener('click', () => { messagesEl.innerHTML = ''; $('chatEmpty').classList.remove('hidden'); Object.assign(convo, { topic: '', label: '', best: null, hits: [], nkp: [], offered: null }); input.focus(); });
+  function greet() {
+    const h = new Date().getHours(), part = h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening', n = firstName(P.name);
+    $('greeting').textContent = `${part}${n ? ', ' + n : ''}.`;
+    const area = P.focus === 'corporate' ? 'companies, restaurants, contracts, trademarks, tax, labour' : P.focus === 'litigation' ? 'procedure, remedies and the leading decisions' : 'any area of Nepal law';
+    $('greetingSub').textContent = `What can I help you with? Ask about ${area}, or type a case number.`;
+  }
+
+  // ---------- home ----------
   function renderHome() {
     const el = $('home'); if (!el) return;
-    const list = (arr, empty) => arr && arr.length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="empty">${empty}</p>`;
-    const core = KB.entries.filter(e => e.category !== 'news').length;
-    const decisions = NKP.meta ? NKP.meta.count : 0;
-    const corpCases = NKP.items.length ? NKP.items.filter(it => NKP_CORP_RE.test(it[2])).sort((a, b) => b[0] - a[0]).slice(0, 5) : [];
+    const x = totals();
+    const list = (a, empty) => a && a.length ? `<ul>${a.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p class="empty">${empty}</p>`;
+    const corp = NKP.items.length ? NKP.items.filter(it => NKP_CORP_RE.test(it[2])).sort((a, b) => b[0] - a[0]).slice(0, 4) : [];
     el.innerHTML = `
       <section class="hero">
         ${P.photo ? `<img class="photo" id="heroPhoto" src="${esc(P.photo)}" alt="${esc(P.name)}">` : `<div class="photo placeholder">${esc(initials(P.name))}</div>`}
         <div>
-          <p class="eyebrow">${esc(P.honorific || '')}${P.firm ? ' · ' + esc(P.firm) : ''}</p>
+          <p class="eyebrow">${esc([P.honorific, P.firm].filter(Boolean).join(' · '))}</p>
           <h2>${esc(P.name)}</h2>
-          ${P.role ? `<p class="role">${esc(P.role)}${P.location ? ' · ' + esc(P.location) : ''}</p>` : ''}
-          ${P.firmTagline ? `<p class="tagline">“${esc(P.firmTagline)}”</p>` : ''}
+          ${P.role ? `<p class="role">${esc(P.role)}</p>` : ''}
+          <p class="tagline">${esc([P.location, P.firmTagline ? '“' + P.firmTagline + '”' : ''].filter(Boolean).join(' · '))}</p>
           <div class="actions">
-            <button class="btn primary" data-go="chat">Ask a question</button>
-            <button class="btn" data-go="cases" data-corp="1">Commercial decisions</button>
-            ${P.firmUrl ? `<a class="btn" href="${esc(P.firmUrl)}" target="_blank" rel="noopener">${esc(P.firm || 'Firm website')} ↗</a>` : ''}
+            ${P.firmUrl ? `<a class="btn primary" href="${esc(P.firmUrl)}" target="_blank" rel="noopener">${esc(P.firm || 'Website')} ↗</a>` : ''}
             ${P.profileUrl ? `<a class="btn" href="${esc(P.profileUrl)}" target="_blank" rel="noopener">Profile ↗</a>` : ''}
             ${P.email ? `<a class="btn" href="mailto:${esc(P.email)}">Email</a>` : ''}
           </div>
         </div>
       </section>
+      <form class="home-ask" id="homeAsk"><input id="homeAskInput" placeholder="Ask the desk anything…" autocomplete="off"><button class="btn primary" type="submit">Ask</button></form>
       <div class="home-grid">
-        <div style="display:flex;flex-direction:column;gap:22px">
-          <section class="home-card"><h3>About</h3>${P.bio ? `<p>${esc(P.bio)}</p>` : '<p class="empty">Add a short bio in Customize.</p>'}</section>
-          <section class="home-card"><h3>Practice areas</h3>${(P.practice || []).length ? `<div class="practice">${P.practice.map(a => `<button data-area="${esc(a)}">${esc(a)}</button>`).join('')}</div>` : '<p class="empty">Add practice areas in Customize.</p>'}</section>
+        <div class="col">
+          <section class="card-s"><h3>About</h3>${P.bio ? `<p>${esc(P.bio)}</p>` : '<p class="empty">Add a short bio in Customize.</p>'}</section>
+          <section class="card-s"><h3>Practice areas</h3>${(P.practice || []).length ? `<div class="practice">${P.practice.map(a => `<button data-area="${esc(a)}">${esc(a)}</button>`).join('')}</div>` : '<p class="empty">Add practice areas in Customize.</p>'}</section>
+          ${corp.length ? `<section class="card-s"><h3>Recent commercial decisions</h3><div class="list">${corp.map(nkpRow).join('')}</div></section>` : ''}
         </div>
-        <div style="display:flex;flex-direction:column;gap:22px">
-          <section class="home-card"><h3>Education</h3>${list(P.education, 'Add education in Customize.')}</section>
-          <section class="home-card"><h3>Experience</h3>${list(P.experience, 'Add experience in Customize.')}</section>
-          <section class="home-card"><h3>Research desk</h3><div class="desk-stats">
-            <div><b>${decisions ? decisions.toLocaleString() : '…'}</b><span>Supreme Court decisions</span></div>
-            <div><b>${core || '…'}</b><span>curated entries</span></div>
-            <div><b>${(KB.news || []).length || '…'}</b><span>legal headlines</span></div>
+        <div class="col">
+          <section class="card-s"><h3>Knowledge base</h3><div class="stats">
+            <div class="total"><b>${x.all ? x.all.toLocaleString() : '…'}</b><span>items the desk can answer from</span></div>
+            <div><b>${x.sc ? x.sc.toLocaleString() : '…'}</b><span>Supreme Court judgments since 2078 BS</span></div>
+            <div><b>${x.nkp ? x.nkp.toLocaleString() : '…'}</b><span>published decisions (NKP)</span></div>
+            <div><b>${x.notes ? x.notes.toLocaleString() : '…'}</b><span>written notes</span></div>
+            <div><b>${x.lib ? x.lib.toLocaleString() : '…'}</b><span>laws &amp; official publications</span></div>
+            <div><b>${x.news ? x.news.toLocaleString() : '…'}</b><span>legal headlines</span></div>
           </div></section>
+          <section class="card-s"><h3>Education</h3>${list(P.education, 'Add education in Customize.')}</section>
+          <section class="card-s"><h3>Experience</h3>${list(P.experience, 'Add experience in Customize.')}</section>
         </div>
       </div>
-      ${corpCases.length ? `<section class="home-card"><h3>Latest commercial decisions</h3><div class="cases-inline">${corpCases.map(it => nkpRowHtml(it)).join('')}</div></section>` : ''}
-      <p class="home-note">A personal research desk. Not an advertisement or solicitation, and not legal advice.</p>`;
+      <p class="home-note">A personal research desk. Not legal advice, and not an advertisement or solicitation.</p>`;
     const img = $('heroPhoto'); if (img) img.addEventListener('error', () => { img.outerHTML = `<div class="photo placeholder">${esc(initials(P.name))}</div>`; });
+    $('homeAsk').addEventListener('submit', e => { e.preventDefault(); const v = $('homeAskInput').value; if (v.trim()) ask(v); });
   }
   document.addEventListener('click', e => {
     const a = e.target.closest('[data-area]');
-    if (a) { go('chat'); const area = a.dataset.area; ask(`Give me a practice overview of ${area} in Nepal: governing law, procedure and authorities, documents, deadlines, key Supreme Court decisions, common pitfalls and practice tips.`, { retrieve: area, label: `Practice overview: ${area}` }); return; }
-    const g = e.target.closest('[data-go]');
-    if (g) { if (g.dataset.corp) { $('casesType').value = 'corp'; $('casesSearch').value = ''; } go(g.dataset.go); }
+    if (a) ask(`Give me an overview of ${a.dataset.area} in Nepal`, { retrieve: a.dataset.area, label: a.dataset.area });
   });
-  $('focusPill').addEventListener('click', () => go('customize'));
 
-  // ---------- Customize ----------
-  const ARRAY_KEYS = ['education', 'experience', 'practice', 'starters'];
-  const SWATCHES = ['#D10000', '#111827', '#1d4ed8', '#047857', '#7c3aed', '#b45309'];
+  // ---------- cases ----------
+  let casesSrc = 'nkp', casesShown = 0, casesList = [];
+  $('casesSource').addEventListener('click', e => { const b = e.target.closest('[data-src]'); if (!b) return; casesSrc = b.dataset.src; document.querySelectorAll('#casesSource button').forEach(x => x.classList.toggle('on', x === b)); document.querySelectorAll('.for-cases').forEach(x => x.classList.toggle('hidden', casesSrc === 'lib')); fillYears(); renderCases(true); });
+  function fillYears() {
+    const sel = $('casesYear'), cur = sel.value;
+    let years = [];
+    if (casesSrc === 'nkp' && NKP.meta) years = [...NKP.meta.years].reverse();
+    if (casesSrc === 'sc' && SC.meta) years = [...(SC.meta.years || [])].reverse();
+    sel.innerHTML = '<option value="">All years</option>' + years.map(y => `<option value="${y}">${y} BS</option>`).join('');
+    if (years.map(String).includes(cur)) sel.value = cur;
+  }
+  async function renderCases(reset = true) {
+    const q = $('casesSearch').value.trim(), y = $('casesYear').value, t = $('casesType').value;
+    if (casesSrc === 'nkp') {
+      if (!NKP.items.length) { $('casesList').innerHTML = '<p class="count">Loading published decisions…</p>'; await nkpLoad(); fillYears(); }
+      $('casesSub').textContent = `${(NKP.meta ? NKP.meta.count : 0).toLocaleString()} decisions published in Nepal Kanoon Patrika, the Supreme Court’s official law report. Search in English or Nepali.`;
+      const filter = it => (!y || String(it[3]) === y) && (!t || (t === 'corp' ? NKP_CORP_RE.test(it[2]) : it[6] === t));
+      if (reset) { casesShown = 0; casesList = q ? nkpSearch(q, 400, filter).map(h => h.it) : NKP.items.filter(filter).slice().sort((a, b) => b[0] - a[0]); }
+      paint(nkpRow);
+    } else if (casesSrc === 'lib') {
+      if (!LIB.items.length) { $('casesList').innerHTML = '<p class="count">Loading the library…</p>'; await libLoad(); }
+      $('casesSub').textContent = `${(LIB.meta ? LIB.meta.count : 0).toLocaleString()} laws and official publications: acts, regulations and ordinances from the Law Commission, the Supreme Court’s important decisions, and Supreme Court Bulletin issues.`;
+      if (reset) { casesShown = 0; casesList = q ? libSearch(q, 500).map(h => h.it) : LIB.items.slice(); }
+      paint(libRow);
+    } else {
+      if (!SC.items.length) { $('casesList').innerHTML = '<p class="count">Loading the judgment register…</p>'; await scLoad(); fillYears(); }
+      $('casesSub').textContent = `${(SC.meta ? SC.meta.count : 0).toLocaleString()} Supreme Court judgments uploaded since 2078 BS. Search by case number or by party name in Nepali.`;
+      const filter = it => (!y || String(it[3]).startsWith(y)) && (!t || (t === 'corp' ? SC_CORP_RE.test(it[4] + ' ' + it[5]) : scType(it[0]) === t));
+      if (reset) { casesShown = 0; casesList = scSearch(q, filter, 5000); if (!q) casesList = casesList.slice().sort((a, b) => b[3].localeCompare(a[3])); }
+      paint(scRow);
+    }
+    function paint(row) {
+      const next = casesList.slice(casesShown, casesShown + 50); casesShown += next.length;
+      const html = next.map(row).join('');
+      if (reset) $('casesList').innerHTML = `<p class="count">${casesList.length.toLocaleString()}${casesList.length >= 5000 && casesSrc === 'sc' ? '+' : ''} result${casesList.length === 1 ? '' : 's'}${q ? ' for “' + esc(q) + '”' : ''}</p>` + html;
+      else $('casesList').insertAdjacentHTML('beforeend', html);
+      $('casesMore').classList.toggle('hidden', casesShown >= casesList.length);
+    }
+  }
+  let casesTimer; $('casesSearch').addEventListener('input', () => { clearTimeout(casesTimer); casesTimer = setTimeout(() => renderCases(true), 180); });
+  $('casesYear').addEventListener('change', () => renderCases(true));
+  $('casesType').addEventListener('change', () => renderCases(true));
+  $('casesMore').addEventListener('click', () => renderCases(false));
+
+  // ---------- explore, timeline, latest ----------
+  const tagRow = e => `<div class="tags"><span class="chip c-${esc(e.category)}">${esc(e.category)}</span>${e.period ? `<span class="chip year">${esc(e.period)}</span>` : ''}</div>`;
+  function renderExplore() {
+    const q = $('exploreSearch').value.trim(), cat = $('exploreCat').value;
+    let list = KB.entries.filter(e => e.category !== 'news');
+    if (cat) list = list.filter(e => e.category === cat);
+    if (q) { const ids = new Set(search(q, 120, { noNews: true }).map(h => h.e.id)); list = list.filter(e => ids.has(e.id)); }
+    else list = [...list].sort((a, b) => (P.focus === 'corporate' ? focusBoost(b) - focusBoost(a) : 0) || a.title.localeCompare(b.title));
+    $('exploreList').innerHTML = list.slice(0, 400).map(e => `<div class="card" data-open="${esc(e.id)}">${tagRow(e)}<h3>${esc(e.title)}</h3><p>${esc(plain(e.summary))}</p></div>`).join('') || '<p class="sub">No notes match.</p>';
+  }
+  let exploreTimer; $('exploreSearch').addEventListener('input', () => { clearTimeout(exploreTimer); exploreTimer = setTimeout(renderExplore, 150); });
+  $('exploreCat').addEventListener('change', renderExplore);
+  function renderTimeline() {
+    const items = KB.entries.filter(e => e.year && e.category !== 'news' && ['era', 'constitution', 'code', 'reform', 'act'].includes(e.category)).sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+    $('timeline').innerHTML = items.map(e => `<div class="tl-item"><div class="year">${e.year}</div><div class="card" data-open="${esc(e.id)}">${tagRow(e)}<h3>${esc(e.title)}</h3><p>${esc(plain(e.summary))}</p></div></div>`).join('');
+  }
+  function renderLatest() {
+    const gen = KB.newsMeta && KB.newsMeta.generated ? new Date(KB.newsMeta.generated).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    $('latestSub').textContent = `Legal headlines from the Nepali press, refreshed every week${gen ? '. Last updated ' + gen : ''}. These are leads, not verified notes.`;
+    $('latest').innerHTML = KB.news.map(n => `<a class="row" href="${esc(n.url)}" target="_blank" rel="noopener"><div class="meta">${esc(n.published || '')} · ${esc(n.source)}</div><h3>${esc(n.title)}</h3>${n.summary ? `<p>${esc(n.summary)}</p>` : ''}</a>`).join('') || '<p class="sub">No headlines yet.</p>';
+  }
+
+  // ---------- customize ----------
+  const SWATCHES = ['#D10000', '#1d1d1f', '#0071e3', '#1d7a46', '#6e4bd8', '#b26b00'];
   function fillCustomize() {
     const f = $('customizeForm');
-    for (const k of PROFILE_KEYS) { const el = f.elements[k]; if (!el) continue; el.value = ARRAY_KEYS.includes(k) ? (P[k] || []).join('\n') : (P[k] || ''); }
+    for (const k of PROFILE_KEYS) { const el = f.elements[k]; if (el) el.value = ARRAY_KEYS.includes(k) ? (P[k] || []).join('\n') : (P[k] || ''); }
     $('swatches').innerHTML = SWATCHES.map(c => `<button type="button" data-sw="${c}" style="background:${c}" class="${c.toLowerCase() === String(P.accent).toLowerCase() ? 'on' : ''}" aria-label="Accent ${c}"></button>`).join('');
     $('saveNote').textContent = '';
   }
-  $('swatches').addEventListener('click', e => { const b = e.target.closest('[data-sw]'); if (!b) return; const f = $('customizeForm'); f.elements.accent.value = b.dataset.sw; document.querySelectorAll('#swatches button').forEach(x => x.classList.toggle('on', x === b)); document.documentElement.style.setProperty('--accent', b.dataset.sw); });
+  $('swatches').addEventListener('click', e => { const b = e.target.closest('[data-sw]'); if (!b) return; $('customizeForm').elements.accent.value = b.dataset.sw; document.querySelectorAll('#swatches button').forEach(x => x.classList.toggle('on', x === b)); document.documentElement.style.setProperty('--accent', b.dataset.sw); });
   $('customizeForm').elements.accent.addEventListener('input', e => document.documentElement.style.setProperty('--accent', e.target.value));
   $('customizeForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const f = e.target, o = {};
-    for (const k of PROFILE_KEYS) {
-      const el = f.elements[k]; if (!el) continue;
-      const v = ARRAY_KEYS.includes(k) ? el.value.split('\n').map(x => x.trim()).filter(Boolean) : el.value.trim();
-      if (JSON.stringify(v) !== JSON.stringify(PROFILE_DEFAULTS[k] ?? (ARRAY_KEYS.includes(k) ? [] : ''))) o[k] = v;
-    }
-    const ok = saveOverrides(o);
-    applyPrefs();
-    $('saveNote').textContent = ok ? 'Saved in this browser.' : 'Could not save: this browser blocks local storage.';
+    e.preventDefault(); const f = e.target, o = {};
+    for (const k of PROFILE_KEYS) { const el = f.elements[k]; if (!el) continue; const v = ARRAY_KEYS.includes(k) ? el.value.split('\n').map(x => x.trim()).filter(Boolean) : el.value.trim(); if (JSON.stringify(v) !== JSON.stringify(DEFAULTS[k] ?? (ARRAY_KEYS.includes(k) ? [] : ''))) o[k] = v; }
+    const ok = saveOverrides(o); applyPrefs();
+    $('saveNote').textContent = ok ? 'Saved.' : 'Could not save: this browser blocks storage.';
   });
   $('photoUpload').addEventListener('change', e => {
     const file = e.target.files && e.target.files[0]; if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => { const img = new Image(); img.onload = () => {
-      const size = 320, c = document.createElement('canvas'); c.width = c.height = size;
-      const s = Math.min(img.width, img.height), ctx = c.getContext('2d');
-      ctx.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, size, size);
-      $('customizeForm').elements.photo.value = c.toDataURL('image/jpeg', 0.85);
-      $('saveNote').textContent = 'Photo ready. Press Save.';
-    }; img.src = reader.result; };
-    reader.readAsDataURL(file);
+    const rd = new FileReader(); rd.onload = () => { const img = new Image(); img.onload = () => { const S = 360, c = document.createElement('canvas'); c.width = c.height = S; const s = Math.min(img.width, img.height); c.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, S, S); $('customizeForm').elements.photo.value = c.toDataURL('image/jpeg', 0.86); $('saveNote').textContent = 'Photo ready. Press Save.'; }; img.src = rd.result; }; rd.readAsDataURL(file);
   });
-  $('exportBtn').addEventListener('click', () => {
-    const blob = new Blob([JSON.stringify({ app: 'nepal-law', version: 1, profile: { ...loadOverrides() } }, null, 2)], { type: 'application/json' });
-    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'nepal-law-settings.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  });
-  $('importFile').addEventListener('change', e => {
-    const file = e.target.files && e.target.files[0]; if (!file) return;
-    file.text().then(t => {
-      const d = JSON.parse(t), src = d.profile || d, o = {};
-      for (const k of PROFILE_KEYS) if (k in src) o[k] = src[k];
-      saveOverrides(o); applyPrefs(); fillCustomize(); $('saveNote').textContent = 'Imported and saved.';
-    }).catch(() => { $('saveNote').textContent = 'That file is not a valid settings export.'; });
-    e.target.value = '';
-  });
-  $('resetBtn').addEventListener('click', () => {
-    if (!confirm('Reset the profile and preferences in this browser to the defaults?')) return;
-    try { localStorage.removeItem(PREF_KEY); } catch {}
-    applyPrefs(); fillCustomize(); $('saveNote').textContent = 'Reset to defaults.';
-  });
-
+  $('exportBtn').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'nepal-law', version: 2, profile: loadOverrides() }, null, 2)], { type: 'application/json' })); a.download = 'nepal-law-settings.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
+  $('importFile').addEventListener('change', e => { const file = e.target.files && e.target.files[0]; if (!file) return; file.text().then(t => { const d = JSON.parse(t), src = d.profile || d, o = {}; for (const k of PROFILE_KEYS) if (k in src) o[k] = src[k]; saveOverrides(o); applyPrefs(); fillCustomize(); $('saveNote').textContent = 'Imported.'; }).catch(() => { $('saveNote').textContent = 'That file is not a valid export.'; }); e.target.value = ''; });
+  $('resetBtn').addEventListener('click', () => { if (!confirm('Reset your profile and settings in this browser?')) return; try { localStorage.removeItem(PREF_KEY); } catch {} applyPrefs(); fillCustomize(); $('saveNote').textContent = 'Reset to defaults.'; });
   function applyPrefs() {
     P = currentProfile();
     const root = document.documentElement;
     if (P.accent) root.style.setProperty('--accent', P.accent); else root.style.removeProperty('--accent');
     if (P.theme === 'light' || P.theme === 'dark') root.setAttribute('data-theme', P.theme); else root.removeAttribute('data-theme');
-    $('brandTag').textContent = `Research desk${P.firm ? ' · ' + P.firm : ''}`;
-    $('focusPill').textContent = P.focus === 'corporate' ? 'Corporate focus' : P.focus === 'litigation' ? 'Litigation focus' : 'General';
     document.title = `Nepal Law · ${P.name || 'Research desk'}`;
-    renderStarters();
-    renderHome();
+    greet(); if (activeView() === 'home') renderHome();
   }
-  applyPrefs();
-  fetch('profile.json?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => {
-    const clean = {}; for (const k of PROFILE_KEYS) if (d && k in d) clean[k] = d[k];
-    PROFILE_DEFAULTS = { ...PROFILE_FALLBACK, ...clean }; applyPrefs();
-  });
 
   // ---------- boot ----------
+  applyPrefs();
+  fetch('profile.json?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { const c = {}; for (const k of PROFILE_KEYS) if (d && k in d) c[k] = d[k]; DEFAULTS = { ...PROFILE_FALLBACK, ...c }; applyPrefs(); });
   const loadNews = fetch('updates.json?t=' + Date.now()).then(r => r.ok ? r.json() : { items: [] }).catch(() => ({ items: [] }));
-  Promise.all([fetch('kb.json').then(r => r.json()), loadNews]).then(([data, news]) => {
+  KB.ready = Promise.all([fetch('kb.json').then(r => r.json()), loadNews]).then(([data, news]) => {
     KB.entries = data.entries; KB.meta = data.meta || {};
     KB.news = news.items || []; KB.newsMeta = news;
-    // Headlines become lightweight 'news' entries so retrieval and AI mode can see recent developments.
-    for (const [i, n] of KB.news.entries()) KB.entries.push({ id: 'news-' + i, title: n.title, category: 'news', period: n.published || '', year: n.published ? Number(n.published.slice(0, 4)) : null, summary: n.summary || n.title, details: `${n.summary || n.title}\n\nSource: ${n.source}${n.published ? ', ' + n.published : ''}. Read the report: ${n.url}\n\n*Press headline from the weekly feed; not a verified knowledge-base entry.*`, keywords: ['news', 'recent', 'latest', n.source], sources: [{ title: n.source, url: n.url }], related: [] });
+    for (const [i, n] of KB.news.entries()) KB.entries.push({ id: 'news-' + i, title: n.title, category: 'news', period: n.published || '', year: null, summary: n.summary || n.title, details: `${n.summary || n.title}\n\nSource: ${n.source}${n.published ? ', ' + n.published : ''}. ${n.url}`, keywords: ['news', 'recent', 'latest'], sources: [{ title: n.source, url: n.url }], related: [] });
     for (const e of KB.entries) KB.byId.set(e.id, e);
     buildIndex();
-    const cats = [...new Set(KB.entries.map(e => e.category))].sort();
-    $('exploreCat').innerHTML += cats.map(c => `<option value="${esc(c)}">${esc(c)} (${KB.entries.filter(e => e.category === c).length})</option>`).join('');
-    const core = KB.entries.filter(e => e.category !== 'news').length;
-    $('stats').innerHTML = `<b>${core}</b> entries · <b>${cats.length - (KB.news.length ? 1 : 0)}</b> categories · <b>${KB.news.length}</b> headlines<br>Built ${esc(KB.meta.built || '')}`;
-    welcome();
-    renderHome();
-    setTimeout(nkpLoad, 400);
-  }).catch(err => addMsg('bot', `<p class="err">Could not load kb.json (${esc(err.message)}). If you opened index.html directly from disk, serve the folder over HTTP instead, e.g. <code>python3 -m http.server</code>.</p>`));
+    const cats = [...new Set(KB.entries.filter(e => e.category !== 'news').map(e => e.category))].sort();
+    $('exploreCat').innerHTML = '<option value="">All categories</option>' + cats.map(c => `<option value="${esc(c)}">${esc(c)} (${KB.entries.filter(e => e.category === c).length})</option>`).join('');
+    updateCounts();
+    const start = (location.hash || '').slice(1);
+    go(['chat', 'cases', 'explore', 'timeline', 'latest', 'about', 'customize'].includes(start) ? start : activeView());
+    setTimeout(nkpLoad, 300); setTimeout(scMeta, 600); setTimeout(libLoad, 900);
+  }).catch(err => { $('home').innerHTML = `<p>Could not load the knowledge base (${esc(err.message)}). If you opened this file from disk, serve the folder over HTTP instead.</p>`; });
 })();

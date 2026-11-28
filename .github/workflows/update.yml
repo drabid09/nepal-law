@@ -24,16 +24,29 @@ jobs:
         run: |
           last=$(cat data/nkp/*.jsonl | python3 -c "import sys,json; print(max(json.loads(l)['id'] for l in sys.stdin if l.strip()))")
           python3 -I tools/harvest_nkp.py --start $((last - 30)) --end $((last + 300)) --workers 2 --pause 0.3
-      - name: Rebuild knowledge base and decision index
+      - name: Collect newly uploaded Supreme Court judgments (current and previous BS year)
         run: |
+          y=$(ls data/sc/uploads-*.jsonl | sed 's/.*uploads-//; s/.jsonl//' | sort | tail -1)
+          sed -i "/^$y\//d" data/sc/done-dates.txt || true
+          python3 -I tools/harvest_sc_uploads.py --from $y --to $((y + 1)) --workers 2 --pause 0.3
+          python3 -I tools/dedupe_sc.py
+      - name: Collect new Law Commission instruments
+        run: |
+          last=$(python3 -c "import json; print(max(json.loads(l)['id'] for l in open('data/lawcommission.jsonl') if l.strip()))")
+          python3 -I tools/harvest_lawcommission.py --start $((last - 50)) --end $((last + 400)) --workers 2
+      - name: Rebuild every index
+        run: |
+          python3 -I tools/clean_nkp.py
           python3 -I tools/build_kb.py
           python3 -I tools/build_nkp.py
+          python3 -I tools/build_sc.py
+          python3 -I tools/build_library.py
       - name: Commit if changed
         run: |
           git config user.name "nepal-law-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/updates.json docs/kb.json data/nkp docs/nkp
-          git diff --cached --quiet || git commit -m "Weekly refresh: news feed and NKP decisions ($(date -u +%Y-%m-%d))"
+          git add docs/ data/nkp data/sc data/lawcommission.jsonl
+          git diff --cached --quiet || git commit -m "Weekly refresh: headlines, decisions, judgments, laws ($(date -u +%Y-%m-%d))"
           git push
 
   draft:
