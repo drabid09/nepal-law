@@ -101,7 +101,8 @@
     compliance: ['annual', 'return', 'agm', 'audit', 'ocr', 'filing'], licence: ['license', 'permit', 'registration'], license: ['licence', 'permit'], permit: ['licence', 'license'],
     franchise: ['brand', 'licensing', 'royalty'], shareholder: ['share', 'company'], director: ['company', 'board'], liquidation: ['winding', 'closure', 'company'], 'wind up': ['liquidation'],
     cheque: ['dishonour', 'bounce', 'negotiable'], bounce: ['cheque', 'dishonour'], loan: ['bank', 'debt', 'recovery'], debt: ['recovery', 'loan'], salary: ['wage', 'labour'], wage: ['labour', 'minimum'],
-    fdi: ['foreign', 'investment', 'fitta'], investor: ['investment', 'foreign'], vat: ['tax', 'value'], gst: ['vat']
+    fdi: ['foreign', 'investment', 'fitta'], investor: ['investment', 'foreign'], vat: ['tax', 'value'], gst: ['vat'],
+    close: ['liquidation', 'winding', 'deregistration', 'closure', 'dissolution'], closing: ['close'], shut: ['close'], dissolve: ['liquidation', 'dissolution']
   });
   const stem = w => w.length > 4 ? w.replace(/(ations?|ings?|ies|es|s|ed|ly)$/, m => m === 'ies' ? 'y' : '') : w;
   const tokenize = s => String(s || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9ऀ-ॿ\s-]/g, ' ').split(/[\s-]+/).filter(w => w && !STOP.has(w)).map(stem);
@@ -113,7 +114,7 @@
       add(e.title, 6); add((e.keywords || []).join(' '), 5); add(e.summary, 2.5); add(e.details, 1); add(e.category, 2);
       let len = 0; for (const v of tf.values()) len += v;
       for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
-      return { tf, len };
+      return { tf, len, title: new Set(tokenize(e.title)) };
     });
     const N = KB.docs.length; KB.avgLen = KB.docs.reduce((a, d) => a + d.len, 0) / Math.max(1, N);
     for (const [t, n] of df) KB.idf.set(t, Math.log(1 + (N - n + 0.5) / (n + 0.5)));
@@ -138,6 +139,12 @@
       const d = KB.docs[i]; let s = 0;
       for (const [t, w] of terms) { const f = d.tf.get(t); if (!f) continue; s += w * (KB.idf.get(t) || 0) * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / KB.avgLen)); }
       for (const y of years) { if (e.year === y) s *= 1.5; else if ((e.period || '').includes(String(y))) s *= 1.25; }
+      if (s > 0) {
+        let tb = 0, hit = 0; for (const [t, w] of terms) if (d.title.has(t)) { if (w === 1) tb += Math.min(2, KB.idf.get(t) || 0); hit++; }
+        s *= 1 + 0.18 * tb;
+        if (d.title.size) s *= 1 + 0.45 * Math.min(1, hit / d.title.size);
+        if (e.category === 'case' && !opts.wantsCases) s *= 0.8;
+      }
       if (s > 0 && P.focus !== 'general') s *= focusBoost(e);
       if (s > 0 && opts.howTo && (e.category === 'procedure' || /^(corp|how)-/.test(e.id))) s *= 1.35;
       if (e.category === 'news') s *= 0.7;
@@ -468,7 +475,7 @@
       }
       query = convo.topic + ' ' + t;
     }
-    const hits = search(query, 6, { howTo: /^(how|steps?|process|procedure|register|open|start|set up|get|apply|file)\b|\bhow (do|can|to)\b/.test(tl) });
+    const hits = search(query, 6, { wantsCases: /\b(case|cases|decision|ruling|court|held|precedent|judgment)\b/i.test(t), howTo: /^(how|steps?|process|procedure|register|open|start|set up|get|apply|file)\b|\bhow (do|can|to)\b/.test(tl) });
     await nkpLoad(); const nk = nkpSearch(query, 4).filter(h => h.s >= 2.5);
     const best = hits[0] && hits[0].s >= 1.5 ? hits[0] : null;
     if (!best && !nk.length) {
