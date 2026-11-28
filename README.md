@@ -15,11 +15,31 @@ legal-tech landscape. It gives facts, sources, viewpoints and ideas. It is not l
 | `data/nkp/*.jsonl` | Every Supreme Court decision published in Nepal Kanoon Patrika, harvested from nkp.gov.np: number, citation, bench, judges, parties, headnotes, cited law, precedents, counsel, an excerpt and the link. |
 | `docs/nkp/` | Generated: a compact search index of all decisions plus one shard per Bikram Sambat year. |
 | `docs/` | The website (static HTML, CSS and JS, no build step). Served by GitHub Pages. |
+| `docs/profile.json` | Default profile, practice areas, quick questions, focus and accent colour. |
 | `docs/kb.json` | The merged, validated knowledge base the site loads. Generated, do not hand-edit. |
 | `tools/build_kb.py` | Validates `data/` and writes `docs/kb.json`. |
 | `tools/harvest_nkp.py` | Resumable harvester for nkp.gov.np decision pages. |
 | `tools/build_nkp.py` | Builds `docs/nkp/` from the harvested decisions. |
 | `tools/dedupe.py` | Renames duplicate ids across data files. |
+| `tools/clean_nkp.py` | Strips Word style code that some NKP pages embed. |
+| `tools/nkp_query.py` | Command-line search over the harvested decisions. |
+
+## Personal desk for Rochak Dhungel
+
+The site opens on a **Home** page for Advocate Rochak Dhungel, co-founder of Kanooni Astra, with a
+link to [kanooniastra.com](https://kanooniastra.com). It uses the firm's colours and type (Astra
+red, deep slate, Barlow Condensed) and is set up for corporate and commercial practice: companies,
+restaurants and hospitality, contracts, trademarks and patents, tax, labour and disputes.
+
+Everything on Home is editable:
+
+- **Customize tab**: profile, photo, bio, education, experience, practice areas, quick questions,
+  focus (corporate, litigation or general), accent colour and light or dark mode. Saved in the
+  browser, with export and import to move settings between devices.
+- **`docs/profile.json`**: the defaults every visitor sees. Edit it on GitHub to change them.
+
+In corporate focus, search ranks company, commercial, hospitality, IP, tax and labour material and
+commercial Supreme Court decisions first, and AI answers are framed for business clients.
 
 ## How the assistant works
 

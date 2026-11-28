@@ -2,37 +2,42 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Nepal Law Assistant</title>
-<meta name="theme-color" content="#ffffff">
+<title>Nepal Law · Rochak Dhungel</title>
+<meta name="theme-color" content="#111827">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A chat-style reference on Nepal's law: constitutions, codes, courts, landmark cases and legal-tech, built for Rochak Dhungel of Kanooni Astra.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.5' stop-color='%230071e3'/%3E%3Cstop offset='.5' stop-color='%235ac8fa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 4 L54 28 L30 28 L54 60 L12 60 Z' fill='url(%23g)'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=6">
+<meta name="description" content="A personal Nepal-law research desk for Advocate Rochak Dhungel, co-founder of Kanooni Astra: corporate and commercial law, 10,000+ Supreme Court decisions, and AI-assisted answers.">
+<link rel="icon" href="https://kanooniastra.com/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <div class="app">
   <aside class="sidebar" id="sidebar">
     <div class="brand">
-      <div class="flag" aria-hidden="true"></div>
+      <img class="brand-logo" id="brandLogo" src="https://kanooniastra.com/logowhite.png" alt="" onerror="this.style.display='none'">
       <div>
         <h1>Nepal Law</h1>
-        <p class="tag">Ask. Explore. Think.</p>
+        <p class="tag" id="brandTag">Research desk · Kanooni Astra</p>
       </div>
     </div>
 
     <nav class="tabs" role="tablist">
-      <button class="tab active" data-view="chat">Chat</button>
-      <button class="tab" data-view="explore">Explore</button>
+      <button class="tab active" data-view="home">Home</button>
+      <button class="tab" data-view="chat">Chat</button>
       <button class="tab" data-view="cases">Cases</button>
+      <button class="tab" data-view="explore">Explore</button>
       <button class="tab" data-view="timeline">Timeline</button>
       <button class="tab" data-view="latest">Latest</button>
-      <button class="tab" data-view="about">About</button>
+      <button class="tab" data-view="about">Guide</button>
+      <button class="tab" data-view="customize">Customize</button>
     </nav>
 
     <section class="panel">
       <h2>Answer mode</h2>
-      <label class="radio"><input type="radio" name="mode" value="local" checked> <span><b>Knowledge base</b><br><small>Instant, offline, no key. Finds and shows the matching entries.</small></span></label>
-      <label class="radio"><input type="radio" name="mode" value="ai"> <span><b>AI synthesis</b><br><small>Claude reads the matching entries and writes a reasoned answer with viewpoints and ideas.</small></span></label>
+      <label class="radio"><input type="radio" name="mode" value="local" checked> <span><b>Knowledge base</b><br><small>Instant, offline, no key. Shows matching entries and Supreme Court decisions.</small></span></label>
+      <label class="radio"><input type="radio" name="mode" value="ai"> <span><b>AI synthesis</b><br><small>Claude reads the matches and writes a reasoned answer with viewpoints and ideas.</small></span></label>
       <div id="aiSettings" class="ai-settings hidden">
         <label>Anthropic API key
           <input type="password" id="apiKey" placeholder="sk-ant-..." autocomplete="off">
@@ -45,32 +50,55 @@
           </select>
         </label>
         <label class="check"><input type="checkbox" id="webSearch" checked> <span>Live web search<br><small>Lets Claude check current sources when the question is newer than the knowledge base.</small></span></label>
-        <small>The key stays in this browser only (localStorage) and is sent directly to api.anthropic.com. Get one at console.anthropic.com.</small>
+        <small>The key stays in this browser only and is sent directly to api.anthropic.com. Get one at console.anthropic.com.</small>
       </div>
     </section>
 
     <section class="panel">
-      <h2>Starter questions</h2>
+      <h2>Quick questions</h2>
       <div id="starters" class="starters"></div>
     </section>
 
     <section class="panel stats" id="stats"></section>
-    <p class="disclaimer">Reference and ideas only, not legal advice. Verify against the official text at lawcommission.gov.np and supremecourt.gov.np before relying on anything.</p>
+    <p class="disclaimer">Personal research desk. Reference and ideas only, not legal advice, and not an advertisement or solicitation. Verify against the official text at lawcommission.gov.np and supremecourt.gov.np before relying on anything.</p>
   </aside>
 
   <main class="main">
     <header class="topbar">
       <button class="menu" id="menuBtn" aria-label="Menu">☰</button>
-      <span id="viewTitle">Chat</span>
-      <button class="ghost" id="clearBtn" title="Clear conversation">Clear</button>
+      <span id="viewTitle">Home</span>
+      <span class="focus-pill" id="focusPill" title="Change in Customize"></span>
+      <button class="ghost" id="clearBtn" title="Clear conversation">Clear chat</button>
     </header>
 
-    <section id="view-chat" class="view active">
+    <section id="view-home" class="view home active">
+      <div id="home" class="home-inner"></div>
+    </section>
+
+    <section id="view-chat" class="view">
       <div id="messages" class="messages"></div>
       <form id="chatForm" class="composer">
-        <textarea id="input" rows="1" placeholder="Ask about any Nepal law topic: constitutions, Muluki Ain, writs, divorce, company registration, landmark cases, legal-tech gaps…"></textarea>
+        <textarea id="input" rows="1" placeholder="Ask about company law, restaurants and licences, trademarks, contracts, tax, labour, or any Nepal law topic…"></textarea>
         <button type="submit" id="sendBtn">Ask</button>
       </form>
+    </section>
+
+    <section id="view-cases" class="view">
+      <div class="explore-controls">
+        <input type="search" id="casesSearch" placeholder="Search Supreme Court decisions in English or Nepali (trademark, लेनदेन, contract, बैंक…)">
+        <select id="casesYear"><option value="">All years (BS)</option></select>
+        <select id="casesType">
+          <option value="">All types</option>
+          <option value="corp">Corporate &amp; commercial</option>
+          <option value="civil">Civil</option>
+          <option value="criminal">Criminal</option>
+          <option value="writ">Writ</option>
+          <option value="review">Review</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div id="casesList" class="cases-list"></div>
+      <button id="casesMore" class="more-btn hidden">Show more</button>
     </section>
 
     <section id="view-explore" class="view">
@@ -79,16 +107,6 @@
         <select id="exploreCat"><option value="">All categories</option></select>
       </div>
       <div id="exploreList" class="cards"></div>
-    </section>
-
-    <section id="view-cases" class="view">
-      <div class="explore-controls">
-        <input type="search" id="casesSearch" placeholder="Search all published Supreme Court decisions, in English or Nepali (rape, अंश, उत्प्रेषण, bank loan…)">
-        <select id="casesYear"><option value="">All years (BS)</option></select>
-        <select id="casesType"><option value="">All types</option><option value="criminal">Criminal</option><option value="civil">Civil</option><option value="writ">Writ</option><option value="review">Review</option><option value="other">Other</option></select>
-      </div>
-      <div id="casesList" class="cases-list"></div>
-      <button id="casesMore" class="more-btn hidden">Show more</button>
     </section>
 
     <section id="view-timeline" class="view">
@@ -100,25 +118,96 @@
     </section>
 
     <section id="view-about" class="view about">
-      <h2>About this assistant</h2>
-      <p>This is a research companion for Nepal's law, built for <b>Rochak Dhungel</b>, CEO of <b>Kanooni Astra</b>. It covers the arc from the Muluki Ain of 1854 to the 2015 Constitution and the 2017 codes, the court system and legal profession, landmark Supreme Court decisions, current affairs, and the legal-tech landscape.</p>
-      <p>Behind the curated entries sits the complete archive of Supreme Court decisions published in <b>Nepal Kanoon Patrika</b> (ने.का.प.), the official law report, harvested from nkp.gov.np with each decision's number, citation, bench, parties, headnote (नजिर), cited law and a link to the full judgment. Search it in English or Nepali from the Cases tab or straight from the chat.</p>
-      <h3>How it works</h3>
+      <h2>How this desk works</h2>
+      <p>This is a personal research companion on the law of Nepal, set up for corporate and commercial practice. It covers company formation and compliance, restaurants and hospitality, contracts, intellectual property, tax, labour and disputes, alongside constitutional history, the 2017 codes, the courts and current affairs.</p>
+      <p>Behind the curated entries sits the complete archive of Supreme Court decisions published in <b>Nepal Kanoon Patrika</b> (ने.का.प.), the official law report, harvested from nkp.gov.np with each decision's number, citation, bench, parties, headnote (नजिर), cited law and a link to the full judgment. Search it in English or Nepali from the Cases tab, or straight from the chat.</p>
+      <h3>Answer modes</h3>
       <ul>
-        <li><b>Knowledge base mode</b> runs entirely in your browser. It ranks the curated entries against your question and shows the best matches with their sources. Nothing leaves your device.</li>
-        <li><b>AI synthesis mode</b> retrieves the same entries, then asks Claude to reason over them and write an answer with viewpoints, critiques and ideas. You supply your own Anthropic API key; it is stored only in this browser.</li>
+        <li><b>Knowledge base</b> runs entirely in your browser. It ranks the curated entries and decisions against your question and shows the best matches with their sources. Nothing leaves your device.</li>
+        <li><b>AI synthesis</b> retrieves the same material, then asks Claude to reason over it and write an answer with viewpoints, critiques and ideas. You supply your own Anthropic API key; it is stored only in this browser.</li>
+      </ul>
+      <h3>Make it yours</h3>
+      <ul>
+        <li>The <b>Customize</b> tab changes the profile on the Home page, the practice areas, the quick questions, the focus (corporate, litigation or general), the accent colour and light or dark mode. Changes are saved in this browser, and can be exported and imported as a file.</li>
+        <li>To change the defaults everyone sees, edit <code>docs/profile.json</code> in the repository.</li>
+        <li>In <b>Corporate</b> focus, search ranks company, commercial, hospitality, IP, tax and labour material first, and AI answers are framed for business clients.</li>
       </ul>
       <h3>How it stays current</h3>
       <ul>
-        <li>The same weekly Action re-harvests Nepal Kanoon Patrika for newly published decisions and rebuilds the archive index.</li>
-        <li>A GitHub Action runs every Monday, pulls Nepali press feeds for court, statute and parliament news, and publishes them to the <b>Latest</b> tab. They also feed the search, marked as unverified leads.</li>
-        <li>When an Anthropic API key is set as a repository secret, the same Action asks Claude to research the month's developments with web search and drafts new entries as a pull request for review.</li>
+        <li>A GitHub Action runs every Monday. It pulls Nepali press feeds for court, statute and parliament news into the <b>Latest</b> tab, and re-harvests Nepal Kanoon Patrika for newly published decisions.</li>
         <li>In AI synthesis mode, <b>Live web search</b> lets Claude check official sources for anything newer than the knowledge base.</li>
       </ul>
       <h3>What it is not</h3>
       <p>It is not legal advice and it is not a substitute for the official text. Entries were researched from public sources and each carries its sources; where a fact could not be verified the entry says so. Statutes change and court practice varies, so verify before acting.</p>
       <h3>Data</h3>
-      <p>All entries live as JSON in the <a href="https://github.com/drabid09/nepal-law" target="_blank" rel="noopener">nepal-law repository</a>. Add or correct an entry by editing <code>data/*.json</code> and rebuilding.</p>
+      <p>Everything lives in the <a href="https://github.com/drabid09/nepal-law" target="_blank" rel="noopener">nepal-law repository</a>. Add or correct an entry by editing <code>data/*.json</code> and rebuilding.</p>
+    </section>
+
+    <section id="view-customize" class="view customize">
+      <form id="customizeForm" class="custom-form" autocomplete="off">
+        <h2>Customize</h2>
+        <p class="lede">Changes are saved in this browser only. Export them to a file to move them to another device.</p>
+
+        <fieldset>
+          <legend>Profile</legend>
+          <div class="grid2">
+            <label>Honorific<input name="honorific"></label>
+            <label>Name<input name="name"></label>
+            <label>Role<input name="role"></label>
+            <label>Firm<input name="firm"></label>
+            <label>Firm website<input name="firmUrl" type="url"></label>
+            <label>Profile page<input name="profileUrl" type="url"></label>
+            <label>Location<input name="location"></label>
+            <label>Email<input name="email" type="email"></label>
+          </div>
+          <label>Photo URL<input name="photo" type="url"></label>
+          <label class="file">Or upload a photo<input type="file" id="photoUpload" accept="image/*"></label>
+          <label>Bio<textarea name="bio" rows="4"></textarea></label>
+          <label>Education <small>(one per line)</small><textarea name="education" rows="2"></textarea></label>
+          <label>Experience <small>(one per line, e.g. "2023–present · Co-Founder, Kanooni Astra")</small><textarea name="experience" rows="4"></textarea></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Practice</legend>
+          <label>Practice areas <small>(one per line; each becomes a button on Home)</small><textarea name="practice" rows="6"></textarea></label>
+          <label>Quick questions <small>(one per line)</small><textarea name="starters" rows="7"></textarea></label>
+          <div class="grid2">
+            <label>Focus
+              <select name="focus">
+                <option value="corporate">Corporate and commercial</option>
+                <option value="litigation">Litigation and courts</option>
+                <option value="general">General (no bias)</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Look</legend>
+          <div class="grid2">
+            <label>Accent colour
+              <div class="swatches" id="swatches"></div>
+              <input name="accent" type="color">
+            </label>
+            <label>Appearance
+              <select name="theme">
+                <option value="auto">Match device</option>
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="primary">Save</button>
+          <button type="button" id="exportBtn">Export settings</button>
+          <label class="button-like">Import settings<input type="file" id="importFile" accept="application/json" hidden></label>
+          <button type="button" id="resetBtn" class="danger">Reset to defaults</button>
+          <span id="saveNote" class="save-note"></span>
+        </div>
+        <p class="meta">To change the defaults for everyone, edit <a href="https://github.com/drabid09/nepal-law/edit/main/docs/profile.json" target="_blank" rel="noopener">docs/profile.json on GitHub</a>.</p>
+      </form>
     </section>
 
     <div id="detail" class="detail hidden" role="dialog" aria-modal="true">
@@ -129,6 +218,6 @@
     </div>
   </main>
 </div>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

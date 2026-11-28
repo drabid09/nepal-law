@@ -35,6 +35,7 @@ def fetch(url, tries=3):
         time.sleep(1.5 * (i + 1))
 
 def clean(s):
+    s = re.sub(r"<style.*?</style>|<!--.*?-->|<script.*?</script>", " ", s, flags=re.S | re.I)
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s).replace("‌", "").replace("\xa0", " ")
     return re.sub(r"[ \t\r\f\v]+", " ", s).strip()

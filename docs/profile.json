@@ -1,0 +1,46 @@
+{
+  "_note": "Default profile and preferences for the site. Edit on GitHub to change what every visitor sees; the Customize page overrides these privately in one browser.",
+  "honorific": "Advocate",
+  "name": "Rochak Dhungel",
+  "role": "Co-Founder, Kanooni Astra",
+  "firm": "Kanooni Astra",
+  "firmTagline": "Astra For All Legal Issues",
+  "firmUrl": "https://kanooniastra.com",
+  "profileUrl": "https://kanooniastra.com/ourteam/2",
+  "logo": "https://kanooniastra.com/logo.png",
+  "logoOnDark": "https://kanooniastra.com/logowhite.png",
+  "photo": "https://res.cloudinary.com/f6duz4vv/image/upload/w_480,h_480,c_fill,g_face,f_auto,q_auto/v1788860241/kanooniastra/team-photos/sgs1p8bstg0jjf3cln1b.png",
+  "location": "Kathmandu, Nepal",
+  "email": "rochakkanooniastra@gmail.com",
+  "bio": "Advocate Rochak Dhungel co-founded Kanooni Astra, a Kathmandu law firm, where he also leads public relations. His practice centres on commercial law, corporate compliance and regulatory procedure, with particular depth in trademark and patent registration.",
+  "education": [
+    "BBM LLB, Kathmandu University School of Law"
+  ],
+  "experience": [],
+  "practice": [
+    "Company formation and compliance",
+    "Restaurants and hospitality",
+    "Commercial contracts",
+    "Trademark and patent registration",
+    "Foreign investment (FDI)",
+    "Tax and VAT",
+    "Employment and labour",
+    "Banking and debt recovery",
+    "Disputes and arbitration"
+  ],
+  "focus": "corporate",
+  "accent": "#D10000",
+  "theme": "auto",
+  "starters": [
+    "What licences does a new restaurant in Kathmandu need, and in what order?",
+    "Walk me through registering a private limited company in Nepal.",
+    "How do I register a trademark at the Department of Industry, and how long does it take?",
+    "What does an annual compliance calendar look like for a private company?",
+    "How must the 10% service charge in hotels and restaurants be shared with staff?",
+    "What are the FDI rules for a foreign investor opening a restaurant or hotel?",
+    "How do Nepali courts treat damages for breach of a commercial contract?",
+    "What can a business do when a client's cheque bounces?",
+    "Which Supreme Court decisions shape trademark disputes and passing off?",
+    "How do I wind up a private company voluntarily?"
+  ]
+}

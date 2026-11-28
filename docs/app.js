@@ -120,6 +120,7 @@
         s += w * idf * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / KB.avgLen));
       }
       for (const y of years) { if (e.year === y) s *= 1.5; else if ((e.period || '').includes(String(y))) s *= 1.25; }
+      if (s > 0 && P.focus !== 'general') s *= focusBoost(e);
       return { e, s };
     }).filter(x => x.s > 0).sort((a, b) => b.s - a.s);
     return scored.slice(0, k);
@@ -129,18 +130,37 @@
   const $ = id => document.getElementById(id);
   const messagesEl = $('messages'), input = $('input'), form = $('chatForm'), sendBtn = $('sendBtn');
   const history = []; // {role, content} plain text, for AI mode
-  const STARTERS = [
+  const STARTERS_FALLBACK = [
     'Give me a timeline of Nepal\'s constitutions from 1948 to 2015.',
     'How does a writ petition work at the Supreme Court, and what are the five writs?',
-    'What did the Muluki Ain of 1854 do, and why does it still matter?',
-    'Explain the 2017 Civil Code\'s rules on partition (ansha) and inheritance.',
     'What are the steps to register a company in Nepal?',
+    'Explain the 2017 Civil Code\'s rules on partition (ansha) and inheritance.',
     'Which landmark cases shaped women\'s rights in Nepal?',
-    'What gaps in Nepal\'s legal information system could a legal-tech product fill?',
-    'What legal and ethical limits apply to an AI legal assistant under Nepal\'s Bar Council rules?',
-    'What happened legally after the September 2025 Gen Z protests?',
     'How are Supreme Court cases cited (NKP) and where can I find them online?'
   ];
+
+  // ---------- profile & preferences: docs/profile.json defaults, overridden per browser ----------
+  const PROFILE_FALLBACK = { honorific: 'Advocate', name: 'Rochak Dhungel', role: 'Co-Founder, Kanooni Astra', firm: 'Kanooni Astra', firmTagline: '', firmUrl: 'https://kanooniastra.com', profileUrl: '', photo: '', location: 'Kathmandu, Nepal', email: '', bio: '', education: [], experience: [], practice: [], starters: [], focus: 'corporate', accent: '#D10000', theme: 'auto' };
+  const PROFILE_KEYS = Object.keys(PROFILE_FALLBACK);
+  let PROFILE_DEFAULTS = { ...PROFILE_FALLBACK };
+  const PREF_KEY = 'nl.profile';
+  function loadOverrides() { try { const o = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch { return {}; } }
+  function saveOverrides(o) { try { localStorage.setItem(PREF_KEY, JSON.stringify(o)); return true; } catch { return false; } }
+  function currentProfile() { const o = loadOverrides(), p = { ...PROFILE_DEFAULTS }; for (const k of PROFILE_KEYS) if (k in o) p[k] = o[k]; return p; }
+  let P = currentProfile();
+  const starters = () => (P.starters && P.starters.length ? P.starters : STARTERS_FALLBACK);
+  const initials = n => String(n || '?').split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+  const firstName = n => String(n || '').split(/\s+/)[0] || '';
+
+  // Focus: what to rank first. Corporate = companies, commerce, hospitality, IP, tax, labour.
+  const CORP_RE = /corporate|compan|commercial|restaurant|hospitality|hotel|tourism|trademark|patent|intellectual|copyright|compliance|contract|tax|vat|fdi|foreign investment|labou?r|employment|bank|securit|insolven|arbitration|consumer|franchise|licen[cs]|business|startup|share|director|insurance|cooperative|procurement|cheque|debt|fintech|e-commerce/i;
+  const LIT_RE = /court|writ|procedure|appeal|evidence|bail|criminal|judgment|precedent|limitation|habeas|remedy/i;
+  const NKP_CORP_RE = /लेनदेन|कम्पनी|करार|बैंक|बैङ्क|वित्तीय|आयकर|मूल्य अभिवृद्धि|अन्तःशुल्क|राजस्व|भन्सार|बीमा|ट्रेडमार्क|ट्रेड मार्क|व्यापारिक चिह्न|पेटेन्ट|प्रतिलिपि|श्रम|कामदार|बोलपत्र|ठेक्का|चेक|सेयर|शेयर|मध्यस्थ|उपभोक्ता|होटल|रेष्टुरेन्ट|रेस्टुरेन्ट|सहकारी|ऋण|कर्जा|असुल|बिगो|घरबहाल|लगानी|धितो|तमसुक|दामासाही|विदेशी विनिमय|कारोबार/;
+  function focusBoost(e) {
+    if (P.focus === 'corporate' && (/^(corp|com|lab|how)-/.test(e.id) || CORP_RE.test(e.id + ' ' + e.title + ' ' + (e.keywords || []).join(' ')))) return 1.35;
+    if (P.focus === 'litigation' && (e.category === 'case' || e.category === 'court' || LIT_RE.test(e.title + ' ' + (e.keywords || []).join(' ')))) return 1.3;
+    return 1;
+  }
 
   const settings = {
     get mode() { try { return localStorage.getItem('nl.mode') || 'local'; } catch { return 'local'; } },
@@ -156,7 +176,7 @@
   function addMsg(role, html) {
     const div = document.createElement('div');
     div.className = 'msg ' + role;
-    div.innerHTML = `<div class="who">${role === 'user' ? 'You' : 'NL'}</div><div class="bubble">${html}</div>`;
+    div.innerHTML = `<div class="who">${role === 'user' ? esc(initials(P.name)) : 'NL'}</div><div class="bubble">${html}</div>`;
     messagesEl.appendChild(div);
     messagesEl.scrollTop = messagesEl.scrollHeight;
     return div.querySelector('.bubble');
@@ -199,13 +219,19 @@
 
   // ---------- AI answer (Claude, user's own key) ----------
   function systemPrompt() {
-    return `You are "Nepal Law", a research companion on the law of Nepal. You are talking with Rochak Dhungel, CEO of Kanooni Astra, a Nepali legal-tech company, and with lawyers and founders he shares this tool with. Today's date is ${new Date().toISOString().slice(0, 10)}.
+    const who = `${P.honorific ? P.honorific + ' ' : ''}${P.name}${P.role ? ', ' + P.role : ''}`;
+    const focus = P.focus === 'corporate'
+      ? `${P.name} is a corporate and commercial lawyer${(P.practice || []).length ? ' whose practice covers ' + P.practice.join(', ') : ''}. Unless the question is plainly about something else, frame answers for business clients such as companies, restaurants and hospitality businesses, and investors: the governing law, the steps, the documents and authorities involved, deadlines and fees where the sources give them, risks, and a short practice tip.`
+      : P.focus === 'litigation'
+        ? `Frame answers for litigation: jurisdiction, procedure, remedies, evidence, limitation, and the leading Supreme Court decisions.`
+        : '';
+    return `You are "Nepal Law", a personal research desk on the law of Nepal. You are working with ${who}. ${focus} Today's date is ${new Date().toISOString().slice(0, 10)}.
 
 You answer from a curated knowledge base of entries on Nepal's constitutional history, codes and statutes, courts and institutions, landmark cases, current affairs and legal-tech. Relevant entries are supplied inside <retrieved_entries> tags with each user turn.
 
 How to answer:
 - Ground every factual claim in the retrieved entries. Name the entry you rely on in square brackets, e.g. [Constitution of Nepal 2015]. If the entries do not cover something, say so plainly and, if you add general knowledge, mark it as "from general knowledge, verify".
-- Give viewpoints, not just facts: critiques, competing readings, reform debates, practical implications, and ideas for a legal-tech founder when the question invites it.
+- Give viewpoints, not just facts: critiques, competing readings, reform debates, practical implications, and ideas a practising lawyer can use with clients when the question invites it.
 - Use Nepali terms in parentheses where lawyers use them (ansha, jaheri, thunchhek, Muluki Ain, NKP). Give years in AD, with Bikram Sambat (BS) where the entry does.
 - Prefer a short opening answer, then structured detail with headings or bullets. Keep it under about 500 words unless the question needs more.
 - Entries flag what could not be verified; carry those flags through rather than smoothing them over.
@@ -218,12 +244,12 @@ How to answer:
   function contextBlock(hits) {
     return hits.map(h => `<entry id="${h.e.id}" category="${h.e.category}" period="${h.e.period || ''}">\n<title>${h.e.title}</title>\n<summary>${h.e.summary}</summary>\n<details>\n${h.e.details}\n</details>\n<sources>${(h.e.sources || []).map(s => s.title + (s.url ? ' – ' + s.url : '')).join('; ')}</sources>\n</entry>`).join('\n\n');
   }
-  async function aiAnswer(q, bubble) {
+  async function aiAnswer(q, bubble, rq = q) {
     const key = settings.key.trim();
     if (!key) { bubble.innerHTML = '<p class="err">Add your Anthropic API key in the sidebar to use AI synthesis, or switch back to Knowledge base mode.</p>'; return; }
-    const hits = search(q, 8);
+    const hits = search(rq, 8);
     await nkpLoad();
-    const nkpHits = nkpSearch(q, 6).filter(h => h.s >= 2);
+    const nkpHits = nkpSearch(rq, 6).filter(h => h.s >= 2);
     const nkpRecs = (await Promise.all(nkpHits.map(h => nkpRecord(h.it[0])))).filter(Boolean);
     const model = settings.model;
     const nkpBlock = nkpRecs.map(r => `<decision no="${r.no}" citation="${nkpCite(r)}" date_bs="${r.date_bs || ''}" type="${r.type}" url="${r.url}">\n<subject>${r.subject}</subject>\n<bench>${r.bench || ''}; ${(r.judges || []).join(', ')}</bench>\n<parties>${(r.parties || []).join(' | ')}</parties>\n<headnotes>\n${(r.headnotes || []).join('\n\n')}\n</headnotes>\n<laws>${(r.laws || []).join('; ')}</laws>\n<precedents>${(r.precedents || []).join('; ')}</precedents>\n</decision>`).join('\n\n');
@@ -265,15 +291,16 @@ How to answer:
   }
 
   // ---------- chat flow ----------
-  async function ask(q) {
+  async function ask(q, opts = {}) {
     q = q.trim(); if (!q) return;
-    addMsg('user', `<p>${esc(q)}</p>`);
+    const rq = opts.retrieve || q, shown = opts.label || q;
+    addMsg('user', `<p>${esc(shown)}</p>`);
     input.value = ''; autosize();
     sendBtn.disabled = true;
     const bubble = addMsg('bot', '<p class="typing">…</p>');
     try {
-      if (settings.mode === 'ai') await aiAnswer(q, bubble);
-      else { if (!NKP.items.length) { bubble.innerHTML = '<p class="typing">Loading the archive of Supreme Court decisions (first time only)…</p>'; await nkpLoad(); } bubble.innerHTML = localAnswer(q) + nkpSection(q); }
+      if (settings.mode === 'ai') await aiAnswer(q, bubble, rq);
+      else { if (!NKP.items.length) { bubble.innerHTML = '<p class="typing">Loading the archive of Supreme Court decisions (first time only)…</p>'; await nkpLoad(); } bubble.innerHTML = localAnswer(rq) + nkpSection(rq); }
     } finally { sendBtn.disabled = false; messagesEl.scrollTop = messagesEl.scrollHeight; input.focus(); }
   }
   form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
@@ -302,7 +329,10 @@ How to answer:
     if (t.dataset.view === 'timeline') renderTimeline();
     if (t.dataset.view === 'latest') renderLatest();
     if (t.dataset.view === 'cases') renderCases(true);
+    if (t.dataset.view === 'home') renderHome();
+    if (t.dataset.view === 'customize') fillCustomize();
   }));
+  const go = v => { const t = document.querySelector(`.tab[data-view="${v}"]`); if (t) t.click(); };
   $('menuBtn').addEventListener('click', () => $('sidebar').classList.toggle('open'));
 
   function renderExplore() {
@@ -338,11 +368,12 @@ How to answer:
   $('model').value = settings.model; $('model').addEventListener('change', () => settings.model = $('model').value);
   $('webSearch').checked = settings.web; $('webSearch').addEventListener('change', () => settings.web = $('webSearch').checked);
   syncModeUI();
-  $('starters').innerHTML = STARTERS.map(s => `<button type="button">${esc(s)}</button>`).join('');
+  function renderStarters() { $('starters').innerHTML = starters().map(s => `<button type="button">${esc(s)}</button>`).join(''); }
   $('starters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; document.querySelector('.tab[data-view=chat]').click(); ask(b.textContent); });
 
   function welcome() {
-    addMsg('bot', `<p><b>Namaste, and welcome to Nepal Law.</b> I cover Nepal's legal history from the 1854 Muluki Ain to the 2015 Constitution and the 2017 codes, the courts and the profession, landmark Supreme Court cases, current affairs and the legal-tech landscape.</p><p>Ask a question, pick a starter on the left, or browse Explore and Timeline. In <b>Knowledge base</b> mode I show you the matching entries instantly; in <b>AI synthesis</b> mode Claude reads them and writes a reasoned answer with viewpoints and ideas.</p>`);
+    const focusText = P.focus === 'corporate' ? 'corporate and commercial work: companies, restaurants and hospitality, contracts, trademarks and patents, tax, labour and disputes' : P.focus === 'litigation' ? 'litigation: procedure, remedies and the leading Supreme Court decisions' : 'every area of Nepal law';
+    addMsg('bot', `<p><b>Namaste${P.name ? ', ' + esc(firstName(P.name)) : ''}.</b> This desk is set up for ${focusText}. Behind it sit the curated knowledge base and ${NKP.meta ? NKP.meta.count.toLocaleString() : 'over ten thousand'} published Supreme Court decisions from Nepal Kanoon Patrika.</p><p>Ask a question or pick a quick question on the left. <b>Knowledge base</b> mode shows matching entries and decisions instantly; <b>AI synthesis</b> mode has Claude read them and write a reasoned answer.</p>`);
   }
 
 
@@ -355,6 +386,7 @@ How to answer:
     partition: ['अंश'], ansha: ['अंश'], inheritance: ['अंश', 'अपुताली'], succession: ['अपुताली'], divorce: ['सम्बन्ध', 'विच्छेद'], marriage: ['विवाह'], polygamy: ['बहुविवाह'], maintenance: ['मानाचामल'], alimony: ['मानाचामल'], custody: ['थुना'], adoption: ['धर्मपुत्र'], dowry: ['दाइजो'],
     trafficking: ['मानव', 'बेचबिखन'], narcotic: ['लागु', 'औषध'], drug: ['लागु', 'औषध'], corruption: ['भ्रष्टाचार'], bribe: ['घुस', 'रिसवत'], bribery: ['घुस', 'रिसवत'], theft: ['चोरी'], robbery: ['डाँका'], fraud: ['ठगी'], cheating: ['ठगी'], forgery: ['कीर्ते', 'किर्ते', 'जालसाजी'], kidnapping: ['अपहरण'], acid: ['तेजाब'], arms: ['हातहतियार'], weapon: ['हातहतियार'], smuggling: ['तस्करी'], gold: ['सुन'], laundering: ['सम्पत्ति', 'शुद्धीकरण'], cybercrime: ['विद्युतीय', 'कारोबार'], electronic: ['विद्युतीय'], torture: ['यातना'], assault: ['कुटपिट'], arson: ['आगो'], abortion: ['गर्भपतन'], witchcraft: ['बोक्सी'], caste: ['जातीय', 'छुवाछुत'], untouchability: ['छुवाछुत'], domestic: ['घरेलु', 'हिंसा'], violence: ['हिंसा'], child: ['बालक', 'बालबालिका', 'नाबालक'], juvenile: ['बालबालिका'],
     land: ['जग्गा'], property: ['सम्पत्ति', 'जग्गा'], tenancy: ['मोही'], tenant: ['मोही'], registration: ['दर्ता'], deed: ['लिखत'], gift: ['बकसपत्र'], will: ['शेषपछिको', 'बकसपत्र'], mortgage: ['दृष्टिबन्धक', 'बन्धकी'], encroachment: ['खिचोला', 'अतिक्रमण'], boundary: ['साँध', 'सिमाना'], rent: ['भाडा', 'बहाल'], house: ['घर'], guthi: ['गुठी'], forest: ['वन'], possession: ['हक', 'भोग'], ownership: ['हक', 'स्वामित्व'],
+    restaurant: ['होटल', 'रेष्टुरेन्ट', 'रेस्टुरेन्ट', 'खाद्य'], restaurants: ['होटल', 'रेष्टुरेन्ट', 'रेस्टुरेन्ट'], hotel: ['होटल'], hospitality: ['होटल', 'पर्यटन'], tourism: ['पर्यटन'], liquor: ['मदिरा', 'रक्सी', 'अन्तःशुल्क'], alcohol: ['मदिरा', 'रक्सी'], food: ['खाद्य'], licence: ['इजाजत', 'अनुमतिपत्र'], license: ['इजाजत', 'अनुमतिपत्र'], permit: ['अनुमति', 'इजाजत'], patent: ['पेटेन्ट'], design: ['डिजाइन'], director: ['सञ्चालक'], shareholder: ['सेयरधनी', 'शेयरधनी'], investment: ['लगानी'], fdi: ['विदेशी', 'लगानी'], investor: ['लगानी'], lease: ['बहाल', 'भाडा'], wage: ['पारिश्रमिक', 'तलब'], salary: ['तलब'], gratuity: ['उपदान'], franchise: ['फ्रेन्चाइज'], brand: ['ट्रेडमार्क'], commercial: ['व्यापार', 'कारोबार'], business: ['व्यापार', 'व्यवसाय', 'कारोबार'], partnership: ['साझेदारी'], firm: ['फर्म'], excise: ['अन्तःशुल्क'],
     tax: ['कर'], income: ['आयकर'], vat: ['मूल्य', 'अभिवृद्धि'], customs: ['भन्सार'], revenue: ['राजस्व'], company: ['कम्पनी'], bank: ['बैंक', 'बैङ्क', 'वित्तीय'], loan: ['ऋण', 'कर्जा', 'लेनदेन', 'असुली'], debt: ['ऋण', 'लेनदेन', 'असुली'], recovery: ['असुली', 'असुल', 'भराई'], repayment: ['असुली', 'भराई'], money: ['रकम', 'लेनदेन', 'बिगो'], promissory: ['तमसुक'], financial: ['वित्तीय'], finance: ['वित्तीय'], cheque: ['चेक'], contract: ['करार'], arbitration: ['मध्यस्थता'], insurance: ['बीमा'], cooperative: ['सहकारी'], tender: ['बोलपत्र', 'ठेक्का'], procurement: ['खरिद', 'बोलपत्र'], share: ['सेयर'], trademark: ['ट्रेडमार्क', 'व्यापार', 'चिह्न'], copyright: ['प्रतिलिपि'], consumer: ['उपभोक्ता'], compensation: ['क्षतिपूर्ति'], damages: ['क्षतिपूर्ति'], negligence: ['लापरवाही'],
     labour: ['श्रम', 'कर्मचारी'], labor: ['श्रम'], employee: ['कर्मचारी'], employment: ['रोजगार', 'सेवा'], dismissal: ['बर्खास्त', 'अवकाश'], retirement: ['अवकाश'], promotion: ['बढुवा'], pension: ['निवृत्तिभरण'], civil: ['निजामती'], service: ['सेवा'], teacher: ['शिक्षक'], university: ['विश्वविद्यालय'], school: ['विद्यालय'], education: ['शिक्षा'], foreign: ['वैदेशिक'], passport: ['राहदानी'], citizenship: ['नागरिकता'],
     election: ['निर्वाचन'], constitution: ['संविधान'], parliament: ['संसद'], ordinance: ['अध्यादेश'], government: ['सरकार'], minister: ['मन्त्री'], police: ['प्रहरी'], army: ['सेना'], judge: ['न्यायाधीश'], lawyer: ['अधिवक्ता'], court: ['अदालत'], contempt: ['अवहेलना'], defamation: ['बेइज्जती'], privacy: ['गोपनीयता'], information: ['सूचना'], expression: ['अभिव्यक्ति'], press: ['पत्रकार', 'प्रेस'], environment: ['वातावरण'], pollution: ['प्रदूषण'], health: ['स्वास्थ्य'], hospital: ['अस्पताल'], medical: ['चिकित्सा', 'उपचार'], disability: ['अपाङ्ग'], women: ['महिला'], woman: ['महिला'], daughter: ['छोरी'], widow: ['विधवा'], public: ['सार्वजनिक'], interest: ['सरोकार'],
@@ -395,6 +427,7 @@ How to answer:
       let inSubj = 0; for (const [t, w] of terms) if (d.subj.has(t)) inSubj += w * (NKP.idf.get(t) || 0);
       s += 1.2 * inSubj;
       for (const y of years) if (it[3] === y || it[4] === y) s *= 1.5;
+      if (P.focus === 'corporate' && NKP_CORP_RE.test(it[2])) s *= 1.3;
       out.push({ it, s });
     }
     out.sort((a, b) => b.s - a.s); return out.slice(0, k);
@@ -405,6 +438,7 @@ How to answer:
       if (!d) return; NKP.meta = d.meta; NKP.items = d.items; for (const it of NKP.items) NKP.byNo.set(it[0], it); nkpBuild();
       const el = $('stats'); if (el && NKP.meta) el.innerHTML += `<br><b>${NKP.meta.count.toLocaleString()}</b> published Supreme Court decisions (NKP)`;
       const ys = $('casesYear'); if (ys) ys.innerHTML = '<option value="">All years (BS)</option>' + [...NKP.meta.years].reverse().map(y => `<option value="${y}">${y} BS</option>`).join('');
+      renderHome();
     }).catch(() => {});
     return NKP.ready;
   }
@@ -447,7 +481,7 @@ How to answer:
   function renderCases(reset = true) {
     if (!NKP.items.length) { $('casesList').innerHTML = '<p class="meta">Loading the decision archive…</p>'; nkpLoad().then(() => renderCases()); return; }
     const q = $('casesSearch').value.trim(), y = $('casesYear').value, t = $('casesType').value;
-    const filter = it => (!y || String(it[3]) === y) && (!t || it[6] === t);
+    const filter = it => (!y || String(it[3]) === y) && (!t || (t === 'corp' ? NKP_CORP_RE.test(it[2]) : it[6] === t));
     if (reset) { casesShown = 0; casesList = q ? nkpSearch(q, 400, filter).map(h => h.it) : NKP.items.filter(filter).slice().sort((a, b) => b[0] - a[0]); }
     const next = casesList.slice(casesShown, casesShown + 60); casesShown += next.length;
     const html = next.map(it => nkpRowHtml(it)).join('');
@@ -458,6 +492,129 @@ How to answer:
   $('casesYear').addEventListener('change', () => renderCases(true));
   $('casesType').addEventListener('change', () => renderCases(true));
   $('casesMore').addEventListener('click', () => renderCases(false));
+
+
+  // ---------- Home: the profile page ----------
+  function renderHome() {
+    const el = $('home'); if (!el) return;
+    const list = (arr, empty) => arr && arr.length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="empty">${empty}</p>`;
+    const core = KB.entries.filter(e => e.category !== 'news').length;
+    const decisions = NKP.meta ? NKP.meta.count : 0;
+    const corpCases = NKP.items.length ? NKP.items.filter(it => NKP_CORP_RE.test(it[2])).sort((a, b) => b[0] - a[0]).slice(0, 5) : [];
+    el.innerHTML = `
+      <section class="hero">
+        ${P.photo ? `<img class="photo" id="heroPhoto" src="${esc(P.photo)}" alt="${esc(P.name)}">` : `<div class="photo placeholder">${esc(initials(P.name))}</div>`}
+        <div>
+          <p class="eyebrow">${esc(P.honorific || '')}${P.firm ? ' · ' + esc(P.firm) : ''}</p>
+          <h2>${esc(P.name)}</h2>
+          ${P.role ? `<p class="role">${esc(P.role)}${P.location ? ' · ' + esc(P.location) : ''}</p>` : ''}
+          ${P.firmTagline ? `<p class="tagline">“${esc(P.firmTagline)}”</p>` : ''}
+          <div class="actions">
+            <button class="btn primary" data-go="chat">Ask a question</button>
+            <button class="btn" data-go="cases" data-corp="1">Commercial decisions</button>
+            ${P.firmUrl ? `<a class="btn" href="${esc(P.firmUrl)}" target="_blank" rel="noopener">${esc(P.firm || 'Firm website')} ↗</a>` : ''}
+            ${P.profileUrl ? `<a class="btn" href="${esc(P.profileUrl)}" target="_blank" rel="noopener">Profile ↗</a>` : ''}
+            ${P.email ? `<a class="btn" href="mailto:${esc(P.email)}">Email</a>` : ''}
+          </div>
+        </div>
+      </section>
+      <div class="home-grid">
+        <div style="display:flex;flex-direction:column;gap:22px">
+          <section class="home-card"><h3>About</h3>${P.bio ? `<p>${esc(P.bio)}</p>` : '<p class="empty">Add a short bio in Customize.</p>'}</section>
+          <section class="home-card"><h3>Practice areas</h3>${(P.practice || []).length ? `<div class="practice">${P.practice.map(a => `<button data-area="${esc(a)}">${esc(a)}</button>`).join('')}</div>` : '<p class="empty">Add practice areas in Customize.</p>'}</section>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:22px">
+          <section class="home-card"><h3>Education</h3>${list(P.education, 'Add education in Customize.')}</section>
+          <section class="home-card"><h3>Experience</h3>${list(P.experience, 'Add experience in Customize.')}</section>
+          <section class="home-card"><h3>Research desk</h3><div class="desk-stats">
+            <div><b>${decisions ? decisions.toLocaleString() : '…'}</b><span>Supreme Court decisions</span></div>
+            <div><b>${core || '…'}</b><span>curated entries</span></div>
+            <div><b>${(KB.news || []).length || '…'}</b><span>legal headlines</span></div>
+          </div></section>
+        </div>
+      </div>
+      ${corpCases.length ? `<section class="home-card"><h3>Latest commercial decisions</h3><div class="cases-inline">${corpCases.map(it => nkpRowHtml(it)).join('')}</div></section>` : ''}
+      <p class="home-note">A personal research desk. Not an advertisement or solicitation, and not legal advice.</p>`;
+    const img = $('heroPhoto'); if (img) img.addEventListener('error', () => { img.outerHTML = `<div class="photo placeholder">${esc(initials(P.name))}</div>`; });
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-area]');
+    if (a) { go('chat'); const area = a.dataset.area; ask(`Give me a practice overview of ${area} in Nepal: governing law, procedure and authorities, documents, deadlines, key Supreme Court decisions, common pitfalls and practice tips.`, { retrieve: area, label: `Practice overview: ${area}` }); return; }
+    const g = e.target.closest('[data-go]');
+    if (g) { if (g.dataset.corp) { $('casesType').value = 'corp'; $('casesSearch').value = ''; } go(g.dataset.go); }
+  });
+  $('focusPill').addEventListener('click', () => go('customize'));
+
+  // ---------- Customize ----------
+  const ARRAY_KEYS = ['education', 'experience', 'practice', 'starters'];
+  const SWATCHES = ['#D10000', '#111827', '#1d4ed8', '#047857', '#7c3aed', '#b45309'];
+  function fillCustomize() {
+    const f = $('customizeForm');
+    for (const k of PROFILE_KEYS) { const el = f.elements[k]; if (!el) continue; el.value = ARRAY_KEYS.includes(k) ? (P[k] || []).join('\n') : (P[k] || ''); }
+    $('swatches').innerHTML = SWATCHES.map(c => `<button type="button" data-sw="${c}" style="background:${c}" class="${c.toLowerCase() === String(P.accent).toLowerCase() ? 'on' : ''}" aria-label="Accent ${c}"></button>`).join('');
+    $('saveNote').textContent = '';
+  }
+  $('swatches').addEventListener('click', e => { const b = e.target.closest('[data-sw]'); if (!b) return; const f = $('customizeForm'); f.elements.accent.value = b.dataset.sw; document.querySelectorAll('#swatches button').forEach(x => x.classList.toggle('on', x === b)); document.documentElement.style.setProperty('--accent', b.dataset.sw); });
+  $('customizeForm').elements.accent.addEventListener('input', e => document.documentElement.style.setProperty('--accent', e.target.value));
+  $('customizeForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target, o = {};
+    for (const k of PROFILE_KEYS) {
+      const el = f.elements[k]; if (!el) continue;
+      const v = ARRAY_KEYS.includes(k) ? el.value.split('\n').map(x => x.trim()).filter(Boolean) : el.value.trim();
+      if (JSON.stringify(v) !== JSON.stringify(PROFILE_DEFAULTS[k] ?? (ARRAY_KEYS.includes(k) ? [] : ''))) o[k] = v;
+    }
+    const ok = saveOverrides(o);
+    applyPrefs();
+    $('saveNote').textContent = ok ? 'Saved in this browser.' : 'Could not save: this browser blocks local storage.';
+  });
+  $('photoUpload').addEventListener('change', e => {
+    const file = e.target.files && e.target.files[0]; if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => { const img = new Image(); img.onload = () => {
+      const size = 320, c = document.createElement('canvas'); c.width = c.height = size;
+      const s = Math.min(img.width, img.height), ctx = c.getContext('2d');
+      ctx.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, size, size);
+      $('customizeForm').elements.photo.value = c.toDataURL('image/jpeg', 0.85);
+      $('saveNote').textContent = 'Photo ready. Press Save.';
+    }; img.src = reader.result; };
+    reader.readAsDataURL(file);
+  });
+  $('exportBtn').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify({ app: 'nepal-law', version: 1, profile: { ...loadOverrides() } }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'nepal-law-settings.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  $('importFile').addEventListener('change', e => {
+    const file = e.target.files && e.target.files[0]; if (!file) return;
+    file.text().then(t => {
+      const d = JSON.parse(t), src = d.profile || d, o = {};
+      for (const k of PROFILE_KEYS) if (k in src) o[k] = src[k];
+      saveOverrides(o); applyPrefs(); fillCustomize(); $('saveNote').textContent = 'Imported and saved.';
+    }).catch(() => { $('saveNote').textContent = 'That file is not a valid settings export.'; });
+    e.target.value = '';
+  });
+  $('resetBtn').addEventListener('click', () => {
+    if (!confirm('Reset the profile and preferences in this browser to the defaults?')) return;
+    try { localStorage.removeItem(PREF_KEY); } catch {}
+    applyPrefs(); fillCustomize(); $('saveNote').textContent = 'Reset to defaults.';
+  });
+
+  function applyPrefs() {
+    P = currentProfile();
+    const root = document.documentElement;
+    if (P.accent) root.style.setProperty('--accent', P.accent); else root.style.removeProperty('--accent');
+    if (P.theme === 'light' || P.theme === 'dark') root.setAttribute('data-theme', P.theme); else root.removeAttribute('data-theme');
+    $('brandTag').textContent = `Research desk${P.firm ? ' · ' + P.firm : ''}`;
+    $('focusPill').textContent = P.focus === 'corporate' ? 'Corporate focus' : P.focus === 'litigation' ? 'Litigation focus' : 'General';
+    document.title = `Nepal Law · ${P.name || 'Research desk'}`;
+    renderStarters();
+    renderHome();
+  }
+  applyPrefs();
+  fetch('profile.json?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => {
+    const clean = {}; for (const k of PROFILE_KEYS) if (d && k in d) clean[k] = d[k];
+    PROFILE_DEFAULTS = { ...PROFILE_FALLBACK, ...clean }; applyPrefs();
+  });
 
   // ---------- boot ----------
   const loadNews = fetch('updates.json?t=' + Date.now()).then(r => r.ok ? r.json() : { items: [] }).catch(() => ({ items: [] }));
@@ -473,6 +630,7 @@ How to answer:
     const core = KB.entries.filter(e => e.category !== 'news').length;
     $('stats').innerHTML = `<b>${core}</b> entries · <b>${cats.length - (KB.news.length ? 1 : 0)}</b> categories · <b>${KB.news.length}</b> headlines<br>Built ${esc(KB.meta.built || '')}`;
     welcome();
+    renderHome();
     setTimeout(nkpLoad, 400);
   }).catch(err => addMsg('bot', `<p class="err">Could not load kb.json (${esc(err.message)}). If you opened index.html directly from disk, serve the folder over HTTP instead, e.g. <code>python3 -m http.server</code>.</p>`));
 })();
