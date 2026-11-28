@@ -20,14 +20,20 @@ jobs:
           python-version: "3.12"
       - name: Fetch RSS feeds
         run: python3 -I tools/fetch_updates.py
-      - name: Rebuild knowledge base
-        run: python3 -I tools/build_kb.py
+      - name: Re-harvest newly published NKP decisions
+        run: |
+          last=$(cat data/nkp/*.jsonl | python3 -c "import sys,json; print(max(json.loads(l)['id'] for l in sys.stdin if l.strip()))")
+          python3 -I tools/harvest_nkp.py --start $((last - 30)) --end $((last + 300)) --workers 2 --pause 0.3
+      - name: Rebuild knowledge base and decision index
+        run: |
+          python3 -I tools/build_kb.py
+          python3 -I tools/build_nkp.py
       - name: Commit if changed
         run: |
           git config user.name "nepal-law-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/updates.json docs/kb.json
-          git diff --cached --quiet || git commit -m "Refresh legal news feed ($(date -u +%Y-%m-%d))"
+          git add docs/updates.json docs/kb.json data/nkp docs/nkp
+          git diff --cached --quiet || git commit -m "Weekly refresh: news feed and NKP decisions ($(date -u +%Y-%m-%d))"
           git push
 
   draft:

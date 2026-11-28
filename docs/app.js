@@ -210,6 +210,7 @@ How to answer:
 - Prefer a short opening answer, then structured detail with headings or bullets. Keep it under about 500 words unless the question needs more.
 - Entries flag what could not be verified; carry those flags through rather than smoothing them over.
 - Answer in the language of the question: English for English, Nepali (Devanagari) for Nepali. Keep statute and case names in both scripts the first time.
+- <published_decisions> are real Supreme Court decisions from Nepal Kanoon Patrika with their headnotes in Nepali. Cite them by decision number and citation (e.g. "निर्णय नं. ११५२०, ने.का.प. २०८२"), translate or paraphrase the headnote faithfully, and never invent a holding that the headnote does not state.
 - Entries of category "news" are recent headlines from the press feed, not verified research: treat them as leads and say so.
 - If a web search tool is available, use it when the question concerns something after the knowledge base's build date, when the entries flag a fact as unverified, or when the user asks what is current. Say what you found and the date of the source. Prefer lawcommission.gov.np, supremecourt.gov.np, parliament.gov.np and reputable Nepali press.
 - This is reference and ideas, not legal advice. Only when giving procedural or case-specific guidance, end with one short line advising confirmation with a licensed Nepali advocate and the official text.`;
@@ -221,8 +222,12 @@ How to answer:
     const key = settings.key.trim();
     if (!key) { bubble.innerHTML = '<p class="err">Add your Anthropic API key in the sidebar to use AI synthesis, or switch back to Knowledge base mode.</p>'; return; }
     const hits = search(q, 8);
+    await nkpLoad();
+    const nkpHits = nkpSearch(q, 6).filter(h => h.s >= 2);
+    const nkpRecs = (await Promise.all(nkpHits.map(h => nkpRecord(h.it[0])))).filter(Boolean);
     const model = settings.model;
-    const userContent = `<retrieved_entries>\n${contextBlock(hits)}\n</retrieved_entries>\n\nQuestion: ${q}`;
+    const nkpBlock = nkpRecs.map(r => `<decision no="${r.no}" citation="${nkpCite(r)}" date_bs="${r.date_bs || ''}" type="${r.type}" url="${r.url}">\n<subject>${r.subject}</subject>\n<bench>${r.bench || ''}; ${(r.judges || []).join(', ')}</bench>\n<parties>${(r.parties || []).join(' | ')}</parties>\n<headnotes>\n${(r.headnotes || []).join('\n\n')}\n</headnotes>\n<laws>${(r.laws || []).join('; ')}</laws>\n<precedents>${(r.precedents || []).join('; ')}</precedents>\n</decision>`).join('\n\n');
+    const userContent = `<retrieved_entries>\n${contextBlock(hits)}\n</retrieved_entries>\n\n<published_decisions source="Nepal Kanoon Patrika, nkp.gov.np">\n${nkpBlock || '(none matched)'}\n</published_decisions>\n\nQuestion: ${q}`;
     const messages = [...history.slice(-10), { role: 'user', content: userContent }];
     const body = { model, max_tokens: 16000, stream: true, system: systemPrompt(), messages, output_config: { effort: 'medium' } };
     if (settings.web) body.tools = [{ type: 'web_search_20260209', name: 'web_search', max_uses: 4 }];
@@ -252,7 +257,7 @@ How to answer:
       if (stopReason === 'max_tokens') text += '\n\n> (Answer cut off at the length limit.)';
       if (stopReason === 'pause_turn') text += '\n\n> (The web search ran out of time before the answer finished. Ask again to continue.)';
       if (cites.size) text += '\n\n**Web sources**\n' + [...cites].map(([u, t]) => `- [${t.replace(/[\[\]]/g, '')}](${u})`).join('\n');
-      bubble.innerHTML = md(text) + `<div class="meta">Grounded in: ${hits.map(h => `<button class="linklike" data-open="${esc(h.e.id)}">${esc(h.e.title)}</button>`).join(' · ')}<br>Model: ${esc(model)}</div>`;
+      bubble.innerHTML = md(text) + `<div class="meta">Grounded in: ${hits.map(h => `<button class="linklike" data-open="${esc(h.e.id)}">${esc(h.e.title)}</button>`).join(' · ')}${nkpRecs.length ? '<br>Decisions: ' + nkpRecs.map(r => `<button class="linklike" data-nkp="${r.no}">निर्णय नं. ${r.no} ${esc(r.subject)}</button>`).join(' · ') : ''}<br>Model: ${esc(model)}</div>`;
       history.push({ role: 'user', content: q }, { role: 'assistant', content: text || '(no answer)' });
     } catch (err) {
       bubble.innerHTML = `<p class="err">Request failed: ${esc(err.message)}</p><p>Check the key, your credit balance, and that the browser can reach api.anthropic.com. Falling back to the knowledge base:</p>` + localAnswer(q);
@@ -268,7 +273,7 @@ How to answer:
     const bubble = addMsg('bot', '<p class="typing">…</p>');
     try {
       if (settings.mode === 'ai') await aiAnswer(q, bubble);
-      else { await new Promise(r => setTimeout(r, 60)); bubble.innerHTML = localAnswer(q); }
+      else { if (!NKP.items.length) { bubble.innerHTML = '<p class="typing">Loading the archive of Supreme Court decisions (first time only)…</p>'; await nkpLoad(); } bubble.innerHTML = localAnswer(q) + nkpSection(q); }
     } finally { sendBtn.disabled = false; messagesEl.scrollTop = messagesEl.scrollHeight; input.focus(); }
   }
   form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
@@ -296,6 +301,7 @@ How to answer:
     if (t.dataset.view === 'explore') renderExplore();
     if (t.dataset.view === 'timeline') renderTimeline();
     if (t.dataset.view === 'latest') renderLatest();
+    if (t.dataset.view === 'cases') renderCases(true);
   }));
   $('menuBtn').addEventListener('click', () => $('sidebar').classList.toggle('open'));
 
@@ -339,6 +345,120 @@ How to answer:
     addMsg('bot', `<p><b>Namaste, and welcome to Nepal Law.</b> I cover Nepal's legal history from the 1854 Muluki Ain to the 2015 Constitution and the 2017 codes, the courts and the profession, landmark Supreme Court cases, current affairs and the legal-tech landscape.</p><p>Ask a question, pick a starter on the left, or browse Explore and Timeline. In <b>Knowledge base</b> mode I show you the matching entries instantly; in <b>AI synthesis</b> mode Claude reads them and writes a reasoned answer with viewpoints and ideas.</p>`);
   }
 
+
+  // ---------- NKP archive: every published Supreme Court decision (nkp.gov.np) ----------
+  const NKP = { items: [], docs: [], idf: new Map(), avgLen: 1, meta: null, shards: new Map(), ready: null, byNo: new Map() };
+  // English query words -> Nepali terms used in NKP subjects and headnotes
+  const NEP = {
+    rape: ['जबरजस्ती', 'करणी'], sexual: ['करणी', 'यौन'], murder: ['कर्तव्य', 'ज्यान'], homicide: ['कर्तव्य', 'ज्यान'], kill: ['ज्यान'], attempt: ['उद्योग'],
+    writ: ['उत्प्रेषण', 'परमादेश', 'रिट'], habeas: ['बन्दीप्रत्यक्षीकरण'], mandamus: ['परमादेश'], certiorari: ['उत्प्रेषण'], prohibition: ['प्रतिषेध'], warranto: ['अधिकारपृच्छा'],
+    partition: ['अंश'], ansha: ['अंश'], inheritance: ['अंश', 'अपुताली'], succession: ['अपुताली'], divorce: ['सम्बन्ध', 'विच्छेद'], marriage: ['विवाह'], polygamy: ['बहुविवाह'], maintenance: ['मानाचामल'], alimony: ['मानाचामल'], custody: ['थुना'], adoption: ['धर्मपुत्र'], dowry: ['दाइजो'],
+    trafficking: ['मानव', 'बेचबिखन'], narcotic: ['लागु', 'औषध'], drug: ['लागु', 'औषध'], corruption: ['भ्रष्टाचार'], bribe: ['घुस', 'रिसवत'], bribery: ['घुस', 'रिसवत'], theft: ['चोरी'], robbery: ['डाँका'], fraud: ['ठगी'], cheating: ['ठगी'], forgery: ['कीर्ते', 'किर्ते', 'जालसाजी'], kidnapping: ['अपहरण'], acid: ['तेजाब'], arms: ['हातहतियार'], weapon: ['हातहतियार'], smuggling: ['तस्करी'], gold: ['सुन'], laundering: ['सम्पत्ति', 'शुद्धीकरण'], cybercrime: ['विद्युतीय', 'कारोबार'], electronic: ['विद्युतीय'], torture: ['यातना'], assault: ['कुटपिट'], arson: ['आगो'], abortion: ['गर्भपतन'], witchcraft: ['बोक्सी'], caste: ['जातीय', 'छुवाछुत'], untouchability: ['छुवाछुत'], domestic: ['घरेलु', 'हिंसा'], violence: ['हिंसा'], child: ['बालक', 'बालबालिका', 'नाबालक'], juvenile: ['बालबालिका'],
+    land: ['जग्गा'], property: ['सम्पत्ति', 'जग्गा'], tenancy: ['मोही'], tenant: ['मोही'], registration: ['दर्ता'], deed: ['लिखत'], gift: ['बकसपत्र'], will: ['शेषपछिको', 'बकसपत्र'], mortgage: ['दृष्टिबन्धक', 'बन्धकी'], encroachment: ['खिचोला', 'अतिक्रमण'], boundary: ['साँध', 'सिमाना'], rent: ['भाडा', 'बहाल'], house: ['घर'], guthi: ['गुठी'], forest: ['वन'], possession: ['हक', 'भोग'], ownership: ['हक', 'स्वामित्व'],
+    tax: ['कर'], income: ['आयकर'], vat: ['मूल्य', 'अभिवृद्धि'], customs: ['भन्सार'], revenue: ['राजस्व'], company: ['कम्पनी'], bank: ['बैंक', 'बैङ्क', 'वित्तीय'], loan: ['ऋण', 'कर्जा', 'लेनदेन', 'असुली'], debt: ['ऋण', 'लेनदेन', 'असुली'], recovery: ['असुली', 'असुल', 'भराई'], repayment: ['असुली', 'भराई'], money: ['रकम', 'लेनदेन', 'बिगो'], promissory: ['तमसुक'], financial: ['वित्तीय'], finance: ['वित्तीय'], cheque: ['चेक'], contract: ['करार'], arbitration: ['मध्यस्थता'], insurance: ['बीमा'], cooperative: ['सहकारी'], tender: ['बोलपत्र', 'ठेक्का'], procurement: ['खरिद', 'बोलपत्र'], share: ['सेयर'], trademark: ['ट्रेडमार्क', 'व्यापार', 'चिह्न'], copyright: ['प्रतिलिपि'], consumer: ['उपभोक्ता'], compensation: ['क्षतिपूर्ति'], damages: ['क्षतिपूर्ति'], negligence: ['लापरवाही'],
+    labour: ['श्रम', 'कर्मचारी'], labor: ['श्रम'], employee: ['कर्मचारी'], employment: ['रोजगार', 'सेवा'], dismissal: ['बर्खास्त', 'अवकाश'], retirement: ['अवकाश'], promotion: ['बढुवा'], pension: ['निवृत्तिभरण'], civil: ['निजामती'], service: ['सेवा'], teacher: ['शिक्षक'], university: ['विश्वविद्यालय'], school: ['विद्यालय'], education: ['शिक्षा'], foreign: ['वैदेशिक'], passport: ['राहदानी'], citizenship: ['नागरिकता'],
+    election: ['निर्वाचन'], constitution: ['संविधान'], parliament: ['संसद'], ordinance: ['अध्यादेश'], government: ['सरकार'], minister: ['मन्त्री'], police: ['प्रहरी'], army: ['सेना'], judge: ['न्यायाधीश'], lawyer: ['अधिवक्ता'], court: ['अदालत'], contempt: ['अवहेलना'], defamation: ['बेइज्जती'], privacy: ['गोपनीयता'], information: ['सूचना'], expression: ['अभिव्यक्ति'], press: ['पत्रकार', 'प्रेस'], environment: ['वातावरण'], pollution: ['प्रदूषण'], health: ['स्वास्थ्य'], hospital: ['अस्पताल'], medical: ['चिकित्सा', 'उपचार'], disability: ['अपाङ्ग'], women: ['महिला'], woman: ['महिला'], daughter: ['छोरी'], widow: ['विधवा'], public: ['सार्वजनिक'], interest: ['सरोकार'],
+    bail: ['धरौटी', 'थुनछेक'], detention: ['थुना', 'नजरबन्द'], evidence: ['प्रमाण'], confession: ['साबिती', 'बयान'], witness: ['साक्षी'], appeal: ['पुनरावेदन'], review: ['पुनरावलोकन', 'दोहोर्‍याई'], limitation: ['हदम्याद'], jurisdiction: ['क्षेत्राधिकार'], sentence: ['सजाय'], punishment: ['सजाय'], fine: ['जरिवाना'], prison: ['कैद'], acquittal: ['सफाइ'], conviction: ['कसुर'], offence: ['कसुर', 'अपराध'], crime: ['अपराध', 'कसुर'], precedent: ['नजिर'], interim: ['अन्तरिम'], order: ['आदेश'], execution: ['कार्यान्वयन']
+  };
+  const NSTOP = new Set(['समेत', 'को', 'का', 'की', 'ले', 'लाई', 'मा', 'बाट', 'र', 'छ', 'हो', 'भन्ने', 'गरी', 'गरेको', 'भएको', 'हुने', 'नै', 'पनि', 'यो', 'त्यो', 'सो', 'उक्त', 'भनी', 'गर्ने', 'गरिएको', 'तथा', 'वा', 'मुद्दा', 'श्री', 'निज', 'हुन', 'गर्न', 'भई', 'गरे', 'अन्य', 'जो', 'चाहिने', 'गरिपाऊँ', 'गरिपाउँ', 'लगायत', 'सहित']);
+  const ntok = s => String(s || '').toLowerCase().replace(/[।,;:()\[\]"'“”‘’\-–\/.?!#]/g, ' ').split(/\s+/).filter(Boolean)
+    .map(w => (w.length > 4 && /[ऀ-ॿ]/.test(w)) ? w.replace(/(हरूको|हरूका|हरूले|हरूलाई|हरूमा|हरू|हरु|समेत|सम्म|देखि|बाट|लाई|ले|को|का|की)$/, '') : w)
+    .filter(w => w.length > 1 && !NSTOP.has(w) && !STOP.has(w)).map(w => /^[a-z0-9]+$/.test(w) ? stem(w) : w);
+  function nkpBuild() {
+    const df = new Map();
+    NKP.docs = NKP.items.map(it => {
+      const tf = new Map();
+      const add = (t, w) => { for (const x of ntok(t)) tf.set(x, (tf.get(x) || 0) + w); };
+      add(it[2], 5); add(it[8], 1); add(it[6], 1.5); add(it[7], 0.5);
+      let len = 0; for (const v of tf.values()) len += v;
+      for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
+      return { tf, len, subj: new Set(ntok(it[2])) };
+    });
+    const N = NKP.docs.length; NKP.avgLen = NKP.docs.reduce((a, d) => a + d.len, 0) / Math.max(1, N);
+    NKP.idf = new Map(); for (const [t, n] of df) NKP.idf.set(t, Math.log(1 + (N - n + 0.5) / (n + 0.5)));
+  }
+  function nkpTerms(query) {
+    const terms = new Map();
+    for (const t of ntok(query)) terms.set(t, 1);
+    for (const w of query.toLowerCase().split(/[^a-z]+/)) { const k = w.replace(/s$/, ''); for (const key of [w, k]) if (NEP[key]) for (const v of NEP[key]) terms.set(v, Math.max(terms.get(v) || 0, 0.9)); }
+    return terms;
+  }
+  function nkpSearch(query, k = 8, filter) {
+    if (!NKP.items.length) return [];
+    const terms = nkpTerms(query); const years = (query.match(/\b(20[0-8]\d)\b/g) || []).map(Number);
+    const k1 = 1.4, b = 0.5, out = [];
+    for (let i = 0; i < NKP.items.length; i++) {
+      const it = NKP.items[i]; if (filter && !filter(it)) continue;
+      const d = NKP.docs[i]; let s = 0;
+      for (const [t, w] of terms) { const f = d.tf.get(t); if (!f) continue; s += w * (NKP.idf.get(t) || 0) * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / NKP.avgLen)); }
+      if (s <= 0) continue;
+      let inSubj = 0; for (const [t, w] of terms) if (d.subj.has(t)) inSubj += w * (NKP.idf.get(t) || 0);
+      s += 1.2 * inSubj;
+      for (const y of years) if (it[3] === y || it[4] === y) s *= 1.5;
+      out.push({ it, s });
+    }
+    out.sort((a, b) => b.s - a.s); return out.slice(0, k);
+  }
+  async function nkpLoad() {
+    if (NKP.ready) return NKP.ready;
+    NKP.ready = fetch('nkp/index.json').then(r => r.ok ? r.json() : null).then(d => {
+      if (!d) return; NKP.meta = d.meta; NKP.items = d.items; for (const it of NKP.items) NKP.byNo.set(it[0], it); nkpBuild();
+      const el = $('stats'); if (el && NKP.meta) el.innerHTML += `<br><b>${NKP.meta.count.toLocaleString()}</b> published Supreme Court decisions (NKP)`;
+      const ys = $('casesYear'); if (ys) ys.innerHTML = '<option value="">All years (BS)</option>' + [...NKP.meta.years].reverse().map(y => `<option value="${y}">${y} BS</option>`).join('');
+    }).catch(() => {});
+    return NKP.ready;
+  }
+  async function nkpRecord(no) {
+    const it = NKP.byNo.get(no); if (!it) return null;
+    const y = it[3] || 0;
+    if (!NKP.shards.has(y)) NKP.shards.set(y, fetch(`nkp/y${y}.json`).then(r => r.json()).catch(() => ({})));
+    const shard = await NKP.shards.get(y); return shard[String(no)] || null;
+  }
+  const nkpCite = r => `ने.का.प. ${r.bs_year || ''}${r.vol ? ', भाग ' + r.vol : ''}${r.issue ? ', अंक ' + r.issue : ''}${r.month ? ' (' + r.month + ')' : ''}, निर्णय नं. ${r.no}`;
+  function nkpRowHtml(it) {
+    return `<button class="case" data-nkp="${it[0]}"><div class="case-meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span> निर्णय नं. ${it[0]} · ${esc(it[5] || '')} BS${it[7] ? ' · ' + esc(it[7]) : ''}</div><h3>${esc(it[2])}</h3>${it[8] ? `<p>${esc(it[8])}…</p>` : ''}</button>`;
+  }
+  function nkpHtml(r) {
+    const list = arr => arr && arr.length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    return `<div class="entry-head"><h3>निर्णय नं. ${r.no} – ${esc(r.subject)}</h3><span class="chip c-${esc(r.type)}">${esc(r.type)}</span>${r.ad_year ? `<span class="chip blue">${r.ad_year} AD</span>` : ''}</div>
+      <p class="meta" style="border:0;padding:0;margin:0 0 10px"><b>${esc(nkpCite(r))}</b><br>फैसला मिति ${esc(r.date_bs || '')} · ${esc(r.bench || '')}${r.case_nos && r.case_nos.length ? ' · ' + r.case_nos.map(esc).join(', ') : ''}</p>
+      ${r.judges && r.judges.length ? `<p><b>इजलास:</b> ${r.judges.map(esc).join(', ')}</p>` : ''}
+      ${r.parties && r.parties.length ? `<div class="parties">${r.parties.map(p => `<div>${esc(p)}</div>`).join('')}</div>` : ''}
+      ${r.headnotes && r.headnotes.length ? `<h4>नजिर / सिद्धान्त</h4>${r.headnotes.map((h, i) => `<blockquote>${esc(h)}${r.headnote_refs && r.headnote_refs[i] ? ` <small>(${esc(r.headnote_refs[i])})</small>` : ''}</blockquote>`).join('')}` : '<p class="meta">No headnote was published for this decision.</p>'}
+      ${r.laws && r.laws.length ? `<h4>सम्बद्ध कानून</h4>${list(r.laws)}` : ''}
+      ${r.precedents && r.precedents.length ? `<h4>अवलम्बित नजिर</h4>${list(r.precedents)}` : ''}
+      ${r.counsel && r.counsel.length ? `<h4>कानून व्यवसायी</h4>${list(r.counsel)}` : ''}
+      ${r.lower_courts && r.lower_courts.length ? `<p><b>तल्लो तह:</b> ${r.lower_courts.map(esc).join('; ')}</p>` : ''}
+      ${r.excerpt ? `<details class="more"><summary>फैसलाको सुरुका अंश (${(r.judgment_chars || 0).toLocaleString()} characters in full)</summary><p>${esc(r.excerpt)}…</p></details>` : ''}
+      <div class="meta sources"><b>Source</b><ul><li><a href="${esc(r.url)}" target="_blank" rel="noopener">Full judgment on nkp.gov.np (Nepal Kanoon Patrika, Supreme Court of Nepal)</a></li></ul></div>`;
+  }
+  async function openNkp(no) {
+    $('detailBody').innerHTML = '<div class="bubble"><p class="typing">Loading decision…</p></div>'; $('detail').classList.remove('hidden');
+    const r = await nkpRecord(no);
+    $('detailBody').innerHTML = `<div class="bubble">${r ? nkpHtml(r) : '<p class="err">Could not load this decision.</p>'}</div>`;
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-nkp]'); if (b) openNkp(Number(b.dataset.nkp)); });
+  function nkpSection(q) {
+    const hits = nkpSearch(q, 6); if (!hits.length || hits[0].s < 2) return '';
+    return `<div class="meta"><b>Published Supreme Court decisions (Nepal Kanoon Patrika)</b><div class="cases-inline">${hits.map(h => nkpRowHtml(h.it)).join('')}</div><span>Open the Cases tab to search all ${NKP.meta ? NKP.meta.count.toLocaleString() : ''} decisions by year and type.</span></div>`;
+  }
+  // Cases tab
+  let casesShown = 0, casesList = [];
+  function renderCases(reset = true) {
+    if (!NKP.items.length) { $('casesList').innerHTML = '<p class="meta">Loading the decision archive…</p>'; nkpLoad().then(() => renderCases()); return; }
+    const q = $('casesSearch').value.trim(), y = $('casesYear').value, t = $('casesType').value;
+    const filter = it => (!y || String(it[3]) === y) && (!t || it[6] === t);
+    if (reset) { casesShown = 0; casesList = q ? nkpSearch(q, 400, filter).map(h => h.it) : NKP.items.filter(filter).slice().sort((a, b) => b[0] - a[0]); }
+    const next = casesList.slice(casesShown, casesShown + 60); casesShown += next.length;
+    const html = next.map(it => nkpRowHtml(it)).join('');
+    if (reset) $('casesList').innerHTML = `<p class="meta" style="border:0;padding:0">${casesList.length.toLocaleString()} decision${casesList.length === 1 ? '' : 's'}${q ? ' matching “' + esc(q) + '”' : ''}</p>` + html; else $('casesList').insertAdjacentHTML('beforeend', html);
+    $('casesMore').classList.toggle('hidden', casesShown >= casesList.length);
+  }
+  $('casesSearch').addEventListener('input', () => renderCases(true));
+  $('casesYear').addEventListener('change', () => renderCases(true));
+  $('casesType').addEventListener('change', () => renderCases(true));
+  $('casesMore').addEventListener('click', () => renderCases(false));
+
   // ---------- boot ----------
   const loadNews = fetch('updates.json?t=' + Date.now()).then(r => r.ok ? r.json() : { items: [] }).catch(() => ({ items: [] }));
   Promise.all([fetch('kb.json').then(r => r.json()), loadNews]).then(([data, news]) => {
@@ -353,5 +473,6 @@ How to answer:
     const core = KB.entries.filter(e => e.category !== 'news').length;
     $('stats').innerHTML = `<b>${core}</b> entries · <b>${cats.length - (KB.news.length ? 1 : 0)}</b> categories · <b>${KB.news.length}</b> headlines<br>Built ${esc(KB.meta.built || '')}`;
     welcome();
+    setTimeout(nkpLoad, 400);
   }).catch(err => addMsg('bot', `<p class="err">Could not load kb.json (${esc(err.message)}). If you opened index.html directly from disk, serve the folder over HTTP instead, e.g. <code>python3 -m http.server</code>.</p>`));
 })();

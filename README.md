@@ -1,6 +1,6 @@
 # Nepal Law
 
-A chat-style research companion on the law of Nepal, built for **Rochak Dhungel, CEO of Kanooni Astra**.
+A chat-style research companion on the law of Nepal, built for **Rochak Dhungel, CEO of Kanooni Astra**. It holds 281 curated entries and all 10,487 Supreme Court decisions published in Nepal Kanoon Patrika (1958 to 2026).
 It covers the arc from the Muluki Ain of 1854 to the Constitution of 2015 and the 2017 codes, the
 court system and the legal profession, landmark Supreme Court decisions, current affairs, and the
 legal-tech landscape. It gives facts, sources, viewpoints and ideas. It is not legal advice.
@@ -11,10 +11,15 @@ legal-tech landscape. It gives facts, sources, viewpoints and ideas. It is not l
 
 | Path | What it is |
 |---|---|
-| `data/*.json` | The dataset. One JSON array per topic, every entry following `data/SCHEMA.md`. |
+| `data/*.json` | The curated dataset. One JSON array per topic, every entry following `data/SCHEMA.md`. |
+| `data/nkp/*.jsonl` | Every Supreme Court decision published in Nepal Kanoon Patrika, harvested from nkp.gov.np: number, citation, bench, judges, parties, headnotes, cited law, precedents, counsel, an excerpt and the link. |
+| `docs/nkp/` | Generated: a compact search index of all decisions plus one shard per Bikram Sambat year. |
 | `docs/` | The website (static HTML, CSS and JS, no build step). Served by GitHub Pages. |
 | `docs/kb.json` | The merged, validated knowledge base the site loads. Generated, do not hand-edit. |
 | `tools/build_kb.py` | Validates `data/` and writes `docs/kb.json`. |
+| `tools/harvest_nkp.py` | Resumable harvester for nkp.gov.np decision pages. |
+| `tools/build_nkp.py` | Builds `docs/nkp/` from the harvested decisions. |
+| `tools/dedupe.py` | Renames duplicate ids across data files. |
 
 ## How the assistant works
 
@@ -29,7 +34,12 @@ Two answer modes, switchable in the sidebar:
    your own Anthropic API key; it is kept in the browser's localStorage only and sent directly to
    `api.anthropic.com`. Default model is Claude Opus 5.5; Sonnet 5.5 and Haiku 5.5 are selectable.
 
-Explore and Timeline tabs let you browse every entry by category or chronologically.
+The **Cases** tab searches every published Supreme Court decision in English or Nepali (an
+English-to-Nepali term map turns "rape" into जबरजस्ती करणी, "partition" into अंश, and so on), filtered
+by year and type. The chat shows matching decisions under every answer, and AI synthesis mode
+passes their headnotes to Claude so it can cite them by decision number.
+
+Explore and Timeline tabs let you browse every curated entry by category or chronologically.
 
 ## Run it locally
 
@@ -39,6 +49,16 @@ python3 -m http.server 8765 --directory docs
 
 Then open http://localhost:8765. (Opening `index.html` straight from disk will not work because
 the page fetches `kb.json`.)
+
+## Refresh the decision archive
+
+```bash
+python3 -I tools/harvest_nkp.py --start 1 --end 12000 --workers 4
+python3 -I tools/build_nkp.py
+```
+
+The harvester skips ids already on disk, so re-running only fetches new pages. The weekly
+GitHub Action does this automatically for the newest page ids.
 
 ## Add or fix an entry
 

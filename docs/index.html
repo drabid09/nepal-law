@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A chat-style reference on Nepal's law: constitutions, codes, courts, landmark cases and legal-tech, built for Rochak Dhungel of Kanooni Astra.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.5' stop-color='%230071e3'/%3E%3Cstop offset='.5' stop-color='%235ac8fa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 4 L54 28 L30 28 L54 60 L12 60 Z' fill='url(%23g)'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="app">
@@ -23,6 +23,7 @@
     <nav class="tabs" role="tablist">
       <button class="tab active" data-view="chat">Chat</button>
       <button class="tab" data-view="explore">Explore</button>
+      <button class="tab" data-view="cases">Cases</button>
       <button class="tab" data-view="timeline">Timeline</button>
       <button class="tab" data-view="latest">Latest</button>
       <button class="tab" data-view="about">About</button>
@@ -80,6 +81,16 @@
       <div id="exploreList" class="cards"></div>
     </section>
 
+    <section id="view-cases" class="view">
+      <div class="explore-controls">
+        <input type="search" id="casesSearch" placeholder="Search all published Supreme Court decisions, in English or Nepali (rape, अंश, उत्प्रेषण, bank loan…)">
+        <select id="casesYear"><option value="">All years (BS)</option></select>
+        <select id="casesType"><option value="">All types</option><option value="criminal">Criminal</option><option value="civil">Civil</option><option value="writ">Writ</option><option value="review">Review</option><option value="other">Other</option></select>
+      </div>
+      <div id="casesList" class="cases-list"></div>
+      <button id="casesMore" class="more-btn hidden">Show more</button>
+    </section>
+
     <section id="view-timeline" class="view">
       <div id="timeline" class="timeline"></div>
     </section>
@@ -91,6 +102,7 @@
     <section id="view-about" class="view about">
       <h2>About this assistant</h2>
       <p>This is a research companion for Nepal's law, built for <b>Rochak Dhungel</b>, CEO of <b>Kanooni Astra</b>. It covers the arc from the Muluki Ain of 1854 to the 2015 Constitution and the 2017 codes, the court system and legal profession, landmark Supreme Court decisions, current affairs, and the legal-tech landscape.</p>
+      <p>Behind the curated entries sits the complete archive of Supreme Court decisions published in <b>Nepal Kanoon Patrika</b> (ने.का.प.), the official law report, harvested from nkp.gov.np with each decision's number, citation, bench, parties, headnote (नजिर), cited law and a link to the full judgment. Search it in English or Nepali from the Cases tab or straight from the chat.</p>
       <h3>How it works</h3>
       <ul>
         <li><b>Knowledge base mode</b> runs entirely in your browser. It ranks the curated entries against your question and shows the best matches with their sources. Nothing leaves your device.</li>
@@ -98,6 +110,7 @@
       </ul>
       <h3>How it stays current</h3>
       <ul>
+        <li>The same weekly Action re-harvests Nepal Kanoon Patrika for newly published decisions and rebuilds the archive index.</li>
         <li>A GitHub Action runs every Monday, pulls Nepali press feeds for court, statute and parliament news, and publishes them to the <b>Latest</b> tab. They also feed the search, marked as unverified leads.</li>
         <li>When an Anthropic API key is set as a repository secret, the same Action asks Claude to research the month's developments with web search and drafts new entries as a pull request for review.</li>
         <li>In AI synthesis mode, <b>Live web search</b> lets Claude check official sources for anything newer than the knowledge base.</li>
@@ -116,6 +129,6 @@
     </div>
   </main>
 </div>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
