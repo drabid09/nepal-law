@@ -1,19 +1,19 @@
 {
  "meta": {
   "built": "2026-11-28",
-  "count": 241,
+  "count": 281,
   "categories": {
    "case": 45,
-   "concept": 22,
+   "concept": 33,
    "reform": 25,
    "era": 8,
    "code": 8,
    "constitution": 11,
-   "institution": 24,
-   "procedure": 16,
+   "institution": 44,
+   "procedure": 19,
    "court": 13,
    "profession": 7,
-   "legaltech": 8,
+   "legaltech": 14,
    "person": 1,
    "act": 53
   }
@@ -420,6 +420,43 @@
     "supreme-court-e-services",
     "private-legal-ai-platforms-nepal",
     "ai-legal-services-opportunity-map"
+   ]
+  },
+  {
+   "id": "ref-court-fees",
+   "title": "Court fees in Nepal: structure under the Court Fees Act 2017 BS (1960)",
+   "category": "procedure",
+   "period": "1960–present",
+   "year": 1960,
+   "summary": "Court fees (अदालती शुल्क / कोर्ट फी) are governed by the Court Fees Act 2017 BS — that is AD 1960, not 2017 — as amended. Fees are ad valorem on the claimed amount for money and property suits, fixed for non-monetary suits and writs, with separate appeal fees, partial refund on settlement and waivers for the indigent. Exact rates are not reproduced here; read the Act's schedule live.",
+   "details": "**The statute.** अदालती शुल्क ऐन, २०१७ (Court Fees Act, 2017 BS = 1960 AD) with its rules and later amendments governs what a litigant pays to file and appeal. Beware the year: English writers routinely misdate it as a 2017 AD statute. The fee tables were revised by amendment and by the Finance Acts; the figures in older commentary are out of date.\n\n**Structure (not figures).**\n\n| Element | How it works |\n|---|---|\n| Ad valorem fee (बिगो अनुसार) | For suits claiming money or valued property (बिगो, the claim value), the fee is a percentage of the claim on a sliding slab: a higher percentage on the first band, lower on higher bands, with a floor minimum. The plaintiff states the बिगो in the plaint; the court can re-value. |\n| Fixed fee | Suits not capable of valuation (status, declaration, injunction, divorce without property, writs) pay a fixed fee set in the schedule. |\n| Appeal fees | An appellant pays a further fee, generally a percentage of the amount in dispute on appeal (or a fixed fee), at each level: District Court → High Court → Supreme Court. Review and revision petitions carry their own fixed fees. |\n| Defendant's counter-claim | Fee as for a plaint on the amount counter-claimed. |\n| Refund on settlement (मिलापत्र) | A proportion of the fee paid is refunded if the parties settle before judgment, to encourage compromise. |\n| Recovery from the loser | The judgment orders the losing party to reimburse the winner's court fee (कोर्ट फी भराउने), enforced by the तहसिल section. |\n| Deferral / waiver | Indigent litigants may apply to sue without paying up front (fee recovered later from any award); legal-aid clients under the Legal Aid Act 2054 and some categories (e.g. victims of certain offences, writs for fundamental rights) are exempt or pay nominal fees. |\n| Government cases | The state pays no fee in सरकारवादी criminal cases; fines and compensation are separate. |\n| Execution (फैसला कार्यान्वयन) | Execution petitions and auctions carry their own fees and deposits. |\n\n**Where fees are paid.** At the court's accounts section when the plaint is registered; the receipt number appears on the file. Electronic payment is being introduced with the online registration system (supremecourt.gov.np/online/).\n\n**Why it matters.** Court fee is often the decisive cost in property litigation because the बिगो of land in Kathmandu is high; lawyers advise valuing claims carefully and using mediation to recover part of the fee. Legal-tech products are frequently asked \"how much will it cost to sue\"; the honest answer combines the schedule percentage, the appeal multiplier and lawyer's fees (unregulated, but the Bar Council code bans contingency fees — verify).\n\n**Verification.** The schedule percentages and fixed amounts were not retrieved during this research; take them from the current Act on lawcommission.gov.np and check the latest Finance Act for revisions.",
+   "keywords": [
+    "court fees",
+    "Court Fees Act 2017",
+    "adalati shulka",
+    "ad valorem",
+    "bigo",
+    "appeal fee",
+    "fee refund",
+    "legal aid",
+    "litigation cost"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Law Commission – Acts by alphabetical index (locate अदालती शुल्क ऐन, २०१७)",
+     "url": "https://lawcommission.gov.np/pages/alphabetical-index-of-acts/"
+    },
+    {
+     "title": "Supreme Court of Nepal – online case registration",
+     "url": "https://supremecourt.gov.np/online/"
+    }
+   ],
+   "related": [
+    "court-fees-and-limitation",
+    "civil-case-procedure",
+    "legal-aid-act-1997",
+    "legal-aid-system",
+    "term-court-procedure-civil"
    ]
   },
   {
@@ -5785,6 +5822,44 @@
    ]
   },
   {
+   "id": "ref-limitation-periods",
+   "title": "Limitation periods (हदम्याद) under the 2074 Civil Code and Penal Code: structure and table to verify",
+   "category": "procedure",
+   "period": "2018–present",
+   "year": 2018,
+   "summary": "Nepal has no single Limitation Act. Each chapter of the National Civil Code 2074 and the National Penal Code 2074 ends with a हदम्याद section fixing the time to sue or complain, counted from the cause of action or from knowledge. This entry explains the structure and lists commonly cited periods, all marked for verification against the current text.",
+   "details": "**How limitation works in Nepal.** The old Muluki Ain put a हदम्याद clause at the end of each chapter (महल), and the 2074 Codes kept that design: the last section of almost every chapter is titled \"हदम्याद\" (statute of limitation). There is no general civil limitation statute; the Civil Procedure Code 2074 only tells courts to reject time-barred plaints. Periods run from the date of the cause of action (कारण परेको मिति) or, for several offences, from the date the complainant knew (थाहा पाएको मिति). Courts have no general power to condone delay; a few provisions allow extension on showing cause, and the writ jurisdiction (Art. 133/144) has no statutory period but applies a doctrine of unreasonable delay. **None of the section numbers below was verified online during this research (the English translation PDFs on moljpa.gov.np returned 404); every row must be checked against the Nepali text on lawcommission.gov.np before use.**\n\n| Claim / offence | Code and chapter | Period (as commonly cited) | Runs from | Status |\n|---|---|---|---|---|\n| Breach of contract (करार) | Civil Code Part 5, contract chapters | 2 years | date of breach | verify section |\n| Tort / civil wrong (दुष्कृति) | Civil Code Part 5, torts chapter | 6 months (some say 1 year) | date of the act or knowledge | verify |\n| Partition (अंशबण्डा) | Civil Code Part 4, partition chapter | 3 years (traditional: from knowledge of denial of share) | denial of share | verify |\n| Property/possession disputes (जग्गा, घर) | Civil Code Part 4 | 2 years for most; some land-registration claims longer | cause of action | verify |\n| Lease / rent (बहाल) | Civil Code Part 5 lease chapter | 1 year | breach | verify |\n| Divorce (सम्बन्ध विच्छेद) | Civil Code Part 3 | no fixed period for divorce on continuing grounds; specific grounds carry 1 year | ground arising | verify |\n| Guardianship, maintenance | Civil Code Part 3 | 1 year | cause | verify |\n| Succession / अपुताली claims | Civil Code Part 4 | 3 years (commonly cited) | death / knowledge | verify |\n| Murder, serious offences against life | Penal Code homicide chapter | no limitation for murder (commonly stated) | — | verify |\n| Rape (जबरजस्ती करणी) | Penal Code s. 229 (commonly cited) | originally 1 year; extended by amendment in 2079 BS (2022) to 2 years, longer for child victims (commonly reported) | commission / for children from attaining majority | verify amendment text |\n| Assault and battery (कुटपिट) | Penal Code hurt chapter | 3 months | commission | verify |\n| Theft (चोरी) | Penal Code theft chapter | 3 months from knowledge (traditional rule) | knowledge | verify |\n| Cheating / fraud (ठगी) | Penal Code fraud chapter | 1 year (commonly cited) | knowledge | verify |\n| Defamation (गाली बेइज्जती) | Penal Code defamation chapter | 3 months | knowledge | verify |\n| Forgery (किर्ते) | Penal Code forgery chapter | 2 years (commonly cited) | knowledge | verify |\n| Corruption | Prevention of Corruption Act 2059 | 5 years from the act, except where the accused remains in public office (commonly cited) | act | verify |\n| Appeal to High Court / Supreme Court | Civil and Criminal Procedure Codes 2074 | 70 days (commonly cited) from judgment or knowledge | judgment | verify |\n| Review petition (पुनरावलोकन) | Supreme Court Rules 2074 | 60 days | judgment | verify |\n| Election petition | Election Offences and Punishment Act 2073 | 35 days from results | result notice | verify |\n| Foreign-employment compensation complaint | Foreign Employment Act 2064 | 1 year | cause | verify |\n| Consumer complaint | Consumer Protection Act 2075 | 35 days (commonly cited) | cause | verify |\n| Labour (unfair dismissal) | Labour Act 2074 | 35 days to petition the Labour Office/Court (commonly cited) | dismissal | verify |\n\n**Reading note.** \"३५ दिन\" (35 days) and \"७० दिन\" (70 days) are Nepal's characteristic procedural periods, inherited from the Muluki Ain. A chatbot should (a) ask the date of the event in BS, (b) count on the BS calendar, (c) always add that limitation rules have exceptions for minors, persons abroad and continuing wrongs, and (d) refuse to give a final answer without the chapter's own हदम्याद section.",
+   "keywords": [
+    "limitation period",
+    "hadmyad",
+    "statute of limitations",
+    "Civil Code 2074",
+    "Penal Code 2074",
+    "35 days",
+    "70 days",
+    "time limit",
+    "appeal period"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Law Commission – Acts (Nepali texts of the 2074 Codes)",
+     "url": "https://lawcommission.gov.np/category/1757"
+    },
+    {
+     "title": "Ministry of Law, Justice and Parliamentary Affairs – prevailing laws",
+     "url": "https://www.moljpa.gov.np/prevailing-laws"
+    }
+   ],
+   "related": [
+    "court-fees-and-limitation",
+    "national-civil-code-2017",
+    "national-penal-code-2017",
+    "national-civil-procedure-code-2017",
+    "term-court-procedure-civil",
+    "ref-bikram-sambat-conversion"
+   ]
+  },
+  {
    "id": "marriage-and-divorce-procedure",
    "title": "Marriage registration and the divorce process",
    "category": "procedure",
@@ -8147,6 +8222,42 @@
    ]
   },
   {
+   "id": "ref-bikram-sambat-conversion",
+   "title": "Bikram Sambat ↔ Gregorian conversion guide (months, offset rule, BS 2050–2085 table)",
+   "category": "concept",
+   "period": "1901–present",
+   "year": null,
+   "summary": "Nepal's official calendar is the Bikram Sambat (वि.सं.), about 56.7 years ahead of the Gregorian year and starting in mid-April. Every statute, judgment, deed, cause list and fiscal year is dated in BS, so a legal product must convert reliably.",
+   "details": "**Why BS matters legally.** The Rana government made Bikram Sambat (विक्रम संवत्, \"BS\", \"वि.सं.\") the official calendar in 1901; Acts are named by BS year (\"कम्पनी ऐन, २०६३\"), judgments carry BS decision dates, the Supreme Court's URLs encode dates as BS `YYYYMMDD`, land deeds and citizenship certificates are dated in BS, and the fiscal year runs from 1 Saun to the end of Asar (≈ 16 July – 15 July). Nepal Sambat (ने.सं., lunar, year 1147 in 2026) also appears on official headers but is ceremonial.\n\n**The offset rule.** A BS year is **57 years ahead** of the Gregorian year from mid-April to 31 December, and **56 years ahead** from 1 January to mid-April. So BS year Y begins in April of AD (Y − 57) and ends in April of AD (Y − 56). Quick rule for statute years: *Act of 20XX BS ≈ AD 19XX/20XX − 57* (e.g. 2063 BS → 2006; 2074 BS → 2017; 2076 BS → 2019). For a date in Baisakh–Poush subtract 57; for Magh–Chaitra subtract 56 (and check the exact day near 1 Baisakh and 1 January).\n\n**Months (solar; day counts vary by year, 29–32).**\n\n| # | Nepali | Romanised | Approx. Gregorian | Days |\n|---|---|---|---|---|\n| 1 | वैशाख | Baisakh | mid-Apr – mid-May | 30–31 |\n| 2 | जेठ (ज्येष्ठ) | Jestha | mid-May – mid-Jun | 31–32 |\n| 3 | असार (आषाढ) | Asar | mid-Jun – mid-Jul | 31–32 |\n| 4 | साउन (श्रावण) | Saun / Shrawan | mid-Jul – mid-Aug | 31–32 |\n| 5 | भदौ (भाद्र) | Bhadau / Bhadra | mid-Aug – mid-Sep | 30–32 |\n| 6 | असोज (आश्विन) | Asoj / Ashwin | mid-Sep – mid-Oct | 30–31 |\n| 7 | कात्तिक (कार्तिक) | Kartik | mid-Oct – mid-Nov | 29–30 |\n| 8 | मंसिर (मार्ग) | Mangsir | mid-Nov – mid-Dec | 29–30 |\n| 9 | पुस (पौष) | Poush | mid-Dec – mid-Jan | 29–30 |\n| 10 | माघ | Magh | mid-Jan – mid-Feb | 29–30 |\n| 11 | फागुन (फाल्गुन) | Falgun | mid-Feb – mid-Mar | 29–30 |\n| 12 | चैत (चैत्र) | Chaitra | mid-Mar – mid-Apr | 30–31 |\n\nMonth lengths are fixed by the official almanac (पञ्चाङ्ग) published each year, not by formula; software must use a lookup table (e.g. the widely used `nepali-datetime` / `bikram-sambat` libraries) rather than compute. Digits in official documents are Devanagari (०१२३४५६७८९).\n\n**BS years 2050–2085 and their AD spans.** 1 Baisakh falls on 13 or 14 April in recent decades (e.g. 2082 BS began 14 April 2025; 2083 BS began 14 April 2026 — verify the exact day for any given year against the almanac).\n\n| BS year | Begins | Ends | Gregorian span | Fiscal year (आ.व.) |\n|---|---|---|---|---|\n| 2050 | c. 13–14 April 1993 | c. 12–13 April 1994 | 1993/94 | Saun 2050 – Asar 2051 (≈ mid-July 1993 – mid-July 1994) |\n| 2051 | c. 13–14 April 1994 | c. 12–13 April 1995 | 1994/95 | Saun 2051 – Asar 2052 (≈ mid-July 1994 – mid-July 1995) |\n| 2052 | c. 13–14 April 1995 | c. 12–13 April 1996 | 1995/96 | Saun 2052 – Asar 2053 (≈ mid-July 1995 – mid-July 1996) |\n| 2053 | c. 13–14 April 1996 | c. 12–13 April 1997 | 1996/97 | Saun 2053 – Asar 2054 (≈ mid-July 1996 – mid-July 1997) |\n| 2054 | c. 13–14 April 1997 | c. 12–13 April 1998 | 1997/98 | Saun 2054 – Asar 2055 (≈ mid-July 1997 – mid-July 1998) |\n| 2055 | c. 13–14 April 1998 | c. 12–13 April 1999 | 1998/99 | Saun 2055 – Asar 2056 (≈ mid-July 1998 – mid-July 1999) |\n| 2056 | c. 13–14 April 1999 | c. 12–13 April 2000 | 1999/00 | Saun 2056 – Asar 2057 (≈ mid-July 1999 – mid-July 2000) |\n| 2057 | c. 13–14 April 2000 | c. 12–13 April 2001 | 2000/01 | Saun 2057 – Asar 2058 (≈ mid-July 2000 – mid-July 2001) |\n| 2058 | c. 13–14 April 2001 | c. 12–13 April 2002 | 2001/02 | Saun 2058 – Asar 2059 (≈ mid-July 2001 – mid-July 2002) |\n| 2059 | c. 13–14 April 2002 | c. 12–13 April 2003 | 2002/03 | Saun 2059 – Asar 2060 (≈ mid-July 2002 – mid-July 2003) |\n| 2060 | c. 13–14 April 2003 | c. 12–13 April 2004 | 2003/04 | Saun 2060 – Asar 2061 (≈ mid-July 2003 – mid-July 2004) |\n| 2061 | c. 13–14 April 2004 | c. 12–13 April 2005 | 2004/05 | Saun 2061 – Asar 2062 (≈ mid-July 2004 – mid-July 2005) |\n| 2062 | c. 13–14 April 2005 | c. 12–13 April 2006 | 2005/06 | Saun 2062 – Asar 2063 (≈ mid-July 2005 – mid-July 2006) |\n| 2063 | c. 13–14 April 2006 | c. 12–13 April 2007 | 2006/07 | Saun 2063 – Asar 2064 (≈ mid-July 2006 – mid-July 2007) |\n| 2064 | c. 13–14 April 2007 | c. 12–13 April 2008 | 2007/08 | Saun 2064 – Asar 2065 (≈ mid-July 2007 – mid-July 2008) |\n| 2065 | c. 13–14 April 2008 | c. 12–13 April 2009 | 2008/09 | Saun 2065 – Asar 2066 (≈ mid-July 2008 – mid-July 2009) |\n| 2066 | c. 13–14 April 2009 | c. 12–13 April 2010 | 2009/10 | Saun 2066 – Asar 2067 (≈ mid-July 2009 – mid-July 2010) |\n| 2067 | c. 13–14 April 2010 | c. 12–13 April 2011 | 2010/11 | Saun 2067 – Asar 2068 (≈ mid-July 2010 – mid-July 2011) |\n| 2068 | c. 13–14 April 2011 | c. 12–13 April 2012 | 2011/12 | Saun 2068 – Asar 2069 (≈ mid-July 2011 – mid-July 2012) |\n| 2069 | c. 13–14 April 2012 | c. 12–13 April 2013 | 2012/13 | Saun 2069 – Asar 2070 (≈ mid-July 2012 – mid-July 2013) |\n| 2070 | c. 13–14 April 2013 | c. 12–13 April 2014 | 2013/14 | Saun 2070 – Asar 2071 (≈ mid-July 2013 – mid-July 2014) |\n| 2071 | c. 13–14 April 2014 | c. 12–13 April 2015 | 2014/15 | Saun 2071 – Asar 2072 (≈ mid-July 2014 – mid-July 2015) |\n| 2072 | c. 13–14 April 2015 | c. 12–13 April 2016 | 2015/16 | Saun 2072 – Asar 2073 (≈ mid-July 2015 – mid-July 2016) |\n| 2073 | c. 13–14 April 2016 | c. 12–13 April 2017 | 2016/17 | Saun 2073 – Asar 2074 (≈ mid-July 2016 – mid-July 2017) |\n| 2074 | c. 13–14 April 2017 | c. 12–13 April 2018 | 2017/18 | Saun 2074 – Asar 2075 (≈ mid-July 2017 – mid-July 2018) |\n| 2075 | c. 13–14 April 2018 | c. 12–13 April 2019 | 2018/19 | Saun 2075 – Asar 2076 (≈ mid-July 2018 – mid-July 2019) |\n| 2076 | c. 13–14 April 2019 | c. 12–13 April 2020 | 2019/20 | Saun 2076 – Asar 2077 (≈ mid-July 2019 – mid-July 2020) |\n| 2077 | c. 13–14 April 2020 | c. 12–13 April 2021 | 2020/21 | Saun 2077 – Asar 2078 (≈ mid-July 2020 – mid-July 2021) |\n| 2078 | c. 13–14 April 2021 | c. 12–13 April 2022 | 2021/22 | Saun 2078 – Asar 2079 (≈ mid-July 2021 – mid-July 2022) |\n| 2079 | c. 13–14 April 2022 | c. 12–13 April 2023 | 2022/23 | Saun 2079 – Asar 2080 (≈ mid-July 2022 – mid-July 2023) |\n| 2080 | c. 13–14 April 2023 | c. 12–13 April 2024 | 2023/24 | Saun 2080 – Asar 2081 (≈ mid-July 2023 – mid-July 2024) |\n| 2081 | c. 13–14 April 2024 | c. 12–13 April 2025 | 2024/25 | Saun 2081 – Asar 2082 (≈ mid-July 2024 – mid-July 2025) |\n| 2082 | c. 13–14 April 2025 | c. 12–13 April 2026 | 2025/26 | Saun 2082 – Asar 2083 (≈ mid-July 2025 – mid-July 2026) |\n| 2083 | c. 13–14 April 2026 | c. 12–13 April 2027 | 2026/27 | Saun 2083 – Asar 2084 (≈ mid-July 2026 – mid-July 2027) |\n| 2084 | c. 13–14 April 2027 | c. 12–13 April 2028 | 2027/28 | Saun 2084 – Asar 2085 (≈ mid-July 2027 – mid-July 2028) |\n| 2085 | c. 13–14 April 2028 | c. 12–13 April 2029 | 2028/29 | Saun 2085 – Asar 2086 (≈ mid-July 2028 – mid-July 2029) |\n\n**Practical conversion notes for a legal product.**\n- Store every date in both calendars; show BS first for Nepali users.\n- Limitation periods (\"३५ दिन\", \"६ महिना\", \"२ वर्ष\") are counted in BS calendar days/months; month-length differences change the deadline, so count on the BS calendar, not by adding Gregorian months.\n- Court holidays follow the BS calendar (Dashain/Tihar in Asoj–Kartik) and the Supreme Court publishes a yearly court calendar (`supremecourt.gov.np` → calender).\n- When a user writes \"2017 Civil Code\", disambiguate: Civil Code 2074 BS = AD 2017, but Court Fees Act 2017 = 2017 BS = AD 1960.",
+   "keywords": [
+    "Bikram Sambat",
+    "BS",
+    "Gregorian",
+    "date conversion",
+    "Nepali calendar",
+    "Baisakh",
+    "fiscal year",
+    "वि.सं.",
+    "nepali date"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia – Vikram Samvat (offset, new year in Baisakh, month names)",
+     "url": "https://en.wikipedia.org/wiki/Vikram_Samvat"
+    },
+    {
+     "title": "Supreme Court of Nepal – homepage (BS-dated cause lists and judgment URLs)",
+     "url": "https://supremecourt.gov.np/"
+    }
+   ],
+   "related": [
+    "bikram-sambat-legal-calendar",
+    "ref-citation-style-guide",
+    "ref-limitation-periods",
+    "source-supreme-court"
+   ]
+  },
+  {
    "id": "binding-precedent-article-128",
    "title": "Binding precedent: Article 128(4) and the Supreme Court's interpretations",
    "category": "concept",
@@ -8239,6 +8350,112 @@
    ]
   },
   {
+   "id": "source-ciaa",
+   "title": "Commission for the Investigation of Abuse of Authority: online complaints, charge sheets and annual reports (ciaa.gov.np)",
+   "category": "institution",
+   "period": "1991–present",
+   "year": null,
+   "summary": "Nepal's constitutional anti-corruption body (Art. 238–239). Its site takes complaints online, publishes press releases filtered by charge sheet, sting and appeal, lists acts and rules, and hosts annual reports (the 36th, for FY 2082/83, is current).",
+   "details": "**What it holds.** `ciaa.gov.np` (अख्तियार दुरुपयोग अनुसन्धान आयोग, Tangal, Kathmandu) is Nepali by default with English at `/lang/en`. Complaints: online form (`/complaint`), hotline 107, toll-free 16600-01-22233, email ujuri@ciaa.gov.np, and complaint statistics (`/complaint-statistics`). Resources: annual reports (`/resources/annual-reports`; 36th report FY 2082/83, 35th at `/resources/annual-reports/publication-219`, 34th at `/publication-207`), acts and rules (`/resources/acts-rules`), press releases (`/resources/press-releases`, filterable by `?category=charge_sheet`, sting, special, appeal, review, suggestion), reports, publications, the Akhtiyar Bulletin, RTI disclosures, notices and media coverage. About pages cover functions and formation; branch offices are listed for Itahari, Bardibas, Hetauda, Pokhara, Butwal, Nepalgunj, Surkhet and Kanchanpur.\n\n**How to search.** Press releases are the de facto case database: each charge sheet (अभियोगपत्र) filed at the Special Court is announced with the accused, the office and the amount; use the `charge_sheet` filter. Annual reports contain statistics by type of corruption and by agency.\n\n**Limits.** No case-status lookup for complainants (complaints are confidential); press releases are Nepali PDFs or short posts; the Special Court's own judgments are on supremecourt.gov.np, not here; the CIAA cannot investigate policy decisions of Cabinet or \"improper conduct\" since the 2015 Constitution narrowed its mandate—users ask about this often; the English site is partial.\n\n**Ideas for a legal-tech product.**\n- Charge-sheet tracker: parse press releases into a table (date, accused, agency, offence, claimed amount) and link to Special Court cause lists and verdicts.\n- Whistleblower guidance on what the CIAA can and cannot investigate (Prevention of Corruption Act 2059 offences vs. departmental action).\n- Agency risk index from annual-report statistics.",
+   "keywords": [
+    "CIAA",
+    "Akhtiyar",
+    "ciaa.gov.np",
+    "corruption complaint",
+    "charge sheet",
+    "Special Court",
+    "anti-corruption",
+    "annual report"
+   ],
+   "sources": [
+    {
+     "title": "CIAA – homepage",
+     "url": "https://ciaa.gov.np/"
+    },
+    {
+     "title": "CIAA – online complaint",
+     "url": "https://ciaa.gov.np/complaint"
+    },
+    {
+     "title": "CIAA – press releases (charge sheets)",
+     "url": "https://ciaa.gov.np/resources/press-releases?category=charge_sheet"
+    },
+    {
+     "title": "CIAA – annual reports",
+     "url": "https://ciaa.gov.np/resources/annual-reports"
+    }
+   ],
+   "related": [
+    "ciaa",
+    "prevention-of-corruption-act-2002",
+    "special-court",
+    "lalita-niwas-2024",
+    "term-criminal-offences"
+   ]
+  },
+  {
+   "id": "ref-citizen-questions-governing-law",
+   "title": "Common citizen legal questions in Nepal and which law and office governs each",
+   "category": "procedure",
+   "period": "2015–present",
+   "year": null,
+   "summary": "A routing table for a chatbot: for the questions Nepalis ask most — citizenship, passport, land transfer, marriage and divorce, inheritance, dismissal, rent, consumer complaints, police complaints, bail, cybercrime, foreign employment and company closure — the governing law, the first office to approach, and the online source.",
+   "details": "| Question | Governing law (BS / AD) | Where to go first | Online source | Notes |\n|---|---|---|---|---|\n| How do I get citizenship (नागरिकता)? | Constitution Part 2 (Art. 10–15); Nepal Citizenship Act 2063 (2006) as amended 2080 (2023); Citizenship Rules | District Administration Office (CDO) via ward recommendation | moha.gov.np; Nagarik App (view) | Descent through mother and naturalisation remain contested (see citizenship entries) |\n| How do I get or renew a passport? | Passport Act 2076 (2019); Passport Rules | Department of Passports; DAO; embassies | nepalpassport.gov.np (verify) | e-passport since 2021; pre-enrolment online |\n| How do I buy/sell/transfer land? | Lands Act 2021 (1964); Land Revenue Act 2034 (1977); Land (Survey) Act 2019 (1963); Civil Code 2074 Part 4; Finance Act (registration fee, capital-gains tax) | Land Revenue Office (मालपोत) with Survey Office map | dolma.gov.np; public.dolma.gov.np | Check रोक्का, tax clearance, and ward/municipal recommendation; deed types: राजीनामा, बकसपत्र |\n| How do I register a marriage or get divorced? | Civil Code 2074 Part 3; Marriage Registration Act 2028 (1971) | Ward office (registration); District Court (divorce) | Nagarik App (registration); supremecourt.gov.np court pages | Mediation is attempted before divorce decree; partition can be claimed with divorce |\n| Who inherits / how is property divided? | Civil Code 2074 Part 4 (partition, succession/अपुताली, wills) | Family agreement → District Court partition suit; Land Revenue Office for बण्डापत्र and mutation | lawcommission.gov.np | Equal shares for sons and daughters; नाता प्रमाणित from the ward |\n| I was fired — what are my rights? | Labour Act 2074 (2017); Labour Rules 2075; Social Security Act 2074; Bonus Act 2030 | Labour Office (श्रम कार्यालय) of the province; Labour Court | Ministry of Labour / Labour Court cause list (labourcourt.gov.np) | Notice pay, severance by years of service, SSF contributions; 35-day periods are common (verify) |\n| Landlord/tenant dispute | Civil Code 2074 Part 5 (lease/बहाल chapter); local rent-tax rules | Ward judicial committee (small disputes) → District Court | — | Written rent agreements and municipal registration strengthen claims |\n| Faulty goods / overcharging | Consumer Protection Act 2075 (2018) | Department of Commerce, Supplies and Consumer Protection; District Administration Office; Consumer Court | supremecourt.gov.np/consumercourt (cause list) | Compensation claims; market monitoring |\n| How do I file a police complaint? | Criminal Procedure Code 2074 (जाहेरी दरखास्त); Police Act 2012 BS | Nearest police office; if refused, CDO or court (verify) | nepalpolice.gov.np/ujuri-gunaso-form/ | Get the registration number; the government attorney decides charges |\n| Can I get bail? | Criminal Procedure Code 2074 (थुनछेक provisions); Penal Code sentence thresholds | The court hearing the case | supremecourt.gov.np cause lists | Court orders detention, bail (धरौटी/जमानत) or date-release depending on offence severity (verify thresholds) |\n| Someone is harassing or defaming me online | Electronic Transactions Act 2063 (2006) s. 47; Penal Code (defamation, sexual harassment); Privacy Act 2075 | Nepal Police Cyber Bureau, Samakhusi; district police | cyberbureau.nepalpolice.gov.np/report-cyber-crime/ | Keep screenshots/URLs; IACSC for financial scams |\n| My recruitment agency cheated me | Foreign Employment Act 2064 (2007); Foreign Employment Rules | Department of Foreign Employment (complaint) → Foreign Employment Tribunal | ujuri.dofe.gov.np; fet.gov.np | Compensation and criminal cases; check agency licence first |\n| How do I close my company? | Companies Act 2063 (2006) (liquidation/deregistration); Insolvency Act 2063 (2006) if insolvent | Office of the Company Registrar (CAMIS); tax clearance from IRD | camis.ocr.gov.np; ird.gov.np/tax-clearance/ | Solvent companies: shareholders' resolution and liquidator; dormant companies: deregistration route (verify current rules) |\n| Driving licence / vehicle accident | Motor Vehicles and Transport Management Act 2049 (1993); Penal Code (सवारी ज्यान) | Transport Management Office; traffic police | — | Insurance claims through the insurer; third-party insurance compulsory |\n| Domestic violence | Domestic Violence (Offence and Punishment) Act 2066 (2009) | Police, NWC, local judicial committee or District Court | — | Protection orders and interim relief |\n| Right to information | Right to Information Act 2064 (2007) | Information officer of the agency → National Information Commission | nic.gov.np (verify) | 15-day response period (verify) |\n\n**How to use this table in a product.** Treat each row as an intent; answer with (1) the governing law and section when verified, (2) the first office and documents, (3) the online link, (4) the limitation period from `ref-limitation-periods`, and (5) a disclaimer that local practice differs by district. Section numbers are deliberately omitted where not verified.",
+   "keywords": [
+    "citizen questions",
+    "FAQ",
+    "which law applies",
+    "citizenship",
+    "passport",
+    "land transfer",
+    "divorce",
+    "inheritance",
+    "dismissal",
+    "rent",
+    "consumer complaint",
+    "police complaint",
+    "bail",
+    "cybercrime",
+    "foreign employment",
+    "company closure"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Police Cyber Bureau – report cyber crime",
+     "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/"
+    },
+    {
+     "title": "Department of Foreign Employment – complaint system",
+     "url": "https://ujuri.dofe.gov.np/"
+    },
+    {
+     "title": "CAMIS – company administration portal",
+     "url": "https://camis.ocr.gov.np/login"
+    },
+    {
+     "title": "Department of Land Management and Archive – homepage",
+     "url": "https://dolma.gov.np/"
+    },
+    {
+     "title": "Supreme Court of Nepal – Consumer Court",
+     "url": "https://supremecourt.gov.np/consumercourt"
+    }
+   ],
+   "related": [
+    "citizenship-act-2006",
+    "labour-act-2017",
+    "consumer-protection-act-2018",
+    "electronic-transactions-act-2008",
+    "domestic-violence-act-2009",
+    "companies-act-2006",
+    "insolvency-act-2006",
+    "ref-limitation-periods",
+    "source-nepal-police-cyber-bureau",
+    "source-dofe",
+    "source-dolma-land-records"
+   ]
+  },
+  {
    "id": "contempt-of-court-nepal",
    "title": "Contempt of court in Nepal",
    "category": "concept",
@@ -8326,6 +8543,187 @@
    ]
   },
   {
+   "id": "source-dofe",
+   "title": "Department of Foreign Employment: labour permits, recruitment-agency lists and the complaint system (dofe.gov.np)",
+   "category": "institution",
+   "period": "2008–present",
+   "year": null,
+   "summary": "Regulates Nepalis going abroad for work under the Foreign Employment Act 2064 (2007). Its systems issue labour permits (FEIMS), let anyone look up permits, licensed recruitment agencies, orientation centres and insurers, and take complaints against agencies online (ujuri.dofe.gov.np).",
+   "details": "**What it holds.** `dofe.gov.np` (वैदेशिक रोजगार विभाग, under the Ministry of Youth, Labour and Employment; toll-free 1140) is Nepali-first with an English toggle. Labour permit (श्रम स्वीकृति): online permit system **FEIMS** (`https://feims.dofe.gov.np/Common-Login.aspx`); permit/sticker search (`https://foreignjob.dofe.gov.np/`); pre-approval details (`/Home/PrePermissionDetail`); final approval listings (`/category/labour-approval`). Complaints and cases: the **complaint and case management system** (`https://ujuri.dofe.gov.np/`) and case details (`/category/case-case`). Laws: Acts (`/category/act`), regulations (`/category/regulations`), policy (`/category/policy`). Related bodies: licensed recruitment agencies (`foreignjob.dofe.gov.np/Home/RecruitmentAgency`), orientation centres, insurance companies, banks, medical centres, and manpower branch offices. Reports (monthly, yearly), downloads, forms, notices on contracts and visas, and a FERMS portal for the Israel auxiliary-worker scheme.\n\n**How to search.** Permit search by passport number or permit number; agency search by name or licence number; complaint status by complaint number in the ujuri system. The Foreign Employment Tribunal (fet.gov.np) publishes its cause list separately and hears criminal cases referred by the Department.\n\n**Limits.** FEIMS and ujuri need accounts and Nepali forms; agency lists do not show complaint history or blacklist status in a structured way; case details are PDFs; the site's English version was not captured; no API; statistics lag by months.\n\n**Ideas for a legal-tech product.**\n- Pre-departure check: verify agency licence, pre-approval and insurance before paying fees.\n- Complaint-drafting assistant for fraud, excess fees or contract substitution, with ujuri.dofe.gov.np deep links and the Foreign Employment Act section (verify: compensation claims under s. 36 and criminal cases to the Tribunal under s. 43–44).\n- Returnee help: welfare-fund claims and Tribunal case tracking via fet.gov.np cause lists.",
+   "keywords": [
+    "Department of Foreign Employment",
+    "DoFE",
+    "dofe.gov.np",
+    "labour permit",
+    "FEIMS",
+    "recruitment agency",
+    "foreign employment complaint",
+    "ujuri.dofe.gov.np",
+    "Foreign Employment Tribunal"
+   ],
+   "sources": [
+    {
+     "title": "Department of Foreign Employment – homepage",
+     "url": "https://dofe.gov.np/"
+    },
+    {
+     "title": "DoFE – complaint and case management system",
+     "url": "https://ujuri.dofe.gov.np/"
+    },
+    {
+     "title": "DoFE – labour permit search",
+     "url": "https://foreignjob.dofe.gov.np/"
+    },
+    {
+     "title": "DoFE – licensed recruitment agencies",
+     "url": "https://foreignjob.dofe.gov.np/Home/RecruitmentAgency"
+    },
+    {
+     "title": "Foreign Employment Tribunal – daily cause list",
+     "url": "https://fet.gov.np/causelist/index.php?flag=daily"
+    }
+   ],
+   "related": [
+    "foreign-employment-tribunal",
+    "ref-citizen-questions-governing-law",
+    "source-department-of-immigration",
+    "labour-dispute-procedure"
+   ]
+  },
+  {
+   "id": "source-department-of-immigration",
+   "title": "Department of Immigration: visas, Nepali Port online services and immigration law (immigration.gov.np)",
+   "category": "institution",
+   "period": "1990s–present",
+   "year": null,
+   "summary": "Handles visas, trekking permits and immigration enforcement under the Immigration Act 2049 (1992). Online services run through the Nepali Port system (visa extension, conversion, ETA, trekking permits, card payment); the site lists visa fees, documents, Acts, rules, directives and circulars.",
+   "details": "**What it holds.** `immigration.gov.np` (अध्यागमन विभाग, Kalikasthan, Kathmandu, under the Ministry of Home Affairs) is Nepali-first with English at `/language/en`. Visa pages: online visa application process (`/online-visa-application-process`), Electronic Travel Authorisation (`/eta-visa-nepal`), visa fees and documents (`/visa-fees-and-documents`), visa exemption (`/visa-exemption`), visa information (`/visa-information`), user manual for visa-fee payment. Trekking: online trekking application, individual trekking permit, routes and permit fees (`/trekking-route-and-permit-fee`). Law: Acts (`/act`), rules (`/rule`), directives, procedures, circulars/instructions. Publications: arrival/departure statistics (monthly), progress reports, bulletin, RTI. Online systems: **Nepali Port** (`https://nepaliport.immigration.gov.np` and the newer `https://nepaliport-new.immigration.gov.np`) for visa extension (`/visa-processing/extension`), conversion (`/visa-processing/conversion`), ETA application (`/eta-visa-processing/application`), application tracking/digital time card (`/visa-application-track`), on-arrival pre-registration (`/on-arrival/IO01`), trekking agency login and card payment; **work permit** portal (`https://workpermit.immigration.gov.np`). Notices include a press release on acting only within the purpose of one's visa and on illegal intermediaries.\n\n**How to search.** Fees and document lists are static pages (fees in USD for tourist visas; read live). Laws are PDFs under `/act` and `/rule`. Statistics are monthly posts.\n\n**Limits.** The TLS certificate failed verification at check time; the site is a JavaScript app (\"लोड हुँदैछ…\") that crawlers see as empty; two Nepali Port versions coexist and redirect inconsistently; non-tourist visa categories (business, study, residential, marriage, NRN) depend on recommendation letters from other ministries that the site does not fully explain; penalties for overstay change by notice.\n\n**Ideas for a legal-tech product.**\n- Visa-category wizard mapping purpose → category → recommending agency → Nepali Port form.\n- Overstay penalty calculator (verify current per-day fees and caps).\n- Foreign-worker onboarding checklist combining DoI work permit, Department of Labour permit and tax registration.",
+   "keywords": [
+    "Department of Immigration",
+    "immigration.gov.np",
+    "visa",
+    "Nepali Port",
+    "ETA",
+    "trekking permit",
+    "work permit",
+    "Immigration Act 2049"
+   ],
+   "sources": [
+    {
+     "title": "Department of Immigration – homepage",
+     "url": "https://immigration.gov.np/"
+    },
+    {
+     "title": "Department of Immigration – online visa application process",
+     "url": "https://immigration.gov.np/online-visa-application-process"
+    },
+    {
+     "title": "Nepali Port – online services",
+     "url": "https://nepaliport.immigration.gov.np/"
+    },
+    {
+     "title": "Department of Immigration – work permit portal",
+     "url": "https://workpermit.immigration.gov.np"
+    }
+   ],
+   "related": [
+    "ref-citizen-questions-governing-law",
+    "fitta-2019",
+    "source-department-of-industry",
+    "source-dofe"
+   ]
+  },
+  {
+   "id": "source-department-of-industry",
+   "title": "Department of Industry: industry registration, foreign investment and IMIS (doind.gov.np)",
+   "category": "institution",
+   "period": "1990s–present",
+   "year": null,
+   "summary": "Registers industries under the Industrial Enterprises Act 2076 (2020), approves foreign investment under FITTA 2075 (2019) through its One Stop Service Centre, and administers industrial property (patents, designs, trademarks). Its site lists required documents, laws and an online industry-verification lookup.",
+   "details": "**What it holds.** `doind.gov.np` (उद्योग विभाग, under the Ministry of Industry, Commerce and Supplies) is Nepali-first with English at `/language/en`. Useful pages: industry registration (`/industry-registration`), post-registration requirements (`/post-registration-requirements`), IEE approval (`/iee-approval`), facilities and incentives (`/facilities-incentives`); foreign investment in a new industry (`/foreign-investment`) and in an existing one (`/foreign-investment-in-existing-industry`), visa recommendations (`/visa-recommendations`) and repatriation recommendations (`/repatriation-recommendation`); laws (`/act`), rules (`/rule`), procedures (`/process`), policies (`/policy`) and guidelines (`/guidelines`); publications including the Industrial Property Bulletin (`/industrial-property-bulletin`, issues from 2062 to 2083 BS), Nepal Gazette notices relevant to industry (`/nepal-gazette-notices`) and industrial statistics. The One Stop Service Centre page is `/ossc`; the Industrial Property Section (`/industrial-property-section`) handles patent, design and trademark registration under the Patent, Design and Trademark Act 2022 BS (1965). Online: **IMIS** (`https://imis.doind.gov.np/`) for registration and FDI approval; an industry registration-number lookup at `/industry-verification`; an investment toolkit at `https://doind-toolkit.mstech.com.np`.\n\n**How to search.** No full-text search over filings; use `/industry-verification` for registration numbers and the Industrial Property Bulletin PDFs for trademark publications (oppositions run from bulletin publication).\n\n**Limits.** Trademark data is only in PDF bulletins—no searchable register online; FDI approval reports are periodic PDFs; the English site lags the Nepali one; IMIS requires an account.\n\n**Ideas for a legal-tech product.**\n- Parse the Industrial Property Bulletins into a searchable trademark register with opposition deadlines.\n- FDI eligibility checker using the negative list under FITTA and the minimum-investment threshold (read live; it changes by notice).\n- Document checklist generator for industry registration by type (cottage, small, medium, large) and sector.",
+   "keywords": [
+    "Department of Industry",
+    "doind.gov.np",
+    "industry registration",
+    "foreign investment",
+    "FITTA",
+    "IMIS",
+    "trademark",
+    "patent",
+    "Industrial Property Bulletin"
+   ],
+   "sources": [
+    {
+     "title": "Department of Industry – homepage",
+     "url": "https://doind.gov.np/"
+    },
+    {
+     "title": "Department of Industry – industry verification lookup",
+     "url": "https://doind.gov.np/industry-verification"
+    },
+    {
+     "title": "Department of Industry – Industrial Property Bulletin",
+     "url": "https://doind.gov.np/industrial-property-bulletin"
+    },
+    {
+     "title": "IMIS – Industry Management Information System",
+     "url": "https://imis.doind.gov.np/"
+    }
+   ],
+   "related": [
+    "industrial-enterprises-act-2020",
+    "fitta-2019",
+    "patent-design-trademark-act-1965",
+    "source-ocr",
+    "term-business-tax"
+   ]
+  },
+  {
+   "id": "source-dolma-land-records",
+   "title": "Department of Land Management and Archive and land-record portals (dolma.gov.np, public.dolma.gov.np)",
+   "category": "institution",
+   "period": "2010s–present",
+   "year": null,
+   "summary": "The department behind every Land Revenue Office and Survey Office. Its site publishes land laws, the Land Administration Directory and statistics; the Land Record Management System and a public-access portal expose parcel and ownership data, though access is limited.",
+   "details": "**What it holds.** `dolma.gov.np` (भूमि व्यवस्थापन तथा अभिलेख विभाग, Babarmahal, under the Ministry of Land Management, Cooperatives, Federal Affairs and General Administration) is Nepali-first with an English toggle. Sections: services (`/services-list/`), Acts and laws (`/category/act-and-law/`), downloads of Acts and rules (`/category/downloads`), statistics (`/category/statistics`), annual reports, notices and press releases. Specific documents include the Malpot (Minha) Act (`/content/3/malpot-minha-act/`) and the Land Administration Directory (भूमि प्रशासन निर्देशिका, `/content/2/land-administration-directory/`), which is the practical manual for registration, mutation and fee practice at Land Revenue Offices. Online systems: the **Land Record Management System (LRMS)** used internally by Land Revenue Offices, the **public access model** at `https://public.dolma.gov.np`, and the government integrated office system (gioms.gov.np). A notice says the website is being relocated and updated (`/content/1/regarding-website-relocation-and-content-updating-/`).\n\n**How to search.** Parcel (कित्ता) lookups require the district, VDC/municipality, ward, sheet and parcel number; public access is limited to verification-style queries rather than open ownership search. Survey maps are obtained from the Survey Department (dos.gov.np) and district Survey Offices.\n\n**Limits.** Ownership data is not openly searchable by name (privacy and fraud concerns); records are digitised unevenly across districts; the site is under reconstruction and some menu links duplicate; most content is Nepali PDF; fees (registration fee, capital-gains tax, local taxes) are set by the Finance Act and municipal decisions and are not reliably listed.\n\n**Ideas for a legal-tech product.**\n- Pre-transfer checklist and document generator (राजीनामा, बकसपत्र, बण्डापत्र) following the Land Administration Directory.\n- Area unit converter (ropani/ana vs bigha/kattha vs m²) built into due-diligence flows.\n- Guidance on रोक्का (freeze) checks: which agencies can freeze a parcel and how to get फुकुवा.\n- Monitor dolma.gov.np notices for digitisation roll-outs by district.",
+   "keywords": [
+    "Department of Land Management and Archive",
+    "DoLMA",
+    "dolma.gov.np",
+    "land records",
+    "lalpurja",
+    "malpot",
+    "LRMS",
+    "public.dolma.gov.np",
+    "Survey Office"
+   ],
+   "sources": [
+    {
+     "title": "Department of Land Management and Archive – homepage",
+     "url": "https://dolma.gov.np/"
+    },
+    {
+     "title": "DoLMA – public access portal",
+     "url": "https://public.dolma.gov.np"
+    },
+    {
+     "title": "DoLMA – Land Administration Directory",
+     "url": "https://dolma.gov.np/content/2/land-administration-directory/"
+    },
+    {
+     "title": "DoLMA – Acts and laws",
+     "url": "https://dolma.gov.np/category/act-and-law/"
+    }
+   ],
+   "related": [
+    "term-property-land",
+    "property-registration-procedure",
+    "land-act-1964",
+    "land-revenue-act-1978",
+    "ref-citizen-questions-governing-law"
+   ]
+  },
+  {
    "id": "dibya-upadesh",
    "title": "Dibya Upadesh of Prithvi Narayan Shah (c. 1774–75) as a governance text",
    "category": "concept",
@@ -8401,6 +8799,93 @@
    ]
   },
   {
+   "id": "source-election-commission",
+   "title": "Election Commission of Nepal: voter roll search, election laws and results (election.gov.np)",
+   "category": "institution",
+   "period": "1951–present",
+   "year": null,
+   "summary": "The constitutional election body (Art. 245–247). Its portal front page links to voter-list pre-enrolment, the voter roll search, the results portal and an e-bulletin; the main site carries election Acts, rules, codes of conduct and directives.",
+   "details": "**What it holds.** `election.gov.np` (निर्वाचन आयोग, Kantipath) opens with a splash page offering: enter website; **voter-list pre-registration and update** (`https://applyvr.election.gov.np`); **voter roll — search your name** (`/np/page/voter-list-db`); **election results** (`https://result.election.gov.np`); and the **e-bulletin** (`https://ebulletin.election.gov.np`). Inside, the Nepali site (`/np/...`) carries the election laws: the Election Commission Act 2073, the House of Representatives Members Election Act 2074, the National Assembly Members Election Act 2074, the Provincial Assembly Members Election Act 2074, the Local Level Election Act 2073, the Voter Roll Act 2073, the Political Parties Act 2073, the Election Offences and Punishment Act 2073, and the codes of conduct and directives made under them (titles from memory of the statute book — verify the current list on the site). The results portal holds constituency-level results of the 2074 (2017), 2079 (2022) and 2082/83 (2026) elections (verify coverage).\n\n**How to search.** Voter roll search by citizenship number or name plus district/municipality/ward; results portal by province → district → constituency; laws under the Nepali site's \"कानून\" menu.\n\n**Limits.** The TLS certificate failed verification when checked (fetchers need relaxed verification; browsers may warn); the splash page is images with little text, so crawlers see nothing; election laws are Nepali PDFs; the voter search exposes personal data and is rate-limited; results are static pages, not an API; the English site is thin.\n\n**Ideas for a legal-tech product.**\n- Election-petition assistant: deadlines and forms under the Election Offences and Punishment Act 2073 and the Supreme Court/High Court election-petition rules (verify which court hears which petition).\n- Candidate eligibility checker based on the Acts (age, citizenship, disqualifications).\n- Code-of-conduct Q&A for parties, media and civil servants during election periods.",
+   "keywords": [
+    "Election Commission",
+    "election.gov.np",
+    "voter roll",
+    "voter list",
+    "election results",
+    "election laws",
+    "code of conduct",
+    "political parties act"
+   ],
+   "sources": [
+    {
+     "title": "Election Commission – homepage",
+     "url": "https://election.gov.np/"
+    },
+    {
+     "title": "Election Commission – voter roll search",
+     "url": "https://election.gov.np/np/page/voter-list-db"
+    },
+    {
+     "title": "Election Commission – results portal",
+     "url": "https://result.election.gov.np"
+    },
+    {
+     "title": "Election Commission – voter pre-registration",
+     "url": "https://applyvr.election.gov.np"
+    }
+   ],
+   "related": [
+    "office-of-the-auditor-general-and-election-commission",
+    "general-election-2026-and-shah-government",
+    "inclusion-and-proportional-representation"
+   ]
+  },
+  {
+   "id": "source-federal-parliament",
+   "title": "Federal Parliament websites: bills, bill status, ordinances and treaties (parliament.gov.np, hr.parliament.gov.np, na.parliament.gov.np)",
+   "category": "institution",
+   "period": "2018–present",
+   "year": null,
+   "summary": "The House of Representatives site is the authoritative tracker for bills: registered bills, amendments received, authenticated bills, current status, ordinance status and treaty status. The National Assembly has a parallel site and a new Digital Parliament portal is being rolled out.",
+   "details": "**What it holds.** `parliament.gov.np` is a landing page pointing to the House of Representatives (`https://hr.parliament.gov.np/np`), the National Assembly (`http://na.parliament.gov.np`) and the Digital Parliament (`https://digital.parliament.gov.np/`). On the HoR site the विधेयक (bills) menu gives:\n\n| Page | URL |\n|---|---|\n| Registered bills | `/np/bills?type=reg&ref=BILL` |\n| Amendments received on bills | `/np/amendments-on-bill` |\n| Authenticated (assented) bills | `/np/bills?type=auth&ref=BILL` |\n| Current status of bills | `/np/bills?type=state&ref=BILL` |\n| Notices of amendment | `/np/bill-amendment` |\n| Status of ordinances | `/np/bills?type=state&ref=ORDINANCE` |\n| Status of treaties/agreements | `/np/bills?type=state&ref=AGREEMENT` |\n| Acts and rules of the House | `/np/acts-codes` |\n| Committees (2082, 2079, 2074) | `/np/committees`, `/np/committees-2079`, `/np/committees-2074` |\n| Members | `/np/members` |\n| Publications (संसद दर्पण, journal, special committee reports) | `/np/publications` |\n\nPublications include committee inquiry reports (e.g. the 2081 special inquiry on cooperative savings misuse) and a compilation of Supreme Court judgments concerning Parliament (2082). English pages exist at `/en`.\n\n**How to search.** Bill lists are filterable by session and type; each bill page carries the registered text, committee report and authenticated text as PDFs. There is a site search and a Google site search.\n\n**Limits.** The TLS certificate on parliament.gov.np domains failed verification when checked (browsers warn; automated fetches need relaxed verification); Nepali-only bill texts; the \"status\" page is updated manually and can lag the House; House sessions end by presidential notice (the current session was prorogued effective 16 Asoj 2083), after which bills pending in the HoR lapse on dissolution per Art. 111 (verify the lapse rule for the National Assembly); the Digital Parliament portal is new and its coverage is uncertain.\n\n**Ideas for a legal-tech product.**\n- Bill tracker with stage changes (registered → committee → passed → authenticated → Gazette) and alerts.\n- Diff tool between the registered bill and the authenticated Act.\n- Map committee reports to the sections they amended.\n- Treaty-status watch for cross-border practitioners.",
+   "keywords": [
+    "Federal Parliament",
+    "House of Representatives",
+    "National Assembly",
+    "bills",
+    "vidheyak",
+    "hr.parliament.gov.np",
+    "ordinance status",
+    "treaty status",
+    "Digital Parliament"
+   ],
+   "sources": [
+    {
+     "title": "Federal Parliament – landing page",
+     "url": "https://parliament.gov.np/"
+    },
+    {
+     "title": "House of Representatives – current status of bills",
+     "url": "https://hr.parliament.gov.np/np/bills?type=state&ref=BILL"
+    },
+    {
+     "title": "House of Representatives – authenticated bills",
+     "url": "https://hr.parliament.gov.np/np/bills?type=auth&ref=BILL"
+    },
+    {
+     "title": "Digital Parliament",
+     "url": "https://digital.parliament.gov.np/"
+    }
+   ],
+   "related": [
+    "term-constitutional-legislative",
+    "pending-bills-2026",
+    "ref-hierarchy-legal-instruments",
+    "source-nepal-gazette-rajpatra",
+    "source-moljpa"
+   ]
+  },
+  {
    "id": "era-federal-republic-2015-present",
    "title": "Federal republic under the 2015 Constitution (2015–present)",
    "category": "era",
@@ -8446,6 +8931,447 @@
     "karki-interim-government-and-house-dissolution-2025",
     "general-election-2026-and-shah-government",
     "constitutional-amendment-debates-2024-2026"
+   ]
+  },
+  {
+   "id": "term-business-tax",
+   "title": "Glossary: business and tax terms (company darta, PAN, VAT, bhansar, kar, sahakari, rin, dhito, prabandhapatra)",
+   "category": "concept",
+   "period": "1990s–present",
+   "year": null,
+   "summary": "Words a founder, accountant or bank officer meets at the Office of the Company Registrar, the Inland Revenue Department and Nepal Rastra Bank. Includes the Nepali names of the constitutional documents of a company and the main taxes.",
+   "details": "Business registration runs through three offices: the **Office of the Company Registrar** (कम्पनी रजिष्ट्रारको कार्यालय, companies), the **Department of Industry** (उद्योग विभाग, industries and foreign investment) and the **Inland Revenue Department** (आन्तरिक राजस्व विभाग, PAN/VAT). Cooperatives and private firms have their own registers.\n\n| Nepali | Romanised | English meaning | Where you meet it |\n|---|---|---|---|\n| कम्पनी दर्ता | company darta | company registration | OCR, now online via CAMIS (camis.ocr.gov.np) |\n| प्रबन्धपत्र | prabandhapatra | memorandum of association | Companies Act 2063 (2006) |\n| नियमावली | niyamawali | articles of association (same word as \"regulations\" of an Act) | Companies Act 2063 |\n| प्राइभेट / पब्लिक लिमिटेड कम्पनी | | private / public limited company | \"प्रा.लि.\" suffix |\n| फर्म दर्ता / साझेदारी | firm darta / sajhedari | sole-proprietorship firm registration / partnership | Private Firm Registration Act 2014 BS; Partnership Act 2020 BS |\n| उद्योग | udyog | industry (a registered industrial enterprise) | Industrial Enterprises Act 2076 (2020); doind.gov.np |\n| व्यापार / व्यवसाय | byapar / byabasaya | trade / business | Department of Commerce |\n| लगानी / वैदेशिक लगानी | lagani / vaideshik lagani | investment / foreign investment | FITTA 2075 (2019); DoI foreign-investment section |\n| स्थायी लेखा नम्बर (स्था.ले.नं.) | sthayi lekha nambar | PAN (Permanent Account Number) | ird.gov.np/pan-search/ |\n| कर / आयकर | kar / aayakar | tax / income tax | Income Tax Act 2058 (2002) |\n| मूल्य अभिवृद्धि कर (मू.अ.कर) | mulya abhivriddhi kar | VAT | VAT Act 2052 (1996); standard rate 13 % |\n| अन्तःशुल्क | antahshulka | excise duty | Excise Act 2058 |\n| भन्सार | bhansar | customs; customs duty | Customs Act 2064 (2007); Department of Customs |\n| कर चुक्ता प्रमाणपत्र | kar chukta pramanpatra | tax clearance certificate | ird.gov.np/tax-clearance/ |\n| लेखापरीक्षण | lekhaparikshan | audit | annual filing to OCR |\n| सहकारी | sahakari | cooperative | Cooperatives Act 2074 (2017); many savings-scam cases |\n| बैंक तथा वित्तीय संस्था | | bank and financial institution (BFI) | BAFIA 2073 (2017), NRB regulated |\n| ऋण / कर्जा | rin / karja | loan / credit | NRB unified directives |\n| धितो | dhito | collateral | bank lending, DRT recovery |\n| धरौटी | dharauti | deposit (security deposit, bid bond); also bail | Public Procurement Act 2063 |\n| बोलपत्र / ठेक्का | bolpatra / thekka | tender / contract (works contract) | Public Procurement Act 2063 |\n| कालो सूची | kalo suchi | blacklist (of contractors, borrowers) | Public Procurement Monitoring Office; Credit Information Bureau |\n| दामासाही | damasahi | insolvency, bankruptcy | Insolvency Act 2063 (2006) |\n| खारेजी / विघटन | khareji / vighatan | deregistration / winding up | Companies Act 2063 chapter on liquidation |\n| सेयर / डिबेञ्चर | share / debenture | | Securities Act 2063; SEBON |\n| सम्पत्ति शुद्धीकरण | sampatti shuddhikaran | money laundering | Asset (Money) Laundering Prevention Act 2064 (2008) |\n| श्रम स्वीकृति | shram swikriti | labour permit (for Nepalis going abroad) | DoFE |\n| सामाजिक सुरक्षा कोष | samajik suraksha kosh | Social Security Fund (SSF) | Social Security Act 2074 |\n\nPractical notes: \"नियमावली\" is ambiguous — articles of association in company law, rules in public law. \"धरौटी\" likewise. The IRD's PAN search and tax-clearance search are the two most useful machine-checkable public endpoints for a legal-tech product; the OCR public data portal (company.ocr.gov.np) lists registered companies.",
+   "keywords": [
+    "glossary",
+    "company registration",
+    "PAN",
+    "VAT",
+    "bhansar",
+    "customs",
+    "kar",
+    "sahakari",
+    "cooperative",
+    "dhito",
+    "rin",
+    "prabandhapatra",
+    "memorandum",
+    "insolvency",
+    "damasahi"
+   ],
+   "sources": [
+    {
+     "title": "Office of the Company Registrar – homepage",
+     "url": "https://ocr.gov.np/"
+    },
+    {
+     "title": "Inland Revenue Department – PAN search",
+     "url": "https://ird.gov.np/pan-search/"
+    },
+    {
+     "title": "Department of Industry – industry registration",
+     "url": "https://doind.gov.np/industry-registration"
+    },
+    {
+     "title": "Nepal Rastra Bank – Acts",
+     "url": "https://www.nrb.org.np/category/acts/?department=lgd"
+    }
+   ],
+   "related": [
+    "companies-act-2006",
+    "income-tax-act-2002",
+    "vat-act-1996",
+    "insolvency-act-2006",
+    "bafia-2017",
+    "company-registration-procedure",
+    "source-ocr",
+    "source-ird",
+    "source-nrb"
+   ]
+  },
+  {
+   "id": "term-constitutional-legislative",
+   "title": "Glossary: constitutional and legislative terms (samvidhan, ain, niyamawali, adhyadesh, rajpatra, dhara, dafa)",
+   "category": "concept",
+   "period": "1948–present",
+   "year": null,
+   "summary": "The words for Nepal's legal instruments and law-making bodies, and the numbering vocabulary (dhara, dafa, upadafa, khanda) you need to read or cite any Nepali law correctly.",
+   "details": "Nepal's drafting convention distinguishes a constitutional **article** (धारा) from a statutory **section** (दफा). Mixing them up is the most common citation error in English-language writing about Nepal.\n\n| Nepali | Romanised | English meaning | Where you meet it |\n|---|---|---|---|\n| संविधान | samvidhan | constitution | नेपालको संविधान (2072 BS / 2015) |\n| धारा / उपधारा / खण्ड | dhara / upadhara / khanda | article / sub-article (clause) / sub-clause of the Constitution | \"धारा १७ को उपधारा (२) को खण्ड (क)\" = Art. 17(2)(a) |\n| अनुसूची | anusuchi | schedule | Schedules 5–9 list federal, provincial, local and concurrent powers |\n| मौलिक हक | maulik hak | fundamental rights | Part 3 of the Constitution |\n| ऐन | ain | Act (of Parliament) | \"कम्पनी ऐन, २०६३\" |\n| दफा / उपदफा | dafa / upadafa | section / sub-section of an Act | \"दफा ४७\" = section 47 |\n| संहिता | samhita | code | मुलुकी देवानी संहिता, मुलुकी अपराध संहिता (2074) |\n| मुलुकी ऐन | Muluki Ain | the \"Country Code\" of 1910 BS (1854) and 2020 BS (1963), replaced by the 2074 Codes | historical references; still cited in older judgments |\n| विधेयक | vidheyak | bill | hr.parliament.gov.np/np/bills |\n| प्रमाणीकरण | pramanikaran | authentication (presidential assent) of a bill | \"प्रमाणीकरण भएका विधेयक\" list |\n| अध्यादेश | adhyadesh | ordinance (issued by the President on Cabinet recommendation when Parliament is not in session, Art. 114) | lapses unless replaced by an Act within 60 days of the next session (verify) |\n| नियम / नियमावली | niyam / niyamawali | rule / rules (regulations made under an Act); also \"articles of association\" of a company | \"श्रम नियमावली, २०७५\" |\n| निर्देशिका | nirdeshika | directive / guideline | issued by ministries, NRB, IRD |\n| कार्यविधि | karyavidhi | procedure (administrative procedural rules) | common at provincial and local level |\n| आदेश / गठन आदेश | adesh / gathan adesh | order / formation order (creating a board or committee under the Development Board Act 2013 BS) | lawcommission.gov.np category \"गठन आदेश\" |\n| परिपत्र | paripatra | circular | NRB circulars (nrb.org.np) |\n| नेपाल राजपत्र | Nepal Rajpatra | Nepal Gazette, the official gazette | notices take effect on gazette publication; rajpatra.dop.gov.np |\n| संसद / संघीय संसद | sansad / sanghiya sansad | Parliament / Federal Parliament | bicameral since 2018 |\n| प्रतिनिधि सभा | Pratinidhi Sabha | House of Representatives (275 members) | hr.parliament.gov.np |\n| राष्ट्रिय सभा | Rastriya Sabha | National Assembly (59 members) | na.parliament.gov.np |\n| प्रदेश सभा | Pradesh Sabha | Provincial Assembly | provincial Acts (प्रदेश ऐन) |\n| स्थानीय तह | sthaniya taha | local level (municipality, rural municipality) | local laws under Schedule 8 |\n| संशोधन / खारेज | sanshodhan / kharej | amendment / repeal | \"खारेज भएका कानून\" list on moljpa.gov.np |\n| प्रस्तावना | prastavana | preamble | Constitution's preamble (secular, federal, republic) |\n| सभामुख / अध्यक्ष | sabhamukh / adhyaksha | Speaker (HoR) / Chairperson (National Assembly) | |\n\nNote on \"sadhan\": the brief asked about a term romanised \"sadhan\"; it most likely refers to साधन (means/resources) or सम्बोधन; it is not a standard legislative term and is left out — verify what was intended. The \"formation order\" category is important for legal-tech products: hundreds of boards and committees exist only by गठन आदेश, which are published in the Gazette rather than passed by Parliament.",
+   "keywords": [
+    "glossary",
+    "samvidhan",
+    "ain",
+    "niyamawali",
+    "adhyadesh",
+    "rajpatra",
+    "dhara",
+    "dafa",
+    "vidheyak",
+    "parliament",
+    "Pratinidhi Sabha",
+    "Rastriya Sabha",
+    "legal instruments"
+   ],
+   "sources": [
+    {
+     "title": "House of Representatives – registered bills",
+     "url": "https://hr.parliament.gov.np/np/bills?type=reg&ref=BILL"
+    },
+    {
+     "title": "Nepal Law Commission – Acts category",
+     "url": "https://lawcommission.gov.np/category/1757"
+    },
+    {
+     "title": "Ministry of Law, Justice and Parliamentary Affairs – prevailing laws",
+     "url": "https://www.moljpa.gov.np/prevailing-laws"
+    },
+    {
+     "title": "Department of Printing – about the Nepal Gazette",
+     "url": "https://www.dop.gov.np/pages/8511068"
+    }
+   ],
+   "related": [
+    "ref-hierarchy-legal-instruments",
+    "ref-citation-style-guide",
+    "constitution-2015",
+    "muluki-ain-1963",
+    "source-federal-parliament",
+    "source-nepal-gazette-rajpatra"
+   ]
+  },
+  {
+   "id": "term-court-procedure-civil",
+   "title": "Glossary: court and civil-procedure terms (adalat, firad, pratiuttar, tarekh, faisala, punaravedan)",
+   "category": "concept",
+   "period": "Traditional–present",
+   "year": null,
+   "summary": "The everyday vocabulary of a Nepali civil case, from filing a plaint to appeal. Most of these words are Sanskrit- or Persian-derived and appear unchanged in the National Civil Procedure Code 2074 (2017), court forms and cause lists.",
+   "details": "Civil litigation in Nepal is conducted in Nepali, and the forms, cause lists (पेसी सूची) and judgments use a fixed vocabulary. Devanagari spellings below are the ones used in the Civil Procedure Code and on supremecourt.gov.np; romanisation is approximate.\n\n| Nepali | Romanised | English meaning | Where you meet it |\n|---|---|---|---|\n| अदालत | adalat | court (generic; Persian-derived) | names of every court: जिल्ला अदालत, उच्च अदालत, सर्वोच्च अदालत |\n| न्यायालय | nyayalaya | court / seat of justice (Sanskrit register) | formal writing, \"न्यायालयको अवहेलना\" (contempt of court) |\n| मुद्दा | mudda | case, suit | \"मुद्दा दर्ता\" (case registration), \"मुद्दा नं.\" (case number) |\n| नालिस / नालेस | nalish | complaint, action (older usage) | \"नालिस गर्नु\" = to sue; Civil Procedure Code uses it for civil claims |\n| फिराद / फिरादपत्र | firad / firad-patra | plaint, the written claim opening a civil suit | first filing by the वादी (plaintiff) |\n| वादी / प्रतिवादी | vadi / prativadi | plaintiff / defendant | case titles, cause lists |\n| प्रतिउत्तर / प्रतिउत्तरपत्र | pratiuttar(-patra) | written statement of defence | filed by the defendant after service of the summons |\n| म्याद | myad | summons; also a time limit | \"म्याद तामेल\" = service of summons; \"म्याद गुज्रनु\" = time limit expires |\n| हदम्याद | hadmyad | limitation period (statute of limitations) | last section of most chapters of the Civil and Penal Codes |\n| तारेख / तारिख | tarekh | the date of appearance a party must attend; \"being on tarekh\" | \"तारेख गुजार्नु\" = miss a hearing date (can lead to case being dismissed) |\n| पेसी / पेशी | peshi | listing of a case for hearing; cause list | daily and weekly पेसी सूची on supremecourt.gov.np |\n| इजलास | ijlas | bench | एकल इजलास (single), संयुक्त इजलास (division), पूर्ण इजलास (full), संवैधानिक इजलास (constitutional) |\n| बहस | bahas | oral argument, pleading by counsel | \"बहस नोट\" = written submission |\n| प्रमाण / साक्षी / बकपत्र | praman / sakshi / bakpatra | evidence / witness / deposition (witness statement recorded by the court) | Evidence Act 2031 (1974) |\n| आदेश / अन्तरिम आदेश | adesh / antarim adesh | order / interim order | writ practice; \"अन्तरिम आदेश\" tab on the Supreme Court site |\n| फैसला | faisala | judgment, final decision | \"फैसला मिति\" (decision date) in NKP citations |\n| निर्णय नं. | nirnaya nambar | decision number assigned to a reported Supreme Court case | core of a NKP citation |\n| नजिर | najir | precedent | \"नजिर कायम\" = precedent established; binding under Art. 128(4) |\n| मिलापत्र | milapatra | compromise / settlement deed recorded by the court | court fee partly refunded on settlement |\n| पुनरावेदन | punaravedan | appeal | \"पुनरावेदन अदालत\" was the pre-2015 name of the High Court |\n| पुनरावलोकन / दोहोर्‍याई हेर्ने | punaravalokan / dohoryai herne | review of a judgment / \"re-hearing\" petition at the Supreme Court | Supreme Court Rules 2074 |\n| रिट | rit | writ petition under Art. 133 (Supreme Court) or Art. 144 (High Court) | बन्दी प्रत्यक्षीकरण (habeas corpus), परमादेश (mandamus), उत्प्रेषण (certiorari), प्रतिषेध (prohibition), अधिकारपृच्छा (quo warranto) |\n| तामेली | tameli | (1) service of process; (2) a case \"filed away\" / closed without decision | \"तामेलीमा राख्ने\" = to shelve a case |\n| अदालती शुल्क / कोर्ट फी | adalati shulka | court fee | Court Fees Act 2017 BS (1960) |\n| अधिकृत वारिसनामा / वारिस | adhikrit warisnama / waris | power of attorney for litigation / the authorised representative | needed when a party does not appear in person |\n\nPractical notes for a product: cause lists and judgments give dates only in Bikram Sambat (see `ref-bikram-sambat-conversion`). The words \"तारेख\" and \"म्याद\" are the two most common sources of confusion for lay users; a chatbot should explain that missing a तारेख can cause a civil case to be dismissed, while म्याद is both the summons document and a deadline. The Nepal Law Commission is preparing an official legal dictionary (कानूनी शब्दकोश, notice of Saun 2082 on lawcommission.gov.np) — check it for authoritative definitions once published.",
+   "keywords": [
+    "glossary",
+    "adalat",
+    "firad",
+    "pratiuttar",
+    "tarekh",
+    "peshi",
+    "faisala",
+    "punaravedan",
+    "rit",
+    "hadmyad",
+    "civil procedure",
+    "Nepali legal terms"
+   ],
+   "sources": [
+    {
+     "title": "Supreme Court of Nepal – homepage (cause lists, orders, judgments tabs)",
+     "url": "https://supremecourt.gov.np/"
+    },
+    {
+     "title": "Nepal Law Commission – कानूनी शब्दकोश (legal dictionary) notice",
+     "url": "https://lawcommission.gov.np/content/13529/law-dictionary/"
+    },
+    {
+     "title": "Nepal Kanoon Patrika – advanced search fields (case type, decision number)",
+     "url": "https://nkp.gov.np/advance_search"
+    }
+   ],
+   "related": [
+    "term-court-procedure-criminal",
+    "term-people-roles",
+    "civil-case-procedure",
+    "national-civil-procedure-code-2017",
+    "ref-limitation-periods",
+    "ref-court-fees",
+    "nepal-kanoon-patrika-citation"
+   ]
+  },
+  {
+   "id": "term-criminal-offences",
+   "title": "Glossary: criminal-offence terms (aparadh, kasur, hatya, chori, thagi, jabarjasti karani, bhrastachar, ghus, lagu aushadh, manav bechbikhan)",
+   "category": "concept",
+   "period": "Traditional–present",
+   "year": null,
+   "summary": "The names of offences as they appear in the National Penal Code 2074 (2017) and the special criminal statutes. Several are old Muluki Ain chapter titles that lawyers still use as shorthand.",
+   "details": "The Penal Code 2074 organises offences into chapters (परिच्छेद) with the word **कसूर (kasur)** for \"offence\"; **अपराध (aparadh)** is the general word for \"crime\" and appears in the Code's own title (मुलुकी अपराध संहिता). Many offences are also prosecuted under stand-alone Acts that pre-date the Code.\n\n| Nepali | Romanised | English meaning | Governing law |\n|---|---|---|---|\n| अपराध / कसूर | aparadh / kasur | crime / offence | Penal Code 2074 |\n| ज्यान सम्बन्धी कसूर | jyan sambandhi kasur | offences against life | Penal Code chapter on homicide |\n| हत्या / कर्तव्य ज्यान | hatya / kartavya jyan | murder / culpable homicide (the Muluki Ain term still used in case titles) | Penal Code s. 177 (verify) |\n| भवितव्य | bhavitavya | accidental death / death by misadventure | homicide chapter |\n| कुटपिट | kutpit | assault and battery | Penal Code hurt chapter |\n| अपहरण / शरीर बन्धक | apaharan / sharir bandhak | kidnapping / hostage-taking | Penal Code |\n| करणी / जबरजस्ती करणी | karani / jabarjasti karani | sexual intercourse / rape | Penal Code s. 219 (verify); limitation period controversial |\n| हाडनाता करणी | hadnata karani | incest | Penal Code |\n| यौन दुर्व्यवहार | yaun durvyavahar | sexual harassment / abuse | Penal Code; Sexual Harassment at Workplace Act 2071 |\n| चोरी | chori | theft | Penal Code |\n| डाँका | danka | robbery / dacoity | Penal Code |\n| ठगी | thagi | cheating, fraud | Penal Code; \"ठगी मुद्दा\" is the standard charge in cooperative and investment scams |\n| किर्ते / जालसाजी | kirte / jalsaji | forgery / fraudulent document-making | Penal Code |\n| गाली बेइज्जती | gali beijjati | defamation | Penal Code; online variants under Electronic Transactions Act s. 47 |\n| आगजनी | agjani | arson | Penal Code |\n| भ्रष्टाचार | bhrastachar | corruption | Prevention of Corruption Act 2059 (2002); CIAA investigates, Special Court tries |\n| घुस / रिसवत | ghus / rishwat | bribe | Prevention of Corruption Act |\n| अख्तियार दुरुपयोग | akhtiyar durupayog | abuse of authority | CIAA's constitutional mandate (Art. 239) |\n| लागू औषध | lagu aushadh | narcotic drugs | Narcotic Drugs (Control) Act 2033 (1976) |\n| मानव बेचबिखन तथा ओसारपसार | manav bechbikhan tatha osarpasar | human trafficking and transportation | Human Trafficking and Transportation (Control) Act 2064 (2007) |\n| सम्पत्ति शुद्धीकरण | sampatti shuddhikaran | money laundering | Money Laundering Prevention Act 2064 |\n| बैंकिङ कसूर | banking kasur | banking offence | Banking Offence and Punishment Act 2064 (amended 2082) |\n| साइबर अपराध | cyber aparadh | cybercrime | Electronic Transactions Act 2063; Cyber Bureau |\n| बोक्सी | boksi | witchcraft accusation (offence) | Witchcraft Accusation Act 2072 |\n| छाउपडी | chhaupadi | menstrual seclusion (criminalised) | Penal Code 2074 |\n| छुवाछूत / जातीय भेदभाव | chhuwachhut / jatiya bhedbhav | untouchability / caste discrimination | Caste-based Discrimination and Untouchability Act 2068 (2011) |\n| सवारी ज्यान | savari jyan | vehicular homicide | Penal Code; Motor Vehicles Act 2049 |\n| सार्वजनिक अपराध | sarvajanik aparadh | public offence (petty public-order offence, tried by the CDO) | Some Public (Crime and Punishment) Act 2027 (1970) |\n| यातना | yatana | torture | Penal Code; Torture Compensation Act 2053 |\n| मतियार | matiyar | accomplice | Penal Code general part |\n\nPractical notes: section numbers above are from memory of the Penal Code and must be verified against lawcommission.gov.np before a product cites them. The old Muluki Ain chapter names (ज्यान सम्बन्धी, चोरीको महल) are still the search terms that return the most NKP precedents, so a search layer should map new Penal Code terms to old chapter names.",
+   "keywords": [
+    "glossary",
+    "kasur",
+    "aparadh",
+    "hatya",
+    "chori",
+    "thagi",
+    "jabarjasti karani",
+    "rape",
+    "bhrastachar",
+    "ghus",
+    "lagu aushadh",
+    "manav bechbikhan",
+    "cybercrime",
+    "Penal Code"
+   ],
+   "sources": [
+    {
+     "title": "Commission for the Investigation of Abuse of Authority – online complaint",
+     "url": "https://ciaa.gov.np/complaint"
+    },
+    {
+     "title": "Nepal Police Cyber Bureau – report cyber crime",
+     "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/"
+    },
+    {
+     "title": "Nepal Bar Association – notice on Banking Offence and Punishment Act (Second Amendment) 2082",
+     "url": "https://nepalbarassociation.org.np/"
+    }
+   ],
+   "related": [
+    "term-court-procedure-criminal",
+    "national-penal-code-2017",
+    "prevention-of-corruption-act-2002",
+    "narcotic-drugs-act-1976",
+    "human-trafficking-act-2007",
+    "electronic-transactions-act-2008",
+    "caste-discrimination-act-2011",
+    "some-public-offences-act-1970"
+   ]
+  },
+  {
+   "id": "term-court-procedure-criminal",
+   "title": "Glossary: criminal-procedure terms (jaheri, abhiyog patra, thunchhek, dharauti, kaid, jarivana)",
+   "category": "concept",
+   "period": "Traditional–present",
+   "year": null,
+   "summary": "Terms used from the police complaint to sentencing under the National Criminal Procedure Code 2074 (2017) and the Criminal Offences (Sentencing and Execution) Act 2074. Includes the bail/detention vocabulary (thunchhek, dharauti, jamanat) that lay users ask about most.",
+   "details": "Criminal cases in Nepal are prosecuted by the state through government attorneys (सरकारी वकिल) under the Office of the Attorney General, and the vocabulary reflects that structure: the complainant files a जाहेरी, the police investigate, the government attorney files the अभियोगपत्र, and the court decides detention (थुनछेक) before trial.\n\n| Nepali | Romanised | English meaning | Where you meet it |\n|---|---|---|---|\n| जाहेरी / जाहेरी दरखास्त | jaheri (darkhast) | first information report (FIR); complaint to the police | Criminal Procedure Code 2074, filed at the police office; \"जाहेरवाला\" = complainant |\n| उजुरी | ujuri | complaint (generic; also to CIAA, NHRC, Department of Foreign Employment) | ujuri.dofe.gov.np, ciaa.gov.np/complaint |\n| अनुसन्धान | anusandhan | investigation | police investigation phase |\n| पक्राउ पुर्जी | pakrau purji | arrest warrant / arrest slip | issued before or at arrest |\n| हिरासत | hirasat | police custody | pre-charge detention; remand extensions by the court |\n| म्याद थप | myad thap | extension of the custody period | court order during investigation |\n| खानतलासी | khantalasi | search (of premises or person) | search warrant = खानतलासी पुर्जी |\n| बयान | bayan | statement (of accused or witness) | recorded by police and again before the court |\n| सनाखत | sanakhat | identification (of a person, document or property) | investigation step |\n| अभियोगपत्र | abhiyog patra | charge sheet filed by the government attorney | ag.gov.np publishes charge sheets of registered cases |\n| अभियुक्त / प्रतिवादी | abhiyukta / prativadi | accused / defendant | case title: \"नेपाल सरकार विरुद्ध …\" |\n| पीडित | pidit | victim | victim's rights under the 2017 Codes and Crime Victim Protection Act 2075 |\n| थुनछेक | thunchhek | the court's order on whether the accused is detained pending trial, or released on bail/surety | the single most searched criminal term; \"थुनछेक आदेश\" |\n| धरौटी | dharauti | bail money deposited with the court (also \"security deposit\" in commercial contexts) | thunchhek order; the same word is used for deposits at banks and tenders |\n| जमानत | jamanat | surety / guarantee (person or property standing as security) | alternative to cash dharauti |\n| तारेखमा छाड्ने | tarekh ma chhadne | release on a date-appearance undertaking (without deposit) | thunchhek outcomes |\n| कसूर | kasur | offence (the Penal Code's term) | \"कसूर गरेको ठहर\" = found guilty |\n| ठहर | thahar | finding / holding of the court | \"सफाइ\" = acquittal |\n| सजाय | sajaya | punishment, sentence | Sentencing Act 2074 |\n| कैद | kaid | imprisonment | \"जन्मकैद\" = life imprisonment (fixed term under the Penal Code; verify current term) |\n| जरिवाना / जरिबाना | jarivana | fine | often ordered \"कैद वा जरिवाना वा दुवै\" |\n| क्षतिपूर्ति | kshatipurti | compensation to the victim | ordered alongside sentence |\n| बन्दी प्रत्यक्षीकरण | bandi pratyakshikaran | habeas corpus | Art. 133 / Art. 144 writ against unlawful detention |\n| मुल्तवी | multabi | stay / adjournment (of a case or of execution) | \"मुद्दा मुल्तवी राख्ने\" |\n| सरकारवादी / व्यक्तिवादी | sarkarvadi / byaktivadi | a case where the state is plaintiff / where a private person is plaintiff | Schedule 1 vs Schedule 2 offences under the Criminal Procedure Code (verify schedule numbers) |\n\nNotes: the romanisation of धरौटी varies (dharauti, dharouti); products should normalise. \"थुनछेक\" is often written \"थुनछेक\" and \"थुन-छेक\". The distinction सरकारवादी/व्यक्तिवादी matters for a chatbot: in a व्यक्तिवादी case the private complainant files directly at the court and can withdraw, while a सरकारवादी case is driven by the police and government attorney.",
+   "keywords": [
+    "glossary",
+    "jaheri",
+    "FIR",
+    "abhiyog patra",
+    "thunchhek",
+    "dharauti",
+    "bail",
+    "kaid",
+    "jarivana",
+    "kasur",
+    "sajaya",
+    "criminal procedure",
+    "habeas corpus"
+   ],
+   "sources": [
+    {
+     "title": "Office of the Attorney General – homepage (अभियोग पत्र, charge sheets of registered cases)",
+     "url": "http://ag.gov.np/"
+    },
+    {
+     "title": "Supreme Court of Nepal – daily cause list",
+     "url": "https://supremecourt.gov.np/lic/sys.php?d=reports&f=daily_public"
+    },
+    {
+     "title": "Nepal Police – complaints and grievances form",
+     "url": "https://www.nepalpolice.gov.np/ujuri-gunaso-form/"
+    }
+   ],
+   "related": [
+    "term-court-procedure-civil",
+    "term-criminal-offences",
+    "criminal-case-procedure",
+    "national-criminal-procedure-code-2017",
+    "sentencing-and-execution-act-2017",
+    "habeas-corpus-in-practice",
+    "office-of-the-attorney-general"
+   ]
+  },
+  {
+   "id": "term-family-succession",
+   "title": "Glossary: family and succession terms (ansha, ansha-banda, bandapatra, aputali, ichhapatra, sambandha vichchhed, nata pramanit)",
+   "category": "concept",
+   "period": "Traditional–present",
+   "year": null,
+   "summary": "Nepal's family law vocabulary is built around the joint family and the right to a partition share (ansha). These terms govern partition, marriage registration, divorce, adoption, guardianship and intestate succession under Part 3 and Part 4 of the National Civil Code 2074 (2017).",
+   "details": "The organising idea is **अंश (ansha)**: each coparcener (अंशियार) of a joint family has a birthright share in family property, enforced by a partition suit. Since the 11th Amendment to the Muluki Ain (2002) and the Civil Code 2074, daughters and sons share equally (see `daughters-inheritance-11th-amendment-2002`).\n\n| Nepali | Romanised | English meaning | Where you meet it |\n|---|---|---|---|\n| अंश | ansha | partition share; a coparcener's right to a portion of family property | the core family-property right |\n| अंशियार | anshiyar | coparcener, person entitled to a share | sons, daughters, spouse, parents in the joint family |\n| अंशबण्डा | anshabanda | partition (of family property) | \"अंशबण्डा मुद्दा\" = partition suit; Civil Code Part 4 partition chapter |\n| बण्डापत्र | bandapatra | partition deed, registered at the Land Revenue Office | records each share after partition |\n| सगोल / मानो छुट्टिएको | sagol / mano chhuttieko | undivided joint family / \"separated hearth\" (de facto separation) | determines who still has a claim |\n| माथवर | mathavar | head of the joint family | manages joint property |\n| अपुताली | aputali | property of a person dying without heirs / intestate succession generally | Civil Code chapter on अपुतालीसम्बन्धी व्यवस्था |\n| इच्छापत्र | ichhapatra | will | recognised by the Civil Code 2074 (new; limited by ansha rights — verify scope) |\n| हकवाला | hakwala | heir, person with a right | succession order |\n| विवाह / विवाह दर्ता | vivaha / vivaha darta | marriage / marriage registration | Marriage Registration Act 2028 (1971); registered at the ward office |\n| सम्बन्ध विच्छेद | sambandha vichchhed | divorce | Civil Code Part 3; filed at the District Court, mediation attempted first |\n| अंशबण्डा सहितको सम्बन्ध विच्छेद | | divorce with partition | a wife's divorce claim may be combined with a partition claim |\n| बहुविवाह | bahuvivaha | polygamy (an offence under the Penal Code) | Penal Code 2074 |\n| बालविवाह | balvivaha | child marriage (offence; legal age 20 for both sexes) | Penal Code 2074 |\n| नाता प्रमाणित | nata pramanit | relationship certificate issued by the ward office | needed for inheritance, pension, visas |\n| नाता कायम | nata kayam | court order establishing a relationship (e.g. paternity) | District Court |\n| धर्मपुत्र / धर्मपुत्री | dharmaputra / dharmaputri | adopted son / daughter | Civil Code adoption chapter |\n| संरक्षक / माथवर | sanrakshak | guardian | Civil Code guardianship chapter |\n| मानाचामल | manachamal | maintenance (literally \"grain and rice\") | spousal/child maintenance claims |\n| दाइजो / पेवा | daijo / pewa | dowry or gifts to a bride / a woman's separate property | Civil Code treats these as the woman's own |\n| घरेलु हिंसा | gharelu hinsa | domestic violence | Domestic Violence (Offence and Punishment) Act 2066 (2009) |\n| नागरिकता | nagarikta | citizenship | Citizenship Act 2063 (2006); descent through mother remains contested |\n| जन्म दर्ता / मृत्यु दर्ता | janma darta / mrityu darta | birth / death registration | ward office; now via Nagarik App in many municipalities |\n\nPractical notes: वडा कार्यालय (ward office) is the front door for registrations (विवाह, जन्म, मृत्यु, नाता प्रमाणित); courts are involved only for divorce, partition, paternity and contested succession. Terms in the \"manchhe?\" slot of the brief could not be identified as a legal term and were omitted. Wills (इच्छापत्र) are new to Nepali law and products should flag that their interaction with compulsory ansha shares is unsettled — verify against the current text of the Civil Code before advising.",
+   "keywords": [
+    "glossary",
+    "ansha",
+    "anshabanda",
+    "bandapatra",
+    "aputali",
+    "ichhapatra",
+    "will",
+    "divorce",
+    "sambandha vichchhed",
+    "nata pramanit",
+    "marriage registration",
+    "adoption",
+    "family law"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Law Commission – Acts (मौजुदा कानून)",
+     "url": "https://lawcommission.gov.np/category/1806"
+    },
+    {
+     "title": "Supreme Court of Nepal – district court pages (e.g. Kathmandu District Court)",
+     "url": "https://supremecourt.gov.np/court/kathmandudc"
+    }
+   ],
+   "related": [
+    "term-property-land",
+    "partition-ansha-banda",
+    "marriage-and-divorce-procedure",
+    "marriage-registration-act-1971",
+    "domestic-violence-act-2009",
+    "citizenship-act-2006",
+    "daughters-inheritance-11th-amendment-2002",
+    "national-civil-code-2017"
+   ]
+  },
+  {
+   "id": "term-people-roles",
+   "title": "Glossary: people and roles in the justice system (adhivakta, nyayadhish, mahanyayadhivakta, sarkari wakil, registrar, tahasildar, peshkar, amin)",
+   "category": "concept",
+   "period": "1951–present",
+   "year": null,
+   "summary": "Who is who in a Nepali court or law office: the classes of legal practitioner under the Nepal Bar Council Act 2050, the judicial ranks, the prosecutors, and the court staff whose names appear on every case file.",
+   "details": "**Legal practitioners (कानून व्यवसायी)** are licensed by the Nepal Bar Council and belong to the Nepal Bar Association. **Judges (न्यायाधीश)** are appointed on recommendation of the Judicial Council (न्याय परिषद्). **Prosecutors** belong to the Office of the Attorney General.\n\n| Nepali | Romanised | English meaning | Notes |\n|---|---|---|---|\n| कानून व्यवसायी | kanun byabasayi | legal practitioner (umbrella term) | Nepal Bar Council Act 2050 (1993) |\n| वरिष्ठ अधिवक्ता | varishtha adhivakta | Senior Advocate | title conferred by the Supreme Court; abbreviated \"व.अ.\" |\n| अधिवक्ता | adhivakta | Advocate (licensed after the Bar Council exam) | the standard title; \"अ.\" in citations |\n| अभिवक्ता / अग्रवक्ता | abhivakta / agravakta | Pleader / Agent — legacy lower classes of practitioner who may appear in limited courts | few remain; verify current status |\n| वैतनिक वकिल | vaitanik wakil | stipendiary (legal-aid) lawyer attached to a court | Legal Aid Act 2054 (1997) |\n| नोटरी पब्लिक | notary public | notary public | Notary Public Act 2063 (2006); licensed by the Nepal Notary Public Council |\n| न्यायाधीश | nyayadhish | judge | district, high and supreme courts |\n| प्रधान न्यायाधीश | pradhan nyayadhish | Chief Justice of Nepal | Art. 129 |\n| मुख्य न्यायाधीश | mukhya nyayadhish | Chief Judge of a High Court | Art. 139 |\n| न्याय परिषद् | nyaya parishad | Judicial Council (appoints, transfers, disciplines judges) | Art. 153 |\n| महान्यायाधिवक्ता | mahanyayadhivakta | Attorney General | Art. 157; chief legal adviser and prosecutor |\n| नायब महान्यायाधिवक्ता | nayab mahanyayadhivakta | Deputy Attorney General | |\n| सरकारी वकिल | sarkari wakil | government attorney (public prosecutor) | district and high-court government attorney offices |\n| मुख्य न्यायाधिवक्ता | mukhya nyayadhivakta | Chief Attorney of a province | Art. 160 |\n| मुख्य रजिष्ट्रार / रजिष्ट्रार | mukhya registrar / registrar | Chief Registrar (head of Supreme Court administration) / Registrar | supremecourt.gov.np/web/chief_registrar |\n| श्रेस्तेदार | shrestedar | registrar of a district court | signs summonses, receives filings |\n| तहसिलदार | tahasildar | execution officer / head of the तहसिल (recovery) section that executes judgments and collects fines | District Court; also a revenue-office post |\n| पेशकार | peshkar | bench clerk who manages the files before a bench | name appears on cause list |\n| डिठ्ठा | dittha | court clerk / process server | lower court staff |\n| अमिन | amin | surveyor who measures land for the court or Survey Office | boundary disputes, partition |\n| इजलास | ijlas | bench (the judges sitting) | see civil-procedure glossary |\n| प्रमुख जिल्ला अधिकारी (सि.डि.ओ.) | pramukh jilla adhikari | Chief District Officer, who also exercises quasi-judicial powers (public offences, arms, some fines) | Local Administration Act 2028 |\n| न्यायिक समिति | nyayik samiti | judicial committee of a municipality, chaired by the deputy mayor, for small local disputes | Local Government Operation Act 2074 ss. 46–47 (verify) |\n| मेलमिलापकर्ता | melmilapkarta | mediator | Mediation Act 2068 (2011) |\n| मध्यस्थ | madhyastha | arbitrator | Arbitration Act 2055 (1999) |\n| प्रहरी / अनुसन्धान अधिकृत | prahari / anusandhan adhikrit | police / investigating officer | Criminal Procedure Code |\n| वारिस | waris | authorised representative of a litigant (non-lawyer) | by अधिकृत वारिसनामा |\n\nPractical notes: \"वकिल\" (wakil) is the colloquial word for lawyer but is not a licence class; the formal word is अधिवक्ता. Nepal Bar Council keeps a public register of practitioners and law firms (nepalbarcouncil.org.np, \"कानून व्यवसायीको अभिलेख सूची\"), which a product could use to verify a lawyer's licence number.",
+   "keywords": [
+    "glossary",
+    "adhivakta",
+    "advocate",
+    "senior advocate",
+    "nyayadhish",
+    "judge",
+    "Attorney General",
+    "sarkari wakil",
+    "prosecutor",
+    "registrar",
+    "tahasildar",
+    "peshkar",
+    "amin",
+    "notary",
+    "CDO",
+    "judicial committee"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Bar Council – homepage (register of legal practitioners, exam notices)",
+     "url": "https://nepalbarcouncil.org.np/"
+    },
+    {
+     "title": "Supreme Court of Nepal – Chief Registrar",
+     "url": "https://supremecourt.gov.np/web/chief_registrar"
+    },
+    {
+     "title": "Office of the Attorney General – district, high and special offices",
+     "url": "http://ag.gov.np/offices/district"
+    }
+   ],
+   "related": [
+    "nepal-bar-council",
+    "nepal-bar-association",
+    "judicial-council",
+    "office-of-the-attorney-general",
+    "becoming-a-lawyer-in-nepal",
+    "senior-advocate-designation",
+    "notary-public",
+    "judicial-committees-local-level",
+    "legal-aid-system"
+   ]
+  },
+  {
+   "id": "term-property-land",
+   "title": "Glossary: property and land terms (lalpurja, malpot, napi, kitta, guthi, raikar, tamsuk, bandhak, rajinama)",
+   "category": "concept",
+   "period": "Traditional–present",
+   "year": null,
+   "summary": "Land is the asset most Nepali legal disputes are about, and its vocabulary comes from the pre-1951 revenue system (raikar, birta, guthi) as much as from the Civil Code 2074. This entry maps the words on a land certificate and in a land office to English.",
+   "details": "Land administration is split between the **Survey Office** (नापी कार्यालय) which maps parcels, and the **Land Revenue Office** (मालपोत कार्यालय) which registers ownership and transfers. Both sit under the Department of Land Management and Archive (dolma.gov.np). Devanagari below follows the forms used in those offices.\n\n| Nepali | Romanised | English meaning | Where you meet it |\n|---|---|---|---|\n| जग्गा / घर / घरजग्गा | jagga / ghar / gharjagga | land / house / real estate | all deeds |\n| लालपुर्जा (जग्गाधनी प्रमाणपुर्जा) | lalpurja | land-ownership certificate (the \"red certificate\") | proof of title; required for sale, mortgage |\n| मालपोत | malpot | land revenue (tax); by extension the Land Revenue Office | मालपोत ऐन २०३४ (Land Revenue Act 1977) |\n| नापी | napi | cadastral survey; the Survey Office | जग्गा (नाप जाँच) ऐन २०१९ |\n| कित्ता / कित्ता नं. | kitta | parcel / parcel number | every lalpurja lists kitta numbers |\n| नक्सा / ट्रेस | naksa / trace | cadastral map / certified map extract | obtained from the Survey Office |\n| रोपनी–आना–पैसा–दाम | ropani-ana-paisa-dam | hill-region area units (1 ropani ≈ 508.7 m²; 16 ana = 1 ropani) | Kathmandu valley deeds |\n| बिघा–कट्ठा–धुर | bigha-kattha-dhur | Tarai area units (1 bigha ≈ 6,772 m²; 20 kattha = 1 bigha; 20 dhur = 1 kattha) | Tarai deeds |\n| रैकर | raikar | state-taxed private land (the default modern tenure) | tenure column on lalpurja |\n| बिर्ता | birta | land granted tax-free by the state (abolished 1959) | historical title chains |\n| गुठी | guthi | religious/charitable trust land; also the trust itself | Guthi Corporation Act 2033 (1976); \"गुठी जग्गा\" has transfer restrictions |\n| मोही | mohi | registered tenant-cultivator with statutory rights | Lands Act 2021 (1964); \"मोहियानी हक\" |\n| हदबन्दी | hadbandi | land ceiling | Lands Act 2021 |\n| राजीनामा | rajinama | deed of sale (registered transfer for value) | the standard conveyance |\n| बकसपत्र | bakaspatra | deed of gift; \"हालैदेखिको बकसपत्र\" = gift effective immediately, \"शेषपछिको बकसपत्र\" = gift effective on death | Civil Code chapters on gift |\n| दाखिल खारेज | dakhil kharej | mutation: updating the land record into the new owner's name | after inheritance, court decree |\n| रोक्का / फुकुवा | rokka / phukuwa | freeze on a parcel (by court, bank, CIAA) / release of the freeze | checked before any transfer |\n| तमसुक | tamsuk | written loan bond / promissory deed | private lending; \"कपाली तमसुक\" = unsecured bond |\n| बन्धक / दृष्टिबन्धक / भोगबन्धक | bandhak / dristibandhak / bhogbandhak | mortgage / mortgage without possession / usufructuary mortgage (lender takes possession and fruits) | Civil Code mortgage chapter |\n| धितो | dhito | collateral, security | bank lending; \"धितो बन्धक\" |\n| भोग / भोगचलन | bhog / bhogchalan | possession and enjoyment | adverse-possession and boundary disputes |\n| साँध–सिमाना | sandh-simana | boundary | boundary disputes = \"साँध सिमाना मुद्दा\" |\n| बाटो | bato | road / right of way | easement disputes |\n| घर बहाल | ghar bahal | house rent / tenancy | Civil Code lease chapter; local rent tax |\n| भूमिहीन / सुकुम्बासी | bhumihin / sukumbasi | landless / landless squatter | Land Problem Resolution Commission |\n\nPractical notes: the number on a लालपुर्जा is the कित्ता number, not a title number; parcels are routinely subdivided (कित्ताकाट) and renumbered. Unit conversions between ropani and bigha systems are a frequent calculator request. The Civil Code 2074 replaced the old Muluki Ain chapters on land (जग्गा मिच्नेको, घर बनाउनेको) with Part 4 on property; older judgments still cite the Muluki Ain chapter names.",
+   "keywords": [
+    "glossary",
+    "lalpurja",
+    "malpot",
+    "napi",
+    "kitta",
+    "guthi",
+    "raikar",
+    "birta",
+    "tamsuk",
+    "bandhak",
+    "rajinama",
+    "bakaspatra",
+    "dakhil kharej",
+    "rokka",
+    "ropani",
+    "bigha",
+    "land law"
+   ],
+   "sources": [
+    {
+     "title": "Department of Land Management and Archive – homepage",
+     "url": "https://dolma.gov.np/"
+    },
+    {
+     "title": "Department of Land Management and Archive – public access portal",
+     "url": "https://public.dolma.gov.np"
+    },
+    {
+     "title": "Department of Land Management and Archive – Land Administration Directory (PDF listing)",
+     "url": "https://dolma.gov.np/content/2/land-administration-directory/"
+    }
+   ],
+   "related": [
+    "term-family-succession",
+    "land-act-1964",
+    "land-revenue-act-1978",
+    "guthi-corporation-act-1976",
+    "property-registration-procedure",
+    "source-dolma-land-records",
+    "national-civil-code-2017"
+   ]
+  },
+  {
+   "id": "ref-hierarchy-legal-instruments",
+   "title": "Hierarchy of Nepali legal instruments with examples",
+   "category": "concept",
+   "period": "2015–present",
+   "year": null,
+   "summary": "From the Constitution down to municipal procedures: what each instrument is called in Nepali, who makes it, where it is published, and an example. Includes the three tiers of federal, provincial and local law and the place of treaties and precedent.",
+   "details": "| Rank | Instrument (Nepali) | Made by | Published | Example |\n|---|---|---|---|---|\n| 1 | **Constitution** (संविधान) — Art. 1: fundamental law; inconsistent laws void | Constituent Assembly (2072 BS); amended by Parliament under Art. 274 | Gazette | नेपालको संविधान (2015); 1st Amendment 2072 (2016), 2nd 2076 (2020) |\n| 2 | **Treaties** (सन्धि) ratified under Art. 279 — by s. 9 of the Nepal Treaty Act 2047, a ratified treaty prevails over inconsistent Nepal law \"to the extent of the inconsistency\" | Parliament (ratification) | Gazette; Law Commission treaty category | ICCPR, CEDAW, BIPPA with India |\n| 3 | **Federal Acts** (संघीय ऐन) incl. Codes (संहिता) | Federal Parliament, assent by President | Gazette; lawcommission.gov.np | कम्पनी ऐन २०६३; मुलुकी देवानी संहिता २०७४ |\n| 3a | **Ordinances** (अध्यादेश) — Art. 114; same force as an Act but temporary | President on Cabinet recommendation when Parliament is not in session | Gazette (extraordinary) | land- and forest-law amendment ordinances 2083 |\n| 4 | **Provincial Acts** (प्रदेश ऐन) — Schedule 6 exclusive and Schedule 7 concurrent matters; void to the extent of inconsistency with federal law on concurrent matters (Art. 57) | Provincial Assembly | Provincial Gazette | Province police Acts, provincial civil-service Acts |\n| 5 | **Local laws** (स्थानीय कानून) — Schedule 8 exclusive and Schedule 9 concurrent; municipal \"ऐन\" passed by the municipal assembly | Municipal/rural-municipal assembly | Local Gazette | Local tax Acts, judicial-committee procedures |\n| 6 | **Rules/Regulations** (नियम/नियमावली) — delegated legislation under a parent Act | Government of Nepal (Cabinet) or the authorised body | Gazette | श्रम नियमावली २०७५; Supreme Court Rules 2074 (made by the Court) |\n| 7 | **Orders** (आदेश), incl. **formation orders** (गठन आदेश) under the Development Board Act 2013 BS, and **notified orders** (सूचित आदेश) | Government | Gazette | Formation order of a development board or committee |\n| 8 | **Directives / Guidelines** (निर्देशिका), **Procedures** (कार्यविधि), **Standards** (मापदण्ड) | Ministries, departments, regulators | Agency websites, sometimes Gazette | NRB Unified Directives; IRD tax directives |\n| 9 | **Circulars** (परिपत्र) and **notices** (सूचना) | Agencies | Agency websites, Gazette for statutory notices | NRB circulars; commencement notices |\n| — | **Precedent** (नजिर) — Art. 128(4): Supreme Court interpretations bind all | Supreme Court | NKP | Binding on lower courts and government |\n| — | **Customary law / usage** (प्रचलन) | — | — | Recognised where statute refers to custom (e.g. guthi, indigenous practices) |\n\n**Reading rules.**\n- Later law prevails over earlier; special law over general; the Codes 2074 say they prevail over earlier inconsistent provisions except where a special Act applies (verify the saving clauses in s. 2 of each Code).\n- Delegated legislation cannot exceed its parent Act; the Supreme Court has quashed directives for lack of statutory basis.\n- Provincial and local laws must be read against the concurrent lists and Art. 57–58 residual power rules.\n- \"In force\" dates: an Act commences on authentication unless it names a date or allows commencement by notice; always check the commencement section and the Gazette.\n\n**Product idea.** Tag every document in a knowledge base with its instrument rank, maker, parent Act (for rules) and commencement date so answers can say which instrument controls when two conflict.",
+   "keywords": [
+    "hierarchy of laws",
+    "legal instruments",
+    "constitution",
+    "act",
+    "ordinance",
+    "rules",
+    "directive",
+    "circular",
+    "formation order",
+    "provincial law",
+    "local law",
+    "treaty",
+    "precedent"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Law Commission – categories (Constitution, Acts, Ordinances, Rules, Formation Orders)",
+     "url": "https://lawcommission.gov.np/"
+    },
+    {
+     "title": "House of Representatives – status of ordinances",
+     "url": "https://hr.parliament.gov.np/np/bills?type=state&ref=ORDINANCE"
+    },
+    {
+     "title": "Nepal Rastra Bank – rules and bylaws",
+     "url": "https://www.nrb.org.np/category/rules-by-laws/?department=lgd"
+    }
+   ],
+   "related": [
+    "term-constitutional-legislative",
+    "constitution-2015",
+    "constitution-2015-federal-structure",
+    "nepal-treaty-act-1990",
+    "binding-precedent-article-128",
+    "local-government-operation-act-2017",
+    "source-nepal-gazette-rajpatra"
    ]
   },
   {
@@ -8534,6 +9460,48 @@
     "nepal-law-commission-concept",
     "citizenship-act-2006",
     "social-media-bill-2025-act"
+   ]
+  },
+  {
+   "id": "ref-citation-style-guide",
+   "title": "How to cite Nepali law: Acts with BS years, Codes, Constitution articles, NKP cases and unreported judgments",
+   "category": "concept",
+   "period": "1959–present",
+   "year": null,
+   "summary": "There is no official citation manual; practice follows the Supreme Court and NKP conventions. This guide gives the Nepali and English forms for statutes, constitutional provisions, reported cases (ne.ka.pa.), unreported judgments and regulations, with examples and the common mistakes to avoid.",
+   "details": "**1. Acts and Codes.** Cite the short title with its BS year, and add the AD year in brackets in English text. Nepali: `कम्पनी ऐन, २०६३ को दफा ३२`. English: *Companies Act, 2063 (2006), s. 32*. Sections are दफा (s.), sub-sections उपदफा in round brackets, clauses खण्ड in (क)(ख)… → romanise as (a)(b). Codes: `मुलुकी देवानी संहिता, २०७४` → *National Civil Code, 2074 (2017)*; `मुलुकी अपराध संहिता, २०७४` → *National Penal Code, 2074 (2017)*; procedure codes `मुलुकी देवानी कार्यविधि संहिता` / `मुलुकी फौजदारी कार्यविधि संहिता`. Use the official English short titles (\"National Civil Code\"), not \"Muluki Civil Code\", in formal writing, but index both. Amendments: `… (पहिलो संशोधन) ऐन, २०७५`. Old Country Code: *Muluki Ain, 2020 (1963), Chapter on Partition (अंशबण्डाको महल), No. 1*.\n\n**2. Constitution.** `नेपालको संविधान, धारा १७(२)(क)` → *Constitution of Nepal (2015), Art. 17(2)(a)*. Articles are धारा, never दफा. Schedules: अनुसूची ५ → Schedule 5. Earlier constitutions by year: *Constitution of the Kingdom of Nepal, 2047 (1990)*; *Interim Constitution, 2063 (2007)*.\n\n**3. Rules, directives, orders.** `श्रम नियमावली, २०७५, नियम १२` → *Labour Rules, 2075 (2018), r. 12*. Directives: *NRB Unified Directives, 2082 (2025), Directive 2, para. 5*. Formation orders: *… Development Board (Formation) Order, 2076*.\n\n**4. Reported Supreme Court cases (NKP).** The standard form: `ने.का.प. <year BS>, अङ्क <issue>, नि.नं. <decision no.>, पृ. <page>` — e.g. `ने.का.प. २०६४, अङ्क ३, नि.नं. ७८२७` (format illustrative; check the exact decision). English: *NKP 2064, Vol./Issue 3, Decision No. 7827, p. …*. Add the case name as *Petitioner v. Respondent*: `मीरा ढुङ्गाना विरुद्ध नेपाल सरकार`. \"नि.नं.\" (निर्णय नम्बर) is the unique key; the online record is nkp.gov.np/full_detail/<internal id>, which is not the citation. Constitutional Bench decisions appear in the separate संवैधानिक इजलास series (`सं.इ. ने.का.प.`).\n\n**5. Unreported judgments and orders.** Cite court, case type and registration number, parties and decision date: *Supreme Court, Writ No. 079-WO-0123, X v. Office of the Prime Minister, decided 2080-02-15 BS (29 May 2023)*. Registration numbers encode year (079), case type (WO = writ; CR = criminal appeal; CI = civil appeal; verify codes) and serial. Link to the PDF on supremecourt.gov.np/cp/ where available. District/High Court: *Kathmandu District Court, Case No. 078-CR-1234*.\n\n**6. Gazette.** `नेपाल राजपत्र, खण्ड ७३, संख्या २५, मिति २०८०/०५/१०, भाग २` → *Nepal Gazette, Vol. 73, No. 25, 2080-05-10 BS, Part 2*.\n\n**7. Dates.** Give BS first, then AD in brackets on first mention: *2074-06-01 BS (17 September 2017)*. Use Devanagari digits in Nepali text and Arabic digits in English.\n\n**Common mistakes.** Writing \"Court Fees Act 2017\" without \"BS\" (it is 1960 AD); using \"Article\" for an Act's section; dropping the BS year (\"Companies Act 2006\" is ambiguous between the 2063 Act and 2053 Act); citing nkp.gov.np internal IDs; translating case names inconsistently (keep the Nepali name, add an English gloss).\n\n**Product note.** Implement a citation parser for these six patterns; normalise \"ने.का.प./नेकाप/NKP\", \"नि.नं./DN\", and BS/AD years so that retrieval works regardless of the user's form.",
+   "keywords": [
+    "citation",
+    "how to cite",
+    "NKP citation",
+    "nirnaya number",
+    "Bikram Sambat year",
+    "Constitution article",
+    "section",
+    "dafa",
+    "dhara",
+    "style guide"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Kanoon Patrika – about (series history) and search fields",
+     "url": "https://nkp.gov.np/about_us"
+    },
+    {
+     "title": "Supreme Court of Nepal – full text of judgments (registration-number lookup)",
+     "url": "https://supremecourt.gov.np/cp/"
+    },
+    {
+     "title": "Nepal Law Commission – Acts by alphabetical index",
+     "url": "https://lawcommission.gov.np/pages/alphabetical-index-of-acts/"
+    }
+   ],
+   "related": [
+    "nepal-kanoon-patrika-citation",
+    "source-nkp",
+    "ref-bikram-sambat-conversion",
+    "term-constitutional-legislative",
+    "ref-hierarchy-legal-instruments"
    ]
   },
   {
@@ -8724,6 +9692,100 @@
     "data-protection-law-gap",
     "pending-bills-2026",
     "ai-legal-services-opportunity-map"
+   ]
+  },
+  {
+   "id": "source-ird",
+   "title": "Inland Revenue Department: tax laws, PAN search, tax clearance and the taxpayer portal (ird.gov.np)",
+   "category": "legaltech",
+   "period": "2000s–present",
+   "year": null,
+   "summary": "The IRD publishes the Income Tax, VAT and Excise Acts and all tax directives, and offers two public lookups (PAN search, tax-clearance search) plus the taxpayer portal for e-filing. It is the most structured government data source in Nepal's legal space.",
+   "details": "**What it holds.** `ird.gov.np` (आन्तरिक राजस्व विभाग, Ministry of Finance) is Nepali-first with an English toggle. Under कर कानून: Acts (`/category/acts/` — Income Tax Act 2058, VAT Act 2052, Excise Act 2058, Liquor Act, Revenue Tribunal Act and the annual Finance Act/आर्थिक ऐन), rules (`/category/rules-and-regulation/`), directives (`/category/directives/` — VAT, income tax, excise, digital service tax, capital gains on land and buildings, transfer pricing, casino windfall gains, money laundering), procedures, forms, tax rates and incentives (`/category/taxrateincentives/`) and tax treaties (`/category/treatyandagreement/`). Publications include annual reports, tax bulletins and RTI disclosures. Public lookups: **PAN search** (`/pan-search/`, \"स्था.ले.नं. खोजी\") and **tax-clearance search** (`/tax-clearance/`). Transactional systems: taxpayer portal (`https://taxpayerportalb.ird.gov.np/`, older version at `https://taxpayerportal.ird.gov.np/taxpayer/app.html`), electronic invoicing guidance (`/category/electronic-invoice/`), and the taxpayer incentive programme (`https://prize.ird.gov.np/`). An old site is kept at `https://old.ird.gov.np`.\n\n**How to search.** PAN search by number or name returns the registered taxpayer's name, office and registration status; tax clearance search verifies a certificate. Laws are listed by category and year; directives are long PDFs with worked examples.\n\n**Limits.** The taxpayer portal is a legacy app with Nepali-only screens in places; PAN search is rate-limited and has no API; directives are updated yearly after the Finance Act and old versions disappear; the English translations of tax Acts lag amendments by a year or more; the Finance Act (आर्थिक ऐन) each Saun changes rates and must be read before quoting any figure.\n\n**Ideas for a legal-tech product.**\n- Counterparty verification by PAN in contract-drafting flows.\n- A \"what changed this year\" diff of the Finance Act against the Income Tax and VAT Acts.\n- Directive-aware Q&A (e.g. capital-gains tax on land sales) with the directive's worked examples as citations.\n- Deadline reminders for Ashwin-end income-tax filing and monthly/quarterly VAT returns.",
+   "keywords": [
+    "Inland Revenue Department",
+    "IRD",
+    "ird.gov.np",
+    "PAN search",
+    "tax clearance",
+    "VAT",
+    "income tax",
+    "taxpayer portal",
+    "directives"
+   ],
+   "sources": [
+    {
+     "title": "Inland Revenue Department – homepage",
+     "url": "https://ird.gov.np/"
+    },
+    {
+     "title": "IRD – PAN search",
+     "url": "https://ird.gov.np/pan-search/"
+    },
+    {
+     "title": "IRD – tax clearance search",
+     "url": "https://ird.gov.np/tax-clearance/"
+    },
+    {
+     "title": "IRD – Acts",
+     "url": "https://ird.gov.np/category/acts/"
+    },
+    {
+     "title": "IRD – taxpayer portal",
+     "url": "https://taxpayerportalb.ird.gov.np/"
+    }
+   ],
+   "related": [
+    "income-tax-act-2002",
+    "vat-act-1996",
+    "term-business-tax",
+    "source-ocr",
+    "revenue-tribunal"
+   ]
+  },
+  {
+   "id": "source-icj",
+   "title": "International Commission of Jurists: Nepal coverage (icj.org)",
+   "category": "institution",
+   "period": "2005–present",
+   "year": null,
+   "summary": "The ICJ is the most consistent international legal monitor of Nepal, publishing statements, briefings and reports on transitional justice, judicial independence, Supreme Court appointments, criminal-law reform, and access to justice for women and persons with disabilities.",
+   "details": "**What it holds.** The ICJ (Geneva) maintains a Nepal programme and publishes on its main site; the search `https://www.icj.org/?s=nepal` returns the Nepal stream (a dedicated regional page `/region/asia-pacific/nepal/` returned 404 at check time). Recent items (2025–2026) include: \"Twenty Years After the Comprehensive Peace Agreement, Victims and Survivors still Await Justice\" (20 Nov 2026); \"Government actions threaten judicial independence — Don't Interfere With Supreme Court Appointments, Composition\" (24 Jul 2026); HRC62 statement on accountability and civic space; \"Eliminate gender and disability-based stereotypes to ensure access to justice\"; \"Balen Government Should Bring Human Rights Reforms\"; \"Publish Reports on Violent Crackdowns on Protests\"; \"Protesters Demand Integrity, Rights, Rule of Law\" (on the 2025 Gen-Z protests); a resource on integrating economic, social and cultural rights into transitional justice; \"A Brief Review of Nepal's Transitional Justice (TJ) Law\" and \"New Transitional Justice Law a Flawed Step Forward\" (on the 2024 TRC amendment); CEDAW follow-up on conflict-related sexual violence; and reports of workshops on a human-rights-based approach to criminal law and on forensic investigation frameworks. Older ICJ work covers the 2007 enforced-disappearance jurisprudence, the Kumar Lama universal-jurisdiction prosecution and torture law.\n\n**How to search.** Site search by \"Nepal\"; filter by type (news, resource/publication, event); resources are PDF reports in English, sometimes with Nepali translations.\n\n**Limits.** Advocacy perspective (the ICJ takes positions); no Nepali-language interface; the site reorganised and old links break; statements summarise rather than reproduce Nepali legal texts; coverage concentrates on human-rights and justice-sector issues rather than commercial law.\n\n**Ideas for a legal-tech product.**\n- \"International view\" panel on topics such as TRC amendments, judicial appointments and protest policing, with dated ICJ positions.\n- Timeline of transitional-justice developments built from ICJ, OHCHR and NHRC outputs.\n- Training material references for human-rights-based criminal law.",
+   "keywords": [
+    "International Commission of Jurists",
+    "ICJ",
+    "icj.org",
+    "Nepal",
+    "transitional justice",
+    "judicial independence",
+    "human rights",
+    "Supreme Court appointments"
+   ],
+   "sources": [
+    {
+     "title": "ICJ – search results for Nepal",
+     "url": "https://www.icj.org/?s=nepal"
+    },
+    {
+     "title": "ICJ – Nepal: Government actions threaten judicial independence (24 Jul 2026)",
+     "url": "https://www.icj.org/nepal-government-actions-threaten-judicial-independence/"
+    },
+    {
+     "title": "ICJ – A Brief Review of Nepal's Transitional Justice (TJ) Law",
+     "url": "https://www.icj.org/resource/a-brief-review-of-nepals-transitional-justice-tj-law/"
+    },
+    {
+     "title": "ICJ – Nepal: Twenty Years After the Comprehensive Peace Agreement (20 Nov 2026)",
+     "url": "https://www.icj.org/nepal-twenty-years-after-the-comprehensive-peace-agreement-victims-and-survivors-still-await-justice/"
+    }
+   ],
+   "related": [
+    "transitional-justice-process",
+    "trc-amendment-2024",
+    "chief-justice-appointment-dispute-2026",
+    "gen-z-protests-2025",
+    "source-ohchr-nepal",
+    "source-nhrc"
    ]
   },
   {
@@ -8958,6 +10020,49 @@
    ]
   },
   {
+   "id": "source-moljpa",
+   "title": "Ministry of Law, Justice and Parliamentary Affairs: prevailing and repealed laws, draft bills for comment (moljpa.gov.np)",
+   "category": "institution",
+   "period": "1950s–present",
+   "year": null,
+   "summary": "The ministry that drafts government bills and vets all legislation. Its site lists prevailing laws by instrument type, keeps a repealed-laws list, publishes draft bills for public comment under the Legislative Drafting Act 2081, and runs a law-feedback portal.",
+   "details": "**What it holds.** `www.moljpa.gov.np` (कानून, न्याय तथा संसदीय मामिला मन्त्रालय, Singha Durbar) is Nepali with an English interface toggle (content stays Nepali). Core pages:\n\n| Page | URL |\n|---|---|\n| Prevailing laws (मौजुदा कानून), filterable by categoryId | `/prevailing-laws` — 14 Constitution, 1 Act, 3 Rules, 2 Ordinance, 5 Directive, 7 Procedure, 4 Records |\n| Repealed laws (खारेज भएका कानून) | `/prevailing-laws/dismissed` |\n| Notices (includes draft bills for comment) | `/notice` |\n| Publications | `/publication` |\n| Mutual legal assistance | `/mla` |\n| Law-feedback portal for draft bills | `lawfeedback.moljpa.gov.np` |\n\nRecent notices include a draft Infrastructure Tribunal bill published for public comment with its impact assessment and a feedback template, Human Rights Award notices, and Gazette republications. The site offers low-bandwidth mode and accessibility controls. Note: the bare domain `moljpa.gov.np` serves a certificate valid only for `www.moljpa.gov.np`, so always use the www form.\n\n**How to search.** Filter by instrument type; each law is a PDF. The repealed list is the only official place to confirm an Act is no longer in force. Draft bills appear under notices with a comment deadline.\n\n**Limits.** The prevailing-laws database overlaps with the Law Commission's archive but is smaller and sometimes less current; no full-text search inside PDFs; English translations are not hosted (older `/en/wp-content/uploads/...` links for the Civil and Penal Code translations now return 404); no RSS; the comment window on draft bills is short (often 15 days).\n\n**Ideas for a legal-tech product.**\n- \"Is this law still in force?\" check against `/prevailing-laws/dismissed`.\n- Draft-bill alert and comment-drafting assistant for firms and NGOs, feeding the feedback portal.\n- Cross-walk between MoLJPA and Law Commission content IDs so that users get one canonical record per Act.\n- MLA page as a reference for cross-border evidence requests.",
+   "keywords": [
+    "Ministry of Law",
+    "MoLJPA",
+    "moljpa.gov.np",
+    "prevailing laws",
+    "repealed laws",
+    "draft bills",
+    "legislative drafting",
+    "law feedback portal"
+   ],
+   "sources": [
+    {
+     "title": "Ministry of Law, Justice and Parliamentary Affairs – homepage",
+     "url": "https://www.moljpa.gov.np/"
+    },
+    {
+     "title": "MoLJPA – prevailing laws",
+     "url": "https://www.moljpa.gov.np/prevailing-laws"
+    },
+    {
+     "title": "MoLJPA – repealed laws",
+     "url": "https://www.moljpa.gov.np/prevailing-laws/dismissed"
+    },
+    {
+     "title": "MoLJPA – notices (draft bills for comment)",
+     "url": "https://www.moljpa.gov.np/notice"
+    }
+   ],
+   "related": [
+    "ministry-of-law-justice",
+    "source-nepal-law-commission",
+    "source-federal-parliament",
+    "ref-hierarchy-legal-instruments"
+   ]
+  },
+  {
    "id": "moot-court-culture-nepal",
    "title": "Moot court culture in Nepal: Jessup, Henry Dunant IHL, BRU arbitration and school moots",
    "category": "concept",
@@ -9044,6 +10149,253 @@
    ]
   },
   {
+   "id": "source-nagarik-app",
+   "title": "Nagarik App: the government's citizen services app (nagarikapp.gov.np)",
+   "category": "legaltech",
+   "period": "2019–present",
+   "year": null,
+   "summary": "Launched in 2076 BS (2019) under the OPMCM/Department of Information Technology, Nagarik App bundles citizen-facing services (citizenship and PAN details, police clearance, vital registration, social security, EPF/CIT, education records, electricity and other bills) behind a mobile-number and citizenship-based login.",
+   "details": "**What it holds.** The web address `nagarikapp.gov.np` serves a JavaScript single-page app whose server-rendered HTML contains only the title \"Nagarik App\", so its content cannot be crawled; the real product is the Android/iOS app. From its public descriptions (verify the current service list in the app itself): registration by mobile number and citizenship number; viewing citizenship details, PAN registration and PAN card, driving-licence details, passport application status, police clearance certificate application, vital-event registration (birth, death, marriage, migration) through the Department of National ID and Civil Registration, Social Security Fund and Employees' Provident Fund statements, Citizen Investment Trust, education board results and certificates, company registration view, electricity and telecom bill payments, COVID-era vaccination records, and government-notice feeds. The app is integrated with the National ID (राष्ट्रिय परिचयपत्र) and increasingly with the Supreme Court and Land Revenue systems (verify).\n\n**How to use it.** Download from the app stores; identity is verified against citizenship data; each service is a tile that calls the owning agency's API through the government's integrated data platform. Many ward offices now direct citizens to the app for vital registration.\n\n**Limits.** No public API and no documentation of the service list on the website (the site is effectively empty); services fail when the back-end agency's system is down; verification depends on the citizenship record matching exactly (name spelling in Devanagari, father's name), which excludes many users; no English interface for some services; privacy and data-protection questions remain unresolved because Nepal lacks a comprehensive data-protection law (see `data-protection-law-gap`).\n\n**Ideas for a legal-tech product.**\n- A chatbot that tells users which legal/administrative task can be done in Nagarik App vs. in person (e.g. marriage registration starts in the app, divorce requires the court).\n- Document-readiness checks (citizenship number format, name matching) before users attempt the app's verification.\n- Advocacy and policy work on an open API and consent model for third-party legal-service integrations.",
+   "keywords": [
+    "Nagarik App",
+    "nagarikapp.gov.np",
+    "citizen services",
+    "e-government",
+    "National ID",
+    "vital registration",
+    "police clearance",
+    "Department of Information Technology"
+   ],
+   "sources": [
+    {
+     "title": "Nagarik App – website (JavaScript app; minimal crawlable content)",
+     "url": "https://nagarikapp.gov.np/"
+    },
+    {
+     "title": "Office of the Prime Minister and Council of Ministers – e-services",
+     "url": "https://www.opmcm.gov.np/services-list/"
+    }
+   ],
+   "related": [
+    "nagarik-app",
+    "source-opmcm-hello-sarkar",
+    "data-protection-law-gap",
+    "ref-citizen-questions-governing-law"
+   ]
+  },
+  {
+   "id": "source-nhrc",
+   "title": "National Human Rights Commission of Nepal: online complaints, recommendations and reports (nhrcnepal.org)",
+   "category": "institution",
+   "period": "2000–present",
+   "year": null,
+   "summary": "The constitutional human-rights body (Art. 248–249) accepts complaints online and by hotline, publishes complaint-based and law/treaty-based recommendations, settlement decisions, monitoring reports and the Sambahak journal. The site is English-first with Nepali documents.",
+   "details": "**What it holds.** `www.nhrcnepal.org` defaults to English (Nepali at `/pages/setLanguage/switchLanguage/np`). Complaints: online complaint form (`/online_complaint`), the Nepali complaint registration form (PDF), hotline +977-1-5010000 (24/7) and an audio notice-board service. Decisions: complaint-based recommendations (`/decision/complaint_based_recommendations`), law/treaty-based recommendations (`/decision/law_based_recommendations`) and settlement of complaints (`/decision/settlement_of_complaints`). Publications: reports (`/publication/reports` — e.g. the Tinkune incident decision report, election monitoring, quarterly performance), books, bulletins (`/news_letter`), the Sambahak journal (`/sambahak`), radio/TV programmes. Law, plan and policy: laws (`/law/laws`), guidelines (`/law/guidelines`), plans and policies, MoUs and human-rights instruments (`/law/human_right_instrucments` — note the misspelt path). Organisation pages list commissioners and province offices (Koshi, Madhesh, Bagmati, Gandaki, Lumbini, Karnali, Sudurpaschim on sub-domains). There is an Android app and a citizen charter (`/aboutus/citizen_charter`).\n\n**How to search.** Decisions are listed chronologically with PDF attachments; there is no decision search by victim, district or right. Reports are categorised. The FAQ page explains jurisdiction (the Commission recommends; it does not adjudicate).\n\n**Limits.** Recommendations are PDFs in Nepali; implementation status of recommendations is published only in annual reports; the online complaint form has no case-tracking for complainants; the site mixes English menus with Nepali content; historic (2000–2010) decisions are incomplete online.\n\n**Ideas for a legal-tech product.**\n- Structured database of NHRC recommendations (date, district, right violated, respondent, remedy) for researchers and journalists.\n- Complaint-drafting assistant that matches the Commission's form fields and jurisdiction rules (e.g. time limit from the incident — verify the current rule in the NHRC Act 2068).\n- Monitor the treaty-based recommendations for law-reform tracking alongside OHCHR treaty-body outputs.",
+   "keywords": [
+    "National Human Rights Commission",
+    "NHRC",
+    "nhrcnepal.org",
+    "human rights complaint",
+    "recommendations",
+    "Sambahak",
+    "transitional justice"
+   ],
+   "sources": [
+    {
+     "title": "National Human Rights Commission – homepage",
+     "url": "https://www.nhrcnepal.org/"
+    },
+    {
+     "title": "NHRC – online complaint",
+     "url": "https://www.nhrcnepal.org/online_complaint"
+    },
+    {
+     "title": "NHRC – complaint-based recommendations",
+     "url": "https://www.nhrcnepal.org/decision/complaint_based_recommendations"
+    },
+    {
+     "title": "NHRC – laws",
+     "url": "https://www.nhrcnepal.org/law/laws"
+    }
+   ],
+   "related": [
+    "national-human-rights-commission",
+    "nhrc-act-2012",
+    "transitional-justice-process",
+    "source-ohchr-nepal",
+    "source-icj"
+   ]
+  },
+  {
+   "id": "source-nepal-bar-association",
+   "title": "Nepal Bar Association online (nepalbarassociation.org.np) and the hijacked nepalbar.org domain",
+   "category": "institution",
+   "period": "1956–present",
+   "year": null,
+   "summary": "The professional association of Nepali lawyers. Its current site publishes notices, press releases, publications, pro-bono information and committee reports. Warning: the association's old domains nepalbar.org / www.nepalbar.org now redirect to gambling sites and must not be linked.",
+   "details": "**What it holds.** `nepalbarassociation.org.np` (नेपाल बार एशोसिएशन, Ramshahpath, Kathmandu; info@nepalbarassociation.org.np) is a WordPress site with tabs for Notice/Updates (`/?tab=notice`), Press Release (`/?tab=press-release`), Publication (`/?tab=publication`), Pro Bono (`/?tab=pro-bono`), Conference/Events and Digital Content, plus About Us, Executive Committees, Message from the President, Bar Units (district and appellate bars) and Gallery. Recent items show the association's policy role: committee reports on venture capital and gaming law, IT law, public procurement law, local-level law and quasi-judicial bodies; press releases on judicial independence and appointments (2083 BS); a circular to all bar units; and a presentation on the Banking Offence and Punishment Act (Second Amendment) 2082. Documents are PDFs opened through a Google Docs viewer.\n\n**How to search.** No search function beyond WordPress tabs and pagination (notices run to 11 pages). PDFs are reachable by direct `wp-content/uploads/<year>/<month>/` URLs.\n\n**Limits.** Nepali and English mixed; no membership directory online (membership is through unit bars); PDFs embedded via Google viewer are not indexed by site search; press releases are scans. **Domain hygiene:** `https://nepalbar.org/` returned a 301 to a gambling domain and `www.nepalbar.org` redirected to another gambling site when checked on 28 November 2026 — the legacy domain has lapsed and been taken over. `nepalbar.org.np` did not resolve. Any knowledge base or chatbot must point only to `nepalbarassociation.org.np`, which is the domain the Nepal Bar Council itself links to.\n\n**Ideas for a legal-tech product.**\n- Feed of NBA press releases as a signal of bar positions on judicial controversies.\n- Index of committee reports as grey-literature sources for policy questions.\n- Pro-bono matching built on the Pro Bono tab and unit bars.\n- A link-checker that flags the hijacked domains to protect users.",
+   "keywords": [
+    "Nepal Bar Association",
+    "NBA",
+    "nepalbarassociation.org.np",
+    "nepalbar.org",
+    "lawyers association",
+    "press release",
+    "pro bono",
+    "bar units"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Bar Association – homepage",
+     "url": "https://nepalbarassociation.org.np/"
+    },
+    {
+     "title": "Nepal Bar Association – publications",
+     "url": "https://nepalbarassociation.org.np/publications/"
+    },
+    {
+     "title": "Nepal Bar Association – bar units",
+     "url": "https://nepalbarassociation.org.np/bar-unit/"
+    }
+   ],
+   "related": [
+    "nepal-bar-association",
+    "source-nepal-bar-council",
+    "term-people-roles",
+    "judicial-appointments-and-controversies"
+   ]
+  },
+  {
+   "id": "source-nepal-bar-council",
+   "title": "Nepal Bar Council: register of legal practitioners, advocate exam and discipline (nepalbarcouncil.org.np)",
+   "category": "institution",
+   "period": "1993–present",
+   "year": null,
+   "summary": "The statutory licensing body under the Nepal Bar Council Act 2050 (1993). Its site carries the register of legal practitioners and law firms, exam notices and results, the code of conduct, training applications and disciplinary-committee notices.",
+   "details": "**What it holds.** `nepalbarcouncil.org.np` (नेपाल कानून व्यवसायी परिषद्, Kupondole, Lalitpur) is Nepali-first with an English toggle. Menu: introduction and citizen charter; office-bearers and staff; committees; downloads (bank details/QR, Acts, rules and directives, forms, syllabus); publications (bulletin, five-year strategic plan, Law Journal, न्याय वाटिका); notices (general, exam, disciplinary committee); records (कानून व्यवसायीको अभिलेख सूची — register of legal practitioners; list of practitioners who have renewed; law-firm details); contact and feedback. Online services: the online exam application portal, exam results (`http://exam.nepalbarcouncil.com/result`), certificate issue and renewal forms (`/category/forms1/`), and a training application portal (`/pages/training-application-portal-21/`). Recent notices concern the 35th advocate examination centres (2083/07/19). PDFs hosted on the government CDN include the Syllabus and Examination Rules 2079, the Internal Business Rules 2055 and the Financial Administration Rules 2055 (as amended). The footer links the Nepal Bar Association (`nepalbarassociation.org.np`), the Supreme Court Bar Association (`supremecourtbar.org.np`), the Attorney General and the Law Commission.\n\n**How to search.** The practitioner register is a list page (filter by name/licence number); exam results are by roll number on the separate exam domain.\n\n**Limits.** The register is not exposed as an API and renewal status is a separate list; the exam portal runs on a `.com` domain, which confuses users; the site intermittently resets connections (it did during this check, though curl succeeded); older notices live on a legacy site; disciplinary decisions are posted as notices, not as a searchable database.\n\n**Ideas for a legal-tech product.**\n- Licence verification widget (name + licence number → registered, renewed, senior/advocate class).\n- Exam-prep tools aligned to the published syllabus (परीक्षा सञ्चालन नियमावली २०७९).\n- Lawyer-directory products must respect the Council's advertising restrictions in the code of conduct.",
+   "keywords": [
+    "Nepal Bar Council",
+    "nepalbarcouncil.org.np",
+    "advocate licence",
+    "bar exam",
+    "register of legal practitioners",
+    "code of conduct",
+    "law firm register"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Bar Council – homepage",
+     "url": "https://nepalbarcouncil.org.np/"
+    },
+    {
+     "title": "Nepal Bar Council – exam notices",
+     "url": "https://nepalbarcouncil.org.np/category/notice-regarding-examination/"
+    },
+    {
+     "title": "Nepal Bar Council – exam results portal",
+     "url": "http://exam.nepalbarcouncil.com/result"
+    },
+    {
+     "title": "Nepal Bar Council – certificate issue and renewal forms",
+     "url": "https://nepalbarcouncil.org.np/category/forms1/"
+    }
+   ],
+   "related": [
+    "nepal-bar-council",
+    "nepal-bar-council-digital",
+    "advocate-licensing-exam",
+    "becoming-a-lawyer-in-nepal",
+    "legal-ethics-code-of-conduct",
+    "term-people-roles"
+   ]
+  },
+  {
+   "id": "source-nepal-gazette-rajpatra",
+   "title": "Nepal Gazette (नेपाल राजपत्र) online: Department of Printing and rajpatra.dop.gov.np",
+   "category": "institution",
+   "period": "1951–present",
+   "year": null,
+   "summary": "The Nepal Gazette is where Acts, ordinances, rules, formation orders, notifications and appointments are officially published; publication is usually what brings an instrument into force. The Department of Printing hosts the online archive at rajpatra.dop.gov.np, which was unreachable when checked in November 2026.",
+   "details": "**What it holds.** The Gazette (राजपत्र) is published by the Department of Printing (मुद्रण विभाग, Singha Durbar, Ministry of Communication and Information Technology). It is issued in parts (खण्ड) and sections (भाग): Acts and Ordinances; Rules and Orders made by the Government; notifications (सूचना) such as commencement dates, delegated powers, land acquisition notices, and public-service appointments; and extraordinary issues (असाधारण). An instrument's citation often includes \"नेपाल राजपत्र, खण्ड ७४, संख्या १२, मिति …\".\n\nThe Department's site (`https://www.dop.gov.np/`) has pages on Gazette publication (`/pages/16711289`), distribution and retail sale (`/pages/16721290`), verifying the authenticity of a Gazette copy (`/pages/verifying-the-authenticity-of-the-gazette-copy`), \"about the Gazette\" (`/pages/8511068`), a master table of contents (`/pages/nepal-gazette-collection-main-table-of-contents-book`), and the link \"राजपत्र हेर्नुहोस्\" to **`http://rajpatra.dop.gov.np/`**, the online archive. A separate \"Gazette customer registration portal\" is hosted on a raw IP (202.45.146.190), which signals fragile infrastructure.\n\n**How to search.** When up, rajpatra.dop.gov.np lets you browse by year, part and section and download issue PDFs; there is no full-text search. The Department of Industry republishes industry-related Gazette notices (`doind.gov.np/nepal-gazette-notices`), and ministries post the notices that concern them.\n\n**Limits.** At the time of checking (28 November 2026) rajpatra.dop.gov.np refused connections on both HTTP and HTTPS—downtime is recurrent; coverage of pre-2060 BS issues is partial; PDFs are scanned; there is no notification feed, so commencement dates must be found by reading the issue; only the printed Gazette is legally authoritative and the DoP sells certified copies.\n\n**Ideas for a legal-tech product.**\n- Mirror every issue PDF as it appears and OCR it; emit a structured feed of \"new Act / new Rule / commencement notice / appointment\".\n- Resolve \"comes into force on the date of publication\" clauses to actual dates.\n- Alert subscribers to extraordinary issues (असाधारण), which carry ordinances and emergency notices.",
+   "keywords": [
+    "Nepal Gazette",
+    "Rajpatra",
+    "rajpatra.dop.gov.np",
+    "Department of Printing",
+    "official gazette",
+    "commencement",
+    "notification"
+   ],
+   "sources": [
+    {
+     "title": "Department of Printing – homepage (links to राजपत्र हेर्नुहोस्)",
+     "url": "https://www.dop.gov.np/"
+    },
+    {
+     "title": "Department of Printing – about the Nepal Gazette",
+     "url": "https://www.dop.gov.np/pages/8511068"
+    },
+    {
+     "title": "Department of Printing – verifying the authenticity of a Gazette copy",
+     "url": "https://www.dop.gov.np/pages/verifying-the-authenticity-of-the-gazette-copy"
+    },
+    {
+     "title": "Nepal Rajpatra online archive (unreachable when checked)",
+     "url": "http://rajpatra.dop.gov.np/"
+    }
+   ],
+   "related": [
+    "term-constitutional-legislative",
+    "ref-hierarchy-legal-instruments",
+    "ref-citation-style-guide",
+    "source-nepal-law-commission"
+   ]
+  },
+  {
+   "id": "source-nkp",
+   "title": "Nepal Kanoon Patrika online (nkp.gov.np): the Supreme Court law reports",
+   "category": "legaltech",
+   "period": "1959–present (online 2010s)",
+   "year": null,
+   "summary": "Nepal Kanoon Patrika (ne.ka.pa.) is the official law report of the Supreme Court, published since 7 Falgun 2015 BS (1959). The online database offers quick and advanced search over reported judgments, browsing by year/volume/issue, PDF issues, and a bulletin.",
+   "details": "**What it holds.** The Supreme Court started NKP in 2015 BS (1959) under Chief Justice Anirudra Prasad Singh; it originally had four sections (articles, laws, Full Court decisions/सनद सवाल, and judgments). Today nkp.gov.np carries the reported judgments (नजिर) with headnotes, the decision number (निर्णय नं.), decision date, case number, parties, judges and bench type, plus \"important orders\" (`/aadesh/main`), scanned issues as PDF (`/nkppdf`) and the Supreme Court bulletin (`/bulletin`). Browse by year (२०००–२०८२ BS), volume (भाग), month and issue (अंक १–१२) at `/browse`.\n\n**How to search.** Quick keyword box on `/home`; advanced search at `/advance_search` with fields for case number, date range, case type (देवानी, फौजदारी, रिट, विविध), case name, parties, judge, bench type, decision number, outcome and keyword (शब्दबाट). Each judgment has a stable page `/full_detail/<id>`. Searching needs Nepali Unicode input; the site notes the software is still \"in testing\" (परीक्षणका क्रममा).\n\n**Limits.** Nepali only; no English headnotes; the full_detail ID is an internal number, not the citation—citations use year + issue + decision number (see `ref-citation-style-guide`); search is literal (no stemming of Devanagari), so synonyms such as कर्तव्य ज्यान/हत्या must be tried separately; OCR quality of older scanned volumes is poor; no bulk download or API; HTTPS certificate problems have occurred.\n\n**Ideas for a legal-tech product.**\n- Build a citation resolver: \"ने.का.प. २०७५, अंक ५, नि.नं. १००१२\" → nkp.gov.np/full_detail page.\n- Index headnotes (ठहर/निर्णय खण्ड) with Nepali embeddings for semantic search; map old Muluki Ain chapter names to 2074 Code sections.\n- Cross-link to the unreported judgment on supremecourt.gov.np/cp/ by date and registration number.\n- Track \"important orders\" (`/aadesh/main`) as an alert feed for constitutional and PIL developments.",
+   "keywords": [
+    "Nepal Kanoon Patrika",
+    "NKP",
+    "nkp.gov.np",
+    "law reports",
+    "precedent",
+    "najir",
+    "case law database",
+    "Supreme Court judgments"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Kanoon Patrika – homepage",
+     "url": "https://nkp.gov.np/"
+    },
+    {
+     "title": "Nepal Kanoon Patrika – advanced search",
+     "url": "https://nkp.gov.np/advance_search"
+    },
+    {
+     "title": "Nepal Kanoon Patrika – about (history since 2015 BS)",
+     "url": "https://nkp.gov.np/about_us"
+    },
+    {
+     "title": "Nepal Kanoon Patrika – browse by year",
+     "url": "https://nkp.gov.np/browse"
+    }
+   ],
+   "related": [
+    "nepal-kanoon-patrika-online",
+    "nepal-kanoon-patrika-citation",
+    "ref-citation-style-guide",
+    "source-supreme-court",
+    "binding-precedent-article-128"
+   ]
+  },
+  {
    "id": "law-commission-online-archive",
    "title": "Nepal Law Commission online archive (lawcommission.gov.np) and the lost English translations",
    "category": "legaltech",
@@ -9082,6 +10434,178 @@
     "nepal-kanoon-patrika-online",
     "private-legal-ai-platforms-nepal",
     "nepali-law-mobile-apps"
+   ]
+  },
+  {
+   "id": "source-nepal-law-commission",
+   "title": "Nepal Law Commission online law archive (lawcommission.gov.np)",
+   "category": "legaltech",
+   "period": "2000s–present",
+   "year": null,
+   "summary": "The primary free source for the consolidated text of Nepal's Constitution, Acts, Ordinances, Rules and formation orders. Nepali-first; the English translations that used to live under /en/ are not on the relaunched site and must be hunted in the old repository.",
+   "details": "**What it holds.** The Commission (नेपाल कानून आयोग, Naya Baneshwor, Kathmandu) publishes consolidated Nepali texts of prevailing law under मौजुदा कानून: Constitution (`/category/1807`), Acts (`/category/1757`) with sub-lists for recent Acts (`/category/2163`), Acts by volume (`/pages/list-volume-act`), Acts outside volumes (`/category/2166`) and an alphabetical index (`/pages/alphabetical-index-of-acts/`); Ordinances (`/category/1809`); Rules/Regulations (`/category/1811`, by volume at `/pages/list-volume-regulation`); and formation orders (`/category/development-committee-formation-order`). Miscellaneous sections carry policies, international treaties (`/category/1817`) and historical documents (`/category/1818`) such as earlier constitutions. The Commission has also announced a legal dictionary (कानूनी शब्दकोश, `/content/13529/law-dictionary/`, July 2025) and invites comments on it.\n\n**How to search.** The site has a top search box (खोज्नुहोस्) and category browsing; individual laws are served as `/content/<id>/<slug>/` pages with a PDF download. Listings are rendered by JavaScript, so a crawler must execute scripts or hit the content pages directly. The old WordPress site, which carried English translations (\"en\" archive) and Nepali (\"np\") archive, is linked as `https://repository.lawcommission.gov.np/np/`; at the time of checking (November 2026) it refused connections, and `/en/` on the new domain returned 404.\n\n**Limits.** Nepali only on the new site; PDFs are scanned or typeset Devanagari with inconsistent Unicode (some older files use legacy Preeti fonts, which defeat text search); no API; no version history (each PDF is the consolidated text \"as amended\", with the amendment list in the preamble note); intermittent downtime and a November 2026 notice of office relocation. English translations exist for the 2074 Codes, the Constitution and major commercial Acts, but their official home moved; treat any English text as unofficial unless it says \"authoritative\" (only the Nepali is authoritative).\n\n**Ideas for a legal-tech product.**\n- Mirror the Nepali PDFs, run Devanagari OCR, and build a section-level index (दफा) so a chatbot can quote and link to the exact section.\n- Keep a mapping from the old `/en/` and `/np/` URLs to the new content IDs, because thousands of judgments, articles and NKP entries link to the old paths.\n- Detect amendment notes (\"संशोधन गर्ने ऐन\") in each PDF to build an amendment timeline.\n- Pair with the Ministry of Law's prevailing/repealed lists (moljpa.gov.np) to flag repealed laws.",
+   "keywords": [
+    "Nepal Law Commission",
+    "lawcommission.gov.np",
+    "acts",
+    "regulations",
+    "consolidated law",
+    "legal archive",
+    "Nepali law database"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Law Commission – homepage",
+     "url": "https://lawcommission.gov.np/"
+    },
+    {
+     "title": "Nepal Law Commission – Acts by alphabetical index",
+     "url": "https://lawcommission.gov.np/pages/alphabetical-index-of-acts/"
+    },
+    {
+     "title": "Nepal Law Commission – Constitution category",
+     "url": "https://lawcommission.gov.np/category/1807"
+    },
+    {
+     "title": "Nepal Law Commission – old repository (Nepali)",
+     "url": "https://repository.lawcommission.gov.np/np/"
+    }
+   ],
+   "related": [
+    "nepal-law-commission",
+    "law-commission-online-archive",
+    "source-moljpa",
+    "ref-hierarchy-legal-instruments",
+    "ref-citation-style-guide"
+   ]
+  },
+  {
+   "id": "source-nepal-law-society",
+   "title": "Nepal Law Society (nepallawsociety.org): think-tank on constitution-making, law-making and judicial independence",
+   "category": "institution",
+   "period": "1982–present",
+   "year": null,
+   "summary": "Founded in 1982 by senior lawyers and judges, Nepal Law Society is a legal think-tank with 350+ members. It has advised every constitution-making process since 1990, supports provincial law-making, runs election observation (GEOC) and a Constitution Watch Group, and publishes studies in Nepali and English.",
+   "details": "**What it holds.** `nepallawsociety.org` is English-first with substantial Nepali content. About: introduction, vision and mission, aims and objectives, rules and membership, affiliated membership, working partners. Programme areas: constitutional development and law-making; federalism and governance; independence of the judiciary and rule of law; social inclusion, women's empowerment and human rights; electoral governance; natural-resources management. Publications: Nepali (`/publications-nepali`) and English (`/publications-english`) — including a study report on the Constitutional Bench, a Nepali review of constitutional-justice decisions, and a report on governance, law-making and justice delivery in Province 2 (Madhesh). Affiliated bodies: the General Election Observation Committee (GEOC: `/about-GEOC`, `/GEOC-reports`), the Constitution Watch Group (`/about-constitution-watch-group`, `/cwg-report`) and Women CACAS. Archives of central and province-level programmes (Biratnagar, Janakpur, Hetauda, Pokhara, Butwal, Surkhet, Dhangadhi) record legislative-drafting trainings and technical support to provincial assemblies.\n\n**How to search.** No site search; browse the publications pages and programme-area pages; reports are PDFs.\n\n**Limits.** Publications are irregular and some are only in print; the site does not date all documents; it is an NGO view, not an official source; the GEOC reports are observation findings, not legal determinations.\n\n**Ideas for a legal-tech product.**\n- Use its provincial law-making outputs as context for questions about प्रदेश ऐन drafting, where official provincial sites are weak.\n- Cite its Constitutional Bench study when users ask how the bench works in practice.\n- Partner for expert review of constitutional-law content in a chatbot.",
+   "keywords": [
+    "Nepal Law Society",
+    "NLS",
+    "nepallawsociety.org",
+    "think-tank",
+    "constitution-making",
+    "provincial law-making",
+    "election observation",
+    "Constitution Watch Group"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Law Society – homepage",
+     "url": "https://nepallawsociety.org/"
+    },
+    {
+     "title": "Nepal Law Society – English publications",
+     "url": "https://nepallawsociety.org/publications-english"
+    },
+    {
+     "title": "Nepal Law Society – Constitution Watch Group",
+     "url": "https://nepallawsociety.org/about-constitution-watch-group"
+    }
+   ],
+   "related": [
+    "constitution-2015",
+    "constitutional-bench",
+    "constitutional-amendment-debates-2024-2026",
+    "source-icj"
+   ]
+  },
+  {
+   "id": "source-nepal-police-cyber-bureau",
+   "title": "Nepal Police and the Cyber Bureau: reporting crime and cybercrime online (nepalpolice.gov.np, cyberbureau.nepalpolice.gov.np)",
+   "category": "institution",
+   "period": "2018–present (Cyber Bureau)",
+   "year": null,
+   "summary": "Nepal Police's main site offers a complaints-and-grievances form, police clearance applications and directories of units; the Cyber Bureau (Samakhusi, Kathmandu) runs an online cybercrime reporting page, an Integrated Anti-Cyber Scam Center and publishes scam typologies and press releases.",
+   "details": "**What it holds.** `www.nepalpolice.gov.np` (नेपाल प्रहरी) is Nepali-first with English: emergency numbers (police control 100, toll-free 1660-01-41516), a complaints and grievances form (`/ujuri-gunaso-form/`), FAQs, police clearance certificate (चारित्रिक प्रमाणपत्र) online application (`https://opcr.nepalpolice.gov.np/#/login`) with guidance (`cid.nepalpolice.gov.np/information-police-clearance-report/`), a database of unidentified bodies and missing persons (`https://udb.nepalpolice.gov.np`), the Home Ministry's targeted sanctions list link, and sub-sites for the Crime Investigation Department (`cid.nepalpolice.gov.np`), Kathmandu Valley Police, traffic police, and each province.\n\n`cyberbureau.nepalpolice.gov.np` (साइबर ब्यूरो) has: **report cyber crime** (`/report-cyber-crime/`), press releases (`/news/press-releases/`), safety tips (`/cyber-security-tips/`), scam typologies (`/public-services/general-police-services/23`), FAQs, a crime chart, contact (phone 01-5319044, 9851286770; cyberbureau@nepalpolice.gov.np; spokesperson cb_spokesperson@nepalpolice.gov.np) and the **Integrated Anti-Cyber Scam Center (IACSC)**, a 24/7 centre coordinating police, banks, telecoms and ISPs for scam response. Press releases document arrests for social-media defamation, source-code theft, e-GP intrusion, KYC-update scams and MLM scams (\"Operation Digital Honor\" on online abuse of women and children).\n\n**How to report.** Online via the report page (attach screenshots, URLs, transaction IDs), by email, or in person at the Bureau or any district police office, which forwards to the Bureau. Offences are prosecuted under the Electronic Transactions Act 2063 (s. 47 for illegal online publication is the workhorse provision), the Penal Code (defamation, fraud, sexual harassment) and the Banking Offence Act for financial scams.\n\n**Limits.** Nepali interface with partial English; the online form gives no case-tracking number comparable to a जाहेरी; jurisdiction is Kathmandu-centred (province cyber cells are newer); a reported cybercrime becomes a formal case only when a जाहेरी is registered and the government attorney files charges; the ETA's offence definitions are broad and criticised (see `cybercrime-trends-and-law`).\n\n**Ideas for a legal-tech product.**\n- Guided reporter that assembles evidence (hashes, screenshots, URLs, bank transaction references) in the Bureau's expected format and tells users whether to go to the Bureau or a district office.\n- Scam-typology matcher that maps a user's story to the Bureau's published categories and the likely charge.\n- Police-clearance application helper for migrants and students.",
+   "keywords": [
+    "Nepal Police",
+    "Cyber Bureau",
+    "cybercrime",
+    "report cyber crime",
+    "cyberbureau.nepalpolice.gov.np",
+    "police clearance",
+    "IACSC",
+    "Electronic Transactions Act",
+    "jaheri"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Police Cyber Bureau – homepage",
+     "url": "https://cyberbureau.nepalpolice.gov.np/"
+    },
+    {
+     "title": "Nepal Police Cyber Bureau – report cyber crime",
+     "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/"
+    },
+    {
+     "title": "Nepal Police – homepage",
+     "url": "https://www.nepalpolice.gov.np/"
+    },
+    {
+     "title": "Nepal Police – online police clearance report",
+     "url": "https://opcr.nepalpolice.gov.np/#/login"
+    }
+   ],
+   "related": [
+    "nepal-police-and-cib",
+    "electronic-transactions-act-2008",
+    "cybercrime-trends-and-law",
+    "term-court-procedure-criminal",
+    "ref-citizen-questions-governing-law"
+   ]
+  },
+  {
+   "id": "source-nrb",
+   "title": "Nepal Rastra Bank: banking laws, unified directives and circulars (nrb.org.np)",
+   "category": "institution",
+   "period": "1956–present",
+   "year": null,
+   "summary": "The central bank publishes the Acts and bylaws it administers, the Unified Directives for banks, microfinance and infrastructure banks, department-wise circulars (regulation, foreign exchange, payment systems) and monetary policy. It is the primary source for banking, forex and payments compliance.",
+   "details": "**What it holds.** `www.nrb.org.np` is bilingual (English navigation, many Nepali documents). Laws and legislation: Acts (`/category/acts/?department=lgd` — NRB Act 2058, BAFIA 2073, Foreign Exchange (Regulation) Act 2019, Payment and Settlement Act 2075, Banking Offence and Punishment Act 2064, etc.) and rules/bylaws (`/category/rules-by-laws/?department=lgd`). Policies and guidelines: notices, manuals and guidelines, other policies, and monetary policy (`/category/monetary-policy/?department=ofg`). Regulation by department: Bank and Financial Institution Regulation (`/departments/bfr/`, circulars at `/category/circulars/?department=bfr`), Foreign Exchange Management (`/departments/fxm/`), Payment Systems (`/departments/psd/`), Banking Department. Supervision departments (bank, FI, microfinance, non-bank) publish enforcement actions, key indicators and annual reports. The homepage lists the latest circulars (परिपत्र), including the Unified Directives (एकीकृत निर्देशन) issued yearly to each class of institution. A consumer-complaints portal is at `http://gunaso.nrb.org.np/`.\n\n**How to search.** Browse by department and category; circulars are numbered by fiscal year (e.g. \"परिपत्र ०८३/०१\"); Unified Directives are consolidated each year and supersede the previous year's. Nepali titles are percent-encoded in URLs.\n\n**Limits.** Directives are long Nepali PDFs with English translations lagging; circular URLs change when documents are re-uploaded; no API; enforcement actions are brief notices; the complaints portal is separate from the main site and HTTP-only.\n\n**Ideas for a legal-tech product.**\n- Compliance assistant that answers from the current Unified Directive with the directive number and paragraph as citation.\n- Change-log of Unified Directives year on year.\n- Foreign-exchange rule finder for inbound investors (FITTA + NRB FXM circulars together).\n- Payment-system licensing checklists from PSD guidelines.",
+   "keywords": [
+    "Nepal Rastra Bank",
+    "NRB",
+    "nrb.org.np",
+    "unified directives",
+    "circulars",
+    "BAFIA",
+    "foreign exchange",
+    "payment systems",
+    "banking regulation"
+   ],
+   "sources": [
+    {
+     "title": "Nepal Rastra Bank – homepage",
+     "url": "https://www.nrb.org.np/"
+    },
+    {
+     "title": "NRB – Acts",
+     "url": "https://www.nrb.org.np/category/acts/?department=lgd"
+    },
+    {
+     "title": "NRB – BFI regulation circulars",
+     "url": "https://www.nrb.org.np/category/circulars/?department=bfr"
+    },
+    {
+     "title": "NRB – Foreign Exchange Management Department",
+     "url": "https://www.nrb.org.np/departments/fxm/"
+    }
+   ],
+   "related": [
+    "nepal-rastra-bank-regulator",
+    "bafia-2017",
+    "money-laundering-prevention-act-2008",
+    "term-business-tax",
+    "debt-recovery-tribunal"
    ]
   },
   {
@@ -9187,6 +10711,165 @@
     "law-commission-online-archive",
     "ai-legal-services-opportunity-map",
     "lawyer-marketplaces-nepal"
+   ]
+  },
+  {
+   "id": "source-ohchr-nepal",
+   "title": "OHCHR and UN treaty-body material on Nepal (ohchr.org/en/countries/nepal)",
+   "category": "institution",
+   "period": "2005–present",
+   "year": null,
+   "summary": "The UN human-rights office's Nepal country page aggregates treaty-body concluding observations, Universal Periodic Review documents, special-procedure communications and the 2012 Nepal Conflict Report. OHCHR had a field office in Nepal from 2005 to 2012.",
+   "details": "**What it holds.** `https://www.ohchr.org/en/countries/nepal` is the hub for: ratification status of the core treaties (Nepal is party to ICCPR, ICESCR, CAT, CEDAW, CRC, CERD, CRPD and several optional protocols — verify the current table on the page); concluding observations of the Human Rights Committee, CAT Committee, CEDAW Committee, CRC Committee and CESCR on Nepal's periodic reports; individual communications decided by the Human Rights Committee against Nepal (a large body of views on conflict-era disappearances and torture, which Nepali courts and the NHRC cite); Universal Periodic Review cycles (2011, 2015, 2021, and the fourth cycle — verify dates); special-rapporteur country visits and communications; and the **Nepal Conflict Report (2012)** with its Transitional Justice Reference Archive, the standard documentary baseline for 1996–2006 violations. OHCHR statements continue on transitional justice, the 2024 TRC amendment and the 2025 protest crackdown; the Human Rights Council received an OHCHR report on Nepal's transitional justice at HRC58 (2025).\n\n**How to search.** The country page links to each mechanism; treaty-body documents are in the UN Treaty Body Database (tbinternet.ohchr.org) searchable by country and symbol (e.g. CCPR/C/NPL/CO/2). Human Rights Committee views are indexed by communication number.\n\n**Limits.** The site sits behind a bot-protection challenge (\"Just a moment… Enable JavaScript and cookies\") and returned HTTP 403 to automated fetches, so crawlers must be whitelisted or use the UN document system (documents.un.org) instead; documents are English (some Nepali translations exist for concluding observations via NHRC/NGOs); no Nepali law texts; UN views are not self-executing in Nepal — the Supreme Court has treated them as persuasive and the Nepal Treaty Act 2047 s. 9 gives treaties priority over inconsistent domestic law, but enforcement of individual views remains contested.\n\n**Ideas for a legal-tech product.**\n- Treaty-obligation lookup: for a given right (e.g. torture, citizenship by descent), list the treaty article, the latest concluding observation paragraph and the relevant Nepali provision.\n- Index of Human Rights Committee views against Nepal with status of implementation.\n- UPR recommendation tracker by thematic area, mapped to pending bills.",
+   "keywords": [
+    "OHCHR",
+    "United Nations",
+    "treaty bodies",
+    "UPR",
+    "Human Rights Committee",
+    "Nepal Conflict Report",
+    "transitional justice",
+    "ohchr.org"
+   ],
+   "sources": [
+    {
+     "title": "OHCHR – Nepal country page (bot-protected; HTTP 403 to automated fetch)",
+     "url": "https://www.ohchr.org/en/countries/nepal"
+    },
+    {
+     "title": "ICJ – HRC58 statement on the OHCHR report urging progress in transitional justice for Libya and Nepal",
+     "url": "https://www.icj.org/hrc58-icj-statement-on-ohchr-report-urging-progress-in-transitional-justice-for-libya-and-nepal/"
+    }
+   ],
+   "related": [
+    "nepal-treaty-act-1990",
+    "transitional-justice-process",
+    "torture-law-nepal",
+    "rabindra-dhakal-disappearances-2007",
+    "source-icj",
+    "source-nhrc"
+   ]
+  },
+  {
+   "id": "source-attorney-general",
+   "title": "Office of the Attorney General online: charge sheets, government attorney offices and forms (ag.gov.np)",
+   "category": "institution",
+   "period": "1951–present",
+   "year": null,
+   "summary": "The prosecutor's office under Art. 157–158. Its relaunched site (HTTP only, no valid HTTPS) exposes charge sheets of cases registered at government attorney offices, the directory of district, high-court and special offices, forms, a grievance channel and links to the seven provincial Chief Attorney offices.",
+   "details": "**What it holds.** `http://ag.gov.np/` (महान्यायाधिवक्ताको कार्यालय, Ramshahpath; info@oag.gov.np) is a Nepali-language portal with tiles for: citizen charter; **अभियोग पत्र** — charge sheets of cases registered at government attorney offices; forms and downloads; public notices; news; procurement; publications (policies, reports, directives); and grievance management. Offices are listed by level (`/offices/special`, `/offices/high`, `/offices/district`). The footer links each province's Chief Attorney (मुख्य न्यायाधिवक्ता) office site — Koshi (cao.koshi.gov.np), Madhesh (oca.madhesh.gov.np), Bagmati (cag.bagmati.gov.np), Lumbini (oca.lumbini.gov.np), Karnali (cag.karnali.gov.np), Sudurpaschim (cag.p7.gov.np) — plus the Supreme Court, Law Commission, MoLJPA and Public Service Commission. A Nepali Unicode font pack is offered for download. At check time the notice, news and judgment counters read zero, suggesting the content migration is incomplete.\n\n**How to search.** Charge sheets are the key dataset: they are the formal accusation (अभियोगपत्र) in सरकारवादी cases and name the accused, the offence, the sections charged and the relief sought. Listing and filtering options were not visible; expect browsing by office and date.\n\n**Limits.** HTTPS is not configured (`https://ag.gov.np` fails), so browsers warn and some corporate networks block it; the new site had no published notices or decisions when checked; charge sheets contain personal data of accused persons and should be handled under presumption-of-innocence norms; English content is absent; the Office's annual reports (the richest statistics on prosecutions, conviction rates and pending cases) were not located on the new site — verify under publications.\n\n**Ideas for a legal-tech product.**\n- Prosecution tracker that joins charge sheets to court cause lists and judgments (via supremecourt.gov.np/cp/).\n- Statistics on charging patterns by offence and district for policy research.\n- Templates for the forms the Office publishes (e.g. applications for government attorney opinion, victim participation).",
+   "keywords": [
+    "Attorney General",
+    "ag.gov.np",
+    "charge sheet",
+    "abhiyog patra",
+    "government attorney",
+    "sarkari wakil",
+    "prosecution",
+    "Chief Attorney"
+   ],
+   "sources": [
+    {
+     "title": "Office of the Attorney General – homepage",
+     "url": "http://ag.gov.np/"
+    },
+    {
+     "title": "Office of the Attorney General – district offices",
+     "url": "http://ag.gov.np/offices/district"
+    },
+    {
+     "title": "Office of the Attorney General – notices",
+     "url": "http://ag.gov.np/category/notice"
+    }
+   ],
+   "related": [
+    "office-of-the-attorney-general",
+    "term-court-procedure-criminal",
+    "criminal-case-procedure",
+    "term-people-roles"
+   ]
+  },
+  {
+   "id": "source-ocr",
+   "title": "Office of the Company Registrar: CAMIS and the public company portal (ocr.gov.np)",
+   "category": "legaltech",
+   "period": "2000s–present",
+   "year": null,
+   "summary": "The registrar for companies under the Companies Act 2063 (2006). Registration, filings and name reservation run through the CAMIS portal; a separate public portal exposes company data; the main site holds Acts, rules, fee schedules and guidance.",
+   "details": "**What it holds.** `ocr.gov.np` (कम्पनी रजिष्ट्रारको कार्यालय, Tripureshwor) is Nepali-first with an English toggle. Sections: registration guide (`/pages/registration`), post-incorporation duties (`/pages/after-incorporation`), company administration (`/pages/company-administration`), fees/revenue (`/pages/revenue`), Acts and rules (`/category/act-rules`), annexes/forms (`/pages/annex`), notices (`/category/notices`), bulletins and reports. Online systems: **CAMIS** (`https://camis.ocr.gov.np/login`) for incorporation, annual returns, share and director changes and name reservation; a **public company data portal** (`https://company.ocr.gov.np`); an AI-based call centre (9700004414) and a Google-Form help desk. Branch offices are listed at `/pages/branch-offices-12/`.\n\n**How to search.** Company name search is inside CAMIS (name reservation checks) and the public portal; the main site's search box covers notices and pages. The public portal is the place to confirm a company's registration number, status and registered office.\n\n**Limits.** CAMIS needs an account and Nepali-language forms; filings are PDFs uploaded by companies, not structured data; the public portal has limited fields and no API; the registry does not cover private firms (Department of Commerce / Cottage and Small Industries offices) or cooperatives (Department of Cooperatives); historic (pre-2006) filings are paper only; fee figures on `/pages/revenue` change with each Finance Act and should be read live.\n\n**Ideas for a legal-tech product.**\n- KYC/KYB check: verify a counterparty's registration and status via the public portal before contract signing.\n- Compliance calendar: annual general meeting, annual return and audit deadlines under the Companies Act, with CAMIS deep links.\n- Incorporation assistant that drafts प्रबन्धपत्र/नियमावली in the OCR's annex format.\n- Monitor OCR notices for fee exemptions and system downtime.",
+   "keywords": [
+    "Office of the Company Registrar",
+    "OCR",
+    "ocr.gov.np",
+    "CAMIS",
+    "company registration",
+    "company search",
+    "Companies Act 2063"
+   ],
+   "sources": [
+    {
+     "title": "Office of the Company Registrar – homepage",
+     "url": "https://ocr.gov.np/"
+    },
+    {
+     "title": "CAMIS – company administration portal",
+     "url": "https://camis.ocr.gov.np/login"
+    },
+    {
+     "title": "OCR – public company data portal",
+     "url": "https://company.ocr.gov.np"
+    }
+   ],
+   "related": [
+    "office-of-the-company-registrar",
+    "companies-act-2006",
+    "company-registration-procedure",
+    "term-business-tax",
+    "source-department-of-industry",
+    "source-ird"
+   ]
+  },
+  {
+   "id": "source-opmcm-hello-sarkar",
+   "title": "Office of the Prime Minister and Council of Ministers: Hello Sarkar grievance system, cabinet decisions and legal resources (opmcm.gov.np)",
+   "category": "institution",
+   "period": "2011–present",
+   "year": null,
+   "summary": "The OPMCM site is the entry point for the Hello Sarkar public-grievance system (gunaso.opmcm.gov.np, toll-free 1111), publishes cabinet decisions and secretary-meeting decisions, and keeps an acts-and-rules library. It is also the parent of the Nagarik App and the Department of IT.",
+   "details": "**What it holds.** `www.opmcm.gov.np` (प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालय, Singha Durbar) is Nepali-first with an English toggle. Grievances: **Hello Sarkar** complaint management system (`https://gunaso.opmcm.gov.np/`), toll-free 1111, and a feedback page (`/feedback/`); \"Ask your PM\" (`/ask-your-pm/`). Resources: Acts and rules (`/category/act-and-rules/`), directories (`/category/directories/`), government programmes and policies (`/category/gov-program-policies/`), publications and other documents. Decisions: cabinet decisions (`/category/cabinet-decision/`) and decisions of secretary meetings (`/category/decision-of-secretary-meetings/`). About pages cover the Council of Ministers, its committees and property declarations (`/property-description/`); e-services include the integrated office management system and a unified online monitoring system (`https://monitoring.opmcm.gov.np/login`). Important notices and news blocks carry press releases, procurement and job calls.\n\n**How to search.** Cabinet decisions are posted as dated summaries (not full minutes) and are the only official record of policy decisions, ordinance recommendations and appointments; search by date. Hello Sarkar complaints get a tracking number by SMS.\n\n**Limits.** No legal-services unit as such: the \"Office of the Prime Minister legal services\" named in some briefs does not exist as a portal — legal advice to government is the Attorney General's role and law-drafting is MoLJPA's; cabinet decisions are terse Nepali summaries, often published days later; Hello Sarkar forwards complaints to line ministries without a public outcome record; the acts library duplicates the Law Commission with less coverage.\n\n**Ideas for a legal-tech product.**\n- Cabinet-decision feed with entity extraction (appointments, ordinances recommended, treaties approved, land acquisitions).\n- Hello Sarkar complaint drafting and escalation guide (which ministry, what evidence) with tracking-number reminders.\n- Cross-reference cabinet decisions to subsequent Gazette notices.",
+   "keywords": [
+    "OPMCM",
+    "Office of the Prime Minister",
+    "Hello Sarkar",
+    "gunaso.opmcm.gov.np",
+    "1111",
+    "cabinet decisions",
+    "grievance",
+    "opmcm.gov.np"
+   ],
+   "sources": [
+    {
+     "title": "Office of the Prime Minister and Council of Ministers – homepage",
+     "url": "https://www.opmcm.gov.np/"
+    },
+    {
+     "title": "Hello Sarkar – complaint management system",
+     "url": "https://gunaso.opmcm.gov.np/"
+    },
+    {
+     "title": "OPMCM – cabinet decisions",
+     "url": "https://www.opmcm.gov.np/category/cabinet-decision/"
+    },
+    {
+     "title": "OPMCM – acts and rules",
+     "url": "https://www.opmcm.gov.np/category/act-and-rules/"
+    }
+   ],
+   "related": [
+    "good-governance-act-2008",
+    "source-nagarik-app",
+    "source-attorney-general",
+    "source-moljpa"
    ]
   },
   {
@@ -9775,6 +11458,55 @@
    ]
   },
   {
+   "id": "source-supreme-court",
+   "title": "Supreme Court of Nepal website: cause lists, judgments, case status, e-portal (supremecourt.gov.np)",
+   "category": "legaltech",
+   "period": "2010s–present",
+   "year": null,
+   "summary": "The Supreme Court site is the hub for all courts: daily and weekly cause lists for every court and tribunal, full-text judgments and final orders since 1 Saun 2069 (July 2012), a case-detail lookup by registration number or date, online case registration, and the judges' and registrar's pages.",
+   "details": "**What it holds.** `supremecourt.gov.np` is a portal for the whole judiciary. From the \"अदालत रोज्नुहोस्\" menu you reach each district court (`/court/<name>dc`, e.g. `/court/kathmandudc`), high court benches (`/appeal/syspublic.php?d=reports&f=courtselect&courtid=N`), the Special Court, and the tribunals (revenue, foreign employment, administrative, debt recovery, labour, consumer). Key services:\n\n| Service | URL | Notes |\n|---|---|---|\n| Daily cause list (दैनिक पेसी सूची) | `/lic/sys.php?d=reports&f=daily_public` | select court; BS dates |\n| Weekly cause list | `/lic/sys.php?d=reports&f=weekly_public` | |\n| Full text of judgments/orders (फैसला/आदेशको पूर्ण पाठ) | `/cp/` | filter by court type, court name, registration no., registration date, decision date; covers decisions since 2069-04-01 BS for Supreme, High, District and Special courts |\n| Case details (मुद्दाको विस्तृत विवरण) | `/lic/sys.php?d=reports&f=case_details` | search by registration date, decision date or case number |\n| Online case registration | `https://supremecourt.gov.np/online/` | e-filing pilot |\n| e-Portal | `https://supremecourt.gov.np/eportal/` | litigant/lawyer dashboard |\n| Constitutional Bench | `/ijlas_sambaidhanik/` | |\n| Judgment PDFs | `/lic/viewpdf.php?case_id=<id>&hearing_date=<YYYYMMDD BS>` and `/court/public/media/<yyyy_mm>/<hash>.pdf` | stable enough to link |\n| Justices, Chief Registrar, court rules, codes of conduct | `/web/justices`, `/web/chief_registrar`, `courtrules` | |\n| English mini-site | `/web/eng/index` | thin |\n| Tribunal cause lists on their own domains | fet.gov.np, admincourt.gov.np, drt.drtribunal.gov.np, labourcourt.gov.np | |\n\nThe site itself warns that downloaded judgments are for information and that certified copies must be obtained from the court (`/cp/` notice).\n\n**Limits.** Nepali interface; all dates in Bikram Sambat (YYYYMMDD in URLs); PHP endpoints with no documented API and occasional outages (the homepage is ~250 KB of HTML); judgments are PDFs, some image-only; no permanent neutral citation—cases are identified by registration number (e.g. 079-WO-0123) plus date; reported precedents are on nkp.gov.np, not here.\n\n**Ideas for a legal-tech product.**\n- Nightly scrape of cause lists to notify lawyers/clients when a case is listed (तारेख reminder).\n- Case-status bot: user gives registration number, bot queries `/lic/sys.php?d=reports&f=case_details`.\n- Judgment harvester from `/cp/` with OCR, linked to NKP where the case was reported.\n- BS→AD normalisation of every date before storage.",
+   "keywords": [
+    "Supreme Court",
+    "supremecourt.gov.np",
+    "cause list",
+    "peshi",
+    "case status",
+    "judgments",
+    "e-portal",
+    "online case registration"
+   ],
+   "sources": [
+    {
+     "title": "Supreme Court of Nepal – homepage",
+     "url": "https://supremecourt.gov.np/"
+    },
+    {
+     "title": "Supreme Court of Nepal – full text of judgments and orders",
+     "url": "https://supremecourt.gov.np/cp/"
+    },
+    {
+     "title": "Supreme Court of Nepal – case process details",
+     "url": "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details"
+    },
+    {
+     "title": "Supreme Court of Nepal – daily cause list",
+     "url": "https://supremecourt.gov.np/lic/sys.php?d=reports&f=daily_public"
+    },
+    {
+     "title": "Supreme Court of Nepal – online case registration",
+     "url": "https://supremecourt.gov.np/online/"
+    }
+   ],
+   "related": [
+    "supreme-court-of-nepal",
+    "supreme-court-e-services",
+    "source-nkp",
+    "judicial-reform-and-e-courts",
+    "term-court-procedure-civil",
+    "ref-bikram-sambat-conversion"
+   ]
+  },
+  {
    "id": "advocate-licensing-exam",
    "title": "The Advocate Level Examination (Nepal Bar Council) — format, cycle and the missing pass-rate data",
    "category": "procedure",
@@ -9812,6 +11544,44 @@
     "nepal-bar-council-digital",
     "legal-education-structure-nepal",
     "nepal-law-campus"
+   ]
+  },
+  {
+   "id": "source-kathmandu-post",
+   "title": "The Kathmandu Post: English-language coverage of courts, law and justice (kathmandupost.com)",
+   "category": "institution",
+   "period": "1993–present",
+   "year": null,
+   "summary": "Nepal's leading English daily (Kantipur Media Group) is the most practical English source for day-to-day court news — Supreme Court rulings, remands, impeachments, judicial appointments — but it has no dedicated law section; legal stories sit under National, Politics, Investigations and Columns.",
+   "details": "**What it holds.** `kathmandupost.com` sections: National (`/national`, with province sub-sections such as `/national/province-no-3` for Bagmati and `/national/national-security`), Politics (`/politics`), Opinion (`/opinion`, with Columns `/columns` and Editorial), Investigations (`/investigations`), Money, Valley, Culture and Sports. Court and law coverage appears as individual stories in National — at check time, for example, \"Court remands former chief secretary Aryal for four days\" and \"Embassy's refusal stalls Supreme Court ruling on video testimony from abroad\", plus long-form pieces such as \"Until death: inside Nepal's harshest punishment\" (August 2026). Columns regularly carry legal commentary by practitioners and academics on constitutional amendment, judicial appointments and transitional justice. Article URLs are stable and date-stamped (`/national/YYYY/MM/DD/slug`).\n\n**How to search.** On-site search by keyword (e.g. \"Supreme Court\", \"writ\", \"Special Court\"); Google `site:kathmandupost.com` is more reliable for older items. The e-paper is separate and paywalled.\n\n**Limits.** Journalism, not law: stories paraphrase rulings and rarely give the case number or decision number needed to find the judgment; a soft paywall limits free articles; no tag for \"judiciary\"; Nepali-language dailies (Kantipur, Nagarik, Setopati, Onlinekhabar) often publish court news earlier and in more detail; terminology is inconsistent (e.g. \"High Court\" vs. \"Patan High Court bench\").\n\n**Ideas for a legal-tech product.**\n- News-to-judgment linker: match Kathmandu Post court stories to the judgment on supremecourt.gov.np/cp/ by date, parties and court, and to NKP when reported.\n- Daily legal-news digest filtered by regex on court and law terms, with BS/AD date normalisation.\n- Columnist index for opinion on live constitutional controversies.",
+   "keywords": [
+    "Kathmandu Post",
+    "kathmandupost.com",
+    "legal news",
+    "court news",
+    "Supreme Court coverage",
+    "English media Nepal",
+    "Kantipur"
+   ],
+   "sources": [
+    {
+     "title": "The Kathmandu Post – National section",
+     "url": "https://kathmandupost.com/national"
+    },
+    {
+     "title": "The Kathmandu Post – homepage",
+     "url": "https://kathmandupost.com/"
+    },
+    {
+     "title": "The Kathmandu Post – Until death: inside Nepal's harshest punishment (25 Aug 2026)",
+     "url": "https://kathmandupost.com/national/2026/08/25/until-death-inside-nepal-s-harshest-punishment"
+    }
+   ],
+   "related": [
+    "supreme-court-decisions-2025-2026",
+    "judicial-appointments-and-controversies",
+    "source-supreme-court",
+    "source-nkp"
    ]
   },
   {
