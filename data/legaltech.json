@@ -1,0 +1,1587 @@
+[
+  {
+    "id": "kanooni-astra",
+    "title": "Kanooni Astra (कानूनी अस्त्र) — Kathmandu law firm",
+    "category": "legaltech",
+    "period": "2022–present",
+    "year": 2022,
+    "summary": "Kanooni Astra is a small Kathmandu-based law firm founded around December 2022 / January 2023 by three young advocates. Its public footprint is a website (kanooniastra.com) and social pages; it markets itself as a full-service firm with the tagline 'Astra For All Legal Issues'. It is not, on the public record, a legal-tech product company.",
+    "details": "**What the public record shows (as of Nov 2026).** Kanooni Astra (also styled KanooniAstra / कानूनीअस्त्र) is a law firm registered in Kathmandu, Nepal. Its website lists an office at Ghattekulo Marg, Kathmandu (an older page gives Adwaitmarg, Bagbazar), the email kanooniastra@gmail.com, hours Sunday–Friday 9:30–18:00, and social pages on Facebook (facebook.com/KanooniAstra), LinkedIn (linkedin.com/company/kanooni-astra) and Instagram (instagram.com/kanooni_astra). The site's structured data gives a founding date of December 2022; a third-party profile dates co-founder roles from January 2023.\n\n**Team.** Three founders are named on the site: Advocate Praveen Bhattarai (Founder & CEO; BALLB from TU National Law College, LLM from Purbanchal University, further study at Kathmandu School of Law), Advocate Sita Bashyal (Founder and Managing Director) and Advocate Rochak Dhungel (Co-Founder and Public Relations Officer). A fourth profile lists Advocate Danda Prasad Bhattarai as Branch Head (Senior Consultant). Note: the firm's own site names Praveen Bhattarai, not Rochak Dhungel, as CEO — confirm current titles with the company.\n\n**Services.** Twelve practice pages: Foreign Direct Investment, Intellectual Property and IP investigation (anti-counterfeiting, brand-imitation), Family Law, TMT (technology, media and telecommunications) law, Property Law, Corporate Law, Litigation (labour courts, revenue tribunals, district and high courts, Supreme Court), Criminal Law, Dispute Resolution, NGO/INGO services and \"Legality Maintenance Programs\" (ongoing compliance). A client-logo carousel shows INGOs, hotels, software firms and trading companies.\n\n**What could not be verified.** No news coverage, funding announcement, app, YouTube channel, or published legal-tech product was found. An image file named \"case-management-laptop-mockup\" on the homepage hints at a case-management tool, but nothing on the site describes one. Public information is limited; confirm founding date, headcount, registration (OCR/Bar Council), and any technology roadmap directly with the company.\n\n**Viewpoint for a legal-tech strategy.** The firm's mix (IP investigation, FDI, TMT, NGO compliance) is unusually process-heavy and document-heavy, which is exactly where small firms in Nepal can productise: trademark watch and bulletin monitoring (see Lawyers Nepal's IP Sewa), FDI approval checklists, NGO/INGO annual-renewal reminders, and bilingual contract templates. A firm that already handles these workflows manually has the domain knowledge a software product needs; the gap is structured data and distribution.",
+    "keywords": [
+      "Kanooni Astra",
+      "KanooniAstra",
+      "law firm",
+      "Kathmandu",
+      "Praveen Bhattarai",
+      "Sita Bashyal",
+      "Rochak Dhungel",
+      "IP investigation",
+      "FDI",
+      "TMT law"
+    ],
+    "sources": [
+      {
+        "title": "Kanooni Astra — official website",
+        "url": "https://www.kanooniastra.com/"
+      },
+      {
+        "title": "Advocate Praveen Bhattarai — Founder & CEO",
+        "url": "https://kanooniastra.com/ourteam/1"
+      },
+      {
+        "title": "Advocate Rochak Dhungel — Co-Founder, Public Relations Officer",
+        "url": "https://kanooniastra.com/ourteam/2"
+      },
+      {
+        "title": "Advocate Sita Bashyal — Founder and Managing Director",
+        "url": "https://kanooniastra.com/ourteam/3"
+      },
+      {
+        "title": "Litigation Services in Nepal — Kanooni Astra",
+        "url": "https://kanooniastra.com/our-services/litigation"
+      },
+      {
+        "title": "Intellectual Property Investigation Services — Kanooni Astra",
+        "url": "https://kanooniastra.com/our-services/intellectual-property-investigation"
+      }
+    ],
+    "related": [
+      "rochak-dhungel",
+      "lawyer-marketplaces-nepal",
+      "ai-legal-services-opportunity-map",
+      "nepal-bar-council-digital"
+    ]
+  },
+  {
+    "id": "rochak-dhungel",
+    "title": "Rochak Dhungel — Advocate, co-founder of Kanooni Astra",
+    "category": "person",
+    "period": "2023–present",
+    "year": null,
+    "summary": "Rochak Dhungel is a Nepali advocate listed on Kanooni Astra's website as Co-Founder and Public Relations Officer, with a BBM-LLB from Kathmandu University School of Law and a focus on commercial law, corporate compliance and trademark/patent registration. Public biographical information beyond the firm's own site is very limited.",
+    "details": "**Verified facts (as of Nov 2026).** The Kanooni Astra website profiles Advocate Rochak Dhungel as **Co-Founder and Public Relations Officer** of the firm. The profile says he specialises in commercial law, corporate compliance and regulatory procedures and \"excels in trademark and patent registration\". His listed degree is **B.B.M. LL.B. from Kathmandu University School of Law** (KU's five-year integrated business-and-law programme). Firm contact details given for him are rochakkanooniastra@gmail.com and WhatsApp/Viber 9844393183. A third-party aggregator (SignalHire, LinkedIn-derived) dates his co-founder role from January 2023 and lists prior work as a legal intern; treat that as lower-reliability. A Scribd upload titled \"LDPC591 - 16011 - Rochak Dhungel - Drafting, Pleading and Conveyance\" appears to be student coursework from a drafting course, consistent with the KU degree.\n\n**What was not found.** No news articles, interviews, published papers, YouTube channel, podcast or personal LinkedIn page surfaced under \"Rochak Dhungel\", \"Kanuni Astra\" or the Devanagari spelling. The firm's own site names Praveen Bhattarai as Founder & CEO; if Rochak Dhungel is now CEO, that change post-dates the public website. **Public information is limited; confirm role, bar enrolment year and background with the company.**\n\n**Why it matters for this knowledge base.** As a KU BBM-LLB graduate working on compliance, IP registration and FDI filings, his profile matches the practitioner segment most exposed to repetitive, form-driven work (trademark searches, OCR filings, Department of Industry approvals) — the segment for which legal-tech tooling in Nepal is thinnest. The entries on lawyer marketplaces, the opportunity map and the Supreme Court's e-services describe the surrounding landscape.",
+    "keywords": [
+      "Rochak Dhungel",
+      "advocate",
+      "Kanooni Astra",
+      "Kathmandu University School of Law",
+      "BBM LLB",
+      "trademark",
+      "corporate compliance"
+    ],
+    "sources": [
+      {
+        "title": "Advocate Rochak Dhungel — Co-Founder, Public Relations Officer (Kanooni Astra)",
+        "url": "https://kanooniastra.com/ourteam/2"
+      },
+      {
+        "title": "Kanooni Astra — official website",
+        "url": "https://www.kanooniastra.com/"
+      },
+      {
+        "title": "SignalHire profile — Rochak Dhungel, Co-Founder at Kanooni Astra (third-party aggregator)",
+        "url": "https://www.signalhire.com/profiles/rochak-dhungel/227469874"
+      }
+    ],
+    "related": [
+      "kanooni-astra",
+      "legal-education-structure-nepal"
+    ]
+  },
+  {
+    "id": "nepal-kanoon-patrika-online",
+    "title": "Nepal Kanoon Patrika online (nkp.gov.np) — the Supreme Court's law reports",
+    "category": "legaltech",
+    "period": "1959 (2015 BS)–present; online since c. 2010s",
+    "year": 1959,
+    "summary": "Nepal Kanoon Patrika (नेकाप, NKP) is the official law report of the Supreme Court, published since Falgun 2015 BS (1959). Its website offers free Unicode full-text search of published judgments, with volumes from 2065 BS onward downloadable as PDFs. It is the single most important structured source of Nepali precedent (nazir).",
+    "details": "**What it is.** NKP is the Supreme Court's own reporter. The site's history page records that publication began on 7 Falgun 2015 BS under Chief Justice Aniruddha Prasad Singh, that early issues mixed articles, statutes, writ orders and judgments, that numbering was standardised to twelve issues a year from 2020 BS, and that the first numbered decision was the partition case *Bodh Shamsher v. Jasamar Shamsher*. More than 9,000 decisions have been published since.\n\n**What the website provides.** Coverage from 2015 BS to the present; volumes from 2065 BS onward free to read and download; judgments from all volumes converted to Unicode text (\"nearly complete\"); a quick word search and an advanced search by judge name, judgment date, decision number (निर्णय नं.), subject, keywords and facts; yearly browsing, notable orders, PDF editions and a bulletin. The site states the software is still in testing and invites feedback. It also lists known numbering defects — duplicated, missing or skipped decision numbers in several volumes (e.g., 2017, 2021, 2036, 2044, 2067 BS) — so citations should be checked against the printed or PDF volume.\n\n**Gaps and viewpoints.** NKP publishes a selected subset of decisions, not every Supreme Court judgment, and High Court and District Court decisions are absent. There is no API, no stable per-decision URL scheme documented for machine use, no English layer, and headnotes are editorial rather than structured. Citation practice (\"NKP 2077, Vol. 1, Decision No. ...\") combines BS year, volume and decision number, which is error-prone across the numbering defects the site itself admits.\n\n**Opportunity.** Because the text is Unicode, NKP is the natural corpus for Nepali legal NLP: citation graphs, \"treated/overruled\" tracking, headnote generation, and retrieval-augmented assistants (NepKANUN-style). Any commercial product must respect that NKP is a government publication; reproduction terms are not clearly stated on the site and should be confirmed with the Supreme Court before redistribution.",
+    "keywords": [
+      "NKP",
+      "Nepal Kanoon Patrika",
+      "law reports",
+      "precedent",
+      "nazir",
+      "Unicode",
+      "case law search",
+      "Supreme Court"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Kanoon Patrika — about / history (nkp.gov.np)",
+        "url": "https://nkp.gov.np/about_us"
+      },
+      {
+        "title": "Supreme Court of Nepal — FAQ",
+        "url": "https://supremecourt.gov.np/web/eng/faq"
+      }
+    ],
+    "related": [
+      "supreme-court-e-services",
+      "private-legal-ai-platforms-nepal",
+      "ai-legal-services-opportunity-map"
+    ]
+  },
+  {
+    "id": "supreme-court-e-services",
+    "title": "Supreme Court e-services: automated cause list, online case registration, CMS orders and the e-Justice Portal",
+    "category": "legaltech",
+    "period": "2023–present",
+    "year": 2023,
+    "summary": "Between 2023 and 2026 the Supreme Court layered several digital services on its Case Management System: an automated (lottery-based) cause list (Aug 2023, extended to high courts Dec 2023), free online registration of writs and cases (May 2024), same-day online posting of bench orders (2026), and a planned e-Justice Portal and Citizen App under the Judiciary ICT Policy 2083. Virtual hearings are being prepared but were not confirmed as routine.",
+    "details": "**Timeline.**\n- **Aug 2023** — Automated cause list at the Supreme Court: cases are listed for final hearing by filing date and daily bench formation is by lottery (the court's FAQ: daily list at 10 am, weekly list every Friday). It does not assign cases to judges by subject.\n- **Dec 2023** — Automated cause list extended to the high courts (18 benches); study begun for district courts.\n- **May 2024** — Online registration of cases launched: all writs and cases can be registered online with no system fee, and cause-list notifications are pushed automatically. A 2026 practitioner guide points to supremecourt.gov.np/online/ for writ petitions and listed categories.\n- **Sept 2025** — Arson during the Gen Z protests damaged the Supreme Court's data centre and archives; work was manual for about three months and hearings resumed in the second week of Kartik 2082 after the data centre was revived.\n- **2026** — Orders from Supreme Court benches (from Shrawan 11, 2083) and High Courts (from Shrawan 19) are uploaded to the electronic system the same day; a Supreme Court circular (Bhadra 9, 2083 / Aug 2026) directs district, consumer and juvenile courts to enter all orders except judgments and final orders into the CMS. The Full Court adopted a **Judiciary ICT Policy 2083**, which promises an e-Justice Portal (register cases, check service of process, pay fees, track status on mobile), a Citizen App with SMS alerts for hearing dates and appeal deadlines, a Judicial Innovation Center, a judge-support system, and identification of AI use-cases (policy point 5.2). The Chief Justice's stated goal is to integrate registration-to-judgment within one year.\n\n**Virtual hearings.** Officials have repeatedly said arrangements are being made for online hearings (video-conference directives exist from the COVID period; the 2026 plan covers extensions of time, statements, depositions and arguments). As of Nov 2026 no source confirmed routine virtual hearings; treat as pilot/planned.\n\n**Gaps.** Judgments and final orders are still not in the public CMS feed; files remain largely paper-based (the 2025 fire destroyed roughly 936,000 files, see the arson entry); there is no public API; older case records exist only as scans; the 2017 Supreme Court Android app's current status is unknown.\n\n**Opportunity.** A practitioner-facing layer that watches cause lists, CMS orders and NKP for a firm's cases, converts BS dates, and alerts clients by SMS is low-cost and complementary to the court's own portal. The ICT Policy's AI clause is an opening for vendors to propose order-drafting, transcription and Nepali OCR pilots to the Judicial Innovation Center.",
+    "keywords": [
+      "Supreme Court",
+      "cause list",
+      "online case registration",
+      "CMS",
+      "e-Justice Portal",
+      "ICT Policy 2083",
+      "virtual hearing",
+      "e-filing"
+    ],
+    "sources": [
+      {
+        "title": "Supreme Court of Nepal — FAQ (cause lists, lottery)",
+        "url": "https://supremecourt.gov.np/web/eng/faq"
+      },
+      {
+        "title": "SC launches automated cause list — The Himalayan Times",
+        "url": "https://thehimalayantimes.com/kathmandu/sc-launches-automated-cause-list"
+      },
+      {
+        "title": "Automated cause-list system launched in High Courts — The Himalayan Times",
+        "url": "https://thehimalayantimes.com/nepal/automated-cause-list-system-launched-in-high-courts"
+      },
+      {
+        "title": "Supreme Court launches online registration of cases — The Himalayan Times",
+        "url": "https://thehimalayantimes.com/kathmandu/supreme-court-launches-online-registration-of-cases"
+      },
+      {
+        "title": "Court orders from all three tiers can now be viewed online — Kantipur (Aug 2026)",
+        "url": "https://ekantipur.com/news/2026/08/25/en/court-orders-of-all-three-levels-can-now-be-viewed-online-55-51.html"
+      },
+      {
+        "title": "Supreme Court adopts technology post-arson, paving the way for AI — Ratopati (Aug 2026)",
+        "url": "https://english.ratopati.com/story/73306/courts-become-technology-friendly-paving-the-way-for-using-ai"
+      },
+      {
+        "title": "Supreme Court e-filing guide for writ petitions (practitioner blog)",
+        "url": "https://lawalpine.com/blog/supreme-court-e-filing-nepal-writ-petition-guide"
+      }
+    ],
+    "related": [
+      "nepal-kanoon-patrika-online",
+      "gen-z-arson-court-records-2025",
+      "ai-legal-services-opportunity-map"
+    ]
+  },
+  {
+    "id": "gen-z-arson-court-records-2025",
+    "title": "Court arson of September 2025 and the judiciary's records crisis",
+    "category": "reform",
+    "period": "2025–2026",
+    "year": 2025,
+    "summary": "On 9 September 2025 arson during the Gen Z protests hit 23 court premises including the Supreme Court and Special Court, destroying roughly 936,000 case files and documents and the Supreme Court's data centre. Case clearance fell to 55% nationally and 29.46% at the Supreme Court in FY 2025-26, and the episode has become the strongest argument yet for digitised court records.",
+    "details": "**What happened.** Supreme Court statistics relayed by Nepali media count 39,745 ongoing original case files, 909,534 record files, 4,353 execution files and 24,289 library books destroyed across the courts; the Kathmandu Post rounds this to about 936,000 files. Twenty-three court premises were struck — the Supreme Court, the Special Court, seven high courts and 14 district courts — with ten buildings destroyed. Structural damage was put at about Rs 2.8 billion, Rs 1.23 billion of it at the Supreme Court. The Special Court's registrar feared that only about 100 of 1,069 corruption appeal files sent to the Supreme Court survived; the Special Court keeps no duplicate archive.\n\n**Consequences.** The Supreme Court's spokesperson said damage to central servers disrupted systems nationwide; Patan High Court could not hold full hearings for a period. Judicial work was manual for about three months. In FY 2025-26 the national clearance rate dropped from 65.69% to 55% (357,023 pending, 196,474 settled, 160,549 backlog); the Supreme Court cleared 29.46% (42% the year before). High-profile matters such as the Maina Sunuwar murder case and several corruption cases were delayed. The court issued guidelines listing five file-reconstruction methods (copies from other agencies, website records, documents held by judges and staff, etc.); by mid-2026 most burnt files were said to be reconstructed with about 1,200 outstanding.\n\n**Reform response.** The Full Court passed the Judiciary ICT Policy 2083; newly registered case files are now scanned; orders are posted to the CMS the same day; an e-Justice Portal and Citizen App are planned. See the e-services entry.\n\n**Viewpoints.** Commentators note that \"even in today's digital age, case files in Nepali courts are paper-based\" and that the loss exposed the absence of off-site backups. Critics also warn of executive pressure on a weakened judiciary. For a legal-tech company the lesson is concrete: secure digitisation, OCR of Devanagari scans, and litigant-side document vaults (so parties hold authenticated copies of their own filings) are now policy priorities, not nice-to-haves.",
+    "keywords": [
+      "arson",
+      "Gen Z protests",
+      "court records",
+      "case backlog",
+      "digitisation",
+      "Special Court",
+      "ICT Policy 2083"
+    ],
+    "sources": [
+      {
+        "title": "Judiciary left reeling from Gen Z protest impact as case clearance almost halved — Kathmandu Post (Jul 2026)",
+        "url": "https://kathmandupost.com/national/2026/07/19/judiciary-left-reeling-from-gen-z-protest-impact-as-case-clearance-almost-halved"
+      },
+      {
+        "title": "Burnt files and backlogs: the ongoing crisis in Nepal's court system — Nepal News",
+        "url": "https://english.nepalnews.com/s/feature/burnt-files-and-backlogs-the-ongoing-crisis-in-nepals-court-system/"
+      },
+      {
+        "title": "Over 1,000 corruption case files burnt in Gen Z arson attack — Peoples' Review (Jan 2026)",
+        "url": "https://peoplesreview.com.np/2026/01/26/over-1000-corruption-case-files-burnt-in-gen-z-arson-attack/"
+      },
+      {
+        "title": "Nepal's Supreme Court turned to ashes — The Week (Sept 2025)",
+        "url": "https://www.theweek.in/news/world/2025/09/10/nepal-s-supreme-court-turned-to-ashes-gen-z-protests-destroy-decades-of-judicial-records.html"
+      }
+    ],
+    "related": [
+      "supreme-court-e-services",
+      "gen-z-protests-2025-legal-aftermath",
+      "ai-legal-services-opportunity-map"
+    ]
+  },
+  {
+    "id": "law-commission-online-archive",
+    "title": "Nepal Law Commission online archive (lawcommission.gov.np) and the lost English translations",
+    "category": "legaltech",
+    "period": "2000s–present",
+    "year": null,
+    "summary": "The Nepal Law Commission's website is the official online source of prevailing acts, regulations, bills and repealed laws, published as Nepali PDFs. The Commission's earlier English-translation site (c. 2015–2021) is no longer online; its translations survive only in Internet Archive copies and community mirrors such as the LawCodex/np GitHub repository.",
+    "details": "**What it provides.** lawcommission.gov.np organises the Nepal Ain Sangraha (नेपाल ऐन संग्रह) by category — prevailing acts, regulations, formation orders, repealed laws, bills in progress — each as a Nepali-language PDF. The International Association of Law Libraries' guide describes it as a database of the prevailing laws of Nepal and bills in progress, \"mainly written in Nepali\". Older reports (2011–2012) counted roughly 300 laws in Nepali and about 250 in English, with many English texts already out of date at the time.\n\n**The English gap.** The Commission's former English WordPress site, which carried official translations between about 2015 and 2021, has been taken offline. The LawCodex/np project recovered those translations from Internet Archive snapshots and republishes them as Markdown, noting that the Nepali text in the Nepal Gazette prevails and that the translations are unofficial and dated. Post-2021 acts and amendments generally have no official English version; foreign investors rely on law-firm summaries.\n\n**Gaps.** PDFs are often scanned images or use legacy Preeti-font text, which defeats search; there is no consolidated (as-amended) text for most acts; amendment history is not machine-readable; there is no API or versioning; and section-level permalinks do not exist. Users cannot easily answer \"what did section X say on date Y\".\n\n**Opportunity.** A consolidated, versioned, section-addressable corpus of Nepali statutes — with Preeti-to-Unicode normalisation, amendment tracking, and a maintained English layer — is the foundational dataset Nepali legal AI lacks. Products like Kanoon Portal and NepalLaws have started on pieces of this. Licensing is unclear: statutes are public documents, but the Commission's PDFs and translations carry no explicit open licence, so a product should either link to source PDFs or obtain a written position from the Commission.",
+    "keywords": [
+      "Nepal Law Commission",
+      "Nepal Ain Sangraha",
+      "statutes",
+      "English translation",
+      "LawCodex",
+      "Preeti",
+      "consolidated law"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Law Commission — Nepal Ain Sangraha category listing",
+        "url": "https://lawcommission.gov.np/category/1757/"
+      },
+      {
+        "title": "LawCodex/np — Nepal legislation as Markdown (GitHub)",
+        "url": "https://github.com/LawCodex/np"
+      },
+      {
+        "title": "IALS Eagle-i — Nepal jurisdiction resources",
+        "url": "https://resources.ials.sas.ac.uk/eagle-i-jurisdiction/nepal"
+      },
+      {
+        "title": "Nepal Law Commission hits to archive — Spotlight Nepal (2012)",
+        "url": "https://www.spotlightnepal.com/2012/05/07/nepal-law-commission-hits-to-archive/"
+      }
+    ],
+    "related": [
+      "nepal-kanoon-patrika-online",
+      "private-legal-ai-platforms-nepal",
+      "nepali-law-mobile-apps"
+    ]
+  },
+  {
+    "id": "private-legal-ai-platforms-nepal",
+    "title": "Nepali legal-AI and research platforms: Kanoon Portal, NepKANUN, Kanoon Box, FiradPatra, Eksana, KanoonSathi, NepalLaws",
+    "category": "legaltech",
+    "period": "2023–present",
+    "year": null,
+    "summary": "Since about 2023 a cluster of small Nepali products has tried to put Nepali statutes and Supreme Court precedents behind search and chat interfaces. None has reported funding or scale publicly; most are early-stage, founder-run, and dependent on scraping NKP and the Law Commission. The one peer-reviewed system, NepKANUN, is a RAG assistant built on a Nepali legal QA dataset.",
+    "details": "**Who is building what (self-descriptions; unverified unless noted).**\n- **Kanoon Portal** (kanoonportal.com, Kanoon AI Pvt. Ltd., Kathmandu) — \"AI-powered legal research platform\": Najir (precedent) search over a claimed 50,000+ decisions, Constitution text, BS/AD date converter, Preeti↔Unicode converter, Nepali-to-English tool and \"Learn Kanoon\". Developed by Synapse Technologies with partners Internet Governance Institute and AI For Justice; six team members listed, no pricing or launch date.\n- **Kanoon Box** (Synapse) — public information plus a login-gated chatbot grounded on Nepali law, with critical queries routed to human paralegals.\n- **NepKANUN** — an academic RAG-based Nepali legal assistant (arXiv 2609.15999) trained on a custom QA dataset, reporting BERTScore F1 of 0.82/0.77/0.71 on simple/moderate/complex queries, validated by expert review. It is the only independent technical benchmark found.\n- **FiradPatra** (firadpatra.com) — targets professionals: case-law search, drafting, translation, and a citation checker that flags outdated terms against current law.\n- **Eksana** (eksana.org) — judgment database and ordinances collection for lawyers, judges and students.\n- **KanoonSathi** — AI guidance in Nepali/English plus booking of \"50+ verified lawyers\"; hosted on a Vercel preview URL, so likely a prototype.\n- **NepalLaws** (nepallaws.com) — \"50+ digital acts\" with bilingual text and summaries. **Nepal Ko Kanun** (nepalkokanun.com) — AI answers citing the Constitution, Muluki codes and precedents.\n\n**Common weaknesses.** Data provenance is rarely stated; coverage claims are unaudited; Nepali tokenisation and Preeti artefacts degrade retrieval; BS dates are inconsistently normalised; none publishes an evaluation beyond NepKANUN; none addresses the professional-conduct question of AI output presented as advice; business models are unclear.\n\n**Viewpoint.** The field is pre-consolidation. A credible entrant would differentiate on (1) a documented, licensed corpus with citation-level provenance, (2) measurable Nepali retrieval accuracy, (3) a professional (lawyer-in-the-loop) product rather than consumer chat, and (4) explicit compliance with the Privacy Act 2075 for client data. The Supreme Court's own ICT Policy 2083 AI clause and the e-Justice Portal will set the terms of the market; vendors who align early with court data standards will have an edge.",
+    "keywords": [
+      "legal AI",
+      "RAG",
+      "Kanoon Portal",
+      "NepKANUN",
+      "FiradPatra",
+      "Eksana",
+      "KanoonSathi",
+      "Nepali NLP",
+      "precedent search"
+    ],
+    "sources": [
+      {
+        "title": "Kanoon Portal — About us",
+        "url": "https://www.kanoonportal.com/about-us"
+      },
+      {
+        "title": "NepKANUN: A RAG-Based Nepali Legal Assistant (arXiv)",
+        "url": "https://arxiv.org/abs/2609.15999"
+      },
+      {
+        "title": "Kanoon Box — Synapse",
+        "url": "https://www.synapse.com.np/resources/kanoon-box"
+      },
+      {
+        "title": "FiradPatra",
+        "url": "https://www.firadpatra.com/"
+      },
+      {
+        "title": "Eksana — AI-powered legal research platform in Nepal",
+        "url": "https://eksana.org/"
+      },
+      {
+        "title": "KanoonSathi — AI legal platform for Nepal (prototype)",
+        "url": "https://frontend-iota-six-33.vercel.app/"
+      },
+      {
+        "title": "NepalLaws",
+        "url": "https://nepallaws.com/"
+      },
+      {
+        "title": "Nepal Ko Kanun",
+        "url": "https://nepalkokanun.com/"
+      }
+    ],
+    "related": [
+      "nepal-kanoon-patrika-online",
+      "law-commission-online-archive",
+      "ai-legal-services-opportunity-map",
+      "lawyer-marketplaces-nepal"
+    ]
+  },
+  {
+    "id": "lawyer-marketplaces-nepal",
+    "title": "Online legal-service platforms and lawyer marketplaces in Nepal (MeroAdda, Lawyers Nepal / IP Sewa, Legal Office, consultation sites)",
+    "category": "legaltech",
+    "period": "2020–present",
+    "year": null,
+    "summary": "Nepal's online legal-services layer consists of a few small platforms: MeroAdda (SiliconHire, 2021) for free Q&A with lawyers and SME compliance; Lawyers Nepal Platform's IP Sewa (trademark search over ~71,500 marks); and a long tail of law-firm sites offering phone/Zoom consultation. There is no dominant marketplace, no online notary, and no regulated e-signature practice for legal documents.",
+    "details": "**Players found (as of Nov 2026).**\n- **MeroAdda.com / SiliconHire** — profiled by TechLekh in April 2021. SiliconHire (US LLC and Nepal Pvt. Ltd.; founders Aalok Subedi, Santosh Giri, Sanjaya Singh) launched MeroAdda as a free platform where the public posts legal questions and lawyers answer under specialisation-tagged profiles (28 lawyers at launch), plus a YouTube legal-literacy show \"Law Kura Garaun\", SME company registration with compliance reminders, and planned DIY contracts and a law-firm case-management system. Current activity level is unverified.\n- **Lawyers Nepal Platform Pvt. Ltd.** (lawyernepal.com, Anamnagar) — a technology company, not a firm. Its live product **IP Sewa** indexes about 71,500 trademarks, 123 archived IP bulletins and 19,500+ owners, and supports trademark, patent and design filings (figures stated as of Nov 2026). \"Masi\" (legal writing/translation studio) and \"LegalOS\" are in development. It explicitly disclaims legal advice.\n- **Legal Office** (legaloffice.com.np), **mylawyer.com.np**, **attorneynepal.com**, **Niti Partners** and others — law-firm websites selling consultation by phone, WhatsApp, Zoom or email; marketing language, not platforms.\n- **Nepalko Kanoon** (nepalkokanoon.com) — cause-list lookup and court-fee calculators.\n\n**Structural gaps.** (1) No marketplace has reached the liquidity to matter; lawyer discovery still runs through bar rooms, referrals and Facebook. (2) The Nepal Bar Council's conduct rules restrict advertising and fee-sharing, which chills referral-fee marketplaces; the exact boundary for platform listing fees is untested. (3) Notarisation remains physical under the Notary Public Act; \"online notary\" offers found online are document-preparation services, not remote notarisation. (4) Company registration is online through the Office of the Company Registrar, but trademark filing at the Department of Industry is still largely paper-plus-portal, which is why IP Sewa's search layer has value. (5) Payments: eSewa/Khalti make small-ticket consultation feasible, but escrow for legal fees does not exist.\n\n**Opportunity.** Vertical tools for one repetitive workflow (IP bulletin watch, FDI approval tracking, NGO renewal, labour-compliance calendars) have shown more traction than horizontal marketplaces. A firm like Kanooni Astra, which already sells IP investigation and NGO compliance, could productise its own checklists before trying to intermediate other lawyers.",
+    "keywords": [
+      "MeroAdda",
+      "SiliconHire",
+      "Lawyers Nepal Platform",
+      "IP Sewa",
+      "trademark search",
+      "online consultation",
+      "legal marketplace",
+      "notary"
+    ],
+    "sources": [
+      {
+        "title": "SiliconHire: this legal-tech company in Nepal aims to simplify legal services — TechLekh (2021)",
+        "url": "https://techlekh.com/siliconhire-meroadda-legal-tech-company-nepal/"
+      },
+      {
+        "title": "Lawyers Nepal Platform — software for lawyers and law firms in Nepal",
+        "url": "https://lawyernepal.com/"
+      },
+      {
+        "title": "Legal Office — online legal service platform",
+        "url": "https://legaloffice.com.np/"
+      },
+      {
+        "title": "Online legal consultation service in Nepal — mylawyer.com.np",
+        "url": "https://mylawyer.com.np/online-legal-consultation-service-in-nepal/"
+      },
+      {
+        "title": "Nepalko Kanoon — court cause list and fee calculators",
+        "url": "https://nepalkokanoon.com/"
+      }
+    ],
+    "related": [
+      "kanooni-astra",
+      "private-legal-ai-platforms-nepal",
+      "nepal-bar-council-digital",
+      "ai-legal-services-opportunity-map"
+    ]
+  },
+  {
+    "id": "nepali-law-mobile-apps",
+    "title": "Nepali law mobile apps (Muluki Ain readers, 'Nepal Law', 'Laws of Nepal') and the absence of an official legal-aid app",
+    "category": "legaltech",
+    "period": "2018–present",
+    "year": null,
+    "summary": "Google Play hosts several independent, mostly free apps that bundle the Constitution and the 2074 Muluki civil and criminal codes for offline reading in Nepali and English; some now add an AI Q&A layer. None is government-endorsed, and no official legal-aid app exists — legal aid is still delivered through district legal aid committees and NGO clinics.",
+    "details": "**Apps found.** *Nepal Law: नेपालको कानून* (free, ad-free library of prevailing laws, Nepali and English, offline, explicitly not affiliated with the Government or the Law Commission); *Muluki Ain Nepal* (offline civil and criminal codes, developer disclaims government endorsement); *नेपाली मुलुकी ऐन, २०७४* (educational, last updated January 2023); *Constitution of Nepal & Laws* (adds an AI legal assistant answering in Nepali or English, listing roughly 2.5 years old); *Laws of Nepal* (offline reader for the Constitution and 15+ acts in both languages). The Supreme Court published an Android app in 2017 with cause lists and case status; its current maintenance is unknown. Searches for an app literally named \"Nepali Kanoon\" returned nothing.\n\n**Legal aid.** Nepal's Legal Aid Act 1997 (2054) funds district legal aid committees; the Nepal Bar Association runs legal aid and community mobile clinics; several NGOs (FWLD, LACC, CeLRRd) provide clinic-based aid. No government app or hotline directory for legal aid was found; access is physical and uneven outside the valley.\n\n**Gaps.** The apps are static text dumps: amendments are missed (several list 2074 codes without the later amendments), there is no section-level search across acts, English texts are unofficial, and the AI layers cite nothing. App-store metadata shows low update frequency, which for law is a correctness problem.\n\n**Opportunities.** (1) An officially sanctioned, versioned statute app with amendment alerts would displace the hobby apps immediately; the Law Commission is the natural partner. (2) A legal-aid eligibility checker and referral directory (Nepali, offline-tolerant, SMS fallback) aligned with district legal aid committees and the NBA has public-interest funding potential. (3) Court-date reminders by SMS for litigants — the judiciary's own Citizen App plan (ICT Policy 2083) envisages this, so a private product should integrate rather than compete.",
+    "keywords": [
+      "mobile app",
+      "Muluki Ain",
+      "Google Play",
+      "legal aid",
+      "Legal Aid Act 1997",
+      "offline",
+      "Nepali"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Law: नेपालको कानून — Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.nepalkokanun.app"
+      },
+      {
+        "title": "Muluki Ain Nepal मुलुकी ऐन — Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.neupanedinesh.mulukiaain&hl=en_US&gl=US"
+      },
+      {
+        "title": "Constitution of Nepal & Laws — Google Play",
+        "url": "https://play.google.com/store/apps/details?id=appoverride.com.np_constitution&hl=en_ZA"
+      },
+      {
+        "title": "Laws of Nepal — Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.baralkshitiz.kaanun&hl=en"
+      },
+      {
+        "title": "Supreme Court of Nepal app launched (2017) — NepaliTelecom",
+        "url": "https://www.nepalitelecom.com/2017/08/supreme-court-of-nepal-app-launched.html"
+      }
+    ],
+    "related": [
+      "law-commission-online-archive",
+      "supreme-court-e-services",
+      "nagarik-app"
+    ]
+  },
+  {
+    "id": "nagarik-app",
+    "title": "Nagarik App — the government's single-window citizen services app",
+    "category": "legaltech",
+    "period": "2021–present",
+    "year": 2021,
+    "summary": "Nagarik App, run by the National Information Technology Center, bundles about 25 government services (PAN registration, police reports, e-Chalan fines, CIT/EPF/SSF statements, document linking) behind a National ID/phone login, with a web version at web.nagarikapp.gov.np. It is the state's main digital-identity rail and the obvious integration point for any legal-tech service that needs verified identity or official documents.",
+    "details": "**What it does.** Launched in 2021 with nine services and expanded since, Nagarik App lets a citizen link their citizenship, National ID, PAN, driving licence and other documents, then pull official records and transact without visiting an office. Reported services include PAN registration, police clearance/report requests, e-Chalan traffic-fine payment, Citizen Investment Trust, Employees Provident Fund and Social Security Fund statements, and bank-account opening via linked IDs. Registration and document linking are free; some services carry statutory fees. Service counts differ across sources (9 at launch, around 25 by 2025–26), so treat the number as approximate.\n\n**Why it matters for legal services.** Nagarik App is the closest Nepal has to a verified digital identity and document wallet. Legal processes that depend on identity and official documents — company registration, land transactions, notarisation, power of attorney, court filings, KYC for FDI — could in principle consume Nagarik-verified attributes. The Supreme Court's planned Citizen App (ICT Policy 2083) is a separate judiciary product; whether it will federate with Nagarik App is undecided.\n\n**Gaps and criticisms.** Coverage is uneven (many land, court and municipal services are absent), uptime and support complaints are common on the app stores, the privacy framework rests on the Individual Privacy Act 2075 without a dedicated data-protection regulator (the Supreme Court in October 2026 ordered a standalone data-protection law for the National ID programme), and there is no documented third-party API, so private integration is not currently possible.\n\n**Opportunity.** For a legal-tech firm the realistic near-term play is \"assisted\" use: guiding clients through Nagarik App steps (police reports, PAN) inside a firm's own client portal, and lobbying — through the Bar Association or Federation of Nepalese Chambers — for a court-services and notary module on the platform.",
+    "keywords": [
+      "Nagarik App",
+      "NITC",
+      "digital identity",
+      "National ID",
+      "e-governance",
+      "government services"
+    ],
+    "sources": [
+      {
+        "title": "Nagarik App — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagarik_App"
+      },
+      {
+        "title": "Nagarik app: everything you need to know — OnlineKhabar",
+        "url": "https://english.onlinekhabar.com/nagarik-app-heres-everything-you-need-to-know-to-use-nepal-govts-digitising-tool.html"
+      },
+      {
+        "title": "Nagarik App — App Store",
+        "url": "https://apps.apple.com/us/app/nagarik-app/id1493013430"
+      },
+      {
+        "title": "Nepal Supreme Court orders dedicated data protection law for national ID — Biometric Update (Oct 2026)",
+        "url": "https://www.biometricupdate.com/202610/nepal-supreme-court-orders-dedicated-data-protection-law-for-national-id"
+      }
+    ],
+    "related": [
+      "supreme-court-e-services",
+      "data-protection-law-gap",
+      "nepali-law-mobile-apps"
+    ]
+  },
+  {
+    "id": "nepal-bar-council-digital",
+    "title": "Nepal Bar Council and Nepal Bar Association: licensing, conduct rules and their (limited) digital services",
+    "category": "institution",
+    "period": "1993–present",
+    "year": 1993,
+    "summary": "The Nepal Bar Council (statutory, Nepal Bar Council Act 1993) licenses advocates, runs the advocate-level examination and enforces the code of conduct; the Nepal Bar Association (voluntary, 1956) is the professional body. The Council has an online application/registration portal; neither body offers a reliable public lawyer-verification API or an app, and the Council has issued no AI-specific guidance.",
+    "details": "**Roles.** The **Nepal Bar Council** (nepalbarcouncil.org.np) enrols advocates and senior advocates, conducts the written-plus-oral Advocate Level Examination (two papers, 200 marks each, individual pass requirement, then interview), keeps the roll, and disciplines under the Code of Conduct. The **Nepal Bar Association** (nepalbar.org.np) is the elected professional association with district units and the Supreme Court Bar Association; its elections are openly partisan, which shapes its policy positions.\n\n**Digital state (as of Nov 2026).** The Council has moved exam applications online (the 35th examination's applications were taken online) and runs an \"Online Registration\" portal, but secondary sources note that many services still require physical presence in Kathmandu. A \"search lawyer by registration number\" feature is reported but could not be confirmed. The NBA's digital footprint is informational; its documented access-to-justice work (mobile legal aid clinics, awareness campaigns) is offline. No NBA app or verified directory API was found. Neither body has published guidance on lawyers' use of generative AI or on online legal advice platforms; a commercial site claims the NBA has \"informal guidelines\" recognising remote practice, which is unverified.\n\n**Why this matters for legal-tech.** (1) *Unauthorised practice*: only enrolled advocates may plead; \"legal advice\" by non-lawyers or software is a grey zone the Council has not addressed. (2) *Advertising and fee-sharing*: conduct rules limit solicitation, which affects marketplaces and referral fees. (3) *Verification*: without a machine-readable roll, platforms cannot reliably verify \"verified lawyers\" claims. (4) *Confidentiality*: using cloud AI on client files raises duties the code did not anticipate.\n\n**Opportunity and viewpoint.** A credible AI-for-lawyers product in Nepal will need the Council's comfort. Early engagement — offering a draft \"responsible AI use\" guideline, a verification API pilot, or CLE-style training — would be low-cost and position a firm as a standards-setter. Pass rates for the advocate examination were not found in public sources; the Council site publishes roll-number lists, not percentages.",
+    "keywords": [
+      "Nepal Bar Council",
+      "Nepal Bar Association",
+      "advocate licence",
+      "code of conduct",
+      "unauthorised practice",
+      "lawyer verification"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Bar Council — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nepal_Bar_Council"
+      },
+      {
+        "title": "Nepal Bar Association — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nepal_Bar_Association"
+      },
+      {
+        "title": "Nepal Bar Council opens online application for the 35th Advocate Level Examination — Edusanjal",
+        "url": "https://edusanjal.com/news/nepal-bar-council-opens-online-application-for-the-advocate-level-examination/"
+      },
+      {
+        "title": "Services offered by the Nepal Bar Council — CollegeNP (secondary)",
+        "url": "https://www.collegenp.com/service/nepal-bar-council-services-of-nepal-bar-council-utility-service"
+      },
+      {
+        "title": "The political tug-of-war in Nepal's bar elections — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/the-political-tug-of-war-in-nepals-bar-elections-everything-you-need-to-know/"
+      }
+    ],
+    "related": [
+      "advocate-licensing-exam",
+      "ai-legal-services-opportunity-map",
+      "lawyer-marketplaces-nepal"
+    ]
+  },
+  {
+    "id": "ai-legal-services-opportunity-map",
+    "title": "Opportunity map: AI in Nepali legal services — language, data, dates, ethics and privacy constraints",
+    "category": "concept",
+    "period": "2024–present",
+    "year": null,
+    "summary": "Nepal's legal-AI opportunity is large but gated by five practical constraints: Devanagari/Preeti text quality, weak Nepali NLP resources, Bikram Sambat date handling, the absence of structured case data, and unresolved rules on AI-delivered advice, confidentiality and personal data. Products that solve the data layer for professionals, rather than consumer chatbots, have the clearest path.",
+    "details": "**1. Language and text.** Most official PDFs (Law Commission, older NKP, court orders) are scans or legacy Preeti-font text. Devanagari OCR for Nepali legal typography (conjuncts, footnotes, stamped margins) remains poor out-of-the-box; Preeti-to-Unicode conversion is a solved but fiddly step (Kanoon Portal ships a converter). Nepali legal NLP has few labelled datasets; NepKANUN's QA set is one of the only published ones. English is used in corporate practice, so bilingual retrieval matters.\n\n**2. Dates.** Statutes, judgments and court calendars use Bikram Sambat; conversion is table-based (not formulaic) and month lengths vary by year. Limitation periods, appeal deadlines (e.g., 70 days for many appeals) and \"within 35 days\" notices must be computed in BS. A correct, tested BS calendar library is a prerequisite for any deadline product.\n\n**3. Data.** NKP offers Unicode judgments but no API, selective coverage and known numbering defects; High Court and District Court judgments are not published systematically; the CMS now exposes orders but not judgments; the Law Commission has no consolidated versions. The 2025 arson destroyed roughly 936,000 paper files, so digitisation has become policy under the Judiciary ICT Policy 2083. Whoever builds clean, licensed, citation-level datasets owns the layer everyone else needs.\n\n**4. Professional rules.** The Nepal Bar Council Act and Code of Conduct reserve pleading to enrolled advocates and restrict solicitation; \"legal advice\" from software is unaddressed, so consumer AI advice risks an unauthorised-practice complaint, while lawyer-facing tools are safe. Lawyers' duty of confidentiality applies to uploading client documents to foreign-hosted models; firms will want on-premise or contractual assurances.\n\n**5. Privacy and data law.** The Individual Privacy Act 2075 (2018) and 2077 Regulations govern personal data but provide no data-subject rights, no transfer rules and no regulator; the Supreme Court (Oct 2026) ordered Parliament to enact a standalone data-protection law; the IT and Cyber Security Bill 2082 would create licensing for data centres and cloud services. Build for consent, local storage options and auditability now.\n\n**Where the money is likely to be.** (a) Professional research and drafting with verifiable citations; (b) IP, FDI and NGO compliance workflow tools; (c) litigant notifications and deadline management integrated with the e-Justice Portal; (d) OCR/digitisation services to courts and firms; (e) bilingual contract and translation tooling. Consumer \"ask a lawyer\" chat is the most crowded and least defensible segment.",
+    "keywords": [
+      "AI",
+      "legal tech",
+      "Devanagari OCR",
+      "Nepali NLP",
+      "Bikram Sambat",
+      "unauthorised practice",
+      "Individual Privacy Act 2018",
+      "data protection",
+      "confidentiality"
+    ],
+    "sources": [
+      {
+        "title": "NepKANUN: A RAG-Based Nepali Legal Assistant (arXiv)",
+        "url": "https://arxiv.org/abs/2609.15999"
+      },
+      {
+        "title": "Nepal Kanoon Patrika — about (coverage, Unicode conversion, numbering errors)",
+        "url": "https://nkp.gov.np/about_us"
+      },
+      {
+        "title": "Supreme Court adopts technology post-arson, paving the way for AI — Ratopati (Aug 2026)",
+        "url": "https://english.ratopati.com/story/73306/courts-become-technology-friendly-paving-the-way-for-using-ai"
+      },
+      {
+        "title": "Privacy laws in Nepal: Privacy Act 2075 guide (practitioner blog)",
+        "url": "https://lawalpine.com/blog/privacy-laws-in-nepal"
+      },
+      {
+        "title": "IT and Cybersecurity bill raises free speech concerns — Kathmandu Post (Aug 2025)",
+        "url": "https://kathmandupost.com/national/2025/08/18/it-and-cybersecurity-bill-raises-free-speech-concerns"
+      },
+      {
+        "title": "Nepal Supreme Court orders dedicated data protection law for national ID — Biometric Update (Oct 2026)",
+        "url": "https://www.biometricupdate.com/202610/nepal-supreme-court-orders-dedicated-data-protection-law-for-national-id"
+      }
+    ],
+    "related": [
+      "private-legal-ai-platforms-nepal",
+      "nepal-kanoon-patrika-online",
+      "law-commission-online-archive",
+      "nepal-bar-council-digital",
+      "data-protection-law-gap",
+      "it-cybersecurity-bill-2025",
+      "supreme-court-e-services"
+    ]
+  },
+  {
+    "id": "nepal-law-campus",
+    "title": "Nepal Law Campus (Tribhuvan University) — the oldest law school",
+    "category": "institution",
+    "period": "1954–present",
+    "year": 1954,
+    "summary": "Nepal Law Campus, on Exhibition Road, Kathmandu, is Tribhuvan University's constituent law college and the country's oldest (1954). It runs the three-year LLB, the five-year BALLB (since 2010, semester system) and the two-year LLM, and publishes the peer-reviewed Nepal Law Review (since 1977). Much of the bench, bar and bureaucracy trained there.",
+    "details": "**Profile.** Founded in 1954 as Nepal's first law college, Nepal Law Campus (NLC) is TU's flagship constituent campus for law. Programmes: a three-year LLB open to holders of any bachelor's degree (entrance exam mandatory; TU offers the LLB at six constituent campuses and one affiliated college), a five-year BALLB introduced in 2010 on the semester system, and a two-year LLM. It also hosts TU's Faculty of Law administration and a large evening LLB cohort of working professionals, which explains the campus's outsized share of judges, government attorneys and politicians among alumni.\n\n**Research.** NLC publishes the **Nepal Law Review** (annual, peer-reviewed, English, ISSN 2505-0869, running since 1977; the campus's publications page lists a January 2025 edition) and the Nepal Journal of Legal Studies. Copyright in published material sits with the campus. NLC teams regularly place in national moots (runner-up at the 4th BRU Memorial arbitration moot, 2023).\n\n**Viewpoints and gaps.** Critics point to crowded classes, examination-centred pedagogy, limited clinical education and thin digital resources; the TU LLB is lecture-and-annual-exam, in contrast with Kathmandu School of Law's seminar model. Library access to NKP and foreign databases is limited; students rely on photocopied notes and free apps. On the other hand, NLC's alumni network is the deepest in the profession and the campus is the default pipeline for the Bar Council examination.\n\n**Opportunity.** NLC is the largest single pool of future advocates. Student-priced access to research tools, exam-preparation content aligned to the Bar Council syllabus, and moot-court problem banks are low-cost ways for a legal-tech company to build brand and training data; partnering with the Nepal Law Review on open-access hosting would also be well received.",
+    "keywords": [
+      "Nepal Law Campus",
+      "Tribhuvan University",
+      "LLB",
+      "BALLB",
+      "LLM",
+      "Nepal Law Review",
+      "legal education"
+    ],
+    "sources": [
+      {
+        "title": "Nepal Law Campus — NLC at a glance",
+        "url": "https://nlc.tu.edu.np/pages/nlc-at-a-glance-2316"
+      },
+      {
+        "title": "Nepal Law Campus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nepal_Law_Campus"
+      },
+      {
+        "title": "Nepal Law Review — about the journal (NepJOL)",
+        "url": "https://nepjol.info/index.php/nlr/about"
+      },
+      {
+        "title": "Nepal Law Campus — publications",
+        "url": "https://nlc.tu.edu.np/publications"
+      },
+      {
+        "title": "Bachelor of Laws (LLB), Tribhuvan University — Edusanjal",
+        "url": "https://edusanjal.com/course/bachelor-of-laws-tribhuvan-university/"
+      }
+    ],
+    "related": [
+      "legal-education-structure-nepal",
+      "nepal-law-journals",
+      "moot-court-culture-nepal",
+      "advocate-licensing-exam"
+    ]
+  },
+  {
+    "id": "kathmandu-school-of-law",
+    "title": "Kathmandu School of Law (KSL) — Purbanchal-affiliated, moot-court powerhouse",
+    "category": "institution",
+    "period": "2000–present",
+    "year": 2000,
+    "summary": "Kathmandu School of Law, in Suryabinayak (Bhaktapur), is a community-run law school affiliated with Purbanchal University offering the five-year BALLB and LLM. It dominates Nepal's moot-court circuit (Jessup, Henry Dunant IHL, BRU arbitration) and publishes the peer-reviewed Kathmandu School of Law Review (est. 2012).",
+    "details": "**Profile.** KSL was established in 2000 as a not-for-profit law school and is affiliated with Purbanchal University (one aggregator lists it under Purbanchal; another leaves affiliation unclear — Purbanchal is correct per KSL's own publications). It offers the five-year BALLB and two-year LLM programmes with a seminar-and-research pedagogy, specialised LLM streams, and a strong human-rights and international-law orientation. Its co-founder and long-time academic lead Yubaraj Sangroula and its clinical and outreach programmes have shaped a distinct \"KSL school\" of graduates in INGOs, human-rights litigation and academia.\n\n**Moots and research.** KSL won the Nepal national rounds of the Philip C. Jessup moot (including the 58th edition), the 20th Henry Dunant Memorial IHL moot national rounds (results announced 3 December 2025, advancing to the Asia-Pacific round in Hong Kong), the 3rd US–Nepal international moot, and the 4th (2023) and 6th (July 2025) Bharat Raj Upreti Memorial arbitration moots; it also runs \"Nepal School Moots on Human Rights\" for secondary students. The **Kathmandu School of Law Review** (ISSN 2091-2110, double-blind peer-reviewed, established 2012) is hosted on NepJOL and kslreview.org; it moved from bi-annual to one issue a year after COVID delays, with Vol. 11 No. 1 (2022) published in March 2024.\n\n**Viewpoints.** KSL is widely regarded as the strongest school for advocacy skills and research writing, but critics note higher fees than TU, a Bhaktapur location, and an LLB pipeline that still has to clear the same Bar Council examination as everyone else. Its graduates are over-represented in the INGO and policy sector relative to commercial practice.\n\n**Opportunity.** KSL's moot culture produces students fluent in structured legal argument and citation — good early adopters and annotators for a Nepali legal-AI product. Sponsoring a moot problem or a research-tool licence buys goodwill cheaply.",
+    "keywords": [
+      "Kathmandu School of Law",
+      "KSL",
+      "Purbanchal University",
+      "BALLB",
+      "moot court",
+      "Jessup",
+      "Kathmandu School of Law Review"
+    ],
+    "sources": [
+      {
+        "title": "Kathmandu School of Law Review — KSL page",
+        "url": "https://ksl.edu.np/page/kathmandu-school-of-law-review"
+      },
+      {
+        "title": "Kathmandu School of Law Review — NepJOL",
+        "url": "https://nepjol.info/index.php/kslr"
+      },
+      {
+        "title": "KSL wins 58th Jessup national round — myRepublica",
+        "url": "https://www.myrepublica.nagariknetwork.com/news/kathmandu-school-of-law-wins-58th-jessup-international-law-moot-court-competition"
+      },
+      {
+        "title": "20th Henry Dunant Memorial Moot, Nepal national rounds — ICRC (Dec 2025)",
+        "url": "https://blogs.icrc.org/new-delhi/2025/12/20/20th-henry-dunant-memorial-moot-court-competition-nepal-national-rounds/"
+      },
+      {
+        "title": "KSL wins 3rd US–Nepal international moot — KSL news",
+        "url": "https://ksl.edu.np/news/38"
+      }
+    ],
+    "related": [
+      "legal-education-structure-nepal",
+      "moot-court-culture-nepal",
+      "nepal-law-journals"
+    ]
+  },
+  {
+    "id": "legal-education-structure-nepal",
+    "title": "Structure of legal education in Nepal: LLB, BALLB, BBM-LLB, LLM and the main law schools",
+    "category": "concept",
+    "period": "1954–present",
+    "year": null,
+    "summary": "Nepal has three routes to a law degree — the three-year post-graduate LLB (Tribhuvan and Purbanchal), the five-year integrated BALLB (TU, Purbanchal, and Kathmandu University's BBM-LLB variant), and the two-year LLM — followed by the Nepal Bar Council's advocate examination. Main schools: Nepal Law Campus and National Law College (TU), Kathmandu School of Law and Chakrabarti Habi (Purbanchal), and KU School of Law.",
+    "details": "**Degrees.**\n- **LLB (3 years)** — entered after any bachelor's degree; TU's entrance exam is mandatory. Offered on six TU constituent campuses and one affiliated college, and by Purbanchal University. Historically the route for working professionals (evening classes) and civil servants.\n- **BALLB (5 years, integrated)** — after +2; semester system; offered by TU (Nepal Law Campus since 2010; National Law College, the first private college affiliated to TU for law) and Purbanchal (Kathmandu School of Law; Chakrabarti Habi Education Academy, listed with 250 seats and fees around NPR 900,000 for the programme).\n- **BBM-LLB (5 years)** — Kathmandu University School of Law's integrated business-management-and-law degree; Rochak Dhungel of Kanooni Astra holds this degree.\n- **LLM (2 years)** — TU, Purbanchal/KSL and KU; specialisations in constitutional, criminal, commercial, human-rights and international law. Doctoral work is small-scale.\n\n**Regulation.** Universities set curricula; the Nepal Bar Council licenses practice through its Advocate Level Examination (written then oral) — see the licensing entry. Judges are recruited by the Judicial Council; government attorneys through the Public Service Commission.\n\n**Viewpoints.** Aggregator sites disagree on affiliations and programme details, which itself signals weak public information. Common critiques: annual-exam pedagogy at TU, uneven quality across affiliated colleges, little clinical or technology content, almost no teaching on legal-tech, data or AI, and a mismatch between the volume of graduates and the market for paid legal work outside Kathmandu. Strengths: cheap public education, a large bilingual graduate pool, and improving moot and research culture led by KSL.\n\n**Opportunity.** Curriculum gaps (legal research technology, drafting, compliance) are a training-product market; TU's scale and KU's business orientation make them natural partners for a legal-tech company's internship and annotation pipelines.",
+    "keywords": [
+      "LLB",
+      "BALLB",
+      "BBM LLB",
+      "LLM",
+      "Tribhuvan University",
+      "Purbanchal University",
+      "Kathmandu University",
+      "National Law College",
+      "Chakrabarti Habi"
+    ],
+    "sources": [
+      {
+        "title": "Law colleges in Nepal — Edusanjal",
+        "url": "https://edusanjal.com/blog/law-colleges-nepal/"
+      },
+      {
+        "title": "Bachelor of Laws (LLB), Tribhuvan University — Edusanjal",
+        "url": "https://edusanjal.com/course/bachelor-of-laws-tribhuvan-university/"
+      },
+      {
+        "title": "Law colleges in Nepal — Mero Adalat (2026)",
+        "url": "https://meroadalat.com/law-colleges-in-nepal/"
+      },
+      {
+        "title": "Kathmandu University — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kathmandu_University"
+      }
+    ],
+    "related": [
+      "nepal-law-campus",
+      "kathmandu-school-of-law",
+      "advocate-licensing-exam",
+      "moot-court-culture-nepal",
+      "rochak-dhungel"
+    ]
+  },
+  {
+    "id": "nepal-law-journals",
+    "title": "Nepal's law journals: NJA Law Journal, Nepal Law Review, Kathmandu School of Law Review and NepJOL",
+    "category": "institution",
+    "period": "1977–present",
+    "year": 1977,
+    "summary": "Nepal's scholarly legal literature is thin and concentrated in three titles: the National Judicial Academy's NJA Law Journal (annual, since 2007), Nepal Law Campus's Nepal Law Review (annual, peer-reviewed, since 1977) and the Kathmandu School of Law Review (peer-reviewed, since 2012). Most are open access through Nepal Journals Online (NepJOL) or institutional sites, but indexing, citation and currency are weak.",
+    "details": "**Titles.**\n- **NJA Law Journal** — published in English by the National Judicial Academy, Kathmandu, from Volume 1 (2007); the NJA library catalogue lists issues through Vol. 17 (2023), plus a 2012 special issue. Themes have included judicial education, constitutional law and gender. It is the closest thing to a judiciary-adjacent journal and is read by judges.\n- **Nepal Law Review** — Nepal Law Campus (TU); annual, peer-reviewed, English, ISSN 2505-0869, since 1977; a 2025 edition is listed; hosted on NepJOL. NLC also issues the Nepal Journal of Legal Studies.\n- **Kathmandu School of Law Review (KSLR)** — ISSN 2091-2110, double-blind peer-reviewed, established 2012; originally bi-annual, now one issue a year; Vol. 11 No. 1 (2022) was published in March 2024 on NepJOL and kslreview.org.\n- Also: the Nepal Bar Council's and NBA's occasional publications, the Supreme Court's \"Some Landmark Decisions\" English volumes (Vol. 9 published 2026), and law-firm newsletters (Pioneer Law, BRU Foundation summaries).\n\n**Gaps.** Irregular publication (COVID-era backlogs), long lag between volume year and publication date, no DOIs for most articles, limited peer-review transparency, no Nepali-language scholarly journal of standing, and no citator linking articles to NKP decisions. Practitioners mostly cite NKP and statutes, not scholarship.\n\n**Opportunity.** Aggregating these open-access journals with NKP into one searchable research index (with Nepali abstracts) is a small engineering task with disproportionate goodwill from academia and the NJA. The Supreme Court's English landmark-decision volumes are a ready-made bilingual parallel corpus for translation models.",
+    "keywords": [
+      "NJA Law Journal",
+      "Nepal Law Review",
+      "Kathmandu School of Law Review",
+      "NepJOL",
+      "legal scholarship",
+      "National Judicial Academy"
+    ],
+    "sources": [
+      {
+        "title": "NJA Law Journal Vol. 1 No. 1 (2007) — National Judicial Academy",
+        "url": "https://giwmscdnone.gov.np/media/files/21021143055-NJA%20Law%20Journal%202007_eqcojgj.pdf"
+      },
+      {
+        "title": "NJA Library catalogue — NJA Law Journal 2020, Vol. 14",
+        "url": "https://nkcs.org.np/nja/library/opac_css/index.php?lvl=notice_display&id=2861"
+      },
+      {
+        "title": "Nepal Law Review — about the journal (NepJOL)",
+        "url": "https://nepjol.info/index.php/nlr/about"
+      },
+      {
+        "title": "Kathmandu School of Law Review — about KSLR",
+        "url": "https://kslreview.org/index.php/kslr/abkslr"
+      },
+      {
+        "title": "Some Decisions of the Supreme Court Nepal, Vol. IX (2026)",
+        "url": "https://supremecourt.gov.np/web/assets/downloads/judgements/Some%20Decisions%20of%20the%20Supreme%20Court%20-%20Vol.%209.pdf"
+      }
+    ],
+    "related": [
+      "nepal-law-campus",
+      "kathmandu-school-of-law",
+      "nepal-kanoon-patrika-online"
+    ]
+  },
+  {
+    "id": "moot-court-culture-nepal",
+    "title": "Moot court culture in Nepal: Jessup, Henry Dunant IHL, BRU arbitration and school moots",
+    "category": "concept",
+    "period": "2000s–present",
+    "year": null,
+    "summary": "Mooting is the most vigorous part of Nepali legal education. Annual national rounds of the Philip C. Jessup moot (ILA Nepal), the ICRC's Henry Dunant Memorial IHL moot, and the Bharat Raj Upreti Memorial arbitration moot (Pioneer Law's BRU Foundation) draw most law schools; Kathmandu School of Law wins most of them, and winners advance to regional rounds in Hong Kong, Washington and elsewhere.",
+    "details": "**The circuit.**\n- **Jessup (public international law)** — national rounds organised by ILA Nepal; KSL has won repeatedly (2016 and the 58th edition among them) and represents Nepal at the international rounds in Washington.\n- **Henry Dunant Memorial Moot (IHL)** — ICRC South Asia; the 20th Nepal national rounds concluded in Kathmandu on 3 December 2025 with KSL winning and advancing to the Asia-Pacific round in Hong Kong; in 2019 KSL edged National Law College.\n- **Bharat Raj Upreti Memorial Moot (commercial arbitration)** — run by Pioneer Law's BRU Foundation; 4th edition (2023) and 6th edition (July 2025) won by KSL, Nepal Law Campus runner-up in 2023. It is the main domestic commercial-law moot and a recruiting ground for corporate firms.\n- **US–Nepal International Moot** — 3rd annual edition won by KSL.\n- **Nepal School Moots on Human Rights** — KSL's competition for +2 students (3rd edition 2023), building the pipeline early.\n- Client-counselling, negotiation and constitutional moots run intermittently at TU campuses and the NJA.\n\n**Viewpoints.** Mooting is where Nepali students learn research, citation and oral advocacy that the formal curriculum under-teaches; it is also English-dominated and Kathmandu-centric, and the same two or three schools win every year, which critics say shows uneven resources rather than talent gaps. Moot problems are rarely about Nepali law, so domestic research skills lag.\n\n**Opportunity.** Moot teams are heavy users of research databases and are the earliest adopters of AI drafting tools; a Nepali-law moot (statutory and NKP-based) sponsored by a legal-tech company would create both brand and a corpus of annotated Nepali legal arguments. Judges for moots are drawn from the bench and bar — a cheap way to build relationships with the Supreme Court Bar.",
+    "keywords": [
+      "moot court",
+      "Jessup",
+      "Henry Dunant",
+      "BRU Memorial moot",
+      "ILA Nepal",
+      "ICRC",
+      "advocacy"
+    ],
+    "sources": [
+      {
+        "title": "20th Henry Dunant Memorial Moot Court Competition, Nepal national rounds — ICRC (Dec 2025)",
+        "url": "https://blogs.icrc.org/new-delhi/2025/12/20/20th-henry-dunant-memorial-moot-court-competition-nepal-national-rounds/"
+      },
+      {
+        "title": "KSL wins IHL moot in Nepal — ICRC (2019)",
+        "url": "https://blogs.icrc.org/new-delhi/2019/10/07/kathmandu-school-of-law-wins-the-ihl-moot-court-competition-in-nepal/"
+      },
+      {
+        "title": "KSL wins 4th BRU Memorial Foundation moot — myRepublica",
+        "url": "https://myrepublica.nagariknetwork.com/news/kathmandu-school-of-law-wins-4th-bru-memorial-foundation-moot-court-competition"
+      },
+      {
+        "title": "Yearly summary for BRU 2025 — Pioneer Law",
+        "url": "https://pioneerlaw.com/bru-foundation/yearly-summary-for-bru-2025/"
+      },
+      {
+        "title": "KSL to represent Nepal in international moot — The Himalayan Times",
+        "url": "https://thehimalayantimes.com/kathmandu/ksl-to-represent-nepal-in-intl-moot-court-competition"
+      }
+    ],
+    "related": [
+      "kathmandu-school-of-law",
+      "nepal-law-campus",
+      "legal-education-structure-nepal"
+    ]
+  },
+  {
+    "id": "advocate-licensing-exam",
+    "title": "The Advocate Level Examination (Nepal Bar Council) — format, cycle and the missing pass-rate data",
+    "category": "procedure",
+    "period": "1993–present",
+    "year": null,
+    "summary": "To practise as an advocate a law graduate must pass the Nepal Bar Council's Advocate Level Examination: a written stage (two papers, individual pass marks) followed by an oral interview, run roughly annually (the 35th round opened applications in 2025–26). Results are published as roll-number lists; the Council does not publish pass percentages, and no reliable pass-rate figure for 2024–2026 could be verified.",
+    "details": "**Format.** Under the Nepal Bar Council Act 1993 and its rules, candidates with an LLB/BALLB apply (now online) for the Advocate Level Examination. The written stage comprises two papers (commonly described as 200 marks, each to be passed individually; one round was reported as four days and 400 total marks, so the structure has varied), covering substantive law (Constitution, Muluki civil and criminal codes, evidence, procedure), drafting and professional conduct. Those who pass proceed to an oral examination; the licence follows enrolment and the oath. Recent rounds: 29th (2078 BS, oral exam postponed for a period), 30th (2079), 31st (2080), and the 35th opened applications in 2082/2083 BS.\n\n**Data gap.** Results are released as lists of successful roll numbers on nepalbarcouncil.org.np and mirrored by coaching and law-firm sites; some rounds were marred by technical errors requiring in-person checks. **No official pass rate for 2024 or 2025 was found; third-party claims should be treated as unverified.** Anecdotally the written stage filters heavily and the oral stage lightly, but this could not be confirmed.\n\n**Viewpoints.** Critics argue the exam tests memorisation of codes rather than practice readiness, that results and marking are opaque, and that the oral stage is vulnerable to influence. Defenders note it is the only quality gate after a sprawling, uneven college system. There is no continuing-legal-education requirement after licensing.\n\n**Opportunity.** Bar-exam preparation is an under-served, price-sensitive, repeatable market: Nepali-language question banks keyed to the Muluki codes, timed mock papers, and drafting practice with automated feedback. Because candidates sit the same syllabus each year, content compounds. A legal-tech firm could also offer the Council a results-publication and verification service, which would double as the lawyer-verification API that platforms lack.",
+    "keywords": [
+      "advocate examination",
+      "Nepal Bar Council",
+      "bar exam",
+      "licensing",
+      "pass rate",
+      "oral examination"
+    ],
+    "sources": [
+      {
+        "title": "Advocate License Exam — Edusanjal",
+        "url": "https://edusanjal.com/exam/advocate-license-exam/"
+      },
+      {
+        "title": "Nepal Bar Council opens online application for the 35th Advocate Level Examination — Edusanjal",
+        "url": "https://edusanjal.com/news/nepal-bar-council-opens-online-application-for-the-advocate-level-examination/"
+      },
+      {
+        "title": "Nepal Bar Council Result 2080: 31st Advocate Level Exam — Narayani Law Firm (secondary)",
+        "url": "https://narayanilawfirm.org.np/31st-nepal-bar-council-result-2080/"
+      },
+      {
+        "title": "Nepal Bar Council Result 2079: 30th Advocate Level Exam — Narayani Law Firm (secondary)",
+        "url": "https://narayanilawfirm.org.np/30th-nepal-bar-council-result-2079/"
+      }
+    ],
+    "related": [
+      "nepal-bar-council-digital",
+      "legal-education-structure-nepal",
+      "nepal-law-campus"
+    ]
+  },
+  {
+    "id": "social-media-bill-2025",
+    "title": "The Social Media Bill 2081 and the September 2025 platform ban",
+    "category": "reform",
+    "period": "2023–2026",
+    "year": 2025,
+    "summary": "A 2023 directive required social platforms to register locally; the Oli government's Social Media Bill 2081 (2025) proposed licensing and content offences, and on 4 September 2025 the ministry blocked 26 unregistered platforms including Facebook, YouTube, WhatsApp and X. The ban helped trigger the Gen Z uprising, was lifted on 8 September, and the bill was withdrawn by the National Assembly on 9 February 2026. Nepal still has no social-media statute.",
+    "details": "**Sequence.** The Directive on Managing the Use of Social Networks 2080 (November 2023) required platforms to register with the Ministry of Communication and IT, appoint local grievance and compliance officers, and respond to takedown requests. The Social Media Bill 2081, registered under the Oli government, went further: mandatory government approval to operate, fines up to Rs 10 million for non-compliance, and criminal provisions for categories of online content that critics said were vague enough to criminalise satire and dissent. After a 28 August 2025 registration deadline passed, the ministry on 4 September blocked 26 platforms. Protests began on 8 September; the ban was rescinded at 11:25 pm that night after 19 deaths; Prime Minister Oli resigned on 9 September. The interim Karki cabinet approved withdrawal of the bill on 3 (some reports say 6) February 2026 and the National Assembly unanimously retracted it on 9 February 2026.\n\n**Current law (Nov 2026).** The 2080 Directive and the Electronic Transactions Act 2063 remain the operative instruments; the Information Technology and Cyber Security Bill 2082 (see separate entry) is the pending vehicle for any new platform rules. The Balen Shah government has not re-tabled a social-media bill.\n\n**Viewpoints.** Supporters framed registration as routine (India, the EU require local representatives) and cited fraud, harassment and deepfakes. Opponents — Digital Rights Nepal, the Federation of Nepali Journalists, international groups — saw a licensing regime with criminal teeth and no independent oversight. The episode is now the canonical Nepali example of regulation outrunning legitimacy.\n\n**Implications for legal-tech.** Any future platform law will likely carry grievance-officer, data-localisation and takedown duties; compliance tooling for platforms and for Nepali businesses that advertise on them is a foreseeable need. The constitutional-law questions (Article 17 freedom of expression, Article 19 communication rights) will return when the IT bill is debated.",
+    "keywords": [
+      "Social Media Bill 2081",
+      "social media ban",
+      "Directive 2080",
+      "freedom of expression",
+      "Gen Z protests",
+      "platform regulation"
+    ],
+    "sources": [
+      {
+        "title": "Nepal lifts social media ban that sparked deadly Gen Z protests — CNN (Sept 2025)",
+        "url": "https://www.cnn.com/2025/09/08/asia/nepal-social-media-ban-protesters-killed-latam-intl"
+      },
+      {
+        "title": "Nepal's social media ban: why it happened and how it collapsed in five days — MediaNama",
+        "url": "https://www.medianama.com/2025/09/223-nepal-banned-26-social-media-platforms/"
+      },
+      {
+        "title": "NA retracts bill on social network use — Nepal Press (Feb 2026)",
+        "url": "https://english.nepalpress.com/2026/02/09/na-retracts-bill-on-social-network-use/"
+      },
+      {
+        "title": "Approval to recall Social Media Bill from Federal Parliament — Nepal News",
+        "url": "https://english.nepalnews.com/s/politics/approval-to-recall-social-media-bill-from-federal-parliament/"
+      },
+      {
+        "title": "Social media regulation in Nepal: the law in 2026 (law-firm blog)",
+        "url": "https://kglaws.com/social-media-regulation-nepal/"
+      }
+    ],
+    "related": [
+      "gen-z-protests-2025-legal-aftermath",
+      "it-cybersecurity-bill-2025",
+      "cybercrime-trends-and-law"
+    ]
+  },
+  {
+    "id": "trc-amendment-2024",
+    "title": "Transitional justice: the August 2024 TRC Act amendment and the May 2025 commissions",
+    "category": "reform",
+    "period": "2014–present",
+    "year": 2024,
+    "summary": "Parliament's third amendment to the Enforced Disappearances Enquiry, Truth and Reconciliation Commission Act 2014 passed in August 2024 with cross-party support and qualified acceptance from victims' groups. After a failed recommendation committee (Oct 2024) and a contested second one (Mar 2025), the cabinet appointed new commissioners in May 2025; victims called the picks political and moved to challenge the law and appointments in the Supreme Court.",
+    "details": "**The amendment.** The August 2024 amendment responded to the Supreme Court's 2015 ruling striking the Act's amnesty provisions. It narrows amnesty, distinguishes \"serious violations\" (not amnestiable) from other conflict-era acts, provides reduced sentencing for cooperation, adds reparations and some recognition of conflict-related sexual violence, and sets up a special court. Human Rights Watch, Amnesty and the ICJ said it was a workable basis but flagged residual amnesty-like provisions, limitation issues for sexual violence, and the special court's design.\n\n**Commissions.** The TRC and the Commission of Investigation on Enforced Disappeared Persons (CIEDP) had been without commissioners since July 2022. A recommendation committee formed October 2024 failed to agree; a reconstituted one in March 2025 was criticised for opacity. On 14 May 2025 the cabinet appointed former high-court judge Mahesh Thapa as TRC chair (members Achyut Bhandari, Tika Prasad Dhakal, Padam Bahadur Shahi, Kumari Kausalya Ojha) and former chief secretary Lila Devi Gadtaula as CIEDP chair (members Gopal Nath Yogi, Agni Prasad Thapaliya, Srijana Pokharel, Binita Nepali). Victims' groups objected to credentials and independence; by August 2025 they were preparing a writ seeking amendments and annulment of the appointments. Rights groups took the legitimacy question to the UN Universal Periodic Review (July 2025).\n\n**Status (Nov 2026).** Whether the commissions have begun substantive investigations, and the outcome of the victims' petition, could not be verified; the September 2025 upheaval and the March 2026 election consumed political attention, and the Balen Shah government's position on transitional justice is not yet documented.\n\n**Why it matters.** Some 60,000+ complaints sit with the two commissions; the special court will need case-management, evidence digitisation and victim-communication systems from scratch — an area where donors fund technology. Lawyers for victims and alleged perpetrators will need conflict-era document retrieval that no existing Nepali database covers.",
+    "keywords": [
+      "transitional justice",
+      "TRC",
+      "CIEDP",
+      "amnesty",
+      "conflict victims",
+      "Maoist insurgency",
+      "special court"
+    ],
+    "sources": [
+      {
+        "title": "Government appoints office bearers in two transitional commissions — Kathmandu Post (May 2025)",
+        "url": "https://kathmandupost.com/national/2025/05/14/government-appoints-office-bearers-in-two-transitional-commissions"
+      },
+      {
+        "title": "Transitional justice panels get leadership. Victims cry foul — Kathmandu Post (May 2025)",
+        "url": "https://kathmandupost.com/national/2025/05/15/transitional-justice-panels-get-leadership-victims-cry-foul"
+      },
+      {
+        "title": "Nepal conflict victims to move court against law revision — Kathmandu Post (Aug 2025)",
+        "url": "https://kathmandupost.com/national/2025/08/01/nepal-conflict-victims-to-move-court-against-law-revision"
+      },
+      {
+        "title": "Submission to the Universal Periodic Review of Nepal — Human Rights Watch (Jul 2025)",
+        "url": "https://www.hrw.org/news/2025/07/11/submission-to-the-universal-periodic-review-of-nepal"
+      },
+      {
+        "title": "Nepal: failure to address rights of conflict-related sexual violence survivors — ICJ",
+        "url": "https://www.icj.org/nepal-failure-to-address-the-rights-of-conflict-related-sexual-violence-survivors-in-transitional-justice-process/"
+      }
+    ],
+    "related": [
+      "supreme-court-decisions-2025-2026",
+      "gen-z-protests-2025-legal-aftermath"
+    ]
+  },
+  {
+    "id": "gen-z-protests-2025-legal-aftermath",
+    "title": "The Gen Z uprising of September 2025 and its legal aftermath",
+    "category": "reform",
+    "period": "2025–2026",
+    "year": 2025,
+    "summary": "Youth protests against a social-media ban and corruption on 8–9 September 2025 left about 76 dead, saw Singha Durbar, the Supreme Court and party offices burned and 13,500 prisoners escape, and forced PM Oli's resignation. Sushila Karki became interim PM on 12 September, Parliament was dissolved the same day, a Gauri Bahadur Karki inquiry commission was formed, elections were held on 5 March 2026, and the Karki Commission's report (8 March 2026) led to the arrest of Oli and ex-home minister Lekhak.",
+    "details": "**Timeline.** 4 Sept 2025: 26 platforms blocked. 8 Sept: protests at Maitighar move on Parliament; police fire live rounds from about 12:37 pm; 19 dead by evening; Home Minister Ramesh Lekhak resigns; ban rescinded at 11:25 pm. 9 Sept: arson at Singha Durbar, the Supreme Court, 23 court premises, party offices and leaders' homes; more than 13,500 prisoners escape; Oli resigns and leaves by army helicopter; the army takes charge of security; toll 34. 10–11 Sept: army patrols, Discord polls among organisers favour Sushila Karki; talks at army headquarters. 12 Sept: Karki sworn in as the first woman prime minister; President Paudel dissolves the House and sets elections for 5 March 2026; toll 51. 13 Sept: curfew lifted; toll 74. 21 Sept: three-member inquiry commission chaired by former justice Gauri Bahadur Karki. 4 Nov 2025: 45 dead declared martyrs. 10 Dec 2025: ten-point agreement with victims' families (education, health, employment, pensions; later Rs 28,800 monthly for ten years). 8 Mar 2026: 907-page Karki Commission report submitted, recommending prosecution of Oli, Lekhak and ex-IGP Chandra Kuber Khapung under Penal Code sections 181–182 (negligent/reckless homicide). 27–28 Mar 2026: new government decides to implement it; Oli and Lekhak arrested. Final toll commonly given as 76–77 dead and about 2,660 injured.\n\n**Legal questions raised.** (1) Whether a non-MP could be appointed PM and the House dissolved under Articles 76 and 132 — 20 writs remain pending in the Supreme Court (see separate entry). (2) Command responsibility for police firing: the Karki report versus the NHRC's separate (unreleased) report, which reportedly also blames instigators of the arson. (3) Escaped prisoners and the loss of court files (see arson entry). (4) Compensation and \"martyr\" status without statute. (5) Army deployment without a formal emergency.\n\n**Viewpoints.** Youth organisers and most civil society saw a legitimate uprising against impunity; the Nepali Congress and UML called the Karki Commission \"one-sided\"; rights groups (HRW, Amnesty, ICJ, Feb 2026) pressed for publication of all reports and prosecutions on both sides. One-year retrospectives (Sept 2026) say accountability remains partial.",
+    "keywords": [
+      "Gen Z protests",
+      "Sushila Karki",
+      "Karki Commission",
+      "House dissolution",
+      "Oli resignation",
+      "martyrs",
+      "compensation",
+      "September 2025"
+    ],
+    "sources": [
+      {
+        "title": "One year of the Gen Z protests: the complete timeline — Nepal News",
+        "url": "https://english.nepalnews.com/s/politics/one-year-of-the-gen-z-protests-the-complete-timeline-of-the-movement-and-its-aftermath/"
+      },
+      {
+        "title": "The 2025 Gen Z uprising in Nepal: a three-part analysis — Harvard Atrocity Prevention Lab",
+        "url": "https://hsph.harvard.edu/atrocity-prevention-lab/news/the-2025-gen-z-uprising-in-nepal-a-three-part-analysis/"
+      },
+      {
+        "title": "2025 Nepalese Gen Z Protests — Britannica",
+        "url": "https://www.britannica.com/event/2025-Nepalese-Gen-Z-Protests"
+      },
+      {
+        "title": "How the Karki commission's findings sparked arrests and a political showdown — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/how-the-karki-commissions-findings-sparked-arrests-and-a-political-showdown/"
+      },
+      {
+        "title": "Karki interim cabinet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karki_interim_cabinet"
+      }
+    ],
+    "related": [
+      "social-media-bill-2025",
+      "gen-z-arson-court-records-2025",
+      "oli-lekhak-gen-z-case",
+      "house-dissolution-petitions-2025",
+      "election-2026-balen-government"
+    ]
+  },
+  {
+    "id": "election-2026-balen-government",
+    "title": "The 5 March 2026 election, the Balen Shah government and the 2026 legislative record",
+    "category": "reform",
+    "period": "2026–present",
+    "year": 2026,
+    "summary": "In the 5 March 2026 general election the Rastriya Swatantra Party won 182 of 275 seats (125 FPTP, 57 PR) — the largest majority in over six decades — and Balendra (Balen) Shah became Prime Minister on 27 March 2026. Despite a near two-thirds majority, the first budget session passed only 12 laws against 64 bills planned; 35–36 bills were pending by November 2026.",
+    "details": "**Result.** Final results were announced on 12 March 2026: RSP 182 seats, Nepali Congress 38, with UML and the Maoist Centre reduced to minor blocs; Balen Shah defeated K.P. Oli in Jhapa-5 by about 50,000 votes. Over 915,000 first-time voters registered. Shah was elected RSP parliamentary leader on 26 March and sworn in on 27 March; the Karki interim cabinet dissolved the same day. The RSP chair, Rabi Lamichhane, remains a defendant in cooperative-fraud cases (see separate entry).\n\n**Legislative record (to Nov 2026).** Ten bills from the new Parliament had presidential assent by mid-year; the budget session (ended early October 2026) produced 12 Acts, including the Prevention of Money Laundering (Third Amendment) Act 2083 (aimed at exiting the FATF grey list), the House of Representatives Member Election (First Amendment) and Voter List (First Amendment) Acts, and a bill reviving provisions of the Nepal Special Service Act 1985 (intelligence). The Nepal Rastra Bank (Third Amendment) and Domestic Aviation Liabilities bills were in committee. The Federal Civil Service Bill was re-registered on 1 October 2026 (retirement at 60, \"mass exit\" at 55, 49% inclusion quota); the School Education Bill and the IT and Cyber Security Bill remained pending. Critics call the pace \"majority without speed\"; the government blames committee capacity and the burnt Parliament secretariat records.\n\n**Constitutional agenda.** A task force under adviser Asim Shah submitted 54 amendment proposals in May–July 2026 (directly elected executive options, non-partisan local elections, overseas voting, recall, NOTA); Congress rejected a directly elected executive and Shah later softened his stance. No amendment bill has been tabled.\n\n**Viewpoint for legal services.** A single-party majority with an anti-corruption mandate means fast-moving regulatory change (AML, civil service, procurement, IT) and a surge in CIAA prosecutions — demand for compliance advice and for tools that track bill status in real time. Parliament's bill tracker is manual; a maintained legislative-tracking feed is an obvious product.",
+    "keywords": [
+      "election 2026",
+      "Rastriya Swatantra Party",
+      "Balen Shah",
+      "legislation",
+      "AML amendment",
+      "Federal Civil Service Bill",
+      "constitutional amendment"
+    ],
+    "sources": [
+      {
+        "title": "Nepal ex-rapper's party wins election in landslide after Gen Z protests — CNBC (Mar 2026)",
+        "url": "https://www.cnbc.com/2026/03/13/nepal-ex-rappers-party-wins-election-in-landslide-after-gen-z-protests.html"
+      },
+      {
+        "title": "Premiership of Balen Shah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Premiership_of_Balen_Shah"
+      },
+      {
+        "title": "12 laws passed, 35 bills registered as budget session ends — Kathmandu Post (Oct 2026)",
+        "url": "https://kathmandupost.com/politics/2026/10/03/12-laws-passed-35-bills-registered-as-budget-session-ends"
+      },
+      {
+        "title": "Majority without speed: why Balen government's legislative agenda remains stuck — Nepal News",
+        "url": "https://english.nepalnews.com/s/politics/majority-without-speed-why-balen-governments-legislative-agenda-remains-stuck/"
+      },
+      {
+        "title": "Everything you need to know about the Federal Civil Service Bill — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/everything-you-need-to-know-about-the-federal-civil-service-bill-retirement-at-60-mass-exit-at-55-49-inclusion/"
+      },
+      {
+        "title": "Task force submits sweeping amendment proposals, but consensus elusive — Kathmandu Post (Jul 2026)",
+        "url": "https://kathmandupost.com/national/2026/07/18/task-force-submits-sweeping-amendment-proposals-but-consensus-elusive"
+      }
+    ],
+    "related": [
+      "gen-z-protests-2025-legal-aftermath",
+      "constitutional-amendment-taskforce-2026",
+      "pending-bills-2026",
+      "rabi-lamichhane-cooperative-case"
+    ]
+  },
+  {
+    "id": "constitutional-amendment-taskforce-2026",
+    "title": "Constitutional amendment task force 2026: directly elected executive, overseas voting, recall",
+    "category": "reform",
+    "period": "2025–2026",
+    "year": 2026,
+    "summary": "After the Gen Z uprising, demands for a directly elected executive and electoral reform moved to the centre of politics. The Balen Shah government's task force (coordinated by adviser Asim Shah) tabled 54 proposals in seven categories in May 2026 and submitted a final report in July 2026; Congress rejected a directly elected executive, the RSP wavered, and as of Nov 2026 no amendment bill or commission exists.",
+    "details": "**Proposals.** The task force grouped ideas under governance, elections, federalism, provinces, local government, judiciary, constitutional bodies and miscellaneous. Executive options ranged from the status quo to a reformed parliamentary system to a directly elected president or prime minister. Electoral ideas: voting rights for Nepalis abroad, a \"None of the Above\" option, recall of representatives, non-partisan local elections, and changes to the proportional-representation list system. Judiciary and constitutional-body proposals (appointment reform, Judicial Council composition) were included but less reported.\n\n**Politics.** Shah campaigned on a directly elected executive and non-partisan local government, then \"backtracked\" in mid-2026 under pressure from within the RSP and from Congress, which boycotted the task force and insists on the parliamentary system. The government has said it may form a separate amendment commission once parties agree; a two-thirds majority is needed for amendment (Article 274), and provisions touching provincial boundaries also need provincial assent. The RSP's 182 seats fall short of 184 (two-thirds of 275), so cross-party support is unavoidable.\n\n**Legal context.** The Supreme Court's pending verdict on the September 2025 House dissolution and Karki appointment bears directly on how far Articles 76 and 132 can stretch, and any amendment will be read against the \"basic structure\"-style reasoning Nepali courts have used.\n\n**Viewpoints.** Proponents argue a directly elected executive ends the revolving-door coalitions that defined 2015–2025; opponents fear majoritarianism, weakened federalism and a sidelined Parliament. Commentators note the 2015 Constitution has never been amended on governance questions and that the Gen Z mandate is for accountability, not necessarily for presidentialism.\n\n**Why it matters.** Constitutional change would rewrite election, local-government and judicial-appointment law and generate a wave of litigation and training needs; tracking the text of proposals is itself a service lawyers currently do by hand.",
+    "keywords": [
+      "constitutional amendment",
+      "directly elected executive",
+      "overseas voting",
+      "recall",
+      "Article 274",
+      "electoral reform",
+      "task force"
+    ],
+    "sources": [
+      {
+        "title": "Task force submits sweeping amendment proposals, but consensus elusive — Kathmandu Post (Jul 2026)",
+        "url": "https://kathmandupost.com/national/2026/07/18/task-force-submits-sweeping-amendment-proposals-but-consensus-elusive"
+      },
+      {
+        "title": "Taskforce floats directly elected president, overseas voting — Kathmandu Post (May 2026)",
+        "url": "https://kathmandupost.com/politics/2026/05/25/taskforce-floats-directly-elected-president-overseas-voting-in-constitutional-reform-push"
+      },
+      {
+        "title": "Nepal mulls a directly elected executive head after Gen Z revolt — The Diplomat (Oct 2025)",
+        "url": "https://thediplomat.com/2025/10/nepal-mulls-a-directly-elected-executive-head-after-gen-z-revolt/"
+      },
+      {
+        "title": "Balen backtracks on 'directly elected executive' stance — Nepal Khabar",
+        "url": "https://en.nepalkhabar.com/news/detail/18472/"
+      }
+    ],
+    "related": [
+      "election-2026-balen-government",
+      "house-dissolution-petitions-2025",
+      "constitution-2015"
+    ]
+  },
+  {
+    "id": "oli-lekhak-gen-z-case",
+    "title": "State v. K.P. Sharma Oli and Ramesh Lekhak — the Gen Z killings negligence investigation (2026)",
+    "category": "case",
+    "period": "2026–present",
+    "year": 2026,
+    "summary": "On 28 March 2026 police arrested former PM K.P. Sharma Oli and former home minister Ramesh Lekhak on suspicion of negligent homicide (Penal Code ss. 181–182) over the 8–9 September 2025 protest deaths, acting on the Karki Commission's report. The Kathmandu District Court extended custody twice; on 6 April the Supreme Court dismissed habeas corpus petitions but ordered investigators to finish by 9 April or release them, and both were freed on appearance bail on 9 April 2026. No charge-sheet had been publicly confirmed by Nov 2026.",
+    "details": "**Facts.** The 907-page report of the inquiry commission chaired by former justice Gauri Bahadur Karki (submitted 8 March 2026) found that senior officials failed to act on intelligence and recommended prosecuting Oli, Lekhak and ex-IGP Chandra Kuber Khapung. The new Balen Shah cabinet resolved on 27 March to implement the report; at about 5 am on 28 March police arrested Oli at Gundu, Bhaktapur, and Lekhak at Katunje, Suryabinayak. The Kathmandu District Court remanded them for five days, extending custody on 2 and 5 April.\n\n**Supreme Court.** Habeas petitions by their wives were filed on 29 March. A joint bench on 6 April held that custody was not necessary for the investigation and ordered authorities either to complete it or release the accused by Thursday 9 April. They were released on 9 April on personal-recognisance bail into the custody of their wives, with a four-point district-court directive to continue the probe. Oli was hospitalised during the episode. It was the first time a former head of government in Nepal was detained in connection with killings.\n\n**Open issues (Nov 2026).** Whether a charge-sheet has been filed, whether the NHRC's separate report (which reportedly also blames arson instigators) will be released, and whether the \"negligence\" theory can satisfy the causation element of sections 181–182 for orders given through the police chain of command. Sources through mid-April 2026 show release; later status could not be verified.\n\n**Viewpoints.** Supporters of prosecution see a precedent-setting step against impunity for lethal force; UML and Congress called the arrests political and the commission one-sided; some jurists warn that criminal negligence is a poor fit for command-responsibility questions and that a civil-liability or special-tribunal route would be sounder. The case will be studied for how Nepali courts handle custody limits, political defendants and commission reports as evidence.",
+    "keywords": [
+      "K.P. Sharma Oli",
+      "Ramesh Lekhak",
+      "habeas corpus",
+      "negligent homicide",
+      "Penal Code 181",
+      "Karki Commission",
+      "Gen Z killings"
+    ],
+    "sources": [
+      {
+        "title": "Nepal arrests former prime minister and others related to Gen Z protest deaths — JURIST (Mar 2026)",
+        "url": "https://www.jurist.org/news/2026/03/nepal-arrests-former-prime-minister-and-others-related-to-gen-z-protest-deaths/"
+      },
+      {
+        "title": "Supreme Court says Oli and Lekhak need not be in custody for investigation — Kathmandu Post (Apr 2026)",
+        "url": "https://kathmandupost.com/national/2026/04/07/supreme-court-says-oli-and-lekhak-need-not-be-in-custody-for-investigation-orders-their-release-on-thursday"
+      },
+      {
+        "title": "Oli and Lekhak released on bail — Nepal Views (Apr 2026)",
+        "url": "https://english.nepalviews.com/2026/04/09/kp-sharma-oli-and-ramesh-lekhak-released-on-bail"
+      },
+      {
+        "title": "Justice or politics? Understanding the arrest of Oli and Lekhak — Nepal News",
+        "url": "https://english.nepalnews.com/s/politics/justice-or-politics-understanding-the-arrest-of-oli-and-lekhak/"
+      },
+      {
+        "title": "As Karki panel faces criticism, experts seek release of NHRC's report — Kathmandu Post (Mar 2026)",
+        "url": "https://kathmandupost.com/national/2026/03/29/as-karki-panel-faces-criticism-experts-seek-the-release-of-nhrc-s-report"
+      }
+    ],
+    "related": [
+      "gen-z-protests-2025-legal-aftermath",
+      "supreme-court-decisions-2025-2026"
+    ]
+  },
+  {
+    "id": "house-dissolution-petitions-2025",
+    "title": "Writ petitions against the September 2025 House dissolution and the Karki appointment",
+    "category": "case",
+    "period": "2025–present",
+    "year": 2025,
+    "summary": "Twenty writ petitions challenge President Paudel's 12 September 2025 dissolution of the House of Representatives and the appointment of non-MP Sushila Karki as Prime Minister under Articles 76 and 132. The Supreme Court refused interim orders (29–30 October 2025), issued show-cause notices (December 2025), and had still not ruled on the merits by November 2026 — hearings were deferred after Chief Justice Manoj Kumar Sharma took office in May 2026.",
+    "details": "**Issues.** Article 76 of the 2015 Constitution lists the routes to forming a government and allows dissolution only when no government can be formed; Article 132 requires a Chief Justice to refrain from other office. Petitioners (including former Congress lawmakers and UML) argued that appointing a former Chief Justice who was not an MP, and dissolving a House that still had a workable majority, breached both. The government answered that the uprising created a constitutional necessity, that the President acted on cabinet advice, and that the March 2026 election would cure any defect.\n\n**Procedure.** A Constitutional Bench was formed on 29 October 2025; on 29–30 October it declined interim relief, saying it would decide after a full hearing (16 petitions then; 20 by 2026). On 17 December 2025 it sought written responses and again refused an interim order; UML's petition was ordered heard with the rest. After the election and the May 2026 change of Chief Justice (Manoj Kumar Sharma, fourth in seniority, superseding seniors — itself controversial), the bench did not sit and a May 2026 hearing was deferred with no new date. Commentators by April 2026 criticised the court for avoiding a ruling; no verdict was found through November 2026.\n\n**Precedent.** The court twice reinstated the House against Oli's 2020 and 2021 dissolutions (the 2021 five-member Constitutional Bench under CJ Cholendra Shumsher Rana held the House has a full five-year term). Those rulings cut against the 2025 dissolution in principle, but the intervening election makes reinstatement moot, leaving a declaratory ruling as the realistic outcome.\n\n**Why it matters.** The verdict will define the limits of \"necessity\" in Nepali constitutional law and the status of caretaker arrangements — directly relevant to the constitutional-amendment debate. For practitioners it is also an example of the Constitutional Bench's capacity problem: politically sensitive cases sit for years, which argues for transparent scheduling and public hearing records.",
+    "keywords": [
+      "House dissolution",
+      "Article 76",
+      "Article 132",
+      "Constitutional Bench",
+      "Sushila Karki",
+      "writ petition",
+      "Manoj Kumar Sharma"
+    ],
+    "sources": [
+      {
+        "title": "Top court refuses interim order against Karki government, House dissolution — Kathmandu Post (Oct 2025)",
+        "url": "https://kathmandupost.com/national/2025/10/30/top-court-refuses-interim-order-against-karki-government-house-dissolution"
+      },
+      {
+        "title": "Supreme Court seeks written response in House dissolution case, rejects interim order — Kathmandu Post (Dec 2025)",
+        "url": "https://kathmandupost.com/national/2025/12/17/supreme-court-seeks-written-response-in-house-dissolution-case-rejects-interim-order"
+      },
+      {
+        "title": "House dissolution hearing deferred — Peoples' Review (May 2026)",
+        "url": "https://peoplesreview.com.np/2026/05/20/house-dissolution-hearing-deferred/"
+      },
+      {
+        "title": "Manoj Kumar Sharma takes oath as Chief Justice — Kantipur (May 2026)",
+        "url": "https://ekantipur.com/news/2026/05/19/en/manoj-kumar-sharma-appointed-chief-justice-08-46.html"
+      },
+      {
+        "title": "In major blow to Oli, Supreme Court rules House dissolution unconstitutional — The Record (2021)",
+        "url": "https://www.recordnepal.com/in-major-blow-to-oli-the-supreme-court-rules-house-dissolution-unconstitutional"
+      }
+    ],
+    "related": [
+      "gen-z-protests-2025-legal-aftermath",
+      "constitutional-amendment-taskforce-2026",
+      "supreme-court-decisions-2025-2026",
+      "constitution-2015"
+    ]
+  },
+  {
+    "id": "marriage-equality-verdict-2026",
+    "title": "Pinky Gurung v. Government of Nepal (18 June 2026) — marriage equality",
+    "category": "case",
+    "period": "2023–2026",
+    "year": 2026,
+    "summary": "On 18 June 2026 the Supreme Court issued its final verdict in Pinky Gurung v. Government of Nepal, directing the state to provide full and equal marriage rights to same-sex couples, converting its 2023 interim order (which had allowed temporary registration) into a binding directive and calling on the executive and legislature to amend the Civil Code and related laws.",
+    "details": "**Background.** Nepal's Supreme Court recognised third-gender identity and ordered a study of same-sex marriage in *Sunil Babu Pant v. Government of Nepal* (2007), and the 2015 Constitution bars discrimination on the basis of gender and sexual orientation (Articles 18 and 42). The National Civil Code 2017 nonetheless defines marriage between a man and a woman. In June 2023 the court issued an interim order in the Pinky Gurung petition allowing temporary registration of same-sex marriages; the first registration followed in Lamjung in November 2023, but local registrars applied it unevenly.\n\n**The 2026 ruling.** The final verdict holds that the government must give same-sex couples marriage rights on equal terms, and asks executive and legislative bodies to take the policy and administrative measures needed to implement it; advocacy groups read this as a mandate to amend the Civil Code's definition and dependent provisions (inheritance, adoption, citizenship-by-marriage, social security). ILGA Asia and others describe Nepal as the first South Asian and third Asian jurisdiction to reach full marriage equality, which is the advocates' framing. The bench composition was not stated in the sources found.\n\n**Open questions.** Whether Parliament will pass amendments or whether registrars will act on the judgment directly; the interaction with the citizenship law's gendered provisions; the position of religious marriage rites; and inheritance under the Civil Code's partition rules. The Balen Shah government has not announced an amendment bill as of November 2026.\n\n**Why it matters.** It is the most internationally visible Nepali judgment of 2026 and a model of the court's directive-order jurisprudence: declare the right, then instruct the state to legislate. For practitioners it opens family-law work (registration disputes, inheritance, adoption) and for legal-tech a need to update every Civil Code template that assumes \"husband/wife\".",
+    "keywords": [
+      "marriage equality",
+      "same-sex marriage",
+      "Pinky Gurung",
+      "Civil Code 2017",
+      "LGBTQ rights",
+      "Supreme Court 2026"
+    ],
+    "sources": [
+      {
+        "title": "Nepal: Supreme Court issues landmark verdict affirming marriage equality — ILGA Asia (Jul 2026)",
+        "url": "https://www.ilgaasia.org/publications/nepaljuly2026"
+      },
+      {
+        "title": "Nepal Supreme Court rules in favour of same-sex marriage — Attitude",
+        "url": "https://www.attitude.co.uk/news/world/nepal-supreme-court-rules-in-favour-same-sex-marriage-526376/"
+      },
+      {
+        "title": "Supreme Court of Nepal rules in favour of marriage equality — QNews",
+        "url": "https://qnews.com.au/supreme-court-of-nepal-rules-in-favour-of-marriage-equality/"
+      }
+    ],
+    "related": [
+      "supreme-court-decisions-2025-2026",
+      "constitution-2015"
+    ]
+  },
+  {
+    "id": "supreme-court-decisions-2025-2026",
+    "title": "Notable Supreme Court decisions and developments, 2025–2026",
+    "category": "case",
+    "period": "2025–2026",
+    "year": 2025,
+    "summary": "Beyond the marriage-equality verdict, 2025–26 produced: a January 2025 ruling annulling provisions that allowed infrastructure in national parks; a June 2025 order mandating implementation of indigenous-rights treaties; a September 2025 ruling (bench led by Acting CJ Sapana Pradhan Malla) that road expansion without acquisition and compensation is unlawful; the December 2025 reinstatement of the Land Problem Resolution Commission; the April 2026 Oli–Lekhak custody order; and an October 2026 order requiring a standalone data-protection law for the National ID programme.",
+    "details": "**Selected decisions.**\n- **Protected areas (Jan 2025)** — the court annulled legal provisions permitting development projects inside national parks and reserves, citing fundamental rights to a clean environment; a 2026 full-bench ruling later overturned an expanded buffer-zone restriction as not legally sustainable.\n- **Indigenous peoples (Jun 2025)** — nationwide implementation of ILO 169 and related treaties ordered.\n- **Road expansion (early Sept 2025)** — a bench led by Acting Chief Justice Sapana Pradhan Malla held that widening roads without completing acquisition and compensation under the Land Acquisition Act violates property rights; a landmark for Kathmandu's valley-wide demolitions.\n- **Land Problem Resolution Commission (Dec 2025)** — Justices Saranga Subedi and Shrikant Paudel ordered registration of a writ against the Karki government's dissolution of the commission, effectively reinstating it — an early check on the interim cabinet.\n- **Oli–Lekhak habeas (6 Apr 2026)** — custody not required; investigate or release by 9 April.\n- **Data protection and National ID (9 Oct 2026)** — the court held that constitutional privacy (Article 28) requires a comprehensive statute approved by Parliament, not administrative standards, and directed a standalone Data Protection Act covering purpose limits, citizens' rights, oversight and penalties.\n- **Party-feud writ (5 Jan 2026)** — dismissed after 19 hearings.\n- Pending: the 20 House-dissolution petitions; the Supreme Court petition against the Attorney General's amendment of the Rabi Lamichhane charge-sheets; the government's appeal in the 33.5 kg gold case (Nov 2026).\n\n**Institutional events.** Sapana Pradhan Malla served as Acting Chief Justice; on 19 May 2026 Dr Manoj Kumar Sharma, fourth in seniority, was sworn in as the 33rd Chief Justice after the Constitutional Council bypassed three seniors and the Parliamentary Hearing Committee approved him unanimously — a break with seniority convention that drew criticism. The court's FY 2025-26 clearance rate fell to 29.46% after the arson. Volume IX of the English \"Some Decisions of the Supreme Court\" series was published in 2026.\n\n**Viewpoint.** The court's output is rights-expansive (environment, indigenous, LGBTQ, privacy) but slow on political cases. For researchers the pain point is access: most of these judgments reach the public via news reports months before NKP publishes them, and no official English text exists for any of them except through the occasional \"Some Decisions\" volume.",
+    "keywords": [
+      "Supreme Court",
+      "landmark verdicts",
+      "Sapana Pradhan Malla",
+      "Manoj Kumar Sharma",
+      "national parks",
+      "road expansion",
+      "data protection",
+      "indigenous rights"
+    ],
+    "sources": [
+      {
+        "title": "Landmark verdicts of Nepal's Supreme Court that captured international attention — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/landmark-verdicts-of-nepals-supreme-court-that-captured-international-attention/"
+      },
+      {
+        "title": "Nepal Supreme Court sets landmark rules for road expansion — LAHURNIP",
+        "url": "https://lahurnip.org/news/nepal-supreme-court-sets-landmark-rules-for-road-expansion-and-citizens-rights"
+      },
+      {
+        "title": "Everything you need to know about the verdict that halted development in protected areas — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/everything-you-need-to-know-about-nepals-supreme-court-verdict-that-halted-development-in-protected-areas/"
+      },
+      {
+        "title": "Supreme Court delivers a blow to the Karki government: cabinet decision overturned — Press Adda (Dec 2025)",
+        "url": "https://www.pressadda.com/2025/12/01/361547/"
+      },
+      {
+        "title": "Nepal Supreme Court orders dedicated data protection law for national ID — Biometric Update (Oct 2026)",
+        "url": "https://www.biometricupdate.com/202610/nepal-supreme-court-orders-dedicated-data-protection-law-for-national-id"
+      },
+      {
+        "title": "Dr Manoj Kumar Sharma sworn in as Nepal's 33rd Chief Justice — The Himalayan Times (May 2026)",
+        "url": "https://thehimalayantimes.com/kathmandu/dr-manoj-kumar-sharma-sworn-in-as-nepals-33rd-chief-justice"
+      }
+    ],
+    "related": [
+      "marriage-equality-verdict-2026",
+      "house-dissolution-petitions-2025",
+      "oli-lekhak-gen-z-case",
+      "data-protection-law-gap",
+      "nepal-kanoon-patrika-online"
+    ]
+  },
+  {
+    "id": "rabi-lamichhane-cooperative-case",
+    "title": "The Rabi Lamichhane cooperative-fraud cases (Kaski, Rupandehi, Kathmandu, Chitwan)",
+    "category": "case",
+    "period": "2024–present",
+    "year": 2025,
+    "summary": "RSP chair Rabi Lamichhane faces cooperative-fraud charges in several district courts over allegations that depositors' money from cooperatives linked to Gitendra Babu (GB) Rai was diverted into Gorkha Media Network, where Lamichhane was managing director. Charged in Kaski on 5 January 2025 with 43 others and bailed for Rs 6.5 million, he saw the organised-crime and money-laundering counts dropped there on 22 May 2026 after the Attorney General amended the charge-sheet; the fraud counts, and a Supreme Court challenge to the amendment, remain.",
+    "details": "**Allegations.** Depositors of the Suryadarshan (Pokhara), Supreme (Butwal), Sahara–Chitwan and other cooperatives allege their savings were siphoned by GB Rai's network and invested in Gorkha Media Network (Galaxy 4K television), which Lamichhane ran before entering politics. A parliamentary special committee (2024) and the Central Investigation Bureau examined the flows; Lamichhane says he received a salary and had no role in the cooperatives.\n\n**Proceedings.** Kaski: the District Government Attorney's Office filed a cooperative-fraud, organised-crime and money-laundering case against 44 people on 5 January 2025; the court released Lamichhane on Rs 6.5 million bail (Judge Rai, 2025). On 14 January 2026 then-Attorney General Sabita Bhandari decided to amend the charge-sheet, extended on 16 January to all defendants, citing a procedural error; advocates Dinesh Tripathi and Yubaraj Paudel challenged this in the Supreme Court on 18 January. Judge Neetij Rai halted the amendment on 17 February; the Pokhara High Court sent the question back to the district court, and on 22 May 2026 Judge Himalal Belbase approved the amended charge-sheet, dropping organised-crime and money-laundering counts against Lamichhane, GB Rai (fugitive) and ex-DIG Chhabilal Joshi; nearly 50 defendants now face only fraud charges in Kaski. Rupandehi refused to amend while the Supreme Court matter is sub judice; Kathmandu and Chitwan cases continue without reported status. No verdict on the core fraud charge was found by November 2026.\n\n**Why it is contested.** The AG's amendment came while the RSP was heading toward power, so critics call it a political favour; defenders note the original charge-sheets stacked the Organised Crime Act and AML Act onto what is at heart a cooperative-law offence. The case tests prosecutorial independence under Article 158 and the limits of charge-sheet amendment under the Criminal Procedure Code.\n\n**Relevance.** Cooperative failures have stranded an estimated tens of billions of rupees of depositors' money and generated thousands of complaints; a depositor-claims tracking service and cooperative-compliance tooling are both live needs, and the case law on \"organised crime\" overcharging will shape white-collar defence for years.",
+    "keywords": [
+      "Rabi Lamichhane",
+      "cooperative fraud",
+      "Gorkha Media Network",
+      "GB Rai",
+      "Kaski District Court",
+      "money laundering",
+      "charge-sheet amendment",
+      "Attorney General"
+    ],
+    "sources": [
+      {
+        "title": "Kaski court drops organised crime, money laundering charges against RSP chief, others — Kathmandu Post (May 2026)",
+        "url": "https://kathmandupost.com/national/2026/05/22/kaski-court-drops-organised-crime-money-laundering-charges-against-rsp-chief-others"
+      },
+      {
+        "title": "Kaski District Court grants bail to Rabi Lamichhane and others in cooperative fraud case — Khabarhub",
+        "url": "https://english.khabarhub.com/2025/09/427057/"
+      },
+      {
+        "title": "Rabi, others to face only cooperative fraud charges — Himal Press",
+        "url": "https://en.himalpress.com/rabi-others-to-face-only-cooperative-fraud-charges/"
+      },
+      {
+        "title": "Court scraps organized crime, money laundering charges against Rabi Lamichhane — Nepal Press (May 2026)",
+        "url": "https://english.nepalpress.com/2026/05/22/court-scraps-organized-crime-money-laundering-charges-against-rabi-lamichhane/"
+      }
+    ],
+    "related": [
+      "election-2026-balen-government",
+      "supreme-court-decisions-2025-2026",
+      "cybercrime-trends-and-law"
+    ]
+  },
+  {
+    "id": "lalita-niwas-case",
+    "title": "Lalita Niwas land-grab case — Special Court verdict (February 2024) and aftermath",
+    "category": "case",
+    "period": "2020–present",
+    "year": 2024,
+    "summary": "The Special Court on 15 February 2024 convicted twelve defendants in the Lalita Niwas (Baluwatar) land-grab corruption case — including former land-ministry secretaries Chhabi Raj Pant and Dip Basnyat, Bhatbhateni owner Min Bahadur Gurung and Shova Kant Dhakal — with up to two years' jail and fines of about Rs 8 million each, while acquitting former ministers Bijay Kumar Gachchhadar, Dumbar Shrestha and Chandradev Joshi for lack of evidence. The full text later confirmed the CIAA cannot investigate the cabinet decisions that enabled the transfers.",
+    "details": "**Facts.** Lalita Niwas, the former Rana palace compound in Baluwatar that houses the Prime Minister's residence and Nepal Rastra Bank land, had more than 100 ropani of government land transferred to private hands through forged documents and cabinet decisions in 2049 and 2066–67 BS. After a 2019 probe committee, the CIAA filed a corruption case at the Special Court on 5 February 2020 naming 175 defendants; parallel forgery and organised-crime prosecutions ran in the Kathmandu District Court after police arrests in 2023 (the district court ordered 18 arrested persons released in September 2023 for procedural reasons).\n\n**Verdict.** On 15 February 2024 the Special Court convicted 12 and required return of the land and recovery of losses; sentences were two years' imprisonment and fines reported at Rs 8,048,000 each for the principal defendants. Politicians were acquitted — a pattern commentators labelled \"immunity as always\" — and the published full verdict reasoned that cabinet (policy) decisions fall outside the CIAA's investigative jurisdiction under the CIAA Act, a holding that shields ministers across future cases. Appeals to the Supreme Court were lodged; their status after the September 2025 arson (which destroyed many Special Court appeal files) could not be verified as of November 2026.\n\n**Viewpoints.** Anti-corruption advocates see the case as proof that Nepal's corruption law punishes clerks and businessmen while exempting decision-makers; defenders of the ruling point to the CIAA Act's text and to the need for a separate policy-accountability mechanism. The case fed directly into the Gen Z movement's anger about \"nepo\" elites.\n\n**Relevance.** Land-record fraud is the single most common property dispute type in Nepal; this case exposed how paper land registers, discretionary cabinet orders and weak audit trails interact. Digitised land records (the Department of Land Management's ongoing project) and title-history tools are the obvious legal-tech response.",
+    "keywords": [
+      "Lalita Niwas",
+      "land grab",
+      "Special Court",
+      "CIAA",
+      "corruption",
+      "cabinet decision immunity",
+      "Baluwatar"
+    ],
+    "sources": [
+      {
+        "title": "Lalita Niwas land grab: 12 convicted, Gachchhadar acquitted — The Himalayan Times (Feb 2024)",
+        "url": "https://thehimalayantimes.com/nepal/lalita-niwas-land-grab-12-convicted-gachchhadar-acquitted"
+      },
+      {
+        "title": "Lalita Niwas land grab scam: politicians granted immunity as always — myRepublica",
+        "url": "https://myrepublica.nagariknetwork.com/news/lalita-niwas-land-grab-scam-politicians-granted-immunity-as-always"
+      },
+      {
+        "title": "Court orders release of all 18 arrested in Lalita Niwas case — Kathmandu Post (Sept 2023)",
+        "url": "https://kathmandupost.com/national/2023/09/10/court-orders-release-of-18-arrested-in-connection-with-lalita-niwas-land-scam"
+      },
+      {
+        "title": "Lalita Niwas land grab scam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lalita_Niwas_land_grab_scam"
+      }
+    ],
+    "related": [
+      "bhutanese-refugee-scam-case",
+      "gen-z-arson-court-records-2025",
+      "supreme-court-decisions-2025-2026"
+    ]
+  },
+  {
+    "id": "bhutanese-refugee-scam-case",
+    "title": "The fake Bhutanese refugee scam — Kathmandu District Court verdict (July 2026)",
+    "category": "case",
+    "period": "2023–present",
+    "year": 2026,
+    "summary": "In a scheme exposed in 2023, officials and brokers took money from Nepali citizens by promising to list them as Bhutanese refugees for third-country resettlement. On 14 July 2026 the Kathmandu District Court (Judge Tej Bahadur Khadka) convicted most defendants: former deputy PM Top Bahadur Rayamajhi received four years and a Rs 40,000 fine, former home minister Bal Krishna Khand two years and Rs 20,000; seven were acquitted; Rayamajhi must repay Rs 4 million and the court ordered about Rs 150 million returned to victims. Appeals were announced.",
+    "details": "**Scheme.** Police complaints identified 112 victims who paid between several hundred thousand and millions of rupees to be entered on a fake list of \"Bhutanese refugees\" eligible for US resettlement. Investigations in 2023 implicated then-home minister Bal Krishna Khand, former deputy PM Top Bahadur Rayamajhi, his son Sanjeev Rayamajhi, former home secretary Tek Narayan Pandey, security adviser Indrajit Rai, and brokers; charges were filed under the Organised Crime Act, forgery provisions, fraud and abuse of authority. Bail hearings in 2023–24 released most accused pending trial.\n\n**Verdict.** The Kathmandu District Court convicted the majority of defendants (reports place the conviction on 13 July and sentencing on 14 July 2026). Sentences: Rayamajhi four years plus Rs 40,000; Khand two years plus Rs 20,000; others received terms of varying length; seven, including Sanjeev Rayamajhi, were acquitted. The court ordered restitution of roughly Rs 150 million to victims (Rayamajhi personally liable for Rs 4 million). One secondary source says the ex-ministers were acquitted on forgery specifically; mainstream reports say they were convicted of abuse of authority, forgery, fraud and organised crime — treat the exact counts as unsettled. Defence lawyers said both ex-ministers would appeal to the Patan High Court; no appellate outcome was found by November 2026.\n\n**Significance.** The first conviction of serving-era cabinet ministers for organised fraud in Nepal, and a rare case where a district court delivered a reasoned verdict in a politically explosive matter within three years. It also illustrates the restitution gap: victims' recovery depends on asset tracing the court system does not support.\n\n**Viewpoints.** Hailed as a breakthrough against impunity; critics note that the alleged political principals above the ministers were never charged and that the Organised Crime Act was again stretched to a fraud fact-pattern.",
+    "keywords": [
+      "Bhutanese refugee scam",
+      "Top Bahadur Rayamajhi",
+      "Bal Krishna Khand",
+      "organised crime",
+      "fraud",
+      "Kathmandu District Court",
+      "restitution"
+    ],
+    "sources": [
+      {
+        "title": "Rayamajhi, Khand jailed in Bhutanese refugee scam case — Nepal Press (Jul 2026)",
+        "url": "https://english.nepalpress.com/2026/07/14/rayamajhi-khand-jailed-in-bhutanese-refugee-scam-case/"
+      },
+      {
+        "title": "Court convicts Nepali fraud syndicate in 'Bhutanese refugee' scam — Asia News Network",
+        "url": "https://asianews.network/court-convicts-nepali-fraud-syndicate-in-bhutanese-refugee-scam/"
+      },
+      {
+        "title": "Fake refugee scam: court orders Rayamajhi, others to repay Rs 150 million — Peoples' Review (Oct 2026)",
+        "url": "https://peoplesreview.com.np/2026/10/13/fake-refugee-scam-court-orders-rayamajhi-others-to-repay-rs-150-million/"
+      },
+      {
+        "title": "Fake Bhutanese refugee scam: how the fraud worked, who was convicted and what comes next — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/fake-bhutanese-refugee-scam-how-the-fraud-worked-who-was-convicted-and-what-comes-next/"
+      },
+      {
+        "title": "Bhutanese refugees scam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhutanese_refugees_scam"
+      }
+    ],
+    "related": [
+      "lalita-niwas-case",
+      "gold-smuggling-cases",
+      "supreme-court-decisions-2025-2026"
+    ]
+  },
+  {
+    "id": "gold-smuggling-cases",
+    "title": "The gold-smuggling cases: 60 kg (brake-shoe, 2023), 33.5 kg and the 9 kg vape case",
+    "category": "case",
+    "period": "2017–present",
+    "year": 2023,
+    "summary": "Three linked gold-smuggling prosecutions define Nepal's organised-crime docket: the July 2023 seizure of 60.716 kg of gold hidden in motorcycle brake shoes at Tribhuvan International Airport (29 charged in September 2023, including Belgian-Chinese national Dawa Tsering Lama, many later bailed, 19 absconding by 2026); the older 33.5 kg case, where a high court acquitted defendants of organised-crime and customs offences and the Attorney General moved the Supreme Court in November 2026; and the 9 kg vape-concealed case involving Rahul Mahara. No final verdict in the 60 kg case was found by November 2026.",
+    "details": "**60 kg case.** Customs intercepted gold alloyed into brake shoes in July 2023 (initial sealed weight 155 kg; 60.716 kg of gold after separation); police alleged the network had moved some 362 kg in total. The Kathmandu District Government Attorney's Office charged 29 people on 17 September 2023 under the Customs Act, Organised Crime Act and related provisions (six arrested persons were not prosecuted). A separate money-laundering case was later filed against 14 including Dawa Tsering. A high-level probe commission found the CIB had protected people connected to Tsering and made \"egregious errors\". The district court granted bail to most defendants and in 2026 issued a 35-day public notice to 19 absconding accused — a sign the trial is stalled on service of process.\n\n**33.5 kg case.** An older seizure that became a scandal of murder allegations and cover-ups; the Patan High Court held the prosecution failed to prove organised-crime and customs offences against any defendant, and in November 2026 the Attorney General's office took the verdict to the Supreme Court citing flaws. A Nepal News explainer reports a one-year sentence for Dawa Tsering Lama in a related matter — unconfirmed for the 60 kg case.\n\n**9 kg vape case.** Charges filed against four including Rahul Mahara, son of a Maoist Centre leader, for gold concealed in vapes.\n\n**Themes.** Organised-crime and customs charges repeatedly fail for want of evidence linking financiers to couriers; absconding foreign nationals defeat trials; and the cases overlap with the political class. The destruction of Special Court and Supreme Court files in September 2025 compounds delay.\n\n**Relevance.** These cases show why a Nepali litigation-tracking product would be valuable: multi-district, multi-year, multi-statute matters with dozens of defendants are managed on paper, and even journalists cannot state their status reliably.",
+    "keywords": [
+      "gold smuggling",
+      "60 kg gold",
+      "33.5 kg gold",
+      "Dawa Tsering",
+      "Organised Crime Act",
+      "Customs Act",
+      "Tribhuvan International Airport"
+    ],
+    "sources": [
+      {
+        "title": "29 prosecuted for gold smuggling — Kathmandu Post (Sept 2023)",
+        "url": "https://kathmandupost.com/national/2023/09/17/case-filed-against-29-individuals-in-gold-smuggling-case-at-kathmandu-district-court"
+      },
+      {
+        "title": "Court case filed against 29 over smuggling of 60 kg gold — Setopati",
+        "url": "https://en.setopati.com/social/161762"
+      },
+      {
+        "title": "Attorney general's office claims flaws in court verdicts on 33.5 kg gold smuggling case — Kathmandu Post (Nov 2026)",
+        "url": "https://kathmandupost.com/national/2026/11/16/attorney-general-s-office-claims-flaws-in-court-verdicts-on-33-5-kg-gold-smuggling-case"
+      },
+      {
+        "title": "60 kg gold smuggling case: court orders absconding defendants to appear within 35 days — myRepublica",
+        "url": "https://www.myrepublica.nagariknetwork.com/index.php/amp/news/60-kg-gold-smuggling-case-court-orders-absconding-defendants-including-jiwa-11-63.html"
+      },
+      {
+        "title": "Probe commission finds CIB made egregious errors — The Himalayan Times",
+        "url": "https://thehimalayantimes.com/nepal/probe-commission-finds-cib-made-egregious-errors"
+      },
+      {
+        "title": "The vanishing 33 kg gold — Nepal News explainer",
+        "url": "https://english.nepalnews.com/s/explainers/the-vanishing-33-kg-gold-a-scandal-of-gold-smuggling-murder-and-high-level-cover-ups/"
+      }
+    ],
+    "related": [
+      "bhutanese-refugee-scam-case",
+      "lalita-niwas-case",
+      "gen-z-arson-court-records-2025"
+    ]
+  },
+  {
+    "id": "cybercrime-trends-and-law",
+    "title": "Cybercrime and online fraud in Nepal: trends 2024–2026 and the law's response",
+    "category": "concept",
+    "period": "2008–present",
+    "year": null,
+    "summary": "Nepal Police's Cyber Bureau registered 18,926 cybercrime complaints in FY 2024/25 (about 52 a day); financial fraud was the largest category at 7,723 (40.8%), up 88% year on year, mostly via Facebook/Messenger, TikTok and WhatsApp. FY 2025/26 complaints reached roughly 19,300–20,500. The Electronic Transactions Act 2008 remains the only cyber statute; the Bureau itself calls it inadequate, and a replacement IT and Cyber Security Bill is pending.",
+    "details": "**Numbers (Cyber Bureau, FY 2024/25).** 18,926 cases (19,730 the previous year; the dip is attributed to decentralised handling after a 2023 Ministry of Law directive let district police register cyber cases). Financial scams and fraud 7,723 (40.82%, from 4,112); hacked accounts 3,503; fake/impersonation accounts 3,067; bullying and harassment 1,801; criminal defamation 1,026; hate speech 495; sexting 437; threats 216; sextortion 84; image morphing 27. Platforms: Facebook/Messenger 9,829; TikTok 3,086; WhatsApp 2,305; Telegram 1,509; Instagram 1,115. Minor complainants rose (351 boys, 421 girls). Men are most fraud victims; women most harassment, sextortion and impersonation victims. FY 2025/26 figures: 19,334 complaints to 21 June 2026 or 20,526 for the full year, depending on source. Typical scams: fake job offers, crypto and investment schemes, online gambling, fake shopping sites, loan-app extortion, and \"digital arrest\" impersonation of police.\n\n**Law.** Offences are prosecuted under the Electronic Transactions Act 2063 (2008), sections 44–58, plus Penal Code provisions (fraud, defamation, privacy). Bureau spokesperson Deepak Raj Awasthi says the ETA \"lacks a clear, comprehensive definition of cybercrime\", that one incident may be logged under two heads, and that foreign platforms rarely release user data — there is no mutual legal assistance framework or Budapest Convention membership. Capacity: roughly 106 Bureau staff for ~19,000 cases. The Information Technology and Cyber Security Bill 2082 (passed by the House in August 2025, pending in the National Assembly as of mid-2026) would replace the ETA, create a National Cyber Security Center, criminalise AI misuse and PIN theft, and license data centres and cloud providers — while drawing free-speech objections.\n\n**Viewpoints.** Digital-rights groups argue the real gaps are victim remedies (sextortion, harassment) and platform accountability, not more speech offences; police argue for data-access powers; banks want faster freeze orders.\n\n**Opportunities.** Fraud-complaint drafting and evidence-preservation tools for victims; bank and wallet compliance (KYC, suspicious-transaction reporting under the amended AML Act 2083); platform grievance-officer workflows; and a public, structured cybercrime case-law index — the Bureau's annual numbers are the only data, and no court-outcome statistics exist.",
+    "keywords": [
+      "cybercrime",
+      "online fraud",
+      "Cyber Bureau",
+      "Electronic Transactions Act 2008",
+      "sextortion",
+      "digital arrest",
+      "TikTok",
+      "Facebook"
+    ],
+    "sources": [
+      {
+        "title": "Nepal recorded 52 daily cybercrime cases last fiscal — Kathmandu Post (Jul 2025)",
+        "url": "https://kathmandupost.com/national/2025/07/22/nepal-recorded-52-daily-cybercrime-cases-last-fiscal"
+      },
+      {
+        "title": "Nepal records over 20,000 cybercrime complaints as digital scams rise — The Mainstream",
+        "url": "https://themainstream.co.in/nepal-records-over-20000-cybercrime/"
+      },
+      {
+        "title": "Cyber frauds soar: 16 scams revealed — The Rising Nepal",
+        "url": "https://risingnepaldaily.com/news/84495"
+      },
+      {
+        "title": "Cybercrime in Nepal: trends and statistics 2019–2025 (secondary)",
+        "url": "https://cybersamir.com/cybercrime-in-nepal-trends-statistics/"
+      },
+      {
+        "title": "IT and Cybersecurity bill raises free speech concerns — Kathmandu Post (Aug 2025)",
+        "url": "https://kathmandupost.com/national/2025/08/18/it-and-cybersecurity-bill-raises-free-speech-concerns"
+      }
+    ],
+    "related": [
+      "it-cybersecurity-bill-2025",
+      "social-media-bill-2025",
+      "data-protection-law-gap",
+      "rabi-lamichhane-cooperative-case"
+    ]
+  },
+  {
+    "id": "it-cybersecurity-bill-2025",
+    "title": "Information Technology and Cyber Security Bill 2082 (2025) — the pending replacement for the Electronic Transactions Act",
+    "category": "reform",
+    "period": "2025–present",
+    "year": null,
+    "summary": "Registered in the House of Representatives on 10 June 2025 and tabled on 14 August 2025, the IT and Cyber Security Bill 2082 would replace the Electronic Transactions Act 2008, create a National Cyber Security Center, license data centres and cloud services, and criminalise hacking, AI misuse and PIN theft. The House passed it in August 2025 according to most sources, but enactment was not confirmed as of mid-2026 and the ETA remains in force.",
+    "details": "**Content (as reported).** A new framework for electronic records and signatures; a National Cyber Security Center with incident-response and audit powers; licensing/registration for data centres, cloud and hosting providers; critical-infrastructure duties; offences covering unauthorised access, data theft, PIN/OTP theft, deepfakes and \"misuse of AI\", with fines and imprisonment; obligations on intermediaries including takedown compliance; and provisions on digital evidence. Some drafts fold in social-media platform registration, which is why the bill is watched as the successor to the withdrawn Social Media Bill.\n\n**Status.** Registered 10 June 2025; tabled by the Communications Minister on 14 August 2025 and sent to committee for clause-by-clause review; Worldwatch and law-firm trackers say it passed the House in August 2025 and awaits the National Assembly, while a Kantipur piece from June 2025 claimed both houses had passed it — contradicted by later sources. Parliament was dissolved on 12 September 2025, and bills lapse or must be re-tabled with the new Parliament; by November 2026 it was listed among pending bills and the ETA 2063 remained the operative law. **Verify status against the Federal Parliament's bill tracker before relying on it.**\n\n**Criticism.** Digital Rights Nepal and the Kathmandu Post flagged vague content offences that could chill speech, missing data-subject rights, no independent regulator, and omission of cyberstalking, bullying, sextortion and online harassment despite those being the fastest-growing complaint categories. Industry worries about licensing burdens on small cloud providers and on foreign SaaS used by Nepali firms.\n\n**Why it matters for legal-tech.** If enacted, every legal-AI vendor storing client data will face licensing or registration, incident-reporting and possibly localisation duties; e-signature and electronic-evidence rules will determine whether digitally executed contracts and e-filed documents are admissible without notarisation. Compliance-readiness services for SMEs and law firms are a near-certain demand.",
+    "keywords": [
+      "IT and Cyber Security Bill 2082",
+      "Electronic Transactions Act",
+      "National Cyber Security Center",
+      "data centre licensing",
+      "AI misuse",
+      "digital signature",
+      "free speech"
+    ],
+    "sources": [
+      {
+        "title": "IT and Cybersecurity bill raises free speech concerns — Kathmandu Post (Aug 2025)",
+        "url": "https://kathmandupost.com/national/2025/08/18/it-and-cybersecurity-bill-raises-free-speech-concerns"
+      },
+      {
+        "title": "Information Technology and Cyber Security Bill in Parliament today — TechPana (2025)",
+        "url": "https://techpana.com/2025/152436/information-technology-and-cyber-security-bill-in-parliament-today"
+      },
+      {
+        "title": "The new bill includes fines and imprisonment for everything from AI abuse to PIN code theft — Kantipur (Jun 2025)",
+        "url": "https://ekantipur.com/news/2025/06/15/en/the-new-bill-includes-fines-and-imprisonment-for-everything-from-ai-abuse-to-pin-code-theft-41-50.html"
+      },
+      {
+        "title": "Fortifying Nepal's cybersecurity: analysing legislative initiatives — Pioneer Law",
+        "url": "https://pioneerlaw.com/publication/fortifying-nepals-cybersecurity-analyzing-legislative-initiatives/"
+      },
+      {
+        "title": "Cybersecurity law and regulation in Nepal (2026) — Worldwatch",
+        "url": "https://worldwatch.global/nepal/cybersecurity"
+      },
+      {
+        "title": "Digital Rights Weekly, Year 4 Issue 34 — Digital Rights Nepal",
+        "url": "https://digitalrightsnepal.org/newsletter/digital-rights-weekly-year-4-issue-34/"
+      }
+    ],
+    "related": [
+      "cybercrime-trends-and-law",
+      "social-media-bill-2025",
+      "data-protection-law-gap",
+      "pending-bills-2026",
+      "ai-legal-services-opportunity-map"
+    ]
+  },
+  {
+    "id": "data-protection-law-gap",
+    "title": "Personal data protection in Nepal: the Individual Privacy Act 2075 (2018), its gaps, and the push for a standalone law",
+    "category": "reform",
+    "period": "2018–present",
+    "year": 2018,
+    "summary": "Nepal's data-protection framework is the Individual Privacy Act 2075 (2018) and Individual Privacy Regulation 2077 (2020), which criminalise unauthorised collection and disclosure but give no data-subject rights, no transfer rules and no regulator. The Supreme Court on 9 October 2026 ordered Parliament to enact a comprehensive Data Protection Act for the National ID programme, and the PMO said in November 2026 it is drafting a bill with a Data Protection Board for tabling within six months.",
+    "details": "**Current law.** The Privacy Act 2075 implements Article 28 of the Constitution: it protects personal information held by public bodies and private persons, requires consent for collection and disclosure, restricts surveillance, and attaches criminal penalties (up to three years and Rs 30,000 for some offences) enforced through ordinary courts. The 2077 Regulation adds procedure. Sectoral rules exist in the NRB's payment and banking directives, the Telecommunications Act and the Electronic Transactions Act. Practitioners note the Act lacks: rights of access, correction, deletion and objection; breach notification; cross-border transfer rules; a supervisory authority; and clarity on processors versus controllers.\n\n**2026 developments.** The Supreme Court's 9 October 2026 order in the National ID litigation held that administrative standards and committees cannot substitute for a parliamentary framework covering purpose limitation, usage limits, citizens' rights, oversight and penalties — effectively a directive to legislate. On 7 November 2026 a PMO joint secretary said a data-protection bill establishing a Data Protection Board is being drafted for cabinet approval and tabling within six months. Separately, the IT and Cyber Security Bill 2082 would regulate data centres and cloud providers. The US State Department's 2026 Investment Climate Statement notes the absence of a dedicated data regime as an investor concern.\n\n**Viewpoints.** Civil-society groups want a GDPR-style rights-based statute with an independent authority; government agencies prefer sectoral rules and worry about compliance cost; the National ID, Nagarik App and biometric voter rolls make the question urgent. Critics also point out that the Privacy Act has produced almost no reported prosecutions, so the enforcement culture is untested.\n\n**Implications for legal-tech.** AI products that process client files, court records (which contain third-party personal data) or scraped judgments need a lawful basis now and will need registration, DPIA-style documentation and breach processes once the bill passes. Firms that build consent management, data-mapping and privacy-notice generators for Nepali SMEs will have a ready market when the Board arrives.",
+    "keywords": [
+      "Individual Privacy Act 2018",
+      "Privacy Act 2075",
+      "data protection",
+      "Data Protection Board",
+      "National ID",
+      "Article 28",
+      "cross-border transfer"
+    ],
+    "sources": [
+      {
+        "title": "Privacy laws in Nepal: Privacy Act 2075 guide 2026 (practitioner blog)",
+        "url": "https://lawalpine.com/blog/privacy-laws-in-nepal"
+      },
+      {
+        "title": "Nepal Supreme Court orders dedicated data protection law for national ID — Biometric Update (Oct 2026)",
+        "url": "https://www.biometricupdate.com/202610/nepal-supreme-court-orders-dedicated-data-protection-law-for-national-id"
+      },
+      {
+        "title": "Government prepares to establish Data Protection Board — Ratopati (Nov 2026)",
+        "url": "https://english.ratopati.com/story/85973/government-preparing-to-form-data-protection-board-bill-being-drafted"
+      },
+      {
+        "title": "2026 Investment Climate Statement: Nepal — US State Department",
+        "url": "https://www.state.gov/wp-content/uploads/2026/09/701264_2026-Nepal-Investment-Climate-Statement.pdf"
+      }
+    ],
+    "related": [
+      "it-cybersecurity-bill-2025",
+      "nagarik-app",
+      "ai-legal-services-opportunity-map",
+      "supreme-court-decisions-2025-2026"
+    ]
+  },
+  {
+    "id": "pending-bills-2026",
+    "title": "Pending federal legislation (Nov 2026): Civil Service, School Education, IT and Cyber Security, and the federalism backlog",
+    "category": "reform",
+    "period": "2023–present",
+    "year": null,
+    "summary": "A decade after the 2015 Constitution, several framework laws remain unpassed. The Federal Civil Service Bill (stalled in 2025 after a document-tampering scandal, re-registered 1 October 2026) and the School Education Bill (stalled since 2023, a minister resigned over it) are the most consequential; the IT and Cyber Security Bill, the Nepal Rastra Bank amendment and about 36 others were pending in November 2026.",
+    "details": "**Federal Civil Service Bill.** Required by Article 285 to govern the federal bureaucracy and the transfer of staff to provinces and local levels. The 2025 version collapsed when discrepancies were found between the committee-endorsed text and the document presented to the House (a \"cooling-off period\" clause for secretaries joining constitutional bodies was altered); a probe committee was formed and debate halted. The Balen Shah cabinet decided on 29 September 2026 to table a new bill, registered 1 October 2026, with retirement at 60, a voluntary \"mass exit\" window at 55, a 49% inclusion quota, and performance-based promotion; employee unions objected over job security.\n\n**School Education Bill.** Meant to replace the Education Act 1971 and implement free, compulsory basic education under Article 31 while settling teachers' status under local governments. It has been stalled since 2023 amid teacher protests; Education Minister Bidya Bhattarai resigned in 2025 over the government's failure to pass it. In August 2026 it was placed in the \"third phase\" of the government's legislative plan.\n\n**Others pending (Nov 2026).** IT and Cyber Security Bill 2082; Nepal Rastra Bank (Third Amendment) Bill (committee); Domestic Aviation Liabilities Bill; police, provincial-coordination and federal-grant bills; roughly 36 bills across both houses. Passed in 2026: the AML (Third Amendment) Act 2083, the HoR Election and Voter List amendment Acts, and a bill reviving the Special Service Act 1985.\n\n**Viewpoints.** Federalism advocates call the delays \"deliberate\", starving provinces of staff and schools of a legal framework; the government cites the loss of parliamentary records in the September 2025 arson and committee overload; opposition parties accuse the RSP of prioritising investigative powers over governance laws.\n\n**Relevance.** For legal-tech, the pattern is instructive: Nepal's statute book changes in bursts, texts circulate as unofficial PDFs and committee versions, and even MPs have been misled about what they voted on. A verified bill-text tracker with diffing is an institutional need, not just a product idea.",
+    "keywords": [
+      "Federal Civil Service Bill",
+      "School Education Bill",
+      "pending bills",
+      "federalism",
+      "Article 285",
+      "Education Act 1971",
+      "legislative backlog"
+    ],
+    "sources": [
+      {
+        "title": "Federal Civil Service Bill to be registered in Parliament — Radio Nepal (Sept 2026)",
+        "url": "https://radionepalonline.com/en/2026/09/29/436920.html"
+      },
+      {
+        "title": "Everything you need to know about the Federal Civil Service Bill — Nepal News",
+        "url": "https://english.nepalnews.com/s/explainers/everything-you-need-to-know-about-the-federal-civil-service-bill-retirement-at-60-mass-exit-at-55-49-inclusion/"
+      },
+      {
+        "title": "Differences stall School Education, Civil Service Bill — Himalayan Tribune (Jul 2025)",
+        "url": "https://himalayantribune.com/2025/07/23/differences-stall-school-education-civil-service-bill/"
+      },
+      {
+        "title": "'Deliberate delay' in enacting federalism laws — myRepublica",
+        "url": "https://myrepublica.nagariknetwork.com/news/deliberate-delay-in-enacting-federalism-laws-72-79.html"
+      },
+      {
+        "title": "12 laws passed, 35 bills registered as budget session ends — Kathmandu Post (Oct 2026)",
+        "url": "https://kathmandupost.com/politics/2026/10/03/12-laws-passed-35-bills-registered-as-budget-session-ends"
+      },
+      {
+        "title": "Bidya Bhattarai — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bidya_Bhattarai"
+      }
+    ],
+    "related": [
+      "election-2026-balen-government",
+      "it-cybersecurity-bill-2025",
+      "constitutional-amendment-taskforce-2026"
+    ]
+  }
+]

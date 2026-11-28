@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nepal Law Assistant</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A chat-style reference on Nepal's law: constitutions, codes, courts, landmark cases and legal-tech, built for Rochak Dhungel of Kanooni Astra.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='.5' stop-color='%230071e3'/%3E%3Cstop offset='.5' stop-color='%235ac8fa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 4 L54 28 L30 28 L54 60 L12 60 Z' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="flag" aria-hidden="true"></div>
+      <div>
+        <h1>Nepal Law</h1>
+        <p class="tag">Ask. Explore. Think.</p>
+      </div>
+    </div>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="chat">Chat</button>
+      <button class="tab" data-view="explore">Explore</button>
+      <button class="tab" data-view="timeline">Timeline</button>
+      <button class="tab" data-view="latest">Latest</button>
+      <button class="tab" data-view="about">About</button>
+    </nav>
+
+    <section class="panel">
+      <h2>Answer mode</h2>
+      <label class="radio"><input type="radio" name="mode" value="local" checked> <span><b>Knowledge base</b><br><small>Instant, offline, no key. Finds and shows the matching entries.</small></span></label>
+      <label class="radio"><input type="radio" name="mode" value="ai"> <span><b>AI synthesis</b><br><small>Claude reads the matching entries and writes a reasoned answer with viewpoints and ideas.</small></span></label>
+      <div id="aiSettings" class="ai-settings hidden">
+        <label>Anthropic API key
+          <input type="password" id="apiKey" placeholder="sk-ant-..." autocomplete="off">
+        </label>
+        <label>Model
+          <select id="model">
+            <option value="claude-opus-5-5">Claude Opus 5.5 (default)</option>
+            <option value="claude-sonnet-5-5">Claude Sonnet 5.5 (faster)</option>
+            <option value="claude-haiku-5-5">Claude Haiku 5.5 (cheapest)</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="webSearch" checked> <span>Live web search<br><small>Lets Claude check current sources when the question is newer than the knowledge base.</small></span></label>
+        <small>The key stays in this browser only (localStorage) and is sent directly to api.anthropic.com. Get one at console.anthropic.com.</small>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Starter questions</h2>
+      <div id="starters" class="starters"></div>
+    </section>
+
+    <section class="panel stats" id="stats"></section>
+    <p class="disclaimer">Reference and ideas only, not legal advice. Verify against the official text at lawcommission.gov.np and supremecourt.gov.np before relying on anything.</p>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu" id="menuBtn" aria-label="Menu">☰</button>
+      <span id="viewTitle">Chat</span>
+      <button class="ghost" id="clearBtn" title="Clear conversation">Clear</button>
+    </header>
+
+    <section id="view-chat" class="view active">
+      <div id="messages" class="messages"></div>
+      <form id="chatForm" class="composer">
+        <textarea id="input" rows="1" placeholder="Ask about any Nepal law topic: constitutions, Muluki Ain, writs, divorce, company registration, landmark cases, legal-tech gaps…"></textarea>
+        <button type="submit" id="sendBtn">Ask</button>
+      </form>
+    </section>
+
+    <section id="view-explore" class="view">
+      <div class="explore-controls">
+        <input type="search" id="exploreSearch" placeholder="Filter entries…">
+        <select id="exploreCat"><option value="">All categories</option></select>
+      </div>
+      <div id="exploreList" class="cards"></div>
+    </section>
+
+    <section id="view-timeline" class="view">
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <section id="view-latest" class="view latest">
+      <div id="latest" class="latest-list"></div>
+    </section>
+
+    <section id="view-about" class="view about">
+      <h2>About this assistant</h2>
+      <p>This is a research companion for Nepal's law, built for <b>Rochak Dhungel</b>, CEO of <b>Kanooni Astra</b>. It covers the arc from the Muluki Ain of 1854 to the 2015 Constitution and the 2017 codes, the court system and legal profession, landmark Supreme Court decisions, current affairs, and the legal-tech landscape.</p>
+      <h3>How it works</h3>
+      <ul>
+        <li><b>Knowledge base mode</b> runs entirely in your browser. It ranks the curated entries against your question and shows the best matches with their sources. Nothing leaves your device.</li>
+        <li><b>AI synthesis mode</b> retrieves the same entries, then asks Claude to reason over them and write an answer with viewpoints, critiques and ideas. You supply your own Anthropic API key; it is stored only in this browser.</li>
+      </ul>
+      <h3>How it stays current</h3>
+      <ul>
+        <li>A GitHub Action runs every Monday, pulls Nepali press feeds for court, statute and parliament news, and publishes them to the <b>Latest</b> tab. They also feed the search, marked as unverified leads.</li>
+        <li>When an Anthropic API key is set as a repository secret, the same Action asks Claude to research the month's developments with web search and drafts new entries as a pull request for review.</li>
+        <li>In AI synthesis mode, <b>Live web search</b> lets Claude check official sources for anything newer than the knowledge base.</li>
+      </ul>
+      <h3>What it is not</h3>
+      <p>It is not legal advice and it is not a substitute for the official text. Entries were researched from public sources and each carries its sources; where a fact could not be verified the entry says so. Statutes change and court practice varies, so verify before acting.</p>
+      <h3>Data</h3>
+      <p>All entries live as JSON in the <a href="https://github.com/drabid09/nepal-law" target="_blank" rel="noopener">nepal-law repository</a>. Add or correct an entry by editing <code>data/*.json</code> and rebuilding.</p>
+    </section>
+
+    <div id="detail" class="detail hidden" role="dialog" aria-modal="true">
+      <div class="detail-inner">
+        <button class="close" id="detailClose" aria-label="Close">×</button>
+        <div id="detailBody"></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js?v=4"></script>
+</body>
+</html>
