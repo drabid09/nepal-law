@@ -1,6 +1,7 @@
 name: Harvest court decisions
 
-# Collects every decided case from the High Courts' and the Special Court's public daily cause
+# Collects every decided case from the High Courts', the Special Court's and the 77 District
+# Courts' public daily cause
 # lists (tools/harvest_causelists.py) on GitHub's servers, then rebuilds docs/courts/.
 # Resumable: each court keeps data/courts/<court>/done.txt, so every run continues where the last
 # stopped and, once the backlog is done, only picks up new hearing days.
@@ -11,8 +12,8 @@ on:
   workflow_dispatch:
     inputs:
       courts:
-        description: "hc (all High Courts + Special Court), dc (all District Courts), or a comma list of court slugs"
-        default: "hc"
+        description: "all (default), hc (High Courts + Special Court), dc (District Courts), or a comma list of court slugs"
+        default: "all"
       from:
         description: "First BS year/month to cover"
         default: "2078/01"
@@ -35,8 +36,8 @@ jobs:
           sparse-checkout: tools
       - id: list
         run: |
-          sel="${{ github.event.inputs.courts || 'hc' }}"
-          python3 -I -c "import sys,json; sys.path.insert(0,'tools'); import harvest_causelists as H; s=sys.argv[1]; c=H.HIGH+['specialcourt'] if s=='hc' else H.DISTRICT if s=='dc' else s.split(','); print('courts='+json.dumps(c))" "$sel" >> "$GITHUB_OUTPUT"
+          sel="${{ github.event.inputs.courts || 'all' }}"
+          python3 -I -c "import sys,json; sys.path.insert(0,'tools'); import harvest_causelists as H; s=sys.argv[1]; c=H.HIGH+['specialcourt']+H.DISTRICT if s=='all' else H.HIGH+['specialcourt'] if s=='hc' else H.DISTRICT if s=='dc' else s.split(','); print('courts='+json.dumps(c))" "$sel" >> "$GITHUB_OUTPUT"
 
   harvest:
     needs: plan
@@ -44,7 +45,7 @@ jobs:
     timeout-minutes: 345
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 5
       matrix:
         court: ${{ fromJson(needs.plan.outputs.courts) }}
     steps:

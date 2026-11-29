@@ -6,7 +6,8 @@ Each court site (supremecourt.gov.np/court/<slug>/) publishes, for any hearing d
 heard: branch, registration date, subject, case number, parties, remarks and status. Rows whose
 status is फैसला (decided) are kept, with the outcome the court recorded (e.g. "शुरु सदर", "रिट खारेज").
 
-Output, per court: data/courts/<slug>/<BS year>.jsonl.gz (appended), progress in
+Output, per court: data/courts/<slug>/<BS year>-<month>.jsonl.gz (appended; one file per month so
+updates only touch the current month), progress in
 data/courts/<slug>/done.txt (one hearing date per line). Resumable and polite: one court at a time
 per process, a pause between requests, an honest User-Agent, and a time budget so a CI job can stop
 cleanly and pick up next run.
@@ -81,16 +82,32 @@ def decided_rows(court, b):
         })
     return out
 
+def migrate(folder):
+    """Older runs wrote one file per year; split those into month files."""
+    for f in sorted(folder.glob("[0-9][0-9][0-9][0-9].jsonl.gz")):
+        by = {}
+        for line in gzip.open(f, "rt", encoding="utf-8"):
+            try: r = json.loads(line)
+            except Exception: continue
+            by.setdefault(r["hearing_date"][:4] + "-" + r["hearing_date"][4:6], []).append(line)
+        for ym, lines in by.items():
+            with gzip.open(folder / ("%s.jsonl.gz" % ym), "at", encoding="utf-8") as g: g.writelines(lines)
+        f.unlink()
+
+def month_file(folder, d):
+    return folder / ("%s-%s.jsonl.gz" % (d[:4], d[5:7]))
+
 _recent = {}
-def recent_seen(folder, year):
-    if (folder, year) not in _recent:
-        seen = set(); f = folder / ("%s.jsonl.gz" % year)
+def recent_seen(folder, d):
+    key = (folder, d[:7])
+    if key not in _recent:
+        seen = set(); f = month_file(folder, d)
         if f.exists():
             for line in gzip.open(f, "rt", encoding="utf-8"):
                 try: r = json.loads(line); seen.add((r["case_no"], r["hearing_date"]))
                 except Exception: pass
-        _recent[(folder, year)] = seen
-    return _recent[(folder, year)]
+        _recent[key] = seen
+    return _recent[key]
 
 def dates(frm, to):
     y, m = map(int, frm.split("/")); y2, m2 = map(int, to.split("/"))
@@ -110,6 +127,7 @@ def ordinal(d):
 
 def run(court, frm, to, deadline, newest_first):
     folder = OUT / court; folder.mkdir(parents=True, exist_ok=True)
+    migrate(folder)
     done_f = folder / "done.txt"
     done = set(done_f.read_text().split()) if done_f.exists() else set()
     today = today_bs(court)
@@ -131,8 +149,8 @@ def run(court, frm, to, deadline, newest_first):
         if not ok: continue
         if rows:
             if ordinal(d) >= t_ord - 10:   # avoid duplicates when a recent day is revisited
-                rows = [r for r in rows if (r["case_no"], r["hearing_date"]) not in recent_seen(folder, d[:4])]
-            with gzip.open(folder / ("%s.jsonl.gz" % d[:4]), "at", encoding="utf-8") as f:
+                rows = [r for r in rows if (r["case_no"], r["hearing_date"]) not in recent_seen(folder, d)]
+            with gzip.open(month_file(folder, d), "at", encoding="utf-8") as f:
                 for r in rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
         if ordinal(d) < t_ord - 10:   # recent days: results are still being entered, revisit later
             with open(done_f, "a") as f: f.write(d + "\n")
@@ -149,7 +167,7 @@ def main():
     ap.add_argument("--oldest-first", action="store_true")
     a = ap.parse_args()
     global PAUSE; PAUSE = a.pause
-    courts = HIGH + ["specialcourt"] if a.courts == "hc" else DISTRICT if a.courts == "dc" else a.courts.split(",")
+    courts = HIGH + ["specialcourt"] + DISTRICT if a.courts == "all" else HIGH + ["specialcourt"] if a.courts == "hc" else DISTRICT if a.courts == "dc" else a.courts.split(",")
     deadline = time.time() + a.max_minutes * 60
     for c in courts:
         n, finished = run(c, a.frm, a.to, deadline, not a.oldest_first)

@@ -12,7 +12,7 @@ It answers in a conversational chat, entirely in the browser, from a knowledge b
 | Layer | Items | Source |
 |---|---|---|
 | Supreme Court judgments | 33,330 | The court's public judgment upload register, 2078 BS onward: case number, parties, dates, official full-text links |
-| High Court and Special Court decisions | growing toward 100,000+ | Every case recorded as decided (फैसला) in each court's public daily cause list, 2078 BS onward: case number, subject, parties, bench, date and outcome. Collected on GitHub's servers by `.github/workflows/harvest-courts.yml` every six hours |
+| High Court, Special Court and District Court decisions | growing well past 100,000 | Every case recorded as decided (फैसला) in the public daily cause list of all 96 courts below the Supreme Court, 2078 BS onward: case number, subject, parties, bench, date and outcome. Collected on GitHub's servers by `.github/workflows/harvest-courts.yml` every six hours |
 | Supreme Court Bulletin summaries | 22,408 | 385 of the 431 issues of the court's fortnightly Bulletin (सर्वोच्च अदालत बुलेटिन), 2065 BS onward: bench, case number, parties, date and the summary of what was held, extracted from the PDFs |
 | Published Supreme Court decisions | 10,487 | Every decision in Nepal Kanoon Patrika (nkp.gov.np), 2015–2082 BS: citation, bench, parties, headnotes, law applied, precedents |
 | Curated notes | 788 | Researched English notes on statutes, procedures, corporate and hospitality practice, landmark cases, institutions and history, each with sources |
@@ -38,7 +38,7 @@ It answers in a conversational chat, entirely in the browser, from a knowledge b
 | `data/*.json` | Curated notes, one JSON array per topic, following `data/SCHEMA.md` |
 | `data/nkp/` | Harvested Nepal Kanoon Patrika decisions and the bulletin list |
 | `data/bulletins/` | Decision summaries extracted from the Bulletin PDFs (`decisions.jsonl.gz`), and the glyph table used to repair them (the PDFs themselves are not committed) |
-| `data/courts/` | Decided cases from each High Court's and the Special Court's cause lists (`<court>/<BS year>.jsonl.gz`, with `done.txt` progress) |
+| `data/courts/` | Decided cases from every court's cause lists (`<court>/<BS year>-<month>.jsonl.gz`, with `done.txt` progress) |
 | `data/sc/` | Harvested Supreme Court upload register and the important-decisions list |
 | `data/lawcommission.jsonl` | Harvested Law Commission instruments |
 | `docs/` | The website (static HTML, CSS and JS) and its generated indexes, served by GitHub Pages |
