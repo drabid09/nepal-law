@@ -3,6 +3,7 @@
 import re
 
 MAP = {
+    '\x01': 'क्त', '\x02': 'क्र',
     'a': 'ब', 'b': 'द', 'c': 'अ', 'd': 'म', 'e': 'भ', 'f': 'ा', 'g': 'न', 'h': 'ज', 'i': 'ष्',
     'j': 'व', 'k': 'प', 'l': 'ि', 'm': 'ः', 'n': 'ल', 'o': 'य', 'p': 'उ', 'q': 'त्र', 'r': 'च',
     's': 'क', 't': 'त', 'u': 'ग', 'v': 'ख', 'w': 'ध', 'x': 'ह', 'y': 'थ', 'z': 'श',
@@ -33,7 +34,13 @@ REPH_RE = re.compile('(%s%s)ª' % (CLUSTER, MATRA))
 IND = [('अा', 'आ'), ('आे', 'ओ'), ('आै', 'औ'), ('अो', 'ओ'), ('इª', 'ई'), ('एे', 'ऐ'),
        ('उः', 'ऊ'), ('पः', 'फ'), ('्ा', ''), ('ाे', 'ो'), ('ाै', 'ौ'), ('ेे', 'ै'), ('््', '्')]
 
+ATTACH_RE = re.compile(" +(?=[" + re.escape("f]}'\"[{+F\\|LMm") + "])")
+
 def convert(s):
+    # layout engines often leave spaces before attaching marks (matras, reph, halant)
+    s = re.sub(ATTACH_RE, "", s)
+    s = re.sub(r"(?<=l) +", "", s)
+    s = s.replace("Qm", "\x01").replace("qm", "\x02")
     out = ''.join(MAP.get(c, c) for c in s)
     out = I_RE.sub(lambda m: m.group(1) + 'ि', out)
     for a, b in IND: out = out.replace(a, b)

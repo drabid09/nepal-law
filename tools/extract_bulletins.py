@@ -22,7 +22,7 @@ PDF = os.path.join(ROOT, 'data', 'bulletins', 'pdf')
 OUT = os.path.join(ROOT, 'data', 'bulletins', 'decisions.jsonl.gz')
 DEV = str.maketrans('०१२३४५६७८९', '0123456789')
 CASE_RE = re.compile(r'([०-९0-9]{2,3})\s*[-–]\s*([A-Za-z]{2})\s*[-–]\s*([०-९0-9]{3,4})')
-OLD_CASE_RE = re.compile(r'([०-९]{4})\s*सालको\s*([^,।]{1,40}?)\s*नं\.?\s*([०-९]+)')
+OLD_CASE_RE = re.compile(r'([०-९]{4})\s*सालको\s*([^,।]{1,40}?)\s*नं\.?[\s.]*([०-९]+)')
 BENCH_HEAD = re.compile(r'^(?:पूर्ण|संयुक्त|एकल|विशेष|वृहत्|बृहत्)\s*इजलास')
 RUNNING = re.compile(r'सर्वोच्च\s*अदालत\s*बुलेटिन[^।]{0,40}?[०-९]{4}\s*,\s*\S+\s*-\s*[०-९]+')
 
@@ -64,7 +64,7 @@ def decode_runs(all_runs):
             if len(u) < 350 and re.search(r'न्या\.\s*(?:डा\.\s*)?श्री', u[:60]): s = 'B'
             out.append((s, u))
         else:
-            out.append((s, fix(t.replace('\n', ''))))
+            out.append((s, fix(collapse_spaced(t.replace('\n', '')))))
     return out
 
 def clean(t):
@@ -151,7 +151,96 @@ def parse(pdf_path, meta):
             'decided_bs': date, 'summary': summary[:6000],
         })
         i = j
+    if len(out) < 8:
+        alt = parse_text(' '.join(t for _, t in stream), meta)
+        if len(alt) > len(out): return alt, 'text' if alt else 'none'
     return out, 'ok' if out else 'none'
+
+
+# ---------- text fallback: for issues whose fonts don't separate bench / citation / summary ----------
+BENCH_ANY = re.compile(r'(?:(?:सम्माननीय|माननीय)\s*)?(?:(?:स\.\s*)?(?:का\.\s*मु\.\s*)?प्र\.\s*न्या\.|मा\.\s*न्या\.?|(?:प्रधान\s*)?न्यायाधीश)\s*(?:डा\.\s*)?श्री')
+SECTION = re.compile(r'(पूर्ण|संयुक्त|एकल|विशेष|वृहत्|बृहत्)\s*इजलास')
+PARTY_SPLIT = re.compile(r'\s(?:वि\.|विरुद्ध|बिरुद्ध)\s')
+
+def collapse_spaced(t):
+    """'स व ō ¸ च  अ द ा ल त' -> 'सवō¸च अदालत' when a run is set glyph by glyph."""
+    toks = t.split(' ')
+    if len(toks) > 20 and sum(1 for x in toks if len(x) == 1) > 0.6 * len(toks):
+        return re.sub(r'(?<! ) (?! )', '', t).replace('  ', ' ')
+    return t
+
+def parse_text(txt, meta):
+    txt = re.sub(r'\s+', ' ', txt)
+    cases = [m for m in re.finditer('%s|%s' % (CASE_RE.pattern, OLD_CASE_RE.pattern), txt)]
+    starts = []
+    last_end = 0
+    for m in cases:
+        window = txt[max(last_end, m.start() - 450):m.start()]
+        bm = list(BENCH_ANY.finditer(window))
+        if not bm:
+            continue
+        off = max(last_end, m.start() - 450)
+        # bench block: walk back to the first bench mark in the contiguous run
+        first = bm[0]
+        bstart = off + first.start()
+        sec = SECTION.search(txt, max(0, bstart - 40), bstart + 5)
+        num = re.search(r'([०-९0-9]{1,3})\s*\.?\s*$', txt[max(0, bstart - 40):bstart])
+        starts.append((bstart, m))
+        last_end = m.end()
+    out, kind = [], ''
+    for i, (bstart, m) in enumerate(starts):
+        end = starts[i + 1][0] if i + 1 < len(starts) else len(txt)
+        sec = SECTION.search(txt, max(0, bstart - 60), bstart + 5)
+        if sec: kind = sec.group(0)
+        bench = txt[bstart:m.start()]
+        bench = re.split(r'सम्वत्|सम्बत्|संवत्', bench)[0].strip(' ,')
+        rest = txt[m.end():end]
+        serial = re.search(r'([०-९0-9]{1,3})\s*\.?\s*(?:(?:पूर्ण|संयुक्त|एकल|विशेष|वृहत्|बृहत्)\s*इजलास\s*)?$', txt[max(0, bstart - 60):bstart])
+        if m.group(1):
+            case_no = '%s-%s-%s' % (m.group(1).translate(DEV).zfill(3), m.group(2).upper(), m.group(3).translate(DEV).zfill(4))
+        else:
+            case_no = '%s %s %s' % (m.group(4).translate(DEV), m.group(5).strip(), m.group(6).translate(DEV))
+        rest = rest.strip(' ,')
+        while CASE_RE.match(rest): rest = rest[CASE_RE.match(rest).end():].strip(' ,')
+        rest = re.sub(r'^\([^)]{0,40}\)\s*,?\s*', '', rest)
+        date = ''
+        dm = re.search(r'(?:आदेश|फैसला|फैसला)\s*मिति\s*[ः:]?\s*([०-९]{4})\s*[।/.-]\s*([०-९]{1,2})\s*[।/.-]\s*([०-९]{1,2})', rest[:250])
+        if dm: date = '%s-%s-%s' % dm.groups()
+        dm2 = re.search(r'इति\s*संवत्\s*([०-९]{4})\s*साल\s*(\S+)\s*([०-९]{1,2})\s*गते', rest)
+        if dm2: date = '%s %s %s' % dm2.groups()
+        head = rest[:450]
+        sub = re.search(r'(?:बिषय|विषय|मुद्दा)\s*[ःः:]?\s*[–-]?\s*([^।]{3,160})', head)
+        pm = PARTY_SPLIT.search(head)
+        ctype, parties, body_from = '', '', 0
+        if pm:
+            pre = head[:pm.start()]
+            parts = [x.strip() for x in pre.split(',')]
+            if sub and sub.start() < pm.start():
+                ctype = sub.group(1).split(',')[0].strip()
+                left = re.sub(r'^.*?(?:निवेदक|पुनरावेदक|वादी|प्रतिवादी)[^ःः:]{0,30}[ःः:]\s*', '', pre[sub.end():] if sub.end() < pm.start() else pre)
+            else:
+                ctype = parts[0] if len(parts) > 1 else ''
+                left = ', '.join(parts[1:]) if len(parts) > 1 else parts[0]
+            after = head[pm.end():]
+            after = re.sub(r'^(?:बिपक्षी|विपक्षी|प्रत्यर्थी|प्रतिवादी)[^ःः:]{0,20}[ःः:]\s*', '', after)
+            sm = after.find('समेत')
+            cut = sm + 4 if 0 <= sm < 150 else (after.find(' ', 45) if len(after) > 45 else len(after))
+            parties = (left.strip()[-160:] + ' वि. ' + after[:cut].strip()).strip()
+            body_from = pm.end() + (len(head[pm.end():]) - len(after)) + cut
+        elif sub:
+            ctype = sub.group(1).strip(); body_from = sub.end()
+        summary = rest[body_from:]
+        summary = re.split(r'इजलास\s*अधिकृत|इति\s*संवत्', summary)[0].strip(' ।,')
+        summary = re.sub(r'^(?:आदेश|फैसला)\s*मिति\s*[ःः:]?\s*[०-९।/.\s-]+', '', summary).strip()
+        if len(summary) < 60: continue
+        out.append({
+            'id': '%s-%s' % (meta['serial'].translate(DEV), (serial.group(1).translate(DEV) if serial else str(len(out) + 1))),
+            'bulletin': {k: meta[k] for k in ('year', 'month', 'volume', 'issue', 'serial')},
+            'pdf': meta['url'].replace('http://', 'https://'),
+            'bench_kind': kind, 'bench': bench[:300], 'case_no': case_no,
+            'case_type': ctype[:120], 'parties': parties[:400], 'decided_bs': date, 'summary': summary[:6000],
+        })
+    return out
 
 def _alarm(*_): raise TimeoutError('timeout')
 

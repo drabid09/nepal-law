@@ -47,6 +47,7 @@ jobs:
           python3 -I tools/build_sc.py
           python3 -I tools/build_library.py
           python3 -I tools/build_bulletins.py
+          python3 -I tools/build_courts.py
       - name: Commit if changed
         run: |
           git config user.name "nepal-law-bot"
