@@ -246,6 +246,67 @@
     showDetail(r ? nkpDoc(r) : '<p>Could not load this decision.</p>');
   }
 
+  // ---------- Supreme Court Bulletin: per-decision summaries from 431 fortnightly issues ----------
+  const BUL = { items: [], docs: [], idf: new Map(), avgLen: 1, meta: null, shards: new Map(), ready: null, metaReady: null, byId: new Map() };
+  function bulMeta() { if (!BUL.metaReady) BUL.metaReady = fetch('bul/meta.json').then(r => r.ok ? r.json() : null).then(m => { if (m && !BUL.meta) BUL.meta = m; updateCounts(); if (activeView() === 'home') renderHome(); }).catch(() => {}); return BUL.metaReady; }
+  function bulLoad() {
+    if (BUL.ready) return BUL.ready;
+    BUL.ready = fetch('bul/index.json').then(r => r.ok ? r.json() : null).then(d => {
+      if (!d) return; BUL.meta = d.meta; BUL.items = d.items; for (const it of BUL.items) BUL.byId.set(it[0], it);
+      const df = new Map();
+      BUL.docs = BUL.items.map(it => {
+        const tf = new Map(); const add = (t, w) => { for (const x of ntok(t)) tf.set(x, (tf.get(x) || 0) + w); };
+        add(it[2], 4); add(it[3], 1.2); add(it[8], 1);
+        let len = 0; for (const v of tf.values()) len += v;
+        for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
+        return { tf, len, subj: new Set(ntok(it[2])) };
+      });
+      const N = BUL.docs.length; BUL.avgLen = BUL.docs.reduce((a, x) => a + x.len, 0) / Math.max(1, N);
+      for (const [t, n] of df) BUL.idf.set(t, Math.log(1 + (N - n + 0.5) / (n + 0.5)));
+      updateCounts(); if (activeView() === 'cases' && casesSrc === 'bul') renderCases(true);
+    }).catch(() => {});
+    return BUL.ready;
+  }
+  function bulSearch(query, k = 8, filter) {
+    if (!BUL.items.length) return [];
+    const terms = nkpTerms(query), k1 = 1.3, b = 0.55, out = [];
+    if (!terms.size) return [];
+    for (let i = 0; i < BUL.items.length; i++) {
+      const it = BUL.items[i]; if (filter && !filter(it)) continue;
+      const d = BUL.docs[i]; let s = 0;
+      for (const [t, w] of terms) { const f = d.tf.get(t); if (!f) continue; s += w * (BUL.idf.get(t) || 0) * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / BUL.avgLen)); }
+      if (s <= 0) continue;
+      let inSubj = 0; for (const [t, w] of terms) if (d.subj.has(t)) inSubj += w * (BUL.idf.get(t) || 0);
+      s += inSubj;
+      if (P.focus === 'corporate' && NKP_CORP_RE.test(it[2] + ' ' + it[3] + ' ' + it[8])) s *= 1.25;
+      out.push({ it, s });
+    }
+    return out.sort((a, b) => b.s - a.s).slice(0, k);
+  }
+  async function bulRecord(id) {
+    const it = BUL.byId.get(id); if (!it) return null;
+    const sr = it[7];
+    if (!BUL.shards.has(sr)) BUL.shards.set(sr, fetch(`bul/s${sr}.json`).then(r => r.json()).catch(() => ({})));
+    return (await BUL.shards.get(sr))[id] || null;
+  }
+  const bulRow = it => `<button class="row" data-bul="${esc(it[0])}"><div class="meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span>${esc(it[1])}${it[4] ? ' · decided ' + esc(it[4]) : ''} · Bulletin ${esc((BUL.meta && BUL.meta.labels && BUL.meta.labels[it[7]]) || '')}</div><h3>${esc(it[2])}${it[3] ? ` <span style="color:var(--faint);font-weight:400">·</span> ${esc(it[3])}` : ''}</h3>${it[8] ? `<p>${esc(it[8].slice(0, 220))}…</p>` : ''}</button>`;
+  function bulDoc(r) {
+    const b = r.bulletin || {};
+    const paras = String(r.summary || '').split(/(?<=।)\s+/).reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && last.length < 500) acc[acc.length - 1] = last + ' ' + x; else acc.push(x); return acc; }, []);
+    return `<div class="doc"><div class="tags"><span class="chip c-${esc(r.type)}">${esc(r.type)}</span><span class="chip">Supreme Court Bulletin</span>${r.bench_kind ? `<span class="chip">${esc(r.bench_kind)}</span>` : ''}</div>
+      <h2>${esc(r.case_type || 'Decision')}</h2>
+      ${r.parties ? `<p class="lede">${esc(r.parties)}</p>` : ''}
+      <p class="cite">${esc(r.case_no)}${r.decided_bs ? ' · decided ' + esc(r.decided_bs) + ' BS' : ''} · सर्वोच्च अदालत बुलेटिन ${esc(b.year || '')} ${esc(b.month || '')}, वर्ष ${esc(b.volume || '')}, अंक ${esc(b.issue || '')} (पूर्णाङ्क ${esc(b.serial || '')})</p>
+      ${r.bench ? `<p><b>Bench:</b> ${esc(r.bench)}</p>` : ''}
+      <h3>Summary of the decision</h3>${paras.map(x => `<p>${esc(x)}</p>`).join('')}
+      <div class="sources"><a href="${esc(r.pdf)}" target="_blank" rel="noopener">Open the bulletin issue (PDF) ↗</a> · Text extracted from the court’s PDF; check the original before citing.</div></div>`;
+  }
+  async function openBul(id) {
+    showDetail('<p class="cite">Loading…</p>');
+    await bulLoad(); const r = await bulRecord(id);
+    showDetail(r ? bulDoc(r) : '<p>Could not load this summary.</p>');
+  }
+
   // ---------- Supreme Court upload register (every judgment uploaded since 2078 BS) ----------
   const SC = { items: [], meta: null, ready: null, metaReady: null };
   const SC_TYPE = { CR: 'criminal', CI: 'civil', WO: 'writ', WH: 'writ', WS: 'writ', WF: 'writ', WC: 'writ', RB: 'review', RC: 'review', RE: 'review', RV: 'review', NF: 'review', FN: 'review', RI: 'writ' };
@@ -296,8 +357,8 @@
 
   // ---------- counts ----------
   function totals() {
-    const notes = KB.entries.filter(e => e.category !== 'news').length, nkp = NKP.meta ? NKP.meta.count : 0, sc = SC.meta ? SC.meta.count : 0, news = KB.news.length, lib = LIB.meta ? LIB.meta.count : 0;
-    return { notes, nkp, sc, news, lib, all: notes + nkp + sc + news + lib };
+    const notes = KB.entries.filter(e => e.category !== 'news').length, bul = BUL.meta ? BUL.meta.count : 0, nkp = NKP.meta ? NKP.meta.count : 0, sc = SC.meta ? SC.meta.count : 0, news = KB.news.length, lib = LIB.meta ? LIB.meta.count : 0;
+    return { notes, nkp, sc, bul, news, lib, all: notes + nkp + sc + bul + news + lib };
   }
   function updateCounts() {
     const t = totals();
@@ -334,6 +395,7 @@
   document.addEventListener('click', e => {
     const o = e.target.closest('[data-open]'); if (o) { const en = KB.byId.get(o.dataset.open); if (en) showDetail(entryDoc(en)); return; }
     const n = e.target.closest('[data-nkp]'); if (n) { openNkp(Number(n.dataset.nkp)); return; }
+    const bl = e.target.closest('[data-bul]'); if (bl) { openBul(bl.dataset.bul); return; }
   });
 
   // ---------- conversation ----------
@@ -401,7 +463,7 @@
       return { blocks: ['<p>Happy to help. Anything else on this, or something new?</p>'] };
     if (/(who are you|what can you do|what do you know|how do you work|^help$)/.test(tl)) {
       const x = totals();
-      return { blocks: [`<p>I’m your research desk for Nepal law. I answer from a knowledge base of <b>${x.all.toLocaleString()}</b> items: ${x.notes.toLocaleString()} written notes on laws, procedures and practice, ${x.nkp.toLocaleString()} published Supreme Court decisions from Nepal Kanoon Patrika, ${x.sc.toLocaleString()} Supreme Court judgments uploaded since 2078 BS, ${x.lib.toLocaleString()} laws and official court publications, and the week’s legal headlines.</p>`, `<p>Ask in plain English or Nepali. You can follow up with “tell me more” or “show me the cases”, or type a case number like <code>079-CI-0473</code>.</p>`] };
+      return { blocks: [`<p>I’m your research desk for Nepal law. I answer from a knowledge base of <b>${x.all.toLocaleString()}</b> items: ${x.notes.toLocaleString()} written notes on laws, procedures and practice, ${x.nkp.toLocaleString()} published Supreme Court decisions from Nepal Kanoon Patrika, ${x.sc.toLocaleString()} Supreme Court judgments uploaded since 2078 BS, ${x.bul.toLocaleString()} decision summaries from the Supreme Court Bulletin, ${x.lib.toLocaleString()} laws and official court publications, and the week’s legal headlines.</p>`, `<p>Ask in plain English or Nepali. You can follow up with “tell me more” or “show me the cases”, or type a case number like <code>079-CI-0473</code>.</p>`] };
     }
     // follow-ups that act on the last topic
     if (convo.offered && /^(yes|yeah|yep|sure|ok|okay|please|go ahead|हो|हुन्छ)\b/.test(tl) && t.length < 30) return respond(convo.offered.say, convo.offered.rq);
@@ -410,24 +472,25 @@
       return { blocks: [`<p>Here’s the full note on <b>${esc(e.title)}</b>.</p>`, md(e.details), sourcesLine([e])], followups: [{ label: 'Show the Supreme Court cases', say: 'show me the cases' }] };
     }
     if ((/^(show|list|give|see|pull)?\s*(me\s+)?(the\s+)?(relevant\s+|related\s+|more\s+)?(cases|judgments|decisions|precedents|rulings)(\s+on this)?\s*(please)?[?.!]*$/.test(tl) || /what (did|does|has) the (supreme )?court sa(y|id)/.test(tl)) && convo.topic) {
-      await nkpLoad(); const hits = nkpSearch(convo.topic, 8);
-      if (!hits.length) return { blocks: ['<p>I couldn’t find published decisions that match this topic closely. Try the Cases tab with a Nepali keyword.</p>'] };
+      await Promise.all([nkpLoad(), bulLoad()]); const hits = nkpSearch(convo.topic, 6), bh = bulSearch(convo.topic, 4);
+      if (!hits.length && !bh.length) return { blocks: ['<p>I couldn’t find published decisions that match this topic closely. Try the Cases tab with a Nepali keyword.</p>'] };
       convo.offered = null;
-      return { blocks: [`<p>Here are the published Supreme Court decisions closest to <b>${esc(convo.label || convo.topic)}</b>. Tap one to read its principle and open the full judgment.</p>`, `<div class="rows">${hits.map(h => nkpRow(h.it)).join('')}</div>`], followups: [{ label: 'Search all cases', say: 'open cases' }] };
+      return { blocks: [`<p>Here are the published Supreme Court decisions closest to <b>${esc(convo.label || convo.topic)}</b>. Tap one to read its principle and open the full judgment.</p>`, hits.length ? `<div class="rows">${hits.map(h => nkpRow(h.it)).join('')}</div>` : '', bh.length ? `<p>And recent decision summaries from the Supreme Court Bulletin:</p><div class="rows">${bh.map(h => bulRow(h.it)).join('')}</div>` : ''], followups: [{ label: 'Search all cases', say: 'open cases' }] };
     }
     if (tl === 'open cases') { $('casesSearch').value = convo.topic || ''; go('cases'); return { blocks: ['<p>Opened the Cases tab with this topic.</p>'] }; }
     // case number
     const cn = normNo(t).match(/\b(\d{2,4})-([A-Z]{2})-(\d{3,5})\b/);
     if (cn) {
       const no = `${cn[1].padStart(3, '0').slice(-3)}-${cn[2]}-${cn[3].padStart(4, '0')}`;
-      await Promise.all([scLoad(), nkpLoad()]);
+      await Promise.all([scLoad(), nkpLoad(), bulLoad()]);
       const sc = SC.items.filter(it => it[0] === no);
-      const nk = NKP.items.filter(it => false);
+      const bu = BUL.items.filter(it => it[1] === no);
       const blocks = [];
+      if (bu.length) { const r = await bulRecord(bu[0][0]); convo.topic = bu[0][2]; convo.label = `${bu[0][2]} (${no})`; convo.best = null; convo.offered = { say: 'show me the cases' }; blocks.push(`<p>The Supreme Court Bulletin summarised <b>${esc(no)}</b>${bu[0][4] ? ', decided ' + esc(bu[0][4]) + ' BS' : ''}:</p>`, r ? `<blockquote>${esc(r.summary.slice(0, 700))}${r.summary.length > 700 ? '…' : ''}</blockquote>` : '', `<div class="rows">${bu.map(bulRow).join('')}</div>`); }
       if (sc.length) blocks.push(`<p>Found <b>${esc(no)}</b> in the Supreme Court’s judgment register.</p>`, `<div class="rows">${sc.map(scRow).join('')}</div>`);
       const nkHits = nkpSearch(no, 3).filter(h => h.s > 8);
       if (nkHits.length) blocks.push('<p>It may also be reported in Nepal Kanoon Patrika:</p>', `<div class="rows">${nkHits.map(h => nkpRow(h.it)).join('')}</div>`);
-      if (!blocks.length) blocks.push(`<p>I couldn’t find <b>${esc(no)}</b>. The register covers judgments uploaded since 2078 BS, and Nepal Kanoon Patrika covers published decisions. Older unpublished judgments are only on the court’s own portal, which needs a CAPTCHA.</p>`);
+      if (!blocks.length) blocks.push(`<p>I couldn’t find <b>${esc(no)}</b>. The register covers judgments uploaded since 2078 BS, the Bulletin covers summaries since 2065 BS, and Nepal Kanoon Patrika covers published decisions. Older unpublished judgments are only on the court’s own portal, which needs a CAPTCHA.</p>`);
       return { blocks };
     }
     // NKP decision number
@@ -444,7 +507,9 @@
       const who = (pm[2] ? pm[1] + ' ' + pm[2] : pm[1]).replace(/[?.!]+$/, '').trim();
       await scLoad(); const sc = scSearch(who, null, 12);
       await nkpLoad(); const nk = nkpSearch(who, 5).filter(h => h.s > 3);
+      await bulLoad(); const bw = who.split(/\s+/).filter(w => w.length > 1); const bu = bw.length && /[ऀ-ॿ]/.test(who) ? BUL.items.filter(it => bw.every(w => it[3].includes(w))).slice(0, 6) : [];
       const blocks = [];
+      if (bu.length) blocks.push(`<p>Bulletin summaries naming <b>${esc(who)}</b>:</p>`, `<div class="rows">${bu.map(bulRow).join('')}</div>`);
       if (sc.length) blocks.push(`<p>Here are judgments in the Supreme Court register naming <b>${esc(who)}</b>${sc.length >= 12 ? ' (first 12)' : ''}.</p>`, `<div class="rows">${sc.map(scRow).join('')}</div>`);
       if (nk.length) blocks.push('<p>And the closest published decisions:</p>', `<div class="rows">${nk.map(h => nkpRow(h.it)).join('')}</div>`);
       if (!blocks.length) blocks.push(`<p>I couldn’t find judgments naming <b>${esc(who)}</b>. Party names in the court register are written in Nepali, so try the name in Devanagari, for example <code>नेपाल टेलिकम</code>.</p>`);
@@ -477,8 +542,9 @@
     }
     const hits = search(query, 6, { wantsCases: /\b(case|cases|decision|ruling|court|held|precedent|judgment)\b/i.test(t), howTo: /^(how|steps?|process|procedure|register|open|start|set up|get|apply|file)\b|\bhow (do|can|to)\b/.test(tl) });
     await nkpLoad(); const nk = nkpSearch(query, 4).filter(h => h.s >= 2.5);
+    await bulLoad(); const bu = bulSearch(query, 3).filter(h => h.s >= 4);
     const best = hits[0] && hits[0].s >= 1.5 ? hits[0] : null;
-    if (!best && !nk.length) {
+    if (!best && !nk.length && !bu.length) {
       return { blocks: [`<p>I don’t have a good answer to that yet${name ? ', ' + esc(name) : ''}. Could you put it another way? Naming the law, the authority or the transaction usually helps, for example “restaurant liquor licence”, “trademark renewal” or “cheque bounce remedy”.</p>`] };
     }
     convo.topic = short && convo.topic ? convo.topic : (rq || t);
@@ -502,8 +568,9 @@
     }
     await libLoad(); const lib = libSearch(query, 3);
     if (lib.length && best) blocks.push(`<div class="section"><p class="section-title">Official texts</p><div class="rows">${lib.map(h => libRow(h.it)).join('')}</div></div>`);
-    if (nk.length) {
-      blocks.push(`<div class="section"><p class="section-title">What the Supreme Court has said</p><div class="rows">${nk.slice(0, best ? 3 : 4).map(h => nkpRow(h.it)).join('')}</div></div>`);
+    if (nk.length || bu.length) {
+      const rows = nk.slice(0, best ? 3 : 4).map(h => nkpRow(h.it)).concat(bu.slice(0, nk.length ? 2 : 3).map(h => bulRow(h.it)));
+      blocks.push(`<div class="section"><p class="section-title">What the Supreme Court has said</p><div class="rows">${rows.join('')}</div></div>`);
       followups.push({ label: 'More cases', say: 'show me the cases' });
     }
     if (best) {
@@ -575,6 +642,7 @@
             <div class="total"><b>${x.all ? x.all.toLocaleString() : '…'}</b><span>items the desk can answer from</span></div>
             <div><b>${x.sc ? x.sc.toLocaleString() : '…'}</b><span>Supreme Court judgments since 2078 BS</span></div>
             <div><b>${x.nkp ? x.nkp.toLocaleString() : '…'}</b><span>published decisions (NKP)</span></div>
+            <div><b>${x.bul ? x.bul.toLocaleString() : '…'}</b><span>Bulletin decision summaries</span></div>
             <div><b>${x.notes ? x.notes.toLocaleString() : '…'}</b><span>written notes</span></div>
             <div><b>${x.lib ? x.lib.toLocaleString() : '…'}</b><span>laws &amp; official publications</span></div>
             <div><b>${x.news ? x.news.toLocaleString() : '…'}</b><span>legal headlines</span></div>
@@ -594,12 +662,13 @@
 
   // ---------- cases ----------
   let casesSrc = 'nkp', casesShown = 0, casesList = [];
-  $('casesSource').addEventListener('click', e => { const b = e.target.closest('[data-src]'); if (!b) return; casesSrc = b.dataset.src; document.querySelectorAll('#casesSource button').forEach(x => x.classList.toggle('on', x === b)); document.querySelectorAll('.for-cases').forEach(x => x.classList.toggle('hidden', casesSrc === 'lib')); fillYears(); renderCases(true); });
+  $('casesSource').addEventListener('click', e => { const b = e.target.closest('[data-src]'); if (!b) return; casesSrc = b.dataset.src; document.querySelectorAll('#casesSource button').forEach(x => x.classList.toggle('on', x === b)); document.querySelectorAll('.for-cases').forEach(x => x.classList.toggle('hidden', casesSrc === 'lib')); if (casesSrc === 'bul') bulLoad(); fillYears(); renderCases(true); });
   function fillYears() {
     const sel = $('casesYear'), cur = sel.value;
     let years = [];
     if (casesSrc === 'nkp' && NKP.meta) years = [...NKP.meta.years].reverse();
     if (casesSrc === 'sc' && SC.meta) years = [...(SC.meta.years || [])].reverse();
+    if (casesSrc === 'bul' && BUL.meta) years = [...BUL.meta.years].reverse();
     sel.innerHTML = '<option value="">All years</option>' + years.map(y => `<option value="${y}">${y} BS</option>`).join('');
     if (years.map(String).includes(cur)) sel.value = cur;
   }
@@ -611,6 +680,13 @@
       const filter = it => (!y || String(it[3]) === y) && (!t || (t === 'corp' ? NKP_CORP_RE.test(it[2]) : it[6] === t));
       if (reset) { casesShown = 0; casesList = q ? nkpSearch(q, 400, filter).map(h => h.it) : NKP.items.filter(filter).slice().sort((a, b) => b[0] - a[0]); }
       paint(nkpRow);
+    } else if (casesSrc === 'bul') {
+      if (!BUL.items.length) { $('casesList').innerHTML = '<p class="count">Loading Bulletin summaries…</p>'; await bulLoad(); fillYears(); }
+      $('casesSub').textContent = `${(BUL.meta ? BUL.meta.count : 0).toLocaleString()} decision summaries from ${(BUL.meta ? BUL.meta.issues : 0).toLocaleString()} issues of the Supreme Court Bulletin, 2065 BS onward. Search in English or Nepali, or by case number.`;
+      const filter = it => (!y || String(it[5]) === y) && (!t || (t === 'corp' ? NKP_CORP_RE.test(it[2] + ' ' + it[3] + ' ' + it[8]) : it[6] === t));
+      const nq = normNo(q);
+      if (reset) { casesShown = 0; casesList = !q ? BUL.items.filter(filter) : /^\d{2,3}-[A-Z]{2}/.test(nq) ? BUL.items.filter(it => filter(it) && it[1].startsWith(nq)) : bulSearch(q, 400, filter).map(h => h.it); }
+      paint(bulRow);
     } else if (casesSrc === 'lib') {
       if (!LIB.items.length) { $('casesList').innerHTML = '<p class="count">Loading the library…</p>'; await libLoad(); }
       $('casesSub').textContent = `${(LIB.meta ? LIB.meta.count : 0).toLocaleString()} laws and official publications: acts, regulations and ordinances from the Law Commission, the Supreme Court’s important decisions, and Supreme Court Bulletin issues.`;
@@ -705,6 +781,6 @@
     updateCounts();
     const start = (location.hash || '').slice(1);
     go(['chat', 'cases', 'explore', 'timeline', 'latest', 'about', 'customize'].includes(start) ? start : activeView());
-    setTimeout(nkpLoad, 300); setTimeout(scMeta, 600); setTimeout(libLoad, 900);
+    setTimeout(nkpLoad, 300); setTimeout(scMeta, 600); setTimeout(bulMeta, 700); setTimeout(libLoad, 900); setTimeout(bulLoad, 1500);
   }).catch(err => { $('home').innerHTML = `<p>Could not load the knowledge base (${esc(err.message)}). If you opened this file from disk, serve the folder over HTTP instead.</p>`; });
 })();

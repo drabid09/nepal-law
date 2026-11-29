@@ -1,1 +1,3450 @@
-[{"year": "२०८२", "month": "माघ", "volume": "३४", "issue": "२०", "serial": "८०६", "url": "http://supremecourt.gov.np/publication/materials/118625.pdf"}, {"year": "२०८२", "month": "माघ", "volume": "३४", "issue": "१९", "serial": "८०५", "url": "http://supremecourt.gov.np/publication/materials/121104.pdf"}, {"year": "२०८२", "month": "पुस", "volume": "३४", "issue": "१८", "serial": "८०४", "url": "http://supremecourt.gov.np/publication/materials/122473.pdf"}, {"year": "२०८२", "month": "पुस", "volume": "३४", "issue": "१७", "serial": "८०३", "url": "http://supremecourt.gov.np/publication/materials/104383.pdf"}, {"year": "२०८२", "month": "मङ्सिर", "volume": "३४", "issue": "१६", "serial": "८०२", "url": "http://supremecourt.gov.np/publication/materials/118656.pdf"}, {"year": "२०८२", "month": "मङ्सिर", "volume": "३४", "issue": "१५", "serial": "८०१", "url": "http://supremecourt.gov.np/publication/materials/118170.pdf"}, {"year": "२०८२", "month": "कात्तिक", "volume": "३४", "issue": "१४", "serial": "८००", "url": "http://supremecourt.gov.np/publication/materials/122903.pdf"}, {"year": "२०८२", "month": "कात्तिक", "volume": "३४", "issue": "१३", "serial": "७९९", "url": "http://supremecourt.gov.np/publication/materials/118909.pdf"}, {"year": "२०८२", "month": "असोज", "volume": "३४", "issue": "१२", "serial": "७९८", "url": "http://supremecourt.gov.np/publication/materials/102727.pdf"}, {"year": "२०८२", "month": "असोज", "volume": "३४", "issue": "११", "serial": "७९७", "url": "http://supremecourt.gov.np/publication/materials/102061.pdf"}, {"year": "२०८२", "month": "भदौ", "volume": "३४", "issue": "१०", "serial": "७९६", "url": "http://supremecourt.gov.np/publication/materials/116553.pdf"}, {"year": "२०८२", "month": "भदौ", "volume": "३४", "issue": "९", "serial": "७९५", "url": "http://supremecourt.gov.np/publication/materials/105779.pdf"}, {"year": "२०८२", "month": "साउन", "volume": "३४", "issue": "८", "serial": "७९४", "url": "http://supremecourt.gov.np/publication/materials/100633.pdf"}, {"year": "२०८२", "month": "साउन", "volume": "३४", "issue": "७", "serial": "७९३", "url": "http://supremecourt.gov.np/publication/materials/119825.pdf"}, {"year": "२०८२", "month": "आसार", "volume": "३४", "issue": "६", "serial": "७९२", "url": "http://supremecourt.gov.np/publication/materials/101942.pdf"}, {"year": "२०८२", "month": "आसार", "volume": "३४", "issue": "५", "serial": "७९१", "url": "http://supremecourt.gov.np/publication/materials/101904.pdf"}, {"year": "२०८२", "month": "जेठ", "volume": "३४", "issue": "४", "serial": "७९०", "url": "http://supremecourt.gov.np/publication/materials/120997.pdf"}, {"year": "२०८२", "month": "जेठ", "volume": "३४", "issue": "३", "serial": "७८९", "url": "http://supremecourt.gov.np/publication/materials/122052.pdf"}, {"year": "२०८२", "month": "वैशाख", "volume": "३४", "issue": "२", "serial": "७८८", "url": "http://supremecourt.gov.np/publication/materials/103322.pdf"}, {"year": "२०८२", "month": "वैशाख", "volume": "३४", "issue": "१", "serial": "७८७", "url": "http://supremecourt.gov.np/publication/materials/103699.pdf"}, {"year": "२०८१", "month": "चैत", "volume": "३३", "issue": "२४", "serial": "७८६", "url": "http://supremecourt.gov.np/publication/materials/105230.pdf"}, {"year": "२०८१", "month": "चैत", "volume": "३३", "issue": "२३", "serial": "७८५", "url": "http://supremecourt.gov.np/publication/materials/106627.pdf"}, {"year": "२०८१", "month": "फागुन", "volume": "३३", "issue": "२२", "serial": "७८४", "url": "http://supremecourt.gov.np/publication/materials/108009.pdf"}, {"year": "२०८१", "month": "फागुन", "volume": "३३", "issue": "२१", "serial": "७८३", "url": "http://supremecourt.gov.np/publication/materials/122375.pdf"}, {"year": "२०८१", "month": "माघ", "volume": "३३", "issue": "२०", "serial": "७८२", "url": "http://supremecourt.gov.np/publication/materials/117850.pdf"}, {"year": "२०८१", "month": "माघ", "volume": "३३", "issue": "१९", "serial": "७८१", "url": "http://supremecourt.gov.np/publication/materials/123396.pdf"}, {"year": "२०८१", "month": "पुस", "volume": "३३", "issue": "१८", "serial": "७८०", "url": "http://supremecourt.gov.np/publication/materials/111809.pdf"}, {"year": "२०८१", "month": "पुस", "volume": "३३", "issue": "१७", "serial": "७७९", "url": "http://supremecourt.gov.np/publication/materials/108136.pdf"}, {"year": "२०८१", "month": "मङ्सिर", "volume": "३३", "issue": "१६", "serial": "७७८", "url": "http://supremecourt.gov.np/publication/materials/113967.pdf"}, {"year": "२०८१", "month": "मङ्सिर", "volume": "३३", "issue": "१५", "serial": "७७७", "url": "http://supremecourt.gov.np/publication/materials/109096.pdf"}, {"year": "२०८१", "month": "कात्तिक", "volume": "३३", "issue": "१४", "serial": "७७६", "url": "http://supremecourt.gov.np/publication/materials/122403.pdf"}, {"year": "२०८१", "month": "कात्तिक", "volume": "३३", "issue": "१३", "serial": "७७५", "url": "http://supremecourt.gov.np/publication/materials/118596.pdf"}, {"year": "२०८१", "month": "असोज", "volume": "३३", "issue": "१२", "serial": "७७४", "url": "http://supremecourt.gov.np/publication/materials/113091.pdf"}, {"year": "२०८१", "month": "असोज", "volume": "३३", "issue": "११", "serial": "७७३", "url": "http://supremecourt.gov.np/publication/materials/109352.pdf"}, {"year": "२०८१", "month": "भदौ", "volume": "३३", "issue": "१०", "serial": "७७२", "url": "http://supremecourt.gov.np/publication/materials/101120.pdf"}, {"year": "२०८१", "month": "भदौ", "volume": "३३", "issue": "९", "serial": "७७१", "url": "http://supremecourt.gov.np/publication/materials/108025.pdf"}, {"year": "२०८१", "month": "साउन", "volume": "३३", "issue": "८", "serial": "७७०", "url": "http://supremecourt.gov.np/publication/materials/107477.pdf"}, {"year": "२०८१", "month": "साउन", "volume": "३३", "issue": "७", "serial": "७६९", "url": "http://supremecourt.gov.np/publication/materials/114079.pdf"}, {"year": "२०८१", "month": "आसार", "volume": "३३", "issue": "६", "serial": "७६८", "url": "http://supremecourt.gov.np/publication/materials/108214.pdf"}, {"year": "२०८१", "month": "आसार", "volume": "३३", "issue": "५", "serial": "७६७", "url": "http://supremecourt.gov.np/publication/materials/116128.pdf"}, {"year": "२०८१", "month": "जेठ", "volume": "३३", "issue": "४", "serial": "७६६", "url": "http://supremecourt.gov.np/publication/materials/101089.pdf"}, {"year": "२०८१", "month": "जेठ", "volume": "३३", "issue": "३", "serial": "७६५", "url": "http://supremecourt.gov.np/publication/materials/105387.pdf"}, {"year": "२०८१", "month": "वैशाख", "volume": "३३", "issue": "२", "serial": "७६४", "url": "http://supremecourt.gov.np/publication/materials/100229.pdf"}, {"year": "२०८१", "month": "वैशाख", "volume": "३३", "issue": "१", "serial": "७६३", "url": "http://supremecourt.gov.np/publication/materials/118734.pdf"}, {"year": "२०८०", "month": "चैत", "volume": "३२", "issue": "२४", "serial": "७६२", "url": "http://supremecourt.gov.np/publication/materials/109651.pdf"}, {"year": "२०८०", "month": "चैत", "volume": "३२", "issue": "२३", "serial": "७६१", "url": "http://supremecourt.gov.np/publication/materials/108224.pdf"}, {"year": "२०८०", "month": "फागुन", "volume": "३२", "issue": "२२", "serial": "७६०", "url": "http://supremecourt.gov.np/publication/materials/121773.pdf"}, {"year": "२०८०", "month": "फागुन", "volume": "३२", "issue": "२१", "serial": "७५९", "url": "http://supremecourt.gov.np/publication/materials/100084.pdf"}, {"year": "२०८०", "month": "माघ", "volume": "३२", "issue": "२०", "serial": "७५८", "url": "http://supremecourt.gov.np/publication/materials/112376.pdf"}, {"year": "२०८०", "month": "माघ", "volume": "३२", "issue": "१९", "serial": "७५७", "url": "http://supremecourt.gov.np/publication/materials/119198.pdf"}, {"year": "२०८०", "month": "पुस", "volume": "३२", "issue": "१८", "serial": "७५६", "url": "http://supremecourt.gov.np/publication/materials/119339.pdf"}, {"year": "२०८०", "month": "पुस", "volume": "३२", "issue": "१७", "serial": "७५५", "url": "http://supremecourt.gov.np/publication/materials/110643.pdf"}, {"year": "२०८०", "month": "मङ्सिर", "volume": "३२", "issue": "१६", "serial": "७५४", "url": "http://supremecourt.gov.np/publication/materials/110507.pdf"}, {"year": "२०८०", "month": "मङ्सिर", "volume": "३२", "issue": "१५", "serial": "७५३", "url": "http://supremecourt.gov.np/publication/materials/122301.pdf"}, {"year": "२०८०", "month": "कात्तिक", "volume": "३२", "issue": "१४", "serial": "७५२", "url": "http://supremecourt.gov.np/publication/materials/105194.pdf"}, {"year": "२०८०", "month": "कात्तिक", "volume": "३२", "issue": "१३", "serial": "७५१", "url": "http://supremecourt.gov.np/publication/materials/112377.pdf"}, {"year": "२०८०", "month": "असोज", "volume": "३२", "issue": "१२", "serial": "७५०", "url": "http://supremecourt.gov.np/publication/materials/119984.pdf"}, {"year": "२०८०", "month": "असोज", "volume": "३२", "issue": "११", "serial": "७४९", "url": "http://supremecourt.gov.np/publication/materials/121068.pdf"}, {"year": "२०८०", "month": "भदौ", "volume": "३२", "issue": "१०", "serial": "७४८", "url": "http://supremecourt.gov.np/publication/materials/120528.pdf"}, {"year": "२०८०", "month": "भदौ", "volume": "३२", "issue": "९", "serial": "७४७", "url": "http://supremecourt.gov.np/publication/materials/123148.pdf"}, {"year": "२०८०", "month": "साउन", "volume": "३२", "issue": "८", "serial": "७४६", "url": "http://supremecourt.gov.np/publication/materials/120346.pdf"}, {"year": "२०८०", "month": "साउन", "volume": "३२", "issue": "७", "serial": "७४५", "url": "http://supremecourt.gov.np/publication/materials/118166.pdf"}, {"year": "२०८०", "month": "आसार", "volume": "३२", "issue": "६", "serial": "७४४", "url": "http://supremecourt.gov.np/publication/materials/111552.pdf"}, {"year": "२०८०", "month": "आसार", "volume": "३२", "issue": "५", "serial": "७४३", "url": "http://supremecourt.gov.np/publication/materials/119969.pdf"}, {"year": "२०८०", "month": "जेठ", "volume": "३२", "issue": "४", "serial": "७४२", "url": "http://supremecourt.gov.np/publication/materials/119027.pdf"}, {"year": "२०८०", "month": "जेठ", "volume": "३२", "issue": "३", "serial": "७४१", "url": "http://supremecourt.gov.np/publication/materials/103314.pdf"}, {"year": "२०८०", "month": "वैशाख", "volume": "३२", "issue": "२", "serial": "७४०", "url": "http://supremecourt.gov.np/publication/materials/105787.pdf"}, {"year": "२०८०", "month": "वैशाख", "volume": "३२", "issue": "१", "serial": "७३९", "url": "http://supremecourt.gov.np/publication/materials/106444.pdf"}, {"year": "२०७९", "month": "चैत", "volume": "३१", "issue": "२४", "serial": "७३८", "url": "http://supremecourt.gov.np/publication/materials/119606.pdf"}, {"year": "२०७९", "month": "चैत", "volume": "३१", "issue": "२३", "serial": "७३७", "url": "http://supremecourt.gov.np/publication/materials/119530.pdf"}, {"year": "२०७९", "month": "फागुन", "volume": "३१", "issue": "२२", "serial": "७३६", "url": "http://supremecourt.gov.np/publication/materials/116223.pdf"}, {"year": "२०७९", "month": "फागुन", "volume": "३१", "issue": "२१", "serial": "७३५", "url": "http://supremecourt.gov.np/publication/materials/102729.pdf"}, {"year": "२०७९", "month": "माघ", "volume": "३१", "issue": "२०", "serial": "७३४", "url": "http://supremecourt.gov.np/publication/materials/122892.pdf"}, {"year": "२०७९", "month": "माघ", "volume": "३१", "issue": "१९", "serial": "७३३", "url": "http://supremecourt.gov.np/publication/materials/111781.pdf"}, {"year": "२०७९", "month": "पुस", "volume": "३१", "issue": "१८", "serial": "७३२", "url": "http://supremecourt.gov.np/publication/materials/114563.pdf"}, {"year": "२०७९", "month": "पुस", "volume": "३१", "issue": "१७", "serial": "७३१", "url": "http://supremecourt.gov.np/publication/materials/105818.pdf"}, {"year": "२०७९", "month": "मङ्सिर", "volume": "३१", "issue": "१६", "serial": "७३०", "url": "http://supremecourt.gov.np/publication/materials/121538.pdf"}, {"year": "२०७९", "month": "मङ्सिर", "volume": "३१", "issue": "१५", "serial": "७२९", "url": "http://supremecourt.gov.np/publication/materials/109304.pdf"}, {"year": "२०७९", "month": "कात्तिक", "volume": "३१", "issue": "१४", "serial": "७२८", "url": "http://supremecourt.gov.np/publication/materials/120206.pdf"}, {"year": "२०७९", "month": "कात्तिक", "volume": "३१", "issue": "१३", "serial": "७२७", "url": "http://supremecourt.gov.np/publication/materials/110830.pdf"}, {"year": "२०७९", "month": "असोज", "volume": "३१", "issue": "१२", "serial": "७२६", "url": "http://supremecourt.gov.np/publication/materials/111159.pdf"}, {"year": "२०७९", "month": "असोज", "volume": "३१", "issue": "११", "serial": "७२५", "url": "http://supremecourt.gov.np/publication/materials/109272.pdf"}, {"year": "२०७९", "month": "भदौ", "volume": "३१", "issue": "१०", "serial": "७२४", "url": "http://supremecourt.gov.np/publication/materials/106405.pdf"}, {"year": "२०७९", "month": "भदौ", "volume": "३१", "issue": "९", "serial": "७२३", "url": "http://supremecourt.gov.np/publication/materials/118538.pdf"}, {"year": "२०७९", "month": "साउन", "volume": "३१", "issue": "८", "serial": "७२२", "url": "http://supremecourt.gov.np/publication/materials/105367.pdf"}, {"year": "२०७९", "month": "साउन", "volume": "३१", "issue": "७", "serial": "७२१", "url": "http://supremecourt.gov.np/publication/materials/101903.pdf"}, {"year": "२०७९", "month": "आसार", "volume": "३१", "issue": "६", "serial": "७२०", "url": "http://supremecourt.gov.np/publication/materials/109360.pdf"}, {"year": "२०७९", "month": "आसार", "volume": "३१", "issue": "५", "serial": "७१९", "url": "http://supremecourt.gov.np/publication/materials/118563.pdf"}, {"year": "२०७९", "month": "जेठ", "volume": "३१", "issue": "४", "serial": "७१८", "url": "http://supremecourt.gov.np/publication/materials/113618.pdf"}, {"year": "२०७९", "month": "जेठ", "volume": "३१", "issue": "३", "serial": "७१७", "url": "http://supremecourt.gov.np/publication/materials/108053.pdf"}, {"year": "२०७९", "month": "वैशाख", "volume": "३१", "issue": "२", "serial": "७१६", "url": "http://supremecourt.gov.np/publication/materials/107811.pdf"}, {"year": "२०७९", "month": "वैशाख", "volume": "३१", "issue": "१", "serial": "७१५", "url": "http://supremecourt.gov.np/publication/materials/109218.pdf"}, {"year": "२०७८", "month": "चैत", "volume": "३०", "issue": "२४", "serial": "७१४", "url": "http://supremecourt.gov.np/publication/materials/109774.pdf"}, {"year": "२०७८", "month": "चैत", "volume": "३०", "issue": "२३", "serial": "७१३", "url": "http://supremecourt.gov.np/publication/materials/107286.pdf"}, {"year": "२०७८", "month": "फागुन", "volume": "३०", "issue": "२२", "serial": "७१२", "url": "http://supremecourt.gov.np/publication/materials/117611.pdf"}, {"year": "२०७८", "month": "फागुन", "volume": "३०", "issue": "२१", "serial": "७११", "url": "http://supremecourt.gov.np/publication/materials/106693.pdf"}, {"year": "२०७८", "month": "माघ", "volume": "३०", "issue": "२०", "serial": "७१०", "url": "http://supremecourt.gov.np/publication/materials/107306.pdf"}, {"year": "२०७८", "month": "माघ", "volume": "३०", "issue": "१९", "serial": "७०९", "url": "http://supremecourt.gov.np/publication/materials/107347.pdf"}, {"year": "२०७८", "month": "पुस", "volume": "३०", "issue": "१८", "serial": "७०८", "url": "http://supremecourt.gov.np/publication/materials/109582.pdf"}, {"year": "२०७८", "month": "पुस", "volume": "३०", "issue": "१७", "serial": "७०७", "url": "http://supremecourt.gov.np/publication/materials/119732.pdf"}, {"year": "२०७८", "month": "मङ्सिर", "volume": "३०", "issue": "१६", "serial": "७०६", "url": "http://supremecourt.gov.np/publication/materials/104202.pdf"}, {"year": "२०७८", "month": "मङ्सिर", "volume": "३०", "issue": "१५", "serial": "७०५", "url": "http://supremecourt.gov.np/publication/materials/121246.pdf"}, {"year": "२०७८", "month": "कात्तिक", "volume": "३०", "issue": "१४", "serial": "७०४", "url": "http://supremecourt.gov.np/publication/materials/106378.pdf"}, {"year": "२०७८", "month": "कात्तिक", "volume": "३०", "issue": "१३", "serial": "७०३", "url": "http://supremecourt.gov.np/publication/materials/101043.pdf"}, {"year": "२०७८", "month": "असोज", "volume": "३०", "issue": "१२", "serial": "७०२", "url": "http://supremecourt.gov.np/publication/materials/106070.pdf"}, {"year": "२०७८", "month": "असोज", "volume": "३०", "issue": "११", "serial": "७०१", "url": "http://supremecourt.gov.np/publication/materials/112977.pdf"}, {"year": "२०७८", "month": "भदौ", "volume": "३०", "issue": "१०", "serial": "७००", "url": "http://supremecourt.gov.np/publication/materials/112276.pdf"}, {"year": "२०७८", "month": "भदौ", "volume": "३०", "issue": "९", "serial": "६९९", "url": "http://supremecourt.gov.np/publication/materials/122145.pdf"}, {"year": "२०७८", "month": "साउन", "volume": "३०", "issue": "८", "serial": "६९८", "url": "http://supremecourt.gov.np/publication/materials/103648.pdf"}, {"year": "२०७८", "month": "साउन", "volume": "३०", "issue": "७", "serial": "६९७", "url": "http://supremecourt.gov.np/publication/materials/116408.pdf"}, {"year": "२०७८", "month": "आसार", "volume": "३०", "issue": "६", "serial": "६९६", "url": "http://supremecourt.gov.np/publication/materials/119679.pdf"}, {"year": "२०७८", "month": "आसार", "volume": "३०", "issue": "५", "serial": "६९५", "url": "http://supremecourt.gov.np/publication/materials/107839.pdf"}, {"year": "२०७८", "month": "जेठ", "volume": "३०", "issue": "४", "serial": "६९४", "url": "http://supremecourt.gov.np/publication/materials/123135.pdf"}, {"year": "२०७८", "month": "जेठ", "volume": "३०", "issue": "३", "serial": "६९३", "url": "http://supremecourt.gov.np/publication/materials/104872.pdf"}, {"year": "२०७८", "month": "वैशाख", "volume": "३०", "issue": "२", "serial": "६९२", "url": "http://supremecourt.gov.np/publication/materials/109635.pdf"}, {"year": "२०७८", "month": "वैशाख", "volume": "३०", "issue": "१", "serial": "६९१", "url": "http://supremecourt.gov.np/publication/materials/105663.pdf"}, {"year": "२०७७", "month": "चैत", "volume": "२९", "issue": "२४", "serial": "६९०", "url": "http://supremecourt.gov.np/publication/materials/111463.pdf"}, {"year": "२०७७", "month": "चैत", "volume": "२९", "issue": "२३", "serial": "६८९", "url": "http://supremecourt.gov.np/publication/materials/119674.pdf"}, {"year": "२०७७", "month": "फागुन", "volume": "२९", "issue": "२२", "serial": "६८८", "url": "http://supremecourt.gov.np/publication/materials/116577.pdf"}, {"year": "२०७७", "month": "फागुन", "volume": "२९", "issue": "२१", "serial": "६८७", "url": "http://supremecourt.gov.np/publication/materials/100206.pdf"}, {"year": "२०७७", "month": "माघ", "volume": "२९", "issue": "२०", "serial": "६८६", "url": "http://supremecourt.gov.np/publication/materials/122968.pdf"}, {"year": "२०७७", "month": "माघ", "volume": "२९", "issue": "१९", "serial": "६८५", "url": "http://supremecourt.gov.np/publication/materials/105228.pdf"}, {"year": "२०७७", "month": "पुस", "volume": "२९", "issue": "१८", "serial": "६८४", "url": "http://supremecourt.gov.np/publication/materials/106403.pdf"}, {"year": "२०७७", "month": "पुस", "volume": "२९", "issue": "१७", "serial": "६८३", "url": "http://supremecourt.gov.np/publication/materials/112337.pdf"}, {"year": "२०७७", "month": "मङ्सिर", "volume": "२९", "issue": "१६", "serial": "६८२", "url": "http://supremecourt.gov.np/publication/materials/109693.pdf"}, {"year": "२०७७", "month": "मङ्सिर", "volume": "२९", "issue": "१५", "serial": "६८१", "url": "http://supremecourt.gov.np/publication/materials/108894.pdf"}, {"year": "२०७७", "month": "कात्तिक", "volume": "२९", "issue": "१४", "serial": "६८०", "url": "http://supremecourt.gov.np/publication/materials/109414.pdf"}, {"year": "२०७७", "month": "कात्तिक", "volume": "२९", "issue": "१३", "serial": "६७९", "url": "http://supremecourt.gov.np/publication/materials/114339.pdf"}, {"year": "२०७७", "month": "असोज", "volume": "२९", "issue": "१२", "serial": "६७८", "url": "http://supremecourt.gov.np/publication/materials/114705.pdf"}, {"year": "२०७७", "month": "असोज", "volume": "२९", "issue": "११", "serial": "६७७", "url": "http://supremecourt.gov.np/publication/materials/115486.pdf"}, {"year": "२०७७", "month": "भदौ", "volume": "२९", "issue": "१०", "serial": "६७६", "url": "http://supremecourt.gov.np/publication/materials/100540.pdf"}, {"year": "२०७७", "month": "भदौ", "volume": "२९", "issue": "९", "serial": "६७५", "url": "http://supremecourt.gov.np/publication/materials/116056.pdf"}, {"year": "२०७७", "month": "साउन", "volume": "२९", "issue": "८", "serial": "६७४", "url": "http://supremecourt.gov.np/publication/materials/101442.pdf"}, {"year": "२०७७", "month": "साउन", "volume": "२९", "issue": "७", "serial": "६७३", "url": "http://supremecourt.gov.np/publication/materials/105569.pdf"}, {"year": "२०७७", "month": "आसार", "volume": "२९", "issue": "६", "serial": "६७२", "url": "http://supremecourt.gov.np/publication/materials/108956.pdf"}, {"year": "२०७७", "month": "आसार", "volume": "२९", "issue": "५", "serial": "६७१", "url": "http://supremecourt.gov.np/publication/materials/115575.pdf"}, {"year": "२०७७", "month": "जेठ", "volume": "२९", "issue": "४", "serial": "६७०", "url": "http://supremecourt.gov.np/publication/materials/115406.pdf"}, {"year": "२०७७", "month": "जेठ", "volume": "२९", "issue": "३", "serial": "६६९", "url": "http://supremecourt.gov.np/publication/materials/112415.pdf"}, {"year": "२०७७", "month": "वैशाख", "volume": "२९", "issue": "२", "serial": "६६८", "url": "http://supremecourt.gov.np/publication/materials/118164.pdf"}, {"year": "२०७७", "month": "वैशाख", "volume": "२९", "issue": "१", "serial": "६६७", "url": "http://supremecourt.gov.np/publication/materials/102889.pdf"}, {"year": "२०७६", "month": "चैत", "volume": "२८", "issue": "२४", "serial": "६६६", "url": "http://supremecourt.gov.np/publication/materials/101919.pdf"}, {"year": "२०७६", "month": "चैत", "volume": "२८", "issue": "२३", "serial": "६६५", "url": "http://supremecourt.gov.np/publication/materials/118575.pdf"}, {"year": "२०७६", "month": "फागुन", "volume": "२८", "issue": "२२", "serial": "६६४", "url": "http://supremecourt.gov.np/publication/materials/107312.pdf"}, {"year": "२०७६", "month": "फागुन", "volume": "२८", "issue": "२१", "serial": "६६३", "url": "http://supremecourt.gov.np/publication/materials/116423.pdf"}, {"year": "२०७६", "month": "माघ", "volume": "२८", "issue": "२०", "serial": "६६२", "url": "http://supremecourt.gov.np/publication/materials/102051.pdf"}, {"year": "२०७६", "month": "माघ", "volume": "२८", "issue": "१९", "serial": "६६१", "url": "http://supremecourt.gov.np/publication/materials/103085.pdf"}, {"year": "२०७६", "month": "पुस", "volume": "२८", "issue": "१८", "serial": "६६०", "url": "http://supremecourt.gov.np/publication/materials/103538.pdf"}, {"year": "२०७६", "month": "पुस", "volume": "२८", "issue": "१७", "serial": "६५९", "url": "http://supremecourt.gov.np/publication/materials/100569.pdf"}, {"year": "२०७६", "month": "मङ्सिर", "volume": "२८", "issue": "१६", "serial": "६५८", "url": "http://supremecourt.gov.np/publication/materials/113381.pdf"}, {"year": "२०७६", "month": "मङ्सिर", "volume": "२८", "issue": "१५", "serial": "६५७", "url": "http://supremecourt.gov.np/publication/materials/101352.pdf"}, {"year": "२०७६", "month": "कात्तिक", "volume": "२८", "issue": "१४", "serial": "६५६", "url": "http://supremecourt.gov.np/publication/materials/119147.pdf"}, {"year": "२०७६", "month": "कात्तिक", "volume": "२८", "issue": "१३", "serial": "६५५", "url": "http://supremecourt.gov.np/publication/materials/112917.pdf"}, {"year": "२०७६", "month": "असोज", "volume": "२८", "issue": "१२", "serial": "६५४", "url": "http://supremecourt.gov.np/publication/materials/104418.pdf"}, {"year": "२०७६", "month": "असोज", "volume": "२८", "issue": "११", "serial": "६५३", "url": "http://supremecourt.gov.np/publication/materials/114017.pdf"}, {"year": "२०७६", "month": "भदौ", "volume": "२८", "issue": "१०", "serial": "६५२", "url": "http://supremecourt.gov.np/publication/materials/120456.pdf"}, {"year": "२०७६", "month": "भदौ", "volume": "२८", "issue": "९", "serial": "६५१", "url": "http://supremecourt.gov.np/publication/materials/105277.pdf"}, {"year": "२०७६", "month": "साउन", "volume": "२८", "issue": "८", "serial": "६५०", "url": "http://supremecourt.gov.np/publication/materials/102627.pdf"}, {"year": "२०७६", "month": "साउन", "volume": "२८", "issue": "७", "serial": "६४९", "url": "http://supremecourt.gov.np/publication/materials/121494.pdf"}, {"year": "२०७६", "month": "आसार", "volume": "२८", "issue": "६", "serial": "६४८", "url": "http://supremecourt.gov.np/publication/materials/107075.pdf"}, {"year": "२०७६", "month": "आसार", "volume": "२८", "issue": "५", "serial": "६४७", "url": "http://supremecourt.gov.np/publication/materials/107142.pdf"}, {"year": "२०७६", "month": "जेठ", "volume": "२८", "issue": "४", "serial": "६४६", "url": "http://supremecourt.gov.np/publication/materials/118935.pdf"}, {"year": "२०७६", "month": "जेठ", "volume": "२८", "issue": "३", "serial": "६४५", "url": "http://supremecourt.gov.np/publication/materials/104827.pdf"}, {"year": "२०७६", "month": "वैशाख", "volume": "२८", "issue": "२", "serial": "६४४", "url": "http://supremecourt.gov.np/publication/materials/105685.pdf"}, {"year": "२०७६", "month": "वैशाख", "volume": "२८", "issue": "१", "serial": "६४३", "url": "http://supremecourt.gov.np/publication/materials/106550.pdf"}, {"year": "२०७५", "month": "चैत", "volume": "२७", "issue": "२४", "serial": "६४२", "url": "http://supremecourt.gov.np/publication/materials/108170.pdf"}, {"year": "२०७५", "month": "चैत", "volume": "२७", "issue": "२३", "serial": "६४१", "url": "http://supremecourt.gov.np/publication/materials/112698.pdf"}, {"year": "२०७५", "month": "फागुन", "volume": "२७", "issue": "२२", "serial": "६४०", "url": "http://supremecourt.gov.np/publication/materials/119013.pdf"}, {"year": "२०७५", "month": "फागुन", "volume": "२७", "issue": "२१", "serial": "६३९", "url": "http://supremecourt.gov.np/publication/materials/123418.pdf"}, {"year": "२०७५", "month": "माघ", "volume": "२७", "issue": "२०", "serial": "६३८", "url": "http://supremecourt.gov.np/publication/materials/117955.pdf"}, {"year": "२०७५", "month": "माघ", "volume": "२७", "issue": "१९", "serial": "६३७", "url": "http://supremecourt.gov.np/publication/materials/110652.pdf"}, {"year": "२०७५", "month": "पुस", "volume": "२७", "issue": "१८", "serial": "६३६", "url": "http://supremecourt.gov.np/publication/materials/123032.pdf"}, {"year": "२०७५", "month": "पुस", "volume": "२७", "issue": "१७", "serial": "६३५", "url": "http://supremecourt.gov.np/publication/materials/109201.pdf"}, {"year": "२०७५", "month": "मङ्सिर", "volume": "२७", "issue": "१६", "serial": "६३४", "url": "http://supremecourt.gov.np/publication/materials/113378.pdf"}, {"year": "२०७५", "month": "मङ्सिर", "volume": "२७", "issue": "१५", "serial": "६३३", "url": "http://supremecourt.gov.np/publication/materials/110277.pdf"}, {"year": "२०७५", "month": "कात्तिक", "volume": "२७", "issue": "१४", "serial": "६३२", "url": "http://supremecourt.gov.np/publication/materials/114270.pdf"}, {"year": "२०७५", "month": "कात्तिक", "volume": "२७", "issue": "१३", "serial": "६३१", "url": "http://supremecourt.gov.np/publication/materials/121069.pdf"}, {"year": "२०७५", "month": "असोज", "volume": "२७", "issue": "१२", "serial": "६३०", "url": "http://supremecourt.gov.np/publication/materials/119666.pdf"}, {"year": "२०७५", "month": "असोज", "volume": "२७", "issue": "११", "serial": "६२९", "url": "http://supremecourt.gov.np/publication/materials/103019.pdf"}, {"year": "२०७५", "month": "भदौ", "volume": "२७", "issue": "१०", "serial": "६२८", "url": "http://supremecourt.gov.np/publication/materials/109535.pdf"}, {"year": "२०७५", "month": "भदौ", "volume": "२७", "issue": "९", "serial": "६२७", "url": "http://supremecourt.gov.np/publication/materials/108019.pdf"}, {"year": "२०७५", "month": "साउन", "volume": "२७", "issue": "८", "serial": "६२६", "url": "http://supremecourt.gov.np/publication/materials/118178.pdf"}, {"year": "२०७५", "month": "साउन", "volume": "२७", "issue": "७", "serial": "६२५", "url": "http://supremecourt.gov.np/publication/materials/118644.pdf"}, {"year": "२०७५", "month": "आसार", "volume": "२७", "issue": "६", "serial": "६२४", "url": "http://supremecourt.gov.np/publication/materials/104082.pdf"}, {"year": "२०७५", "month": "आसार", "volume": "२७", "issue": "५", "serial": "६२३", "url": "http://supremecourt.gov.np/publication/materials/111847.pdf"}, {"year": "२०७५", "month": "जेठ", "volume": "२७", "issue": "४", "serial": "६२२", "url": "http://supremecourt.gov.np/publication/materials/102768.pdf"}, {"year": "२०७५", "month": "जेठ", "volume": "२७", "issue": "३", "serial": "६२१", "url": "http://supremecourt.gov.np/publication/materials/120901.pdf"}, {"year": "२०७५", "month": "वैशाख", "volume": "२७", "issue": "२", "serial": "६२०", "url": "http://supremecourt.gov.np/publication/materials/117315.pdf"}, {"year": "२०७५", "month": "वैशाख", "volume": "२७", "issue": "१", "serial": "६१९", "url": "http://supremecourt.gov.np/publication/materials/117073.pdf"}, {"year": "२०७४", "month": "चैत", "volume": "२६", "issue": "२४", "serial": "६१८", "url": "http://supremecourt.gov.np/publication/materials/118683.pdf"}, {"year": "२०७४", "month": "चैत", "volume": "२६", "issue": "२३", "serial": "६१७", "url": "http://supremecourt.gov.np/publication/materials/117177.pdf"}, {"year": "२०७४", "month": "फागुन", "volume": "२६", "issue": "२२", "serial": "६१६", "url": "http://supremecourt.gov.np/publication/materials/107648.pdf"}, {"year": "२०७४", "month": "फागुन", "volume": "२६", "issue": "२१", "serial": "६१५", "url": "http://supremecourt.gov.np/publication/materials/111144.pdf"}, {"year": "२०७४", "month": "माघ", "volume": "२६", "issue": "२०", "serial": "६१४", "url": "http://supremecourt.gov.np/publication/materials/121129.pdf"}, {"year": "२०७४", "month": "माघ", "volume": "२६", "issue": "१९", "serial": "६१३", "url": "http://supremecourt.gov.np/publication/materials/100738.pdf"}, {"year": "२०७४", "month": "पुस", "volume": "२६", "issue": "१८", "serial": "६१२", "url": "http://supremecourt.gov.np/publication/materials/117543.pdf"}, {"year": "२०७४", "month": "पुस", "volume": "२६", "issue": "१७", "serial": "६११", "url": "http://supremecourt.gov.np/publication/materials/107850.pdf"}, {"year": "२०७४", "month": "मङ्सिर", "volume": "२६", "issue": "१६", "serial": "६१०", "url": "http://supremecourt.gov.np/publication/materials/114630.pdf"}, {"year": "२०७४", "month": "मङ्सिर", "volume": "२६", "issue": "१५", "serial": "६०९", "url": "http://supremecourt.gov.np/publication/materials/102157.pdf"}, {"year": "२०७४", "month": "कात्तिक", "volume": "२६", "issue": "१४", "serial": "६०८", "url": "http://supremecourt.gov.np/publication/materials/103891.pdf"}, {"year": "२०७४", "month": "कात्तिक", "volume": "२६", "issue": "१३", "serial": "६०७", "url": "http://supremecourt.gov.np/publication/materials/112037.pdf"}, {"year": "२०७४", "month": "असोज", "volume": "२६", "issue": "१२", "serial": "६०६", "url": "http://supremecourt.gov.np/publication/materials/103769.pdf"}, {"year": "२०७४", "month": "असोज", "volume": "२६", "issue": "११", "serial": "६०५", "url": "http://supremecourt.gov.np/publication/materials/100585.pdf"}, {"year": "२०७४", "month": "भदौ", "volume": "२६", "issue": "१०", "serial": "६०४", "url": "http://supremecourt.gov.np/publication/materials/114167.pdf"}, {"year": "२०७४", "month": "भदौ", "volume": "२६", "issue": "९", "serial": "६०३", "url": "http://supremecourt.gov.np/publication/materials/113457.pdf"}, {"year": "२०७४", "month": "साउन", "volume": "२६", "issue": "८", "serial": "६०२", "url": "http://supremecourt.gov.np/publication/materials/102244.pdf"}, {"year": "२०७४", "month": "साउन", "volume": "२६", "issue": "७", "serial": "६०१", "url": "http://supremecourt.gov.np/publication/materials/115954.pdf"}, {"year": "२०७४", "month": "आसार", "volume": "२६", "issue": "६", "serial": "६००", "url": "http://supremecourt.gov.np/publication/materials/113918.pdf"}, {"year": "२०७४", "month": "आसार", "volume": "२६", "issue": "५", "serial": "५९९", "url": "http://supremecourt.gov.np/publication/materials/105212.pdf"}, {"year": "२०७४", "month": "जेठ", "volume": "२६", "issue": "४", "serial": "५९८", "url": "http://supremecourt.gov.np/publication/materials/115802.pdf"}, {"year": "२०७४", "month": "जेठ", "volume": "२६", "issue": "३", "serial": "५९७", "url": "http://supremecourt.gov.np/publication/materials/109969.pdf"}, {"year": "२०७४", "month": "वैशाख", "volume": "२६", "issue": "२", "serial": "५९६", "url": "http://supremecourt.gov.np/publication/materials/114386.pdf"}, {"year": "२०७४", "month": "वैशाख", "volume": "२६", "issue": "१", "serial": "५९५", "url": "http://supremecourt.gov.np/publication/materials/103105.pdf"}, {"year": "२०७३", "month": "चैत", "volume": "२५", "issue": "२४", "serial": "५९४", "url": "http://supremecourt.gov.np/publication/materials/109998.pdf"}, {"year": "२०७३", "month": "चैत", "volume": "२५", "issue": "२३", "serial": "५९३", "url": "http://supremecourt.gov.np/publication/materials/120675.pdf"}, {"year": "२०७३", "month": "फागुन", "volume": "२५", "issue": "२२", "serial": "५९२", "url": "http://supremecourt.gov.np/publication/materials/113495.pdf"}, {"year": "२०७३", "month": "फागुन", "volume": "२५", "issue": "२१", "serial": "५९१", "url": "http://supremecourt.gov.np/publication/materials/112988.pdf"}, {"year": "२०७३", "month": "माघ", "volume": "२५", "issue": "२०", "serial": "५९०", "url": "http://supremecourt.gov.np/publication/materials/103824.pdf"}, {"year": "२०७३", "month": "माघ", "volume": "२५", "issue": "१९", "serial": "५८९", "url": "http://supremecourt.gov.np/publication/materials/101189.pdf"}, {"year": "२०७३", "month": "पुस", "volume": "२५", "issue": "१८", "serial": "५८८", "url": "http://supremecourt.gov.np/publication/materials/119814.pdf"}, {"year": "२०७३", "month": "पुस", "volume": "२५", "issue": "१७", "serial": "५८७", "url": "http://supremecourt.gov.np/publication/materials/115790.pdf"}, {"year": "२०७३", "month": "मङ्सिर", "volume": "२५", "issue": "१६", "serial": "५८६", "url": "http://supremecourt.gov.np/publication/materials/110782.pdf"}, {"year": "२०७३", "month": "मङ्सिर", "volume": "२५", "issue": "१५", "serial": "५८५", "url": "http://supremecourt.gov.np/publication/materials/113893.pdf"}, {"year": "२०७३", "month": "कात्तिक", "volume": "२५", "issue": "१४", "serial": "५८४", "url": "http://supremecourt.gov.np/publication/materials/118814.pdf"}, {"year": "२०७३", "month": "कात्तिक", "volume": "२५", "issue": "१३", "serial": "५८३", "url": "http://supremecourt.gov.np/publication/materials/116888.pdf"}, {"year": "२०७३", "month": "असोज", "volume": "२५", "issue": "१२", "serial": "५८२", "url": "http://supremecourt.gov.np/publication/materials/121445.pdf"}, {"year": "२०७३", "month": "असोज", "volume": "२५", "issue": "११", "serial": "५८१", "url": "http://supremecourt.gov.np/publication/materials/101310.pdf"}, {"year": "२०७३", "month": "भदौ", "volume": "२५", "issue": "१०", "serial": "५८०", "url": "http://supremecourt.gov.np/publication/materials/118181.pdf"}, {"year": "२०७३", "month": "भदौ", "volume": "२५", "issue": "९", "serial": "५७९", "url": "http://supremecourt.gov.np/publication/materials/100670.pdf"}, {"year": "२०७३", "month": "साउन", "volume": "२५", "issue": "८", "serial": "५७८", "url": "http://supremecourt.gov.np/publication/materials/110714.pdf"}, {"year": "२०७३", "month": "साउन", "volume": "२५", "issue": "७", "serial": "५७७", "url": "http://supremecourt.gov.np/publication/materials/122668.pdf"}, {"year": "२०७३", "month": "आसार", "volume": "२५", "issue": "६", "serial": "५७६", "url": "http://supremecourt.gov.np/publication/materials/102177.pdf"}, {"year": "२०७३", "month": "आसार", "volume": "२५", "issue": "५", "serial": "५७५", "url": "http://supremecourt.gov.np/publication/materials/109068.pdf"}, {"year": "२०७३", "month": "जेठ", "volume": "२५", "issue": "४", "serial": "५७४", "url": "http://supremecourt.gov.np/publication/materials/107697.pdf"}, {"year": "२०७३", "month": "जेठ", "volume": "२५", "issue": "३", "serial": "५७३", "url": "http://supremecourt.gov.np/publication/materials/122895.pdf"}, {"year": "२०७३", "month": "वैशाख", "volume": "२५", "issue": "२", "serial": "५७२", "url": "http://supremecourt.gov.np/publication/materials/121500.pdf"}, {"year": "२०७३", "month": "वैशाख", "volume": "२५", "issue": "१", "serial": "५७१", "url": "http://supremecourt.gov.np/publication/materials/100927.pdf"}, {"year": "२०७२", "month": "चैत", "volume": "२४", "issue": "२४", "serial": "५७०", "url": "http://supremecourt.gov.np/publication/materials/100640.pdf"}, {"year": "२०७२", "month": "चैत", "volume": "२४", "issue": "२३", "serial": "५६९", "url": "http://supremecourt.gov.np/publication/materials/117590.pdf"}, {"year": "२०७२", "month": "फागुन", "volume": "२४", "issue": "२२", "serial": "५६८", "url": "http://supremecourt.gov.np/publication/materials/122477.pdf"}, {"year": "२०७२", "month": "फागुन", "volume": "२४", "issue": "२१", "serial": "५६७", "url": "http://supremecourt.gov.np/publication/materials/110193.pdf"}, {"year": "२०७२", "month": "माघ", "volume": "२४", "issue": "२०", "serial": "५६६", "url": "http://supremecourt.gov.np/publication/materials/116066.pdf"}, {"year": "२०७२", "month": "माघ", "volume": "२४", "issue": "१९", "serial": "५६५", "url": "http://supremecourt.gov.np/publication/materials/119987.pdf"}, {"year": "२०७२", "month": "पुस", "volume": "२४", "issue": "१८", "serial": "५६४", "url": "http://supremecourt.gov.np/publication/materials/109247.pdf"}, {"year": "२०७२", "month": "पुस", "volume": "२४", "issue": "१७", "serial": "५६३", "url": "http://supremecourt.gov.np/publication/materials/117455.pdf"}, {"year": "२०७२", "month": "मङ्सिर", "volume": "२४", "issue": "१६", "serial": "५६२", "url": "http://supremecourt.gov.np/publication/materials/116024.pdf"}, {"year": "२०७२", "month": "मङ्सिर", "volume": "२४", "issue": "१५", "serial": "५६१", "url": "http://supremecourt.gov.np/publication/materials/103701.pdf"}, {"year": "२०७२", "month": "कात्तिक", "volume": "२४", "issue": "१४", "serial": "५६०", "url": "http://supremecourt.gov.np/publication/materials/111936.pdf"}, {"year": "२०७२", "month": "कात्तिक", "volume": "२४", "issue": "१३", "serial": "५५९", "url": "http://supremecourt.gov.np/publication/materials/102061.pdf"}, {"year": "२०७२", "month": "असोज", "volume": "२४", "issue": "१२", "serial": "५५८", "url": "http://supremecourt.gov.np/publication/materials/119305.pdf"}, {"year": "२०७२", "month": "असोज", "volume": "२४", "issue": "११", "serial": "५५७", "url": "http://supremecourt.gov.np/publication/materials/100401.pdf"}, {"year": "२०७२", "month": "भदौ", "volume": "२४", "issue": "१०", "serial": "५५६", "url": "http://supremecourt.gov.np/publication/materials/113589.pdf"}, {"year": "२०७२", "month": "भदौ", "volume": "२४", "issue": "९", "serial": "५५५", "url": "http://supremecourt.gov.np/publication/materials/113619.pdf"}, {"year": "२०७२", "month": "साउन", "volume": "२४", "issue": "८", "serial": "५५४", "url": "http://supremecourt.gov.np/publication/materials/107946.pdf"}, {"year": "२०७२", "month": "साउन", "volume": "२४", "issue": "७", "serial": "५५३", "url": "http://supremecourt.gov.np/publication/materials/110990.pdf"}, {"year": "२०७२", "month": "आसार", "volume": "२४", "issue": "६", "serial": "५५२", "url": "http://supremecourt.gov.np/publication/materials/115332.pdf"}, {"year": "२०७२", "month": "आसार", "volume": "२४", "issue": "५", "serial": "५५१", "url": "http://supremecourt.gov.np/publication/materials/112555.pdf"}, {"year": "२०७२", "month": "जेठ", "volume": "२४", "issue": "४", "serial": "५५०", "url": "http://supremecourt.gov.np/publication/materials/121797.pdf"}, {"year": "२०७२", "month": "जेठ", "volume": "२४", "issue": "३", "serial": "५४९", "url": "http://supremecourt.gov.np/publication/materials/121860.pdf"}, {"year": "२०७२", "month": "वैशाख", "volume": "२४", "issue": "२", "serial": "५४८", "url": "http://supremecourt.gov.np/publication/materials/113400.pdf"}, {"year": "२०७२", "month": "वैशाख", "volume": "२४", "issue": "१", "serial": "५४७", "url": "http://supremecourt.gov.np/publication/materials/119078.pdf"}, {"year": "२०७१", "month": "चैत", "volume": "२३", "issue": "२४", "serial": "५४६", "url": "http://supremecourt.gov.np/publication/materials/120155.pdf"}, {"year": "२०७१", "month": "चैत", "volume": "२३", "issue": "२३", "serial": "५४५", "url": "http://supremecourt.gov.np/publication/materials/122549.pdf"}, {"year": "२०७१", "month": "फागुन", "volume": "२३", "issue": "२२", "serial": "५४४", "url": "http://supremecourt.gov.np/publication/materials/123394.pdf"}, {"year": "२०७१", "month": "फागुन", "volume": "२३", "issue": "२१", "serial": "५४३", "url": "http://supremecourt.gov.np/publication/materials/110023.pdf"}, {"year": "२०७१", "month": "माघ", "volume": "२३", "issue": "२०", "serial": "५४२", "url": "http://supremecourt.gov.np/publication/materials/121065.pdf"}, {"year": "२०७१", "month": "माघ", "volume": "२३", "issue": "१९", "serial": "५४१", "url": "http://supremecourt.gov.np/publication/materials/105634.pdf"}, {"year": "२०७१", "month": "पुस", "volume": "२३", "issue": "१८", "serial": "५४०", "url": "http://supremecourt.gov.np/publication/materials/116296.pdf"}, {"year": "२०७१", "month": "पुस", "volume": "२३", "issue": "१७", "serial": "५३९", "url": "http://supremecourt.gov.np/publication/materials/100983.pdf"}, {"year": "२०७१", "month": "मङ्सिर", "volume": "२३", "issue": "१६", "serial": "५३८", "url": "http://supremecourt.gov.np/publication/materials/100042.pdf"}, {"year": "२०७१", "month": "मङ्सिर", "volume": "२३", "issue": "१५", "serial": "५३७", "url": "http://supremecourt.gov.np/publication/materials/122743.pdf"}, {"year": "२०७१", "month": "कात्तिक", "volume": "२३", "issue": "१४", "serial": "५३६", "url": "http://supremecourt.gov.np/publication/materials/114904.pdf"}, {"year": "२०७१", "month": "कात्तिक", "volume": "२३", "issue": "१३", "serial": "५३५", "url": "http://supremecourt.gov.np/publication/materials/116503.pdf"}, {"year": "२०७१", "month": "असोज", "volume": "२३", "issue": "१२", "serial": "५३४", "url": "http://supremecourt.gov.np/publication/materials/110639.pdf"}, {"year": "२०७१", "month": "असोज", "volume": "२३", "issue": "११", "serial": "५३३", "url": "http://supremecourt.gov.np/publication/materials/122647.pdf"}, {"year": "२०७१", "month": "भदौ", "volume": "२३", "issue": "१०", "serial": "५३२", "url": "http://supremecourt.gov.np/publication/materials/117321.pdf"}, {"year": "२०७१", "month": "भदौ", "volume": "२३", "issue": "९", "serial": "५३१", "url": "http://supremecourt.gov.np/publication/materials/100389.pdf"}, {"year": "२०७१", "month": "साउन", "volume": "२३", "issue": "८", "serial": "५३०", "url": "http://supremecourt.gov.np/publication/materials/108100.pdf"}, {"year": "२०७१", "month": "साउन", "volume": "२३", "issue": "७", "serial": "५२९", "url": "http://supremecourt.gov.np/publication/materials/105071.pdf"}, {"year": "२०७१", "month": "आसार", "volume": "२३", "issue": "६", "serial": "५२८", "url": "http://supremecourt.gov.np/publication/materials/105027.pdf"}, {"year": "२०७१", "month": "आसार", "volume": "२३", "issue": "५", "serial": "५२७", "url": "http://supremecourt.gov.np/publication/materials/104929.pdf"}, {"year": "२०७१", "month": "जेठ", "volume": "२३", "issue": "४", "serial": "५२६", "url": "http://supremecourt.gov.np/publication/materials/119493.pdf"}, {"year": "२०७१", "month": "जेठ", "volume": "२३", "issue": "३", "serial": "५२५", "url": "http://supremecourt.gov.np/publication/materials/109629.pdf"}, {"year": "२०७१", "month": "वैशाख", "volume": "२३", "issue": "२", "serial": "५२४", "url": "http://supremecourt.gov.np/publication/materials/102809.pdf"}, {"year": "२०७१", "month": "वैशाख", "volume": "२३", "issue": "१", "serial": "५२३", "url": "http://supremecourt.gov.np/publication/materials/116917.pdf"}, {"year": "२०७०", "month": "चैत", "volume": "२२", "issue": "२४", "serial": "५२२", "url": "http://supremecourt.gov.np/publication/materials/109780.pdf"}, {"year": "२०७०", "month": "चैत", "volume": "२२", "issue": "२३", "serial": "५२१", "url": "http://supremecourt.gov.np/publication/materials/108167.pdf"}, {"year": "२०७०", "month": "फागुन", "volume": "२२", "issue": "२२", "serial": "५२०", "url": "http://supremecourt.gov.np/publication/materials/121323.pdf"}, {"year": "२०७०", "month": "फागुन", "volume": "२२", "issue": "२१", "serial": "५१९", "url": "http://supremecourt.gov.np/publication/materials/117403.pdf"}, {"year": "२०७०", "month": "माघ", "volume": "२२", "issue": "२०", "serial": "५१८", "url": "http://supremecourt.gov.np/publication/materials/112783.pdf"}, {"year": "२०७०", "month": "माघ", "volume": "२२", "issue": "१९", "serial": "५१७", "url": "http://supremecourt.gov.np/publication/materials/102965.pdf"}, {"year": "२०७०", "month": "पुस", "volume": "२२", "issue": "१८", "serial": "५१६", "url": "http://supremecourt.gov.np/publication/materials/100304.pdf"}, {"year": "२०७०", "month": "पुस", "volume": "२२", "issue": "१७", "serial": "५१५", "url": "http://supremecourt.gov.np/publication/materials/122482.pdf"}, {"year": "२०७०", "month": "मङ्सिर", "volume": "२२", "issue": "१६", "serial": "५१४", "url": "http://supremecourt.gov.np/publication/materials/116918.pdf"}, {"year": "२०७०", "month": "मङ्सिर", "volume": "२२", "issue": "१५", "serial": "५१३", "url": "http://supremecourt.gov.np/publication/materials/110068.pdf"}, {"year": "२०७०", "month": "कात्तिक", "volume": "२२", "issue": "१४", "serial": "५१२", "url": "http://supremecourt.gov.np/publication/materials/116317.pdf"}, {"year": "२०७०", "month": "कात्तिक", "volume": "२२", "issue": "१३", "serial": "५११", "url": "http://supremecourt.gov.np/publication/materials/114946.pdf"}, {"year": "२०७०", "month": "असोज", "volume": "२२", "issue": "१२", "serial": "५१०", "url": "http://supremecourt.gov.np/publication/materials/111950.pdf"}, {"year": "२०७०", "month": "असोज", "volume": "२२", "issue": "११", "serial": "५०९", "url": "http://supremecourt.gov.np/publication/materials/115248.pdf"}, {"year": "२०७०", "month": "भदौ", "volume": "२२", "issue": "१०", "serial": "५०८", "url": "http://supremecourt.gov.np/publication/materials/106654.pdf"}, {"year": "२०७०", "month": "भदौ", "volume": "२२", "issue": "९", "serial": "५०७", "url": "http://supremecourt.gov.np/publication/materials/110525.pdf"}, {"year": "२०७०", "month": "साउन", "volume": "२२", "issue": "८", "serial": "५०६", "url": "http://supremecourt.gov.np/publication/materials/111356.pdf"}, {"year": "२०७०", "month": "साउन", "volume": "२२", "issue": "७", "serial": "५०५", "url": "http://supremecourt.gov.np/publication/materials/112889.pdf"}, {"year": "२०७०", "month": "आसार", "volume": "२२", "issue": "६", "serial": "५०४", "url": "http://supremecourt.gov.np/publication/materials/122997.pdf"}, {"year": "२०७०", "month": "आसार", "volume": "२२", "issue": "५", "serial": "५०३", "url": "http://supremecourt.gov.np/publication/materials/120514.pdf"}, {"year": "२०७०", "month": "जेठ", "volume": "२२", "issue": "४", "serial": "५०२", "url": "http://supremecourt.gov.np/publication/materials/122517.pdf"}, {"year": "२०७०", "month": "जेठ", "volume": "२२", "issue": "३", "serial": "५०१", "url": "http://supremecourt.gov.np/publication/materials/103967.pdf"}, {"year": "२०७०", "month": "वैशाख", "volume": "२२", "issue": "२", "serial": "५००", "url": "http://supremecourt.gov.np/publication/materials/118579.pdf"}, {"year": "२०७०", "month": "वैशाख", "volume": "२२", "issue": "१", "serial": "४९९", "url": "http://supremecourt.gov.np/publication/materials/110287.pdf"}, {"year": "२०६९", "month": "चैत", "volume": "२१", "issue": "२४", "serial": "४९८", "url": "http://supremecourt.gov.np/publication/materials/105324.pdf"}, {"year": "२०६९", "month": "चैत", "volume": "२१", "issue": "२३", "serial": "४९७", "url": "http://supremecourt.gov.np/publication/materials/120424.pdf"}, {"year": "२०६९", "month": "फागुन", "volume": "२१", "issue": "२२", "serial": "४९६", "url": "http://supremecourt.gov.np/publication/materials/115896.pdf"}, {"year": "२०६९", "month": "फागुन", "volume": "२१", "issue": "२१", "serial": "४९५", "url": "http://supremecourt.gov.np/publication/materials/115281.pdf"}, {"year": "२०६९", "month": "माघ", "volume": "२१", "issue": "२०", "serial": "४९४", "url": "http://supremecourt.gov.np/publication/materials/116161.pdf"}, {"year": "२०६९", "month": "माघ", "volume": "२१", "issue": "१९", "serial": "४९३", "url": "http://supremecourt.gov.np/publication/materials/122299.pdf"}, {"year": "२०६९", "month": "पुस", "volume": "२१", "issue": "१८", "serial": "४९२", "url": "http://supremecourt.gov.np/publication/materials/116467.pdf"}, {"year": "२०६९", "month": "पुस", "volume": "२१", "issue": "१७", "serial": "४९१", "url": "http://supremecourt.gov.np/publication/materials/105690.pdf"}, {"year": "२०६९", "month": "मङ्सिर", "volume": "२१", "issue": "१६", "serial": "४९०", "url": "http://supremecourt.gov.np/publication/materials/115324.pdf"}, {"year": "२०६९", "month": "मङ्सिर", "volume": "२१", "issue": "१५", "serial": "४८९", "url": "http://supremecourt.gov.np/publication/materials/116249.pdf"}, {"year": "२०६९", "month": "कात्तिक", "volume": "२१", "issue": "१४", "serial": "४८८", "url": "http://supremecourt.gov.np/publication/materials/108192.pdf"}, {"year": "२०६९", "month": "कात्तिक", "volume": "२१", "issue": "१३", "serial": "४८७", "url": "http://supremecourt.gov.np/publication/materials/117702.pdf"}, {"year": "२०६९", "month": "असोज", "volume": "२१", "issue": "१२", "serial": "४८६", "url": "http://supremecourt.gov.np/publication/materials/106894.pdf"}, {"year": "२०६९", "month": "असोज", "volume": "२१", "issue": "११", "serial": "४८५", "url": "http://supremecourt.gov.np/publication/materials/104136.pdf"}, {"year": "२०६९", "month": "भदौ", "volume": "२१", "issue": "१०", "serial": "४८४", "url": "http://supremecourt.gov.np/publication/materials/112110.pdf"}, {"year": "२०६९", "month": "भदौ", "volume": "२१", "issue": "९", "serial": "४८३", "url": "http://supremecourt.gov.np/publication/materials/114095.pdf"}, {"year": "२०६९", "month": "साउन", "volume": "२१", "issue": "८", "serial": "४८२", "url": "http://supremecourt.gov.np/publication/materials/111471.pdf"}, {"year": "२०६९", "month": "साउन", "volume": "२१", "issue": "७", "serial": "४८१", "url": "http://supremecourt.gov.np/publication/materials/104080.pdf"}, {"year": "२०६९", "month": "आसार", "volume": "२१", "issue": "६", "serial": "४८०", "url": "http://supremecourt.gov.np/publication/materials/103358.pdf"}, {"year": "२०६९", "month": "आसार", "volume": "२१", "issue": "५", "serial": "४७९", "url": "http://supremecourt.gov.np/publication/materials/110668.pdf"}, {"year": "२०६९", "month": "जेठ", "volume": "२१", "issue": "४", "serial": "४७८", "url": "http://supremecourt.gov.np/publication/materials/105476.pdf"}, {"year": "२०६९", "month": "जेठ", "volume": "२१", "issue": "३", "serial": "४७७", "url": "http://supremecourt.gov.np/publication/materials/111547.pdf"}, {"year": "२०६९", "month": "वैशाख", "volume": "२१", "issue": "२", "serial": "४७६", "url": "http://supremecourt.gov.np/publication/materials/114587.pdf"}, {"year": "२०६९", "month": "वैशाख", "volume": "२१", "issue": "१", "serial": "४७५", "url": "http://supremecourt.gov.np/publication/materials/119778.pdf"}, {"year": "२०६८", "month": "चैत", "volume": "२०", "issue": "२४", "serial": "४७४", "url": "http://supremecourt.gov.np/publication/materials/114597.pdf"}, {"year": "२०६८", "month": "चैत", "volume": "२०", "issue": "२३", "serial": "४७३", "url": "http://supremecourt.gov.np/publication/materials/114059.pdf"}, {"year": "२०६८", "month": "फागुन", "volume": "२०", "issue": "२१", "serial": "४७२", "url": "http://supremecourt.gov.np/publication/materials/115893.pdf"}, {"year": "२०६८", "month": "फागुन", "volume": "२०", "issue": "२१", "serial": "४७१", "url": "http://supremecourt.gov.np/publication/materials/110370.pdf"}, {"year": "२०६८", "month": "माघ", "volume": "२०", "issue": "२०", "serial": "४७०", "url": "http://supremecourt.gov.np/publication/materials/115821.pdf"}, {"year": "२०६८", "month": "पुस", "volume": "२०", "issue": "१९", "serial": "४६९", "url": "http://supremecourt.gov.np/publication/materials/100205.pdf"}, {"year": "२०६८", "month": "माघ", "volume": "२०", "issue": "१९", "serial": "४६९", "url": "http://supremecourt.gov.np/publication/materials/122484.pdf"}, {"year": "२०६८", "month": "पुस", "volume": "२०", "issue": "१८", "serial": "४६८", "url": "http://supremecourt.gov.np/publication/materials/110365.pdf"}, {"year": "२०६८", "month": "मङ्सिर", "volume": "२०", "issue": "१७", "serial": "४६७", "url": "http://supremecourt.gov.np/publication/materials/103793.pdf"}, {"year": "२०६८", "month": "मङ्सिर", "volume": "२०", "issue": "१५", "serial": "४६५", "url": "http://supremecourt.gov.np/publication/materials/122061.pdf"}, {"year": "२०६८", "month": "कात्तिक", "volume": "२०", "issue": "१४", "serial": "४६४", "url": "http://supremecourt.gov.np/publication/materials/122232.pdf"}, {"year": "२०६८", "month": "कात्तिक", "volume": "२०", "issue": "१३", "serial": "४६३", "url": "http://supremecourt.gov.np/publication/materials/121606.pdf"}, {"year": "२०६८", "month": "असोज", "volume": "२०", "issue": "१२", "serial": "४६२", "url": "http://supremecourt.gov.np/publication/materials/116312.pdf"}, {"year": "२०६८", "month": "असोज", "volume": "२०", "issue": "११", "serial": "४६१", "url": "http://supremecourt.gov.np/publication/materials/113020.pdf"}, {"year": "२०६८", "month": "भदौ", "volume": "२०", "issue": "१०", "serial": "४६०", "url": "http://supremecourt.gov.np/publication/materials/107608.pdf"}, {"year": "२०६८", "month": "भदौ", "volume": "२०", "issue": "९", "serial": "४५९", "url": "http://supremecourt.gov.np/publication/materials/101812.pdf"}, {"year": "२०६८", "month": "साउन", "volume": "२०", "issue": "८", "serial": "४५८", "url": "http://supremecourt.gov.np/publication/materials/110870.pdf"}, {"year": "२०६८", "month": "साउन", "volume": "२०", "issue": "७", "serial": "४५७", "url": "http://supremecourt.gov.np/publication/materials/108001.pdf"}, {"year": "२०६८", "month": "आसार", "volume": "२०", "issue": "६", "serial": "४५६", "url": "http://supremecourt.gov.np/publication/materials/113188.pdf"}, {"year": "२०६८", "month": "आसार", "volume": "२०", "issue": "५", "serial": "४५५", "url": "http://supremecourt.gov.np/publication/materials/100915.pdf"}, {"year": "२०६८", "month": "जेठ", "volume": "२०", "issue": "४", "serial": "४५४", "url": "http://supremecourt.gov.np/publication/materials/112383.pdf"}, {"year": "२०६८", "month": "जेठ", "volume": "२०", "issue": "३", "serial": "४५३", "url": "http://supremecourt.gov.np/publication/materials/107296.pdf"}, {"year": "२०६८", "month": "वैशाख", "volume": "२०", "issue": "२", "serial": "४५२", "url": "http://supremecourt.gov.np/publication/materials/107089.pdf"}, {"year": "२०६८", "month": "वैशाख", "volume": "२०", "issue": "१", "serial": "४५१", "url": "http://supremecourt.gov.np/publication/materials/107596.pdf"}, {"year": "२०६७", "month": "चैत", "volume": "१९", "issue": "२४", "serial": "४५०", "url": "http://supremecourt.gov.np/publication/materials/108788.pdf"}, {"year": "२०६७", "month": "चैत", "volume": "१९", "issue": "२३", "serial": "४४९", "url": "http://supremecourt.gov.np/publication/materials/121193.pdf"}, {"year": "२०६७", "month": "फागुन", "volume": "१९", "issue": "२२", "serial": "४४८", "url": "http://supremecourt.gov.np/publication/materials/107614.pdf"}, {"year": "२०६७", "month": "फागुन", "volume": "१९", "issue": "२१", "serial": "४४७", "url": "http://supremecourt.gov.np/publication/materials/102582.pdf"}, {"year": "२०६७", "month": "माघ", "volume": "१९", "issue": "२०", "serial": "४४६", "url": "http://supremecourt.gov.np/publication/materials/102539.pdf"}, {"year": "२०६७", "month": "माघ", "volume": "१९", "issue": "१९", "serial": "४४५", "url": "http://supremecourt.gov.np/publication/materials/121553.pdf"}, {"year": "२०६७", "month": "पुस", "volume": "१९", "issue": "१८", "serial": "४४४", "url": "http://supremecourt.gov.np/publication/materials/115593.pdf"}, {"year": "२०६७", "month": "पुस", "volume": "१९", "issue": "१७", "serial": "४४३", "url": "http://supremecourt.gov.np/publication/materials/117788.pdf"}, {"year": "२०६७", "month": "मङ्सिर", "volume": "१९", "issue": "१६", "serial": "४४२", "url": "http://supremecourt.gov.np/publication/materials/117293.pdf"}, {"year": "२०६७", "month": "मङ्सिर", "volume": "१९", "issue": "१५", "serial": "४४१", "url": "http://supremecourt.gov.np/publication/materials/115649.pdf"}, {"year": "२०६७", "month": "कात्तिक", "volume": "१९", "issue": "१४", "serial": "४४०", "url": "http://supremecourt.gov.np/publication/materials/122458.pdf"}, {"year": "२०६७", "month": "कात्तिक", "volume": "१९", "issue": "१३", "serial": "४३९", "url": "http://supremecourt.gov.np/publication/materials/103469.pdf"}, {"year": "२०६७", "month": "असोज", "volume": "१९", "issue": "१२", "serial": "४३८", "url": "http://supremecourt.gov.np/publication/materials/108187.pdf"}, {"year": "२०६७", "month": "असोज", "volume": "१९", "issue": "११", "serial": "४३७", "url": "http://supremecourt.gov.np/publication/materials/109233.pdf"}, {"year": "२०६७", "month": "भदौ", "volume": "१९", "issue": "१०", "serial": "४३६", "url": "http://supremecourt.gov.np/publication/materials/107066.pdf"}, {"year": "२०६७", "month": "भदौ", "volume": "१९", "issue": "९", "serial": "४३५", "url": "http://supremecourt.gov.np/publication/materials/121365.pdf"}, {"year": "२०६७", "month": "साउन", "volume": "१९", "issue": "८", "serial": "४३४", "url": "http://supremecourt.gov.np/publication/materials/108990.pdf"}, {"year": "२०६७", "month": "साउन", "volume": "१९", "issue": "७", "serial": "४३३", "url": "http://supremecourt.gov.np/publication/materials/117167.pdf"}, {"year": "२०६७", "month": "आसार", "volume": "१९", "issue": "६", "serial": "४३२", "url": "http://supremecourt.gov.np/publication/materials/104284.pdf"}, {"year": "२०६७", "month": "आसार", "volume": "१९", "issue": "५", "serial": "४३१", "url": "http://supremecourt.gov.np/publication/materials/111686.pdf"}, {"year": "२०६७", "month": "जेठ", "volume": "१९", "issue": "४", "serial": "४३०", "url": "http://supremecourt.gov.np/publication/materials/112060.pdf"}, {"year": "२०६७", "month": "जेठ", "volume": "१९", "issue": "३", "serial": "४२९", "url": "http://supremecourt.gov.np/publication/materials/107783.pdf"}, {"year": "२०६७", "month": "वैशाख", "volume": "१९", "issue": "२", "serial": "४२८", "url": "http://supremecourt.gov.np/publication/materials/118998.pdf"}, {"year": "२०६७", "month": "वैशाख", "volume": "१९", "issue": "१", "serial": "४२७", "url": "http://supremecourt.gov.np/publication/materials/111767.pdf"}, {"year": "२०६६", "month": "चैत", "volume": "१८", "issue": "२४", "serial": "४२६", "url": "http://supremecourt.gov.np/publication/materials/107994.pdf"}, {"year": "२०६६", "month": "चैत", "volume": "१८", "issue": "२३", "serial": "४२५", "url": "http://supremecourt.gov.np/publication/materials/114255.pdf"}, {"year": "२०६६", "month": "फागुन", "volume": "१८", "issue": "२२", "serial": "४२४", "url": "http://supremecourt.gov.np/publication/materials/118064.pdf"}, {"year": "२०६६", "month": "फागुन", "volume": "१८", "issue": "२१", "serial": "४२३", "url": "http://supremecourt.gov.np/publication/materials/106902.pdf"}, {"year": "२०६६", "month": "माघ", "volume": "१८", "issue": "२०", "serial": "४२२", "url": "http://supremecourt.gov.np/publication/materials/116754.pdf"}, {"year": "२०६६", "month": "माघ", "volume": "१८", "issue": "२०", "serial": "४२२", "url": "http://supremecourt.gov.np/publication/materials/111801.pdf"}, {"year": "२०६६", "month": "माघ", "volume": "१८", "issue": "२०", "serial": "४२२", "url": "http://supremecourt.gov.np/publication/materials/121321.pdf"}, {"year": "२०६६", "month": "माघ", "volume": "१८", "issue": "१९", "serial": "४२१", "url": "http://supremecourt.gov.np/publication/materials/115444.pdf"}, {"year": "२०६६", "month": "पुस", "volume": "१८", "issue": "१८", "serial": "४२०", "url": "http://supremecourt.gov.np/publication/materials/102919.pdf"}, {"year": "२०६६", "month": "पुस", "volume": "१८", "issue": "१७", "serial": "४१९", "url": "http://supremecourt.gov.np/publication/materials/118261.pdf"}, {"year": "२०६६", "month": "मङ्सिर", "volume": "१८", "issue": "१६", "serial": "४१८", "url": "http://supremecourt.gov.np/publication/materials/114351.pdf"}, {"year": "२०६६", "month": "मङ्सिर", "volume": "१८", "issue": "१६", "serial": "४१८", "url": "http://supremecourt.gov.np/publication/materials/116171.pdf"}, {"year": "२०६६", "month": "मङ्सिर", "volume": "१८", "issue": "१५", "serial": "४१७", "url": "http://supremecourt.gov.np/publication/materials/107367.pdf"}, {"year": "२०६६", "month": "मङ्सिर", "volume": "१८", "issue": "१५", "serial": "४१७", "url": "http://supremecourt.gov.np/publication/materials/100496.pdf"}, {"year": "२०६६", "month": "कात्तिक", "volume": "१८", "issue": "१४", "serial": "४१६", "url": "http://supremecourt.gov.np/publication/materials/121112.pdf"}, {"year": "२०६६", "month": "कात्तिक", "volume": "१८", "issue": "१३", "serial": "४१५", "url": "http://supremecourt.gov.np/publication/materials/103804.pdf"}, {"year": "२०६६", "month": "असोज", "volume": "१८", "issue": "१२", "serial": "४१४", "url": "http://supremecourt.gov.np/publication/materials/122350.pdf"}, {"year": "२०६६", "month": "असोज", "volume": "१८", "issue": "११", "serial": "४१३", "url": "http://supremecourt.gov.np/publication/materials/118861.pdf"}, {"year": "२०६६", "month": "भदौ", "volume": "१८", "issue": "१०", "serial": "४१२", "url": "http://supremecourt.gov.np/publication/materials/102657.pdf"}, {"year": "२०६६", "month": "भदौ", "volume": "१८", "issue": "९", "serial": "४११", "url": "http://supremecourt.gov.np/publication/materials/122547.pdf"}, {"year": "२०६६", "month": "साउन", "volume": "१८", "issue": "८", "serial": "४१०", "url": "http://supremecourt.gov.np/publication/materials/111407.pdf"}, {"year": "२०६६", "month": "साउन", "volume": "१८", "issue": "७", "serial": "४०९", "url": "http://supremecourt.gov.np/publication/materials/108582.pdf"}, {"year": "२०६६", "month": "आसार", "volume": "१८", "issue": "६", "serial": "४०८", "url": "http://supremecourt.gov.np/publication/materials/116701.pdf"}, {"year": "२०६६", "month": "आसार", "volume": "१८", "issue": "५", "serial": "४०७", "url": "http://supremecourt.gov.np/publication/materials/117631.pdf"}, {"year": "२०६६", "month": "जेठ", "volume": "१८", "issue": "४", "serial": "४०६", "url": "http://supremecourt.gov.np/publication/materials/114984.pdf"}, {"year": "२०६६", "month": "जेठ", "volume": "१८", "issue": "३", "serial": "४०५", "url": "http://supremecourt.gov.np/publication/materials/122833.pdf"}, {"year": "२०६६", "month": "वैशाख", "volume": "१८", "issue": "२", "serial": "४०४", "url": "http://supremecourt.gov.np/publication/materials/121090.pdf"}, {"year": "२०६५", "month": "चैत", "volume": "१७", "issue": "२४", "serial": "४०२", "url": "http://supremecourt.gov.np/publication/materials/106783.pdf"}, {"year": "२०६५", "month": "चैत", "volume": "१७", "issue": "२३", "serial": "४०१", "url": "http://supremecourt.gov.np/publication/materials/109900.pdf"}, {"year": "२०६५", "month": "फागुन", "volume": "१७", "issue": "२२", "serial": "४००", "url": "http://supremecourt.gov.np/publication/materials/100685.pdf"}, {"year": "२०६५", "month": "फागुन", "volume": "१७", "issue": "२१", "serial": "३९९", "url": "http://supremecourt.gov.np/publication/materials/101817.pdf"}, {"year": "२०६५", "month": "माघ", "volume": "१७", "issue": "२०", "serial": "३९८", "url": "http://supremecourt.gov.np/publication/materials/119151.pdf"}, {"year": "२०६५", "month": "माघ", "volume": "१७", "issue": "१९", "serial": "३९७", "url": "http://supremecourt.gov.np/publication/materials/103007.pdf"}, {"year": "२०६५", "month": "पुस", "volume": "१७", "issue": "१८", "serial": "३९६", "url": "http://supremecourt.gov.np/publication/materials/113792.pdf"}, {"year": "२०६५", "month": "पुस", "volume": "१७", "issue": "१७", "serial": "३९५", "url": "http://supremecourt.gov.np/publication/materials/110586.pdf"}, {"year": "२०६५", "month": "मङ्सिर", "volume": "१७", "issue": "१६", "serial": "३९४", "url": "http://supremecourt.gov.np/publication/materials/102886.pdf"}, {"year": "२०६५", "month": "मङ्सिर", "volume": "१७", "issue": "१५", "serial": "३९३", "url": "http://supremecourt.gov.np/publication/materials/118531.pdf"}, {"year": "२०६५", "month": "कात्तिक", "volume": "१७", "issue": "१४", "serial": "३९२", "url": "http://supremecourt.gov.np/publication/materials/114368.pdf"}, {"year": "२०६५", "month": "कात्तिक", "volume": "१७", "issue": "१३", "serial": "३९१", "url": "http://supremecourt.gov.np/publication/materials/122365.pdf"}, {"year": "२०६५", "month": "असोज", "volume": "१७", "issue": "१२", "serial": "३९०", "url": "http://supremecourt.gov.np/publication/materials/114978.pdf"}, {"year": "२०६५", "month": "असोज", "volume": "१७", "issue": "११", "serial": "३८९", "url": "http://supremecourt.gov.np/publication/materials/120936.pdf"}, {"year": "२०६५", "month": "भदौ", "volume": "१७", "issue": "१०", "serial": "३८८", "url": "http://supremecourt.gov.np/publication/materials/116583.pdf"}, {"year": "२०६५", "month": "भदौ", "volume": "१७", "issue": "९", "serial": "३८७", "url": "http://supremecourt.gov.np/publication/materials/118948.pdf"}, {"year": "२०६५", "month": "साउन", "volume": "१७", "issue": "८", "serial": "३८६", "url": "http://supremecourt.gov.np/publication/materials/105913.pdf"}, {"year": "२०६५", "month": "साउन", "volume": "१७", "issue": "७", "serial": "३८५", "url": "http://supremecourt.gov.np/publication/materials/100892.pdf"}, {"year": "२०६५", "month": "आसार", "volume": "१७", "issue": "६", "serial": "३८४", "url": "http://supremecourt.gov.np/publication/materials/102666.pdf"}, {"year": "२०६५", "month": "आसार", "volume": "१७", "issue": "५", "serial": "३८३", "url": "http://supremecourt.gov.np/publication/materials/106107.pdf"}, {"year": "२०६५", "month": "जेठ", "volume": "१७", "issue": "४", "serial": "३८२", "url": "http://supremecourt.gov.np/publication/materials/111177.pdf"}, {"year": "२०६५", "month": "जेठ", "volume": "१७", "issue": "३", "serial": "३८१", "url": "http://supremecourt.gov.np/publication/materials/121046.pdf"}, {"year": "२०६५", "month": "वैशाख", "volume": "१७", "issue": "२", "serial": "३८०", "url": "http://supremecourt.gov.np/publication/materials/110899.pdf"}, {"year": "२०६५", "month": "वैशाख", "volume": "१७", "issue": "१", "serial": "३७९", "url": "http://supremecourt.gov.np/publication/materials/115236.pdf"}]
+[
+ {
+  "year": "२०८२",
+  "month": "माघ",
+  "volume": "३४",
+  "issue": "२०",
+  "serial": "८०६",
+  "url": "http://supremecourt.gov.np/publication/materials/118625.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "माघ",
+  "volume": "३४",
+  "issue": "१९",
+  "serial": "८०५",
+  "url": "http://supremecourt.gov.np/publication/materials/121104.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "पुस",
+  "volume": "३४",
+  "issue": "१८",
+  "serial": "८०४",
+  "url": "http://supremecourt.gov.np/publication/materials/122473.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "पुस",
+  "volume": "३४",
+  "issue": "१७",
+  "serial": "८०३",
+  "url": "http://supremecourt.gov.np/publication/materials/104383.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "मङ्सिर",
+  "volume": "३४",
+  "issue": "१६",
+  "serial": "८०२",
+  "url": "http://supremecourt.gov.np/publication/materials/118656.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "मङ्सिर",
+  "volume": "३४",
+  "issue": "१५",
+  "serial": "८०१",
+  "url": "http://supremecourt.gov.np/publication/materials/118170.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "कात्तिक",
+  "volume": "३४",
+  "issue": "१४",
+  "serial": "८००",
+  "url": "http://supremecourt.gov.np/publication/materials/122903.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "कात्तिक",
+  "volume": "३४",
+  "issue": "१३",
+  "serial": "७९९",
+  "url": "http://supremecourt.gov.np/publication/materials/118909.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "असोज",
+  "volume": "३४",
+  "issue": "१२",
+  "serial": "७९८",
+  "url": "http://supremecourt.gov.np/publication/materials/102727.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "असोज",
+  "volume": "३४",
+  "issue": "११",
+  "serial": "७९७",
+  "url": "http://supremecourt.gov.np/publication/materials/102061.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "भदौ",
+  "volume": "३४",
+  "issue": "१०",
+  "serial": "७९६",
+  "url": "http://supremecourt.gov.np/publication/materials/116553.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "भदौ",
+  "volume": "३४",
+  "issue": "९",
+  "serial": "७९५",
+  "url": "http://supremecourt.gov.np/publication/materials/105779.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "साउन",
+  "volume": "३४",
+  "issue": "८",
+  "serial": "७९४",
+  "url": "http://supremecourt.gov.np/publication/materials/100633.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "साउन",
+  "volume": "३४",
+  "issue": "७",
+  "serial": "७९३",
+  "url": "http://supremecourt.gov.np/publication/materials/119825.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "आसार",
+  "volume": "३४",
+  "issue": "६",
+  "serial": "७९२",
+  "url": "http://supremecourt.gov.np/publication/materials/101942.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "आसार",
+  "volume": "३४",
+  "issue": "५",
+  "serial": "७९१",
+  "url": "http://supremecourt.gov.np/publication/materials/101904.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "जेठ",
+  "volume": "३४",
+  "issue": "४",
+  "serial": "७९०",
+  "url": "http://supremecourt.gov.np/publication/materials/120997.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "जेठ",
+  "volume": "३४",
+  "issue": "३",
+  "serial": "७८९",
+  "url": "http://supremecourt.gov.np/publication/materials/122052.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "वैशाख",
+  "volume": "३४",
+  "issue": "२",
+  "serial": "७८८",
+  "url": "http://supremecourt.gov.np/publication/materials/103322.pdf"
+ },
+ {
+  "year": "२०८२",
+  "month": "वैशाख",
+  "volume": "३४",
+  "issue": "१",
+  "serial": "७८७",
+  "url": "http://supremecourt.gov.np/publication/materials/103699.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "चैत",
+  "volume": "३३",
+  "issue": "२४",
+  "serial": "७८६",
+  "url": "http://supremecourt.gov.np/publication/materials/105230.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "चैत",
+  "volume": "३३",
+  "issue": "२३",
+  "serial": "७८५",
+  "url": "http://supremecourt.gov.np/publication/materials/106627.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "फागुन",
+  "volume": "३३",
+  "issue": "२२",
+  "serial": "७८४",
+  "url": "http://supremecourt.gov.np/publication/materials/108009.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "फागुन",
+  "volume": "३३",
+  "issue": "२१",
+  "serial": "७८३",
+  "url": "http://supremecourt.gov.np/publication/materials/122375.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "माघ",
+  "volume": "३३",
+  "issue": "२०",
+  "serial": "७८२",
+  "url": "http://supremecourt.gov.np/publication/materials/117850.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "माघ",
+  "volume": "३३",
+  "issue": "१९",
+  "serial": "७८१",
+  "url": "http://supremecourt.gov.np/publication/materials/123396.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "पुस",
+  "volume": "३३",
+  "issue": "१८",
+  "serial": "७८०",
+  "url": "http://supremecourt.gov.np/publication/materials/111809.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "पुस",
+  "volume": "३३",
+  "issue": "१७",
+  "serial": "७७९",
+  "url": "http://supremecourt.gov.np/publication/materials/108136.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "मङ्सिर",
+  "volume": "३३",
+  "issue": "१६",
+  "serial": "७७८",
+  "url": "http://supremecourt.gov.np/publication/materials/113967.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "मङ्सिर",
+  "volume": "३३",
+  "issue": "१५",
+  "serial": "७७७",
+  "url": "http://supremecourt.gov.np/publication/materials/109096.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "कात्तिक",
+  "volume": "३३",
+  "issue": "१४",
+  "serial": "७७६",
+  "url": "http://supremecourt.gov.np/publication/materials/122403.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "कात्तिक",
+  "volume": "३३",
+  "issue": "१३",
+  "serial": "७७५",
+  "url": "http://supremecourt.gov.np/publication/materials/118596.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "असोज",
+  "volume": "३३",
+  "issue": "१२",
+  "serial": "७७४",
+  "url": "http://supremecourt.gov.np/publication/materials/113091.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "असोज",
+  "volume": "३३",
+  "issue": "११",
+  "serial": "७७३",
+  "url": "http://supremecourt.gov.np/publication/materials/109352.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "भदौ",
+  "volume": "३३",
+  "issue": "१०",
+  "serial": "७७२",
+  "url": "http://supremecourt.gov.np/publication/materials/101120.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "भदौ",
+  "volume": "३३",
+  "issue": "९",
+  "serial": "७७१",
+  "url": "http://supremecourt.gov.np/publication/materials/108025.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "साउन",
+  "volume": "३३",
+  "issue": "८",
+  "serial": "७७०",
+  "url": "http://supremecourt.gov.np/publication/materials/107477.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "साउन",
+  "volume": "३३",
+  "issue": "७",
+  "serial": "७६९",
+  "url": "http://supremecourt.gov.np/publication/materials/114079.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "आसार",
+  "volume": "३३",
+  "issue": "६",
+  "serial": "७६८",
+  "url": "http://supremecourt.gov.np/publication/materials/108214.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "आसार",
+  "volume": "३३",
+  "issue": "५",
+  "serial": "७६७",
+  "url": "http://supremecourt.gov.np/publication/materials/116128.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "जेठ",
+  "volume": "३३",
+  "issue": "४",
+  "serial": "७६६",
+  "url": "http://supremecourt.gov.np/publication/materials/101089.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "जेठ",
+  "volume": "३३",
+  "issue": "३",
+  "serial": "७६५",
+  "url": "http://supremecourt.gov.np/publication/materials/105387.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "वैशाख",
+  "volume": "३३",
+  "issue": "२",
+  "serial": "७६४",
+  "url": "http://supremecourt.gov.np/publication/materials/100229.pdf"
+ },
+ {
+  "year": "२०८१",
+  "month": "वैशाख",
+  "volume": "३३",
+  "issue": "१",
+  "serial": "७६३",
+  "url": "http://supremecourt.gov.np/publication/materials/118734.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "चैत",
+  "volume": "३२",
+  "issue": "२४",
+  "serial": "७६२",
+  "url": "http://supremecourt.gov.np/publication/materials/109651.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "चैत",
+  "volume": "३२",
+  "issue": "२३",
+  "serial": "७६१",
+  "url": "http://supremecourt.gov.np/publication/materials/108224.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "फागुन",
+  "volume": "३२",
+  "issue": "२२",
+  "serial": "७६०",
+  "url": "http://supremecourt.gov.np/publication/materials/121773.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "फागुन",
+  "volume": "३२",
+  "issue": "२१",
+  "serial": "७५९",
+  "url": "http://supremecourt.gov.np/publication/materials/100084.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "माघ",
+  "volume": "३२",
+  "issue": "२०",
+  "serial": "७५८",
+  "url": "http://supremecourt.gov.np/publication/materials/112376.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "माघ",
+  "volume": "३२",
+  "issue": "१९",
+  "serial": "७५७",
+  "url": "http://supremecourt.gov.np/publication/materials/119198.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "पुस",
+  "volume": "३२",
+  "issue": "१८",
+  "serial": "७५६",
+  "url": "http://supremecourt.gov.np/publication/materials/119339.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "पुस",
+  "volume": "३२",
+  "issue": "१७",
+  "serial": "७५५",
+  "url": "http://supremecourt.gov.np/publication/materials/110643.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "मङ्सिर",
+  "volume": "३२",
+  "issue": "१६",
+  "serial": "७५४",
+  "url": "http://supremecourt.gov.np/publication/materials/110507.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "मङ्सिर",
+  "volume": "३२",
+  "issue": "१५",
+  "serial": "७५३",
+  "url": "http://supremecourt.gov.np/publication/materials/122301.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "कात्तिक",
+  "volume": "३२",
+  "issue": "१४",
+  "serial": "७५२",
+  "url": "http://supremecourt.gov.np/publication/materials/105194.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "कात्तिक",
+  "volume": "३२",
+  "issue": "१३",
+  "serial": "७५१",
+  "url": "http://supremecourt.gov.np/publication/materials/112377.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "असोज",
+  "volume": "३२",
+  "issue": "१२",
+  "serial": "७५०",
+  "url": "http://supremecourt.gov.np/publication/materials/119984.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "असोज",
+  "volume": "३२",
+  "issue": "११",
+  "serial": "७४९",
+  "url": "http://supremecourt.gov.np/publication/materials/121068.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "भदौ",
+  "volume": "३२",
+  "issue": "१०",
+  "serial": "७४८",
+  "url": "http://supremecourt.gov.np/publication/materials/120528.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "भदौ",
+  "volume": "३२",
+  "issue": "९",
+  "serial": "७४७",
+  "url": "http://supremecourt.gov.np/publication/materials/123148.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "साउन",
+  "volume": "३२",
+  "issue": "८",
+  "serial": "७४६",
+  "url": "http://supremecourt.gov.np/publication/materials/120346.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "साउन",
+  "volume": "३२",
+  "issue": "७",
+  "serial": "७४५",
+  "url": "http://supremecourt.gov.np/publication/materials/118166.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "आसार",
+  "volume": "३२",
+  "issue": "६",
+  "serial": "७४४",
+  "url": "http://supremecourt.gov.np/publication/materials/111552.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "आसार",
+  "volume": "३२",
+  "issue": "५",
+  "serial": "७४३",
+  "url": "http://supremecourt.gov.np/publication/materials/119969.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "जेठ",
+  "volume": "३२",
+  "issue": "४",
+  "serial": "७४२",
+  "url": "http://supremecourt.gov.np/publication/materials/119027.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "जेठ",
+  "volume": "३२",
+  "issue": "३",
+  "serial": "७४१",
+  "url": "http://supremecourt.gov.np/publication/materials/103314.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "वैशाख",
+  "volume": "३२",
+  "issue": "२",
+  "serial": "७४०",
+  "url": "http://supremecourt.gov.np/publication/materials/105787.pdf"
+ },
+ {
+  "year": "२०८०",
+  "month": "वैशाख",
+  "volume": "३२",
+  "issue": "१",
+  "serial": "७३९",
+  "url": "http://supremecourt.gov.np/publication/materials/106444.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "चैत",
+  "volume": "३१",
+  "issue": "२४",
+  "serial": "७३८",
+  "url": "http://supremecourt.gov.np/publication/materials/119606.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "चैत",
+  "volume": "३१",
+  "issue": "२३",
+  "serial": "७३७",
+  "url": "http://supremecourt.gov.np/publication/materials/119530.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "फागुन",
+  "volume": "३१",
+  "issue": "२२",
+  "serial": "७३६",
+  "url": "http://supremecourt.gov.np/publication/materials/116223.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "फागुन",
+  "volume": "३१",
+  "issue": "२१",
+  "serial": "७३५",
+  "url": "http://supremecourt.gov.np/publication/materials/102729.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "माघ",
+  "volume": "३१",
+  "issue": "२०",
+  "serial": "७३४",
+  "url": "http://supremecourt.gov.np/publication/materials/122892.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "माघ",
+  "volume": "३१",
+  "issue": "१९",
+  "serial": "७३३",
+  "url": "http://supremecourt.gov.np/publication/materials/111781.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "पुस",
+  "volume": "३१",
+  "issue": "१८",
+  "serial": "७३२",
+  "url": "http://supremecourt.gov.np/publication/materials/114563.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "पुस",
+  "volume": "३१",
+  "issue": "१७",
+  "serial": "७३१",
+  "url": "http://supremecourt.gov.np/publication/materials/105818.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "मङ्सिर",
+  "volume": "३१",
+  "issue": "१६",
+  "serial": "७३०",
+  "url": "http://supremecourt.gov.np/publication/materials/121538.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "मङ्सिर",
+  "volume": "३१",
+  "issue": "१५",
+  "serial": "७२९",
+  "url": "http://supremecourt.gov.np/publication/materials/109304.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "कात्तिक",
+  "volume": "३१",
+  "issue": "१४",
+  "serial": "७२८",
+  "url": "http://supremecourt.gov.np/publication/materials/120206.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "कात्तिक",
+  "volume": "३१",
+  "issue": "१३",
+  "serial": "७२७",
+  "url": "http://supremecourt.gov.np/publication/materials/110830.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "असोज",
+  "volume": "३१",
+  "issue": "१२",
+  "serial": "७२६",
+  "url": "http://supremecourt.gov.np/publication/materials/111159.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "असोज",
+  "volume": "३१",
+  "issue": "११",
+  "serial": "७२५",
+  "url": "http://supremecourt.gov.np/publication/materials/109272.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "भदौ",
+  "volume": "३१",
+  "issue": "१०",
+  "serial": "७२४",
+  "url": "http://supremecourt.gov.np/publication/materials/106405.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "भदौ",
+  "volume": "३१",
+  "issue": "९",
+  "serial": "७२३",
+  "url": "http://supremecourt.gov.np/publication/materials/118538.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "साउन",
+  "volume": "३१",
+  "issue": "८",
+  "serial": "७२२",
+  "url": "http://supremecourt.gov.np/publication/materials/105367.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "साउन",
+  "volume": "३१",
+  "issue": "७",
+  "serial": "७२१",
+  "url": "http://supremecourt.gov.np/publication/materials/101903.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "आसार",
+  "volume": "३१",
+  "issue": "६",
+  "serial": "७२०",
+  "url": "http://supremecourt.gov.np/publication/materials/109360.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "आसार",
+  "volume": "३१",
+  "issue": "५",
+  "serial": "७१९",
+  "url": "http://supremecourt.gov.np/publication/materials/118563.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "जेठ",
+  "volume": "३१",
+  "issue": "४",
+  "serial": "७१८",
+  "url": "http://supremecourt.gov.np/publication/materials/113618.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "जेठ",
+  "volume": "३१",
+  "issue": "३",
+  "serial": "७१७",
+  "url": "http://supremecourt.gov.np/publication/materials/108053.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "वैशाख",
+  "volume": "३१",
+  "issue": "२",
+  "serial": "७१६",
+  "url": "http://supremecourt.gov.np/publication/materials/107811.pdf"
+ },
+ {
+  "year": "२०७९",
+  "month": "वैशाख",
+  "volume": "३१",
+  "issue": "१",
+  "serial": "७१५",
+  "url": "http://supremecourt.gov.np/publication/materials/109218.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "चैत",
+  "volume": "३०",
+  "issue": "२४",
+  "serial": "७१४",
+  "url": "http://supremecourt.gov.np/publication/materials/109774.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "चैत",
+  "volume": "३०",
+  "issue": "२३",
+  "serial": "७१३",
+  "url": "http://supremecourt.gov.np/publication/materials/107286.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "फागुन",
+  "volume": "३०",
+  "issue": "२२",
+  "serial": "७१२",
+  "url": "http://supremecourt.gov.np/publication/materials/117611.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "फागुन",
+  "volume": "३०",
+  "issue": "२१",
+  "serial": "७११",
+  "url": "http://supremecourt.gov.np/publication/materials/106693.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "माघ",
+  "volume": "३०",
+  "issue": "२०",
+  "serial": "७१०",
+  "url": "http://supremecourt.gov.np/publication/materials/107306.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "माघ",
+  "volume": "३०",
+  "issue": "१९",
+  "serial": "७०९",
+  "url": "http://supremecourt.gov.np/publication/materials/107347.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "पुस",
+  "volume": "३०",
+  "issue": "१८",
+  "serial": "७०८",
+  "url": "http://supremecourt.gov.np/publication/materials/109582.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "पुस",
+  "volume": "३०",
+  "issue": "१७",
+  "serial": "७०७",
+  "url": "http://supremecourt.gov.np/publication/materials/119732.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "मङ्सिर",
+  "volume": "३०",
+  "issue": "१६",
+  "serial": "७०६",
+  "url": "http://supremecourt.gov.np/publication/materials/104202.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "मङ्सिर",
+  "volume": "३०",
+  "issue": "१५",
+  "serial": "७०५",
+  "url": "http://supremecourt.gov.np/publication/materials/121246.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "कात्तिक",
+  "volume": "३०",
+  "issue": "१४",
+  "serial": "७०४",
+  "url": "http://supremecourt.gov.np/publication/materials/106378.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "कात्तिक",
+  "volume": "३०",
+  "issue": "१३",
+  "serial": "७०३",
+  "url": "http://supremecourt.gov.np/publication/materials/101043.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "असोज",
+  "volume": "३०",
+  "issue": "१२",
+  "serial": "७०२",
+  "url": "http://supremecourt.gov.np/publication/materials/106070.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "असोज",
+  "volume": "३०",
+  "issue": "११",
+  "serial": "७०१",
+  "url": "http://supremecourt.gov.np/publication/materials/112977.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "भदौ",
+  "volume": "३०",
+  "issue": "१०",
+  "serial": "७००",
+  "url": "http://supremecourt.gov.np/publication/materials/112276.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "भदौ",
+  "volume": "३०",
+  "issue": "९",
+  "serial": "६९९",
+  "url": "http://supremecourt.gov.np/publication/materials/122145.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "साउन",
+  "volume": "३०",
+  "issue": "८",
+  "serial": "६९८",
+  "url": "http://supremecourt.gov.np/publication/materials/103648.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "साउन",
+  "volume": "३०",
+  "issue": "७",
+  "serial": "६९७",
+  "url": "http://supremecourt.gov.np/publication/materials/116408.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "आसार",
+  "volume": "३०",
+  "issue": "६",
+  "serial": "६९६",
+  "url": "http://supremecourt.gov.np/publication/materials/119679.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "आसार",
+  "volume": "३०",
+  "issue": "५",
+  "serial": "६९५",
+  "url": "http://supremecourt.gov.np/publication/materials/107839.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "जेठ",
+  "volume": "३०",
+  "issue": "४",
+  "serial": "६९४",
+  "url": "http://supremecourt.gov.np/publication/materials/123135.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "जेठ",
+  "volume": "३०",
+  "issue": "३",
+  "serial": "६९३",
+  "url": "http://supremecourt.gov.np/publication/materials/104872.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "वैशाख",
+  "volume": "३०",
+  "issue": "२",
+  "serial": "६९२",
+  "url": "http://supremecourt.gov.np/publication/materials/109635.pdf"
+ },
+ {
+  "year": "२०७८",
+  "month": "वैशाख",
+  "volume": "३०",
+  "issue": "१",
+  "serial": "६९१",
+  "url": "http://supremecourt.gov.np/publication/materials/105663.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "चैत",
+  "volume": "२९",
+  "issue": "२४",
+  "serial": "६९०",
+  "url": "http://supremecourt.gov.np/publication/materials/111463.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "चैत",
+  "volume": "२९",
+  "issue": "२३",
+  "serial": "६८९",
+  "url": "http://supremecourt.gov.np/publication/materials/119674.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "फागुन",
+  "volume": "२९",
+  "issue": "२२",
+  "serial": "६८८",
+  "url": "http://supremecourt.gov.np/publication/materials/116577.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "फागुन",
+  "volume": "२९",
+  "issue": "२१",
+  "serial": "६८७",
+  "url": "http://supremecourt.gov.np/publication/materials/100206.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "माघ",
+  "volume": "२९",
+  "issue": "२०",
+  "serial": "६८६",
+  "url": "http://supremecourt.gov.np/publication/materials/122968.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "माघ",
+  "volume": "२९",
+  "issue": "१९",
+  "serial": "६८५",
+  "url": "http://supremecourt.gov.np/publication/materials/105228.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "पुस",
+  "volume": "२९",
+  "issue": "१८",
+  "serial": "६८४",
+  "url": "http://supremecourt.gov.np/publication/materials/106403.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "पुस",
+  "volume": "२९",
+  "issue": "१७",
+  "serial": "६८३",
+  "url": "http://supremecourt.gov.np/publication/materials/112337.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "मङ्सिर",
+  "volume": "२९",
+  "issue": "१६",
+  "serial": "६८२",
+  "url": "http://supremecourt.gov.np/publication/materials/109693.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "मङ्सिर",
+  "volume": "२९",
+  "issue": "१५",
+  "serial": "६८१",
+  "url": "http://supremecourt.gov.np/publication/materials/108894.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "कात्तिक",
+  "volume": "२९",
+  "issue": "१४",
+  "serial": "६८०",
+  "url": "http://supremecourt.gov.np/publication/materials/109414.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "कात्तिक",
+  "volume": "२९",
+  "issue": "१३",
+  "serial": "६७९",
+  "url": "http://supremecourt.gov.np/publication/materials/114339.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "असोज",
+  "volume": "२९",
+  "issue": "१२",
+  "serial": "६७८",
+  "url": "http://supremecourt.gov.np/publication/materials/114705.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "असोज",
+  "volume": "२९",
+  "issue": "११",
+  "serial": "६७७",
+  "url": "http://supremecourt.gov.np/publication/materials/115486.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "भदौ",
+  "volume": "२९",
+  "issue": "१०",
+  "serial": "६७६",
+  "url": "http://supremecourt.gov.np/publication/materials/100540.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "भदौ",
+  "volume": "२९",
+  "issue": "९",
+  "serial": "६७५",
+  "url": "http://supremecourt.gov.np/publication/materials/116056.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "साउन",
+  "volume": "२९",
+  "issue": "८",
+  "serial": "६७४",
+  "url": "http://supremecourt.gov.np/publication/materials/101442.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "साउन",
+  "volume": "२९",
+  "issue": "७",
+  "serial": "६७३",
+  "url": "http://supremecourt.gov.np/publication/materials/105569.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "आसार",
+  "volume": "२९",
+  "issue": "६",
+  "serial": "६७२",
+  "url": "http://supremecourt.gov.np/publication/materials/108956.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "आसार",
+  "volume": "२९",
+  "issue": "५",
+  "serial": "६७१",
+  "url": "http://supremecourt.gov.np/publication/materials/115575.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "जेठ",
+  "volume": "२९",
+  "issue": "४",
+  "serial": "६७०",
+  "url": "http://supremecourt.gov.np/publication/materials/115406.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "जेठ",
+  "volume": "२९",
+  "issue": "३",
+  "serial": "६६९",
+  "url": "http://supremecourt.gov.np/publication/materials/112415.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "वैशाख",
+  "volume": "२९",
+  "issue": "२",
+  "serial": "६६८",
+  "url": "http://supremecourt.gov.np/publication/materials/118164.pdf"
+ },
+ {
+  "year": "२०७७",
+  "month": "वैशाख",
+  "volume": "२९",
+  "issue": "१",
+  "serial": "६६७",
+  "url": "http://supremecourt.gov.np/publication/materials/102889.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "चैत",
+  "volume": "२८",
+  "issue": "२४",
+  "serial": "६६६",
+  "url": "http://supremecourt.gov.np/publication/materials/101919.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "चैत",
+  "volume": "२८",
+  "issue": "२३",
+  "serial": "६६५",
+  "url": "http://supremecourt.gov.np/publication/materials/118575.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "फागुन",
+  "volume": "२८",
+  "issue": "२२",
+  "serial": "६६४",
+  "url": "http://supremecourt.gov.np/publication/materials/107312.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "फागुन",
+  "volume": "२८",
+  "issue": "२१",
+  "serial": "६६३",
+  "url": "http://supremecourt.gov.np/publication/materials/116423.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "माघ",
+  "volume": "२८",
+  "issue": "२०",
+  "serial": "६६२",
+  "url": "http://supremecourt.gov.np/publication/materials/102051.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "माघ",
+  "volume": "२८",
+  "issue": "१९",
+  "serial": "६६१",
+  "url": "http://supremecourt.gov.np/publication/materials/103085.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "पुस",
+  "volume": "२८",
+  "issue": "१८",
+  "serial": "६६०",
+  "url": "http://supremecourt.gov.np/publication/materials/103538.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "पुस",
+  "volume": "२८",
+  "issue": "१७",
+  "serial": "६५९",
+  "url": "http://supremecourt.gov.np/publication/materials/100569.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "मङ्सिर",
+  "volume": "२८",
+  "issue": "१६",
+  "serial": "६५८",
+  "url": "http://supremecourt.gov.np/publication/materials/113381.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "मङ्सिर",
+  "volume": "२८",
+  "issue": "१५",
+  "serial": "६५७",
+  "url": "http://supremecourt.gov.np/publication/materials/101352.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "कात्तिक",
+  "volume": "२८",
+  "issue": "१४",
+  "serial": "६५६",
+  "url": "http://supremecourt.gov.np/publication/materials/119147.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "कात्तिक",
+  "volume": "२८",
+  "issue": "१३",
+  "serial": "६५५",
+  "url": "http://supremecourt.gov.np/publication/materials/112917.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "असोज",
+  "volume": "२८",
+  "issue": "१२",
+  "serial": "६५४",
+  "url": "http://supremecourt.gov.np/publication/materials/104418.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "असोज",
+  "volume": "२८",
+  "issue": "११",
+  "serial": "६५३",
+  "url": "http://supremecourt.gov.np/publication/materials/114017.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "भदौ",
+  "volume": "२८",
+  "issue": "१०",
+  "serial": "६५२",
+  "url": "http://supremecourt.gov.np/publication/materials/120456.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "भदौ",
+  "volume": "२८",
+  "issue": "९",
+  "serial": "६५१",
+  "url": "http://supremecourt.gov.np/publication/materials/105277.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "साउन",
+  "volume": "२८",
+  "issue": "८",
+  "serial": "६५०",
+  "url": "http://supremecourt.gov.np/publication/materials/102627.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "साउन",
+  "volume": "२८",
+  "issue": "७",
+  "serial": "६४९",
+  "url": "http://supremecourt.gov.np/publication/materials/121494.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "आसार",
+  "volume": "२८",
+  "issue": "६",
+  "serial": "६४८",
+  "url": "http://supremecourt.gov.np/publication/materials/107075.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "आसार",
+  "volume": "२८",
+  "issue": "५",
+  "serial": "६४७",
+  "url": "http://supremecourt.gov.np/publication/materials/107142.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "जेठ",
+  "volume": "२८",
+  "issue": "४",
+  "serial": "६४६",
+  "url": "http://supremecourt.gov.np/publication/materials/118935.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "जेठ",
+  "volume": "२८",
+  "issue": "३",
+  "serial": "६४५",
+  "url": "http://supremecourt.gov.np/publication/materials/104827.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "वैशाख",
+  "volume": "२८",
+  "issue": "२",
+  "serial": "६४४",
+  "url": "http://supremecourt.gov.np/publication/materials/105685.pdf"
+ },
+ {
+  "year": "२०७६",
+  "month": "वैशाख",
+  "volume": "२८",
+  "issue": "१",
+  "serial": "६४३",
+  "url": "http://supremecourt.gov.np/publication/materials/106550.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "चैत",
+  "volume": "२७",
+  "issue": "२४",
+  "serial": "६४२",
+  "url": "http://supremecourt.gov.np/publication/materials/108170.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "चैत",
+  "volume": "२७",
+  "issue": "२३",
+  "serial": "६४१",
+  "url": "http://supremecourt.gov.np/publication/materials/112698.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "फागुन",
+  "volume": "२७",
+  "issue": "२२",
+  "serial": "६४०",
+  "url": "http://supremecourt.gov.np/publication/materials/119013.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "फागुन",
+  "volume": "२७",
+  "issue": "२१",
+  "serial": "६३९",
+  "url": "http://supremecourt.gov.np/publication/materials/123418.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "माघ",
+  "volume": "२७",
+  "issue": "२०",
+  "serial": "६३८",
+  "url": "http://supremecourt.gov.np/publication/materials/117955.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "माघ",
+  "volume": "२७",
+  "issue": "१९",
+  "serial": "६३७",
+  "url": "http://supremecourt.gov.np/publication/materials/110652.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "पुस",
+  "volume": "२७",
+  "issue": "१८",
+  "serial": "६३६",
+  "url": "http://supremecourt.gov.np/publication/materials/123032.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "पुस",
+  "volume": "२७",
+  "issue": "१७",
+  "serial": "६३५",
+  "url": "http://supremecourt.gov.np/publication/materials/109201.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "मङ्सिर",
+  "volume": "२७",
+  "issue": "१६",
+  "serial": "६३४",
+  "url": "http://supremecourt.gov.np/publication/materials/113378.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "मङ्सिर",
+  "volume": "२७",
+  "issue": "१५",
+  "serial": "६३३",
+  "url": "http://supremecourt.gov.np/publication/materials/110277.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "कात्तिक",
+  "volume": "२७",
+  "issue": "१४",
+  "serial": "६३२",
+  "url": "http://supremecourt.gov.np/publication/materials/114270.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "कात्तिक",
+  "volume": "२७",
+  "issue": "१३",
+  "serial": "६३१",
+  "url": "http://supremecourt.gov.np/publication/materials/121069.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "असोज",
+  "volume": "२७",
+  "issue": "१२",
+  "serial": "६३०",
+  "url": "http://supremecourt.gov.np/publication/materials/119666.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "असोज",
+  "volume": "२७",
+  "issue": "११",
+  "serial": "६२९",
+  "url": "http://supremecourt.gov.np/publication/materials/103019.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "भदौ",
+  "volume": "२७",
+  "issue": "१०",
+  "serial": "६२८",
+  "url": "http://supremecourt.gov.np/publication/materials/109535.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "भदौ",
+  "volume": "२७",
+  "issue": "९",
+  "serial": "६२७",
+  "url": "http://supremecourt.gov.np/publication/materials/108019.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "साउन",
+  "volume": "२७",
+  "issue": "८",
+  "serial": "६२६",
+  "url": "http://supremecourt.gov.np/publication/materials/118178.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "साउन",
+  "volume": "२७",
+  "issue": "७",
+  "serial": "६२५",
+  "url": "http://supremecourt.gov.np/publication/materials/118644.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "आसार",
+  "volume": "२७",
+  "issue": "६",
+  "serial": "६२४",
+  "url": "http://supremecourt.gov.np/publication/materials/104082.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "आसार",
+  "volume": "२७",
+  "issue": "५",
+  "serial": "६२३",
+  "url": "http://supremecourt.gov.np/publication/materials/111847.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "जेठ",
+  "volume": "२७",
+  "issue": "४",
+  "serial": "६२२",
+  "url": "http://supremecourt.gov.np/publication/materials/102768.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "जेठ",
+  "volume": "२७",
+  "issue": "३",
+  "serial": "६२१",
+  "url": "http://supremecourt.gov.np/publication/materials/120901.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "वैशाख",
+  "volume": "२७",
+  "issue": "२",
+  "serial": "६२०",
+  "url": "http://supremecourt.gov.np/publication/materials/117315.pdf"
+ },
+ {
+  "year": "२०७५",
+  "month": "वैशाख",
+  "volume": "२७",
+  "issue": "१",
+  "serial": "६१९",
+  "url": "http://supremecourt.gov.np/publication/materials/117073.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "चैत",
+  "volume": "२६",
+  "issue": "२४",
+  "serial": "६१८",
+  "url": "http://supremecourt.gov.np/publication/materials/118683.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "चैत",
+  "volume": "२६",
+  "issue": "२३",
+  "serial": "६१७",
+  "url": "http://supremecourt.gov.np/publication/materials/117177.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "फागुन",
+  "volume": "२६",
+  "issue": "२२",
+  "serial": "६१६",
+  "url": "http://supremecourt.gov.np/publication/materials/107648.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "फागुन",
+  "volume": "२६",
+  "issue": "२१",
+  "serial": "६१५",
+  "url": "http://supremecourt.gov.np/publication/materials/111144.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "माघ",
+  "volume": "२६",
+  "issue": "२०",
+  "serial": "६१४",
+  "url": "http://supremecourt.gov.np/publication/materials/121129.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "माघ",
+  "volume": "२६",
+  "issue": "१९",
+  "serial": "६१३",
+  "url": "http://supremecourt.gov.np/publication/materials/100738.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "पुस",
+  "volume": "२६",
+  "issue": "१८",
+  "serial": "६१२",
+  "url": "http://supremecourt.gov.np/publication/materials/117543.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "पुस",
+  "volume": "२६",
+  "issue": "१७",
+  "serial": "६११",
+  "url": "http://supremecourt.gov.np/publication/materials/107850.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "मङ्सिर",
+  "volume": "२६",
+  "issue": "१६",
+  "serial": "६१०",
+  "url": "http://supremecourt.gov.np/publication/materials/114630.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "मङ्सिर",
+  "volume": "२६",
+  "issue": "१५",
+  "serial": "६०९",
+  "url": "http://supremecourt.gov.np/publication/materials/102157.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "कात्तिक",
+  "volume": "२६",
+  "issue": "१४",
+  "serial": "६०८",
+  "url": "http://supremecourt.gov.np/publication/materials/103891.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "कात्तिक",
+  "volume": "२६",
+  "issue": "१३",
+  "serial": "६०७",
+  "url": "http://supremecourt.gov.np/publication/materials/112037.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "असोज",
+  "volume": "२६",
+  "issue": "१२",
+  "serial": "६०६",
+  "url": "http://supremecourt.gov.np/publication/materials/103769.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "असोज",
+  "volume": "२६",
+  "issue": "११",
+  "serial": "६०५",
+  "url": "http://supremecourt.gov.np/publication/materials/100585.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "भदौ",
+  "volume": "२६",
+  "issue": "१०",
+  "serial": "६०४",
+  "url": "http://supremecourt.gov.np/publication/materials/114167.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "भदौ",
+  "volume": "२६",
+  "issue": "९",
+  "serial": "६०३",
+  "url": "http://supremecourt.gov.np/publication/materials/113457.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "साउन",
+  "volume": "२६",
+  "issue": "८",
+  "serial": "६०२",
+  "url": "http://supremecourt.gov.np/publication/materials/102244.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "साउन",
+  "volume": "२६",
+  "issue": "७",
+  "serial": "६०१",
+  "url": "http://supremecourt.gov.np/publication/materials/115954.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "आसार",
+  "volume": "२६",
+  "issue": "६",
+  "serial": "६००",
+  "url": "http://supremecourt.gov.np/publication/materials/113918.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "आसार",
+  "volume": "२६",
+  "issue": "५",
+  "serial": "५९९",
+  "url": "http://supremecourt.gov.np/publication/materials/105212.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "जेठ",
+  "volume": "२६",
+  "issue": "४",
+  "serial": "५९८",
+  "url": "http://supremecourt.gov.np/publication/materials/115802.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "जेठ",
+  "volume": "२६",
+  "issue": "३",
+  "serial": "५९७",
+  "url": "http://supremecourt.gov.np/publication/materials/109969.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "वैशाख",
+  "volume": "२६",
+  "issue": "२",
+  "serial": "५९६",
+  "url": "http://supremecourt.gov.np/publication/materials/114386.pdf"
+ },
+ {
+  "year": "२०७४",
+  "month": "वैशाख",
+  "volume": "२६",
+  "issue": "१",
+  "serial": "५९५",
+  "url": "http://supremecourt.gov.np/publication/materials/103105.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "चैत",
+  "volume": "२५",
+  "issue": "२४",
+  "serial": "५९४",
+  "url": "http://supremecourt.gov.np/publication/materials/109998.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "चैत",
+  "volume": "२५",
+  "issue": "२३",
+  "serial": "५९३",
+  "url": "http://supremecourt.gov.np/publication/materials/120675.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "फागुन",
+  "volume": "२५",
+  "issue": "२२",
+  "serial": "५९२",
+  "url": "http://supremecourt.gov.np/publication/materials/113495.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "फागुन",
+  "volume": "२५",
+  "issue": "२१",
+  "serial": "५९१",
+  "url": "http://supremecourt.gov.np/publication/materials/112988.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "माघ",
+  "volume": "२५",
+  "issue": "२०",
+  "serial": "५९०",
+  "url": "http://supremecourt.gov.np/publication/materials/103824.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "माघ",
+  "volume": "२५",
+  "issue": "१९",
+  "serial": "५८९",
+  "url": "http://supremecourt.gov.np/publication/materials/101189.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "पुस",
+  "volume": "२५",
+  "issue": "१८",
+  "serial": "५८८",
+  "url": "http://supremecourt.gov.np/publication/materials/119814.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "पुस",
+  "volume": "२५",
+  "issue": "१७",
+  "serial": "५८७",
+  "url": "http://supremecourt.gov.np/publication/materials/115790.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "मङ्सिर",
+  "volume": "२५",
+  "issue": "१६",
+  "serial": "५८६",
+  "url": "http://supremecourt.gov.np/publication/materials/110782.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "मङ्सिर",
+  "volume": "२५",
+  "issue": "१५",
+  "serial": "५८५",
+  "url": "http://supremecourt.gov.np/publication/materials/113893.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "कात्तिक",
+  "volume": "२५",
+  "issue": "१४",
+  "serial": "५८४",
+  "url": "http://supremecourt.gov.np/publication/materials/118814.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "कात्तिक",
+  "volume": "२५",
+  "issue": "१३",
+  "serial": "५८३",
+  "url": "http://supremecourt.gov.np/publication/materials/116888.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "असोज",
+  "volume": "२५",
+  "issue": "१२",
+  "serial": "५८२",
+  "url": "http://supremecourt.gov.np/publication/materials/121445.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "असोज",
+  "volume": "२५",
+  "issue": "११",
+  "serial": "५८१",
+  "url": "http://supremecourt.gov.np/publication/materials/101310.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "भदौ",
+  "volume": "२५",
+  "issue": "१०",
+  "serial": "५८०",
+  "url": "http://supremecourt.gov.np/publication/materials/118181.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "भदौ",
+  "volume": "२५",
+  "issue": "९",
+  "serial": "५७९",
+  "url": "http://supremecourt.gov.np/publication/materials/100670.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "साउन",
+  "volume": "२५",
+  "issue": "८",
+  "serial": "५७८",
+  "url": "http://supremecourt.gov.np/publication/materials/110714.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "साउन",
+  "volume": "२५",
+  "issue": "७",
+  "serial": "५७७",
+  "url": "http://supremecourt.gov.np/publication/materials/122668.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "आसार",
+  "volume": "२५",
+  "issue": "६",
+  "serial": "५७६",
+  "url": "http://supremecourt.gov.np/publication/materials/102177.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "आसार",
+  "volume": "२५",
+  "issue": "५",
+  "serial": "५७५",
+  "url": "http://supremecourt.gov.np/publication/materials/109068.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "जेठ",
+  "volume": "२५",
+  "issue": "४",
+  "serial": "५७४",
+  "url": "http://supremecourt.gov.np/publication/materials/107697.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "जेठ",
+  "volume": "२५",
+  "issue": "३",
+  "serial": "५७३",
+  "url": "http://supremecourt.gov.np/publication/materials/122895.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "वैशाख",
+  "volume": "२५",
+  "issue": "२",
+  "serial": "५७२",
+  "url": "http://supremecourt.gov.np/publication/materials/121500.pdf"
+ },
+ {
+  "year": "२०७३",
+  "month": "वैशाख",
+  "volume": "२५",
+  "issue": "१",
+  "serial": "५७१",
+  "url": "http://supremecourt.gov.np/publication/materials/100927.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "चैत",
+  "volume": "२४",
+  "issue": "२४",
+  "serial": "५७०",
+  "url": "http://supremecourt.gov.np/publication/materials/100640.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "चैत",
+  "volume": "२४",
+  "issue": "२३",
+  "serial": "५६९",
+  "url": "http://supremecourt.gov.np/publication/materials/117590.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "फागुन",
+  "volume": "२४",
+  "issue": "२२",
+  "serial": "५६८",
+  "url": "http://supremecourt.gov.np/publication/materials/122477.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "फागुन",
+  "volume": "२४",
+  "issue": "२१",
+  "serial": "५६७",
+  "url": "http://supremecourt.gov.np/publication/materials/110193.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "माघ",
+  "volume": "२४",
+  "issue": "२०",
+  "serial": "५६६",
+  "url": "http://supremecourt.gov.np/publication/materials/116066.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "माघ",
+  "volume": "२४",
+  "issue": "१९",
+  "serial": "५६५",
+  "url": "http://supremecourt.gov.np/publication/materials/119987.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "पुस",
+  "volume": "२४",
+  "issue": "१८",
+  "serial": "५६४",
+  "url": "http://supremecourt.gov.np/publication/materials/109247.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "पुस",
+  "volume": "२४",
+  "issue": "१७",
+  "serial": "५६३",
+  "url": "http://supremecourt.gov.np/publication/materials/117455.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "मङ्सिर",
+  "volume": "२४",
+  "issue": "१६",
+  "serial": "५६२",
+  "url": "http://supremecourt.gov.np/publication/materials/116024.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "मङ्सिर",
+  "volume": "२४",
+  "issue": "१५",
+  "serial": "५६१",
+  "url": "http://supremecourt.gov.np/publication/materials/103701.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "कात्तिक",
+  "volume": "२४",
+  "issue": "१४",
+  "serial": "५६०",
+  "url": "http://supremecourt.gov.np/publication/materials/111936.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "कात्तिक",
+  "volume": "२४",
+  "issue": "१३",
+  "serial": "५५९",
+  "url": "http://supremecourt.gov.np/publication/materials/102061.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "असोज",
+  "volume": "२४",
+  "issue": "१२",
+  "serial": "५५८",
+  "url": "http://supremecourt.gov.np/publication/materials/119305.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "असोज",
+  "volume": "२४",
+  "issue": "११",
+  "serial": "५५७",
+  "url": "http://supremecourt.gov.np/publication/materials/100401.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "भदौ",
+  "volume": "२४",
+  "issue": "१०",
+  "serial": "५५६",
+  "url": "http://supremecourt.gov.np/publication/materials/113589.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "भदौ",
+  "volume": "२४",
+  "issue": "९",
+  "serial": "५५५",
+  "url": "http://supremecourt.gov.np/publication/materials/113619.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "साउन",
+  "volume": "२४",
+  "issue": "८",
+  "serial": "५५४",
+  "url": "http://supremecourt.gov.np/publication/materials/107946.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "साउन",
+  "volume": "२४",
+  "issue": "७",
+  "serial": "५५३",
+  "url": "http://supremecourt.gov.np/publication/materials/110990.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "आसार",
+  "volume": "२४",
+  "issue": "६",
+  "serial": "५५२",
+  "url": "http://supremecourt.gov.np/publication/materials/115332.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "आसार",
+  "volume": "२४",
+  "issue": "५",
+  "serial": "५५१",
+  "url": "http://supremecourt.gov.np/publication/materials/112555.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "जेठ",
+  "volume": "२४",
+  "issue": "४",
+  "serial": "५५०",
+  "url": "http://supremecourt.gov.np/publication/materials/121797.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "जेठ",
+  "volume": "२४",
+  "issue": "३",
+  "serial": "५४९",
+  "url": "http://supremecourt.gov.np/publication/materials/121860.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "वैशाख",
+  "volume": "२४",
+  "issue": "२",
+  "serial": "५४८",
+  "url": "http://supremecourt.gov.np/publication/materials/113400.pdf"
+ },
+ {
+  "year": "२०७२",
+  "month": "वैशाख",
+  "volume": "२४",
+  "issue": "१",
+  "serial": "५४७",
+  "url": "http://supremecourt.gov.np/publication/materials/119078.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "चैत",
+  "volume": "२३",
+  "issue": "२४",
+  "serial": "५४६",
+  "url": "http://supremecourt.gov.np/publication/materials/120155.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "चैत",
+  "volume": "२३",
+  "issue": "२३",
+  "serial": "५४५",
+  "url": "http://supremecourt.gov.np/publication/materials/122549.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "फागुन",
+  "volume": "२३",
+  "issue": "२२",
+  "serial": "५४४",
+  "url": "http://supremecourt.gov.np/publication/materials/123394.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "फागुन",
+  "volume": "२३",
+  "issue": "२१",
+  "serial": "५४३",
+  "url": "http://supremecourt.gov.np/publication/materials/110023.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "माघ",
+  "volume": "२३",
+  "issue": "२०",
+  "serial": "५४२",
+  "url": "http://supremecourt.gov.np/publication/materials/121065.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "माघ",
+  "volume": "२३",
+  "issue": "१९",
+  "serial": "५४१",
+  "url": "http://supremecourt.gov.np/publication/materials/105634.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "पुस",
+  "volume": "२३",
+  "issue": "१८",
+  "serial": "५४०",
+  "url": "http://supremecourt.gov.np/publication/materials/116296.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "पुस",
+  "volume": "२३",
+  "issue": "१७",
+  "serial": "५३९",
+  "url": "http://supremecourt.gov.np/publication/materials/100983.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "मङ्सिर",
+  "volume": "२३",
+  "issue": "१६",
+  "serial": "५३८",
+  "url": "http://supremecourt.gov.np/publication/materials/100042.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "मङ्सिर",
+  "volume": "२३",
+  "issue": "१५",
+  "serial": "५३७",
+  "url": "http://supremecourt.gov.np/publication/materials/122743.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "कात्तिक",
+  "volume": "२३",
+  "issue": "१४",
+  "serial": "५३६",
+  "url": "http://supremecourt.gov.np/publication/materials/114904.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "कात्तिक",
+  "volume": "२३",
+  "issue": "१३",
+  "serial": "५३५",
+  "url": "http://supremecourt.gov.np/publication/materials/116503.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "असोज",
+  "volume": "२३",
+  "issue": "१२",
+  "serial": "५३४",
+  "url": "http://supremecourt.gov.np/publication/materials/110639.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "असोज",
+  "volume": "२३",
+  "issue": "११",
+  "serial": "५३३",
+  "url": "http://supremecourt.gov.np/publication/materials/122647.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "भदौ",
+  "volume": "२३",
+  "issue": "१०",
+  "serial": "५३२",
+  "url": "http://supremecourt.gov.np/publication/materials/117321.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "भदौ",
+  "volume": "२३",
+  "issue": "९",
+  "serial": "५३१",
+  "url": "http://supremecourt.gov.np/publication/materials/100389.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "साउन",
+  "volume": "२३",
+  "issue": "८",
+  "serial": "५३०",
+  "url": "http://supremecourt.gov.np/publication/materials/108100.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "साउन",
+  "volume": "२३",
+  "issue": "७",
+  "serial": "५२९",
+  "url": "http://supremecourt.gov.np/publication/materials/105071.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "आसार",
+  "volume": "२३",
+  "issue": "६",
+  "serial": "५२८",
+  "url": "http://supremecourt.gov.np/publication/materials/105027.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "आसार",
+  "volume": "२३",
+  "issue": "५",
+  "serial": "५२७",
+  "url": "http://supremecourt.gov.np/publication/materials/104929.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "जेठ",
+  "volume": "२३",
+  "issue": "४",
+  "serial": "५२६",
+  "url": "http://supremecourt.gov.np/publication/materials/119493.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "जेठ",
+  "volume": "२३",
+  "issue": "३",
+  "serial": "५२५",
+  "url": "http://supremecourt.gov.np/publication/materials/109629.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "वैशाख",
+  "volume": "२३",
+  "issue": "२",
+  "serial": "५२४",
+  "url": "http://supremecourt.gov.np/publication/materials/102809.pdf"
+ },
+ {
+  "year": "२०७१",
+  "month": "वैशाख",
+  "volume": "२३",
+  "issue": "१",
+  "serial": "५२३",
+  "url": "http://supremecourt.gov.np/publication/materials/116917.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "चैत",
+  "volume": "२२",
+  "issue": "२४",
+  "serial": "५२२",
+  "url": "http://supremecourt.gov.np/publication/materials/109780.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "चैत",
+  "volume": "२२",
+  "issue": "२३",
+  "serial": "५२१",
+  "url": "http://supremecourt.gov.np/publication/materials/108167.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "फागुन",
+  "volume": "२२",
+  "issue": "२२",
+  "serial": "५२०",
+  "url": "http://supremecourt.gov.np/publication/materials/121323.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "फागुन",
+  "volume": "२२",
+  "issue": "२१",
+  "serial": "५१९",
+  "url": "http://supremecourt.gov.np/publication/materials/117403.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "माघ",
+  "volume": "२२",
+  "issue": "२०",
+  "serial": "५१८",
+  "url": "http://supremecourt.gov.np/publication/materials/112783.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "माघ",
+  "volume": "२२",
+  "issue": "१९",
+  "serial": "५१७",
+  "url": "http://supremecourt.gov.np/publication/materials/102965.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "पुस",
+  "volume": "२२",
+  "issue": "१८",
+  "serial": "५१६",
+  "url": "http://supremecourt.gov.np/publication/materials/100304.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "पुस",
+  "volume": "२२",
+  "issue": "१७",
+  "serial": "५१५",
+  "url": "http://supremecourt.gov.np/publication/materials/122482.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "मङ्सिर",
+  "volume": "२२",
+  "issue": "१६",
+  "serial": "५१४",
+  "url": "http://supremecourt.gov.np/publication/materials/116918.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "मङ्सिर",
+  "volume": "२२",
+  "issue": "१५",
+  "serial": "५१३",
+  "url": "http://supremecourt.gov.np/publication/materials/110068.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "कात्तिक",
+  "volume": "२२",
+  "issue": "१४",
+  "serial": "५१२",
+  "url": "http://supremecourt.gov.np/publication/materials/116317.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "कात्तिक",
+  "volume": "२२",
+  "issue": "१३",
+  "serial": "५११",
+  "url": "http://supremecourt.gov.np/publication/materials/114946.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "असोज",
+  "volume": "२२",
+  "issue": "१२",
+  "serial": "५१०",
+  "url": "http://supremecourt.gov.np/publication/materials/111950.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "असोज",
+  "volume": "२२",
+  "issue": "११",
+  "serial": "५०९",
+  "url": "http://supremecourt.gov.np/publication/materials/115248.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "भदौ",
+  "volume": "२२",
+  "issue": "१०",
+  "serial": "५०८",
+  "url": "http://supremecourt.gov.np/publication/materials/106654.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "भदौ",
+  "volume": "२२",
+  "issue": "९",
+  "serial": "५०७",
+  "url": "http://supremecourt.gov.np/publication/materials/110525.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "साउन",
+  "volume": "२२",
+  "issue": "८",
+  "serial": "५०६",
+  "url": "http://supremecourt.gov.np/publication/materials/111356.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "साउन",
+  "volume": "२२",
+  "issue": "७",
+  "serial": "५०५",
+  "url": "http://supremecourt.gov.np/publication/materials/112889.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "आसार",
+  "volume": "२२",
+  "issue": "६",
+  "serial": "५०४",
+  "url": "http://supremecourt.gov.np/publication/materials/122997.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "आसार",
+  "volume": "२२",
+  "issue": "५",
+  "serial": "५०३",
+  "url": "http://supremecourt.gov.np/publication/materials/120514.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "जेठ",
+  "volume": "२२",
+  "issue": "४",
+  "serial": "५०२",
+  "url": "http://supremecourt.gov.np/publication/materials/122517.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "जेठ",
+  "volume": "२२",
+  "issue": "३",
+  "serial": "५०१",
+  "url": "http://supremecourt.gov.np/publication/materials/103967.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "वैशाख",
+  "volume": "२२",
+  "issue": "२",
+  "serial": "५००",
+  "url": "http://supremecourt.gov.np/publication/materials/118579.pdf"
+ },
+ {
+  "year": "२०७०",
+  "month": "वैशाख",
+  "volume": "२२",
+  "issue": "१",
+  "serial": "४९९",
+  "url": "http://supremecourt.gov.np/publication/materials/110287.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "चैत",
+  "volume": "२१",
+  "issue": "२४",
+  "serial": "४९८",
+  "url": "http://supremecourt.gov.np/publication/materials/105324.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "चैत",
+  "volume": "२१",
+  "issue": "२३",
+  "serial": "४९७",
+  "url": "http://supremecourt.gov.np/publication/materials/120424.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "फागुन",
+  "volume": "२१",
+  "issue": "२२",
+  "serial": "४९६",
+  "url": "http://supremecourt.gov.np/publication/materials/115896.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "फागुन",
+  "volume": "२१",
+  "issue": "२१",
+  "serial": "४९५",
+  "url": "http://supremecourt.gov.np/publication/materials/115281.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "माघ",
+  "volume": "२१",
+  "issue": "२०",
+  "serial": "४९४",
+  "url": "http://supremecourt.gov.np/publication/materials/116161.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "माघ",
+  "volume": "२१",
+  "issue": "१९",
+  "serial": "४९३",
+  "url": "http://supremecourt.gov.np/publication/materials/122299.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "पुस",
+  "volume": "२१",
+  "issue": "१८",
+  "serial": "४९२",
+  "url": "http://supremecourt.gov.np/publication/materials/116467.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "पुस",
+  "volume": "२१",
+  "issue": "१७",
+  "serial": "४९१",
+  "url": "http://supremecourt.gov.np/publication/materials/105690.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "मङ्सिर",
+  "volume": "२१",
+  "issue": "१६",
+  "serial": "४९०",
+  "url": "http://supremecourt.gov.np/publication/materials/115324.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "मङ्सिर",
+  "volume": "२१",
+  "issue": "१५",
+  "serial": "४८९",
+  "url": "http://supremecourt.gov.np/publication/materials/116249.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "कात्तिक",
+  "volume": "२१",
+  "issue": "१४",
+  "serial": "४८८",
+  "url": "http://supremecourt.gov.np/publication/materials/108192.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "कात्तिक",
+  "volume": "२१",
+  "issue": "१३",
+  "serial": "४८७",
+  "url": "http://supremecourt.gov.np/publication/materials/117702.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "असोज",
+  "volume": "२१",
+  "issue": "१२",
+  "serial": "४८६",
+  "url": "http://supremecourt.gov.np/publication/materials/106894.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "असोज",
+  "volume": "२१",
+  "issue": "११",
+  "serial": "४८५",
+  "url": "http://supremecourt.gov.np/publication/materials/104136.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "भदौ",
+  "volume": "२१",
+  "issue": "१०",
+  "serial": "४८४",
+  "url": "http://supremecourt.gov.np/publication/materials/112110.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "भदौ",
+  "volume": "२१",
+  "issue": "९",
+  "serial": "४८३",
+  "url": "http://supremecourt.gov.np/publication/materials/114095.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "साउन",
+  "volume": "२१",
+  "issue": "८",
+  "serial": "४८२",
+  "url": "http://supremecourt.gov.np/publication/materials/111471.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "साउन",
+  "volume": "२१",
+  "issue": "७",
+  "serial": "४८१",
+  "url": "http://supremecourt.gov.np/publication/materials/104080.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "आसार",
+  "volume": "२१",
+  "issue": "६",
+  "serial": "४८०",
+  "url": "http://supremecourt.gov.np/publication/materials/103358.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "आसार",
+  "volume": "२१",
+  "issue": "५",
+  "serial": "४७९",
+  "url": "http://supremecourt.gov.np/publication/materials/110668.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "जेठ",
+  "volume": "२१",
+  "issue": "४",
+  "serial": "४७८",
+  "url": "http://supremecourt.gov.np/publication/materials/105476.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "जेठ",
+  "volume": "२१",
+  "issue": "३",
+  "serial": "४७७",
+  "url": "http://supremecourt.gov.np/publication/materials/111547.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "वैशाख",
+  "volume": "२१",
+  "issue": "२",
+  "serial": "४७६",
+  "url": "http://supremecourt.gov.np/publication/materials/114587.pdf"
+ },
+ {
+  "year": "२०६९",
+  "month": "वैशाख",
+  "volume": "२१",
+  "issue": "१",
+  "serial": "४७५",
+  "url": "http://supremecourt.gov.np/publication/materials/119778.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "चैत",
+  "volume": "२०",
+  "issue": "२४",
+  "serial": "४७४",
+  "url": "http://supremecourt.gov.np/publication/materials/114597.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "चैत",
+  "volume": "२०",
+  "issue": "२३",
+  "serial": "४७३",
+  "url": "http://supremecourt.gov.np/publication/materials/114059.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "फागुन",
+  "volume": "२०",
+  "issue": "२१",
+  "serial": "४७२",
+  "url": "http://supremecourt.gov.np/publication/materials/115893.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "फागुन",
+  "volume": "२०",
+  "issue": "२१",
+  "serial": "४७१",
+  "url": "http://supremecourt.gov.np/publication/materials/110370.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "माघ",
+  "volume": "२०",
+  "issue": "२०",
+  "serial": "४७०",
+  "url": "http://supremecourt.gov.np/publication/materials/115821.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "पुस",
+  "volume": "२०",
+  "issue": "१९",
+  "serial": "४६९",
+  "url": "http://supremecourt.gov.np/publication/materials/100205.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "माघ",
+  "volume": "२०",
+  "issue": "१९",
+  "serial": "४६९",
+  "url": "http://supremecourt.gov.np/publication/materials/122484.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "पुस",
+  "volume": "२०",
+  "issue": "१८",
+  "serial": "४६८",
+  "url": "http://supremecourt.gov.np/publication/materials/110365.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "मङ्सिर",
+  "volume": "२०",
+  "issue": "१७",
+  "serial": "४६७",
+  "url": "http://supremecourt.gov.np/publication/materials/103793.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "मङ्सिर",
+  "volume": "२०",
+  "issue": "१५",
+  "serial": "४६५",
+  "url": "http://supremecourt.gov.np/publication/materials/122061.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "कात्तिक",
+  "volume": "२०",
+  "issue": "१४",
+  "serial": "४६४",
+  "url": "http://supremecourt.gov.np/publication/materials/122232.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "कात्तिक",
+  "volume": "२०",
+  "issue": "१३",
+  "serial": "४६३",
+  "url": "http://supremecourt.gov.np/publication/materials/121606.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "असोज",
+  "volume": "२०",
+  "issue": "१२",
+  "serial": "४६२",
+  "url": "http://supremecourt.gov.np/publication/materials/116312.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "असोज",
+  "volume": "२०",
+  "issue": "११",
+  "serial": "४६१",
+  "url": "http://supremecourt.gov.np/publication/materials/113020.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "भदौ",
+  "volume": "२०",
+  "issue": "१०",
+  "serial": "४६०",
+  "url": "http://supremecourt.gov.np/publication/materials/107608.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "भदौ",
+  "volume": "२०",
+  "issue": "९",
+  "serial": "४५९",
+  "url": "http://supremecourt.gov.np/publication/materials/101812.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "साउन",
+  "volume": "२०",
+  "issue": "८",
+  "serial": "४५८",
+  "url": "http://supremecourt.gov.np/publication/materials/110870.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "साउन",
+  "volume": "२०",
+  "issue": "७",
+  "serial": "४५७",
+  "url": "http://supremecourt.gov.np/publication/materials/108001.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "आसार",
+  "volume": "२०",
+  "issue": "६",
+  "serial": "४५६",
+  "url": "http://supremecourt.gov.np/publication/materials/113188.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "आसार",
+  "volume": "२०",
+  "issue": "५",
+  "serial": "४५५",
+  "url": "http://supremecourt.gov.np/publication/materials/100915.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "जेठ",
+  "volume": "२०",
+  "issue": "४",
+  "serial": "४५४",
+  "url": "http://supremecourt.gov.np/publication/materials/112383.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "जेठ",
+  "volume": "२०",
+  "issue": "३",
+  "serial": "४५३",
+  "url": "http://supremecourt.gov.np/publication/materials/107296.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "वैशाख",
+  "volume": "२०",
+  "issue": "२",
+  "serial": "४५२",
+  "url": "http://supremecourt.gov.np/publication/materials/107089.pdf"
+ },
+ {
+  "year": "२०६८",
+  "month": "वैशाख",
+  "volume": "२०",
+  "issue": "१",
+  "serial": "४५१",
+  "url": "http://supremecourt.gov.np/publication/materials/107596.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "चैत",
+  "volume": "१९",
+  "issue": "२४",
+  "serial": "४५०",
+  "url": "http://supremecourt.gov.np/publication/materials/108788.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "चैत",
+  "volume": "१९",
+  "issue": "२३",
+  "serial": "४४९",
+  "url": "http://supremecourt.gov.np/publication/materials/121193.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "फागुन",
+  "volume": "१९",
+  "issue": "२२",
+  "serial": "४४८",
+  "url": "http://supremecourt.gov.np/publication/materials/107614.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "फागुन",
+  "volume": "१९",
+  "issue": "२१",
+  "serial": "४४७",
+  "url": "http://supremecourt.gov.np/publication/materials/102582.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "माघ",
+  "volume": "१९",
+  "issue": "२०",
+  "serial": "४४६",
+  "url": "http://supremecourt.gov.np/publication/materials/102539.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "माघ",
+  "volume": "१९",
+  "issue": "१९",
+  "serial": "४४५",
+  "url": "http://supremecourt.gov.np/publication/materials/121553.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "पुस",
+  "volume": "१९",
+  "issue": "१८",
+  "serial": "४४४",
+  "url": "http://supremecourt.gov.np/publication/materials/115593.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "पुस",
+  "volume": "१९",
+  "issue": "१७",
+  "serial": "४४३",
+  "url": "http://supremecourt.gov.np/publication/materials/117788.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "मङ्सिर",
+  "volume": "१९",
+  "issue": "१६",
+  "serial": "४४२",
+  "url": "http://supremecourt.gov.np/publication/materials/117293.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "मङ्सिर",
+  "volume": "१९",
+  "issue": "१५",
+  "serial": "४४१",
+  "url": "http://supremecourt.gov.np/publication/materials/115649.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "कात्तिक",
+  "volume": "१९",
+  "issue": "१४",
+  "serial": "४४०",
+  "url": "http://supremecourt.gov.np/publication/materials/122458.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "कात्तिक",
+  "volume": "१९",
+  "issue": "१३",
+  "serial": "४३९",
+  "url": "http://supremecourt.gov.np/publication/materials/103469.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "असोज",
+  "volume": "१९",
+  "issue": "१२",
+  "serial": "४३८",
+  "url": "http://supremecourt.gov.np/publication/materials/108187.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "असोज",
+  "volume": "१९",
+  "issue": "११",
+  "serial": "४३७",
+  "url": "http://supremecourt.gov.np/publication/materials/109233.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "भदौ",
+  "volume": "१९",
+  "issue": "१०",
+  "serial": "४३६",
+  "url": "http://supremecourt.gov.np/publication/materials/107066.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "भदौ",
+  "volume": "१९",
+  "issue": "९",
+  "serial": "४३५",
+  "url": "http://supremecourt.gov.np/publication/materials/121365.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "साउन",
+  "volume": "१९",
+  "issue": "८",
+  "serial": "४३४",
+  "url": "http://supremecourt.gov.np/publication/materials/108990.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "साउन",
+  "volume": "१९",
+  "issue": "७",
+  "serial": "४३३",
+  "url": "http://supremecourt.gov.np/publication/materials/117167.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "आसार",
+  "volume": "१९",
+  "issue": "६",
+  "serial": "४३२",
+  "url": "http://supremecourt.gov.np/publication/materials/104284.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "आसार",
+  "volume": "१९",
+  "issue": "५",
+  "serial": "४३१",
+  "url": "http://supremecourt.gov.np/publication/materials/111686.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "जेठ",
+  "volume": "१९",
+  "issue": "४",
+  "serial": "४३०",
+  "url": "http://supremecourt.gov.np/publication/materials/112060.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "जेठ",
+  "volume": "१९",
+  "issue": "३",
+  "serial": "४२९",
+  "url": "http://supremecourt.gov.np/publication/materials/107783.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "वैशाख",
+  "volume": "१९",
+  "issue": "२",
+  "serial": "४२८",
+  "url": "http://supremecourt.gov.np/publication/materials/118998.pdf"
+ },
+ {
+  "year": "२०६७",
+  "month": "वैशाख",
+  "volume": "१९",
+  "issue": "१",
+  "serial": "४२७",
+  "url": "http://supremecourt.gov.np/publication/materials/111767.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "चैत",
+  "volume": "१८",
+  "issue": "२४",
+  "serial": "४२६",
+  "url": "http://supremecourt.gov.np/publication/materials/107994.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "चैत",
+  "volume": "१८",
+  "issue": "२३",
+  "serial": "४२५",
+  "url": "http://supremecourt.gov.np/publication/materials/114255.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "फागुन",
+  "volume": "१८",
+  "issue": "२२",
+  "serial": "४२४",
+  "url": "http://supremecourt.gov.np/publication/materials/118064.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "फागुन",
+  "volume": "१८",
+  "issue": "२१",
+  "serial": "४२३",
+  "url": "http://supremecourt.gov.np/publication/materials/106902.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "माघ",
+  "volume": "१८",
+  "issue": "२०",
+  "serial": "४२२",
+  "url": "http://supremecourt.gov.np/publication/materials/116754.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "माघ",
+  "volume": "१८",
+  "issue": "२०",
+  "serial": "४२२",
+  "url": "http://supremecourt.gov.np/publication/materials/111801.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "माघ",
+  "volume": "१८",
+  "issue": "२०",
+  "serial": "४२२",
+  "url": "http://supremecourt.gov.np/publication/materials/121321.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "माघ",
+  "volume": "१८",
+  "issue": "१९",
+  "serial": "४२१",
+  "url": "http://supremecourt.gov.np/publication/materials/115444.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "पुस",
+  "volume": "१८",
+  "issue": "१८",
+  "serial": "४२०",
+  "url": "http://supremecourt.gov.np/publication/materials/102919.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "पुस",
+  "volume": "१८",
+  "issue": "१७",
+  "serial": "४१९",
+  "url": "http://supremecourt.gov.np/publication/materials/118261.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "मङ्सिर",
+  "volume": "१८",
+  "issue": "१६",
+  "serial": "४१८",
+  "url": "http://supremecourt.gov.np/publication/materials/114351.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "मङ्सिर",
+  "volume": "१८",
+  "issue": "१६",
+  "serial": "४१८",
+  "url": "http://supremecourt.gov.np/publication/materials/116171.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "मङ्सिर",
+  "volume": "१८",
+  "issue": "१५",
+  "serial": "४१७",
+  "url": "http://supremecourt.gov.np/publication/materials/107367.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "मङ्सिर",
+  "volume": "१८",
+  "issue": "१५",
+  "serial": "४१७",
+  "url": "http://supremecourt.gov.np/publication/materials/100496.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "कात्तिक",
+  "volume": "१८",
+  "issue": "१४",
+  "serial": "४१६",
+  "url": "http://supremecourt.gov.np/publication/materials/121112.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "कात्तिक",
+  "volume": "१८",
+  "issue": "१३",
+  "serial": "४१५",
+  "url": "http://supremecourt.gov.np/publication/materials/103804.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "असोज",
+  "volume": "१८",
+  "issue": "१२",
+  "serial": "४१४",
+  "url": "http://supremecourt.gov.np/publication/materials/122350.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "असोज",
+  "volume": "१८",
+  "issue": "११",
+  "serial": "४१३",
+  "url": "http://supremecourt.gov.np/publication/materials/118861.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "भदौ",
+  "volume": "१८",
+  "issue": "१०",
+  "serial": "४१२",
+  "url": "http://supremecourt.gov.np/publication/materials/102657.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "भदौ",
+  "volume": "१८",
+  "issue": "९",
+  "serial": "४११",
+  "url": "http://supremecourt.gov.np/publication/materials/122547.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "साउन",
+  "volume": "१८",
+  "issue": "८",
+  "serial": "४१०",
+  "url": "http://supremecourt.gov.np/publication/materials/111407.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "साउन",
+  "volume": "१८",
+  "issue": "७",
+  "serial": "४०९",
+  "url": "http://supremecourt.gov.np/publication/materials/108582.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "आसार",
+  "volume": "१८",
+  "issue": "६",
+  "serial": "४०८",
+  "url": "http://supremecourt.gov.np/publication/materials/116701.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "आसार",
+  "volume": "१८",
+  "issue": "५",
+  "serial": "४०७",
+  "url": "http://supremecourt.gov.np/publication/materials/117631.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "जेठ",
+  "volume": "१८",
+  "issue": "४",
+  "serial": "४०६",
+  "url": "http://supremecourt.gov.np/publication/materials/114984.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "जेठ",
+  "volume": "१८",
+  "issue": "३",
+  "serial": "४०५",
+  "url": "http://supremecourt.gov.np/publication/materials/122833.pdf"
+ },
+ {
+  "year": "२०६६",
+  "month": "वैशाख",
+  "volume": "१८",
+  "issue": "२",
+  "serial": "४०४",
+  "url": "http://supremecourt.gov.np/publication/materials/121090.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "चैत",
+  "volume": "१७",
+  "issue": "२४",
+  "serial": "४०२",
+  "url": "http://supremecourt.gov.np/publication/materials/106783.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "चैत",
+  "volume": "१७",
+  "issue": "२३",
+  "serial": "४०१",
+  "url": "http://supremecourt.gov.np/publication/materials/109900.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "फागुन",
+  "volume": "१७",
+  "issue": "२२",
+  "serial": "४००",
+  "url": "http://supremecourt.gov.np/publication/materials/100685.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "फागुन",
+  "volume": "१७",
+  "issue": "२१",
+  "serial": "३९९",
+  "url": "http://supremecourt.gov.np/publication/materials/101817.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "माघ",
+  "volume": "१७",
+  "issue": "२०",
+  "serial": "३९८",
+  "url": "http://supremecourt.gov.np/publication/materials/119151.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "माघ",
+  "volume": "१७",
+  "issue": "१९",
+  "serial": "३९७",
+  "url": "http://supremecourt.gov.np/publication/materials/103007.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "पुस",
+  "volume": "१७",
+  "issue": "१८",
+  "serial": "३९६",
+  "url": "http://supremecourt.gov.np/publication/materials/113792.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "पुस",
+  "volume": "१७",
+  "issue": "१७",
+  "serial": "३९५",
+  "url": "http://supremecourt.gov.np/publication/materials/110586.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "मङ्सिर",
+  "volume": "१७",
+  "issue": "१६",
+  "serial": "३९४",
+  "url": "http://supremecourt.gov.np/publication/materials/102886.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "मङ्सिर",
+  "volume": "१७",
+  "issue": "१५",
+  "serial": "३९३",
+  "url": "http://supremecourt.gov.np/publication/materials/118531.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "कात्तिक",
+  "volume": "१७",
+  "issue": "१४",
+  "serial": "३९२",
+  "url": "http://supremecourt.gov.np/publication/materials/114368.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "कात्तिक",
+  "volume": "१७",
+  "issue": "१३",
+  "serial": "३९१",
+  "url": "http://supremecourt.gov.np/publication/materials/122365.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "असोज",
+  "volume": "१७",
+  "issue": "१२",
+  "serial": "३९०",
+  "url": "http://supremecourt.gov.np/publication/materials/114978.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "असोज",
+  "volume": "१७",
+  "issue": "११",
+  "serial": "३८९",
+  "url": "http://supremecourt.gov.np/publication/materials/120936.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "भदौ",
+  "volume": "१७",
+  "issue": "१०",
+  "serial": "३८८",
+  "url": "http://supremecourt.gov.np/publication/materials/116583.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "भदौ",
+  "volume": "१७",
+  "issue": "९",
+  "serial": "३८७",
+  "url": "http://supremecourt.gov.np/publication/materials/118948.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "साउन",
+  "volume": "१७",
+  "issue": "८",
+  "serial": "३८६",
+  "url": "http://supremecourt.gov.np/publication/materials/105913.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "साउन",
+  "volume": "१७",
+  "issue": "७",
+  "serial": "३८५",
+  "url": "http://supremecourt.gov.np/publication/materials/100892.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "आसार",
+  "volume": "१७",
+  "issue": "६",
+  "serial": "३८४",
+  "url": "http://supremecourt.gov.np/publication/materials/102666.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "आसार",
+  "volume": "१७",
+  "issue": "५",
+  "serial": "३८३",
+  "url": "http://supremecourt.gov.np/publication/materials/106107.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "जेठ",
+  "volume": "१७",
+  "issue": "४",
+  "serial": "३८२",
+  "url": "http://supremecourt.gov.np/publication/materials/111177.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "जेठ",
+  "volume": "१७",
+  "issue": "३",
+  "serial": "३८१",
+  "url": "http://supremecourt.gov.np/publication/materials/121046.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "वैशाख",
+  "volume": "१७",
+  "issue": "२",
+  "serial": "३८०",
+  "url": "http://supremecourt.gov.np/publication/materials/110899.pdf"
+ },
+ {
+  "year": "२०६५",
+  "month": "वैशाख",
+  "volume": "१७",
+  "issue": "१",
+  "serial": "३७९",
+  "url": "http://supremecourt.gov.np/publication/materials/115236.pdf"
+ }
+]

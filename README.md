@@ -7,11 +7,12 @@ companies, restaurants and hospitality, contracts, trademarks and patents, tax, 
 **Live site:** https://drabid09.github.io/nepal-law/
 
 It answers in a conversational chat, entirely in the browser, from a knowledge base of about
-45,000 items. There is no AI service or API key involved.
+66,000 items. There is no AI service or API key involved.
 
 | Layer | Items | Source |
 |---|---|---|
 | Supreme Court judgments | 33,330 | The court's public judgment upload register, 2078 BS onward: case number, parties, dates, official full-text links |
+| Supreme Court Bulletin summaries | 20,676 | 348 of the 431 issues of the court's fortnightly Bulletin (सर्वोच्च अदालत बुलेटिन), 2065 BS onward: bench, case number, parties, date and the summary of what was held, extracted from the PDFs |
 | Published Supreme Court decisions | 10,487 | Every decision in Nepal Kanoon Patrika (nkp.gov.np), 2015–2082 BS: citation, bench, parties, headnotes, law applied, precedents |
 | Curated notes | 788 | Researched English notes on statutes, procedures, corporate and hospitality practice, landmark cases, institutions and history, each with sources |
 | Laws and publications | 605 | Law Commission acts and regulations, the court's important decisions, Supreme Court Bulletin issues |
@@ -23,8 +24,8 @@ It answers in a conversational chat, entirely in the browser, from a knowledge b
 - **Chat** answers plain questions in English or Nepali, follows up naturally ("what about the
   fees?", "tell me more", "show me the cases"), looks up a case by number (`079-CI-0473`), a
   decision by number ("decision 9999"), or a party ("cases against नेपाल टेलिकम").
-- **Cases** searches the published decisions, every judgment since 2078 BS, and the laws and
-  publications library.
+- **Cases** searches the published decisions, the Bulletin summaries, every judgment since 2078 BS,
+  and the laws and publications library.
 - **Explore**, **Timeline** and **Latest** browse the curated notes, the legal history and the headlines.
 - **Customize** edits the profile, practice areas, focus (corporate, litigation or general), accent
   colour and light or dark mode, saved per browser. `docs/profile.json` sets the defaults.
@@ -35,6 +36,7 @@ It answers in a conversational chat, entirely in the browser, from a knowledge b
 |---|---|
 | `data/*.json` | Curated notes, one JSON array per topic, following `data/SCHEMA.md` |
 | `data/nkp/` | Harvested Nepal Kanoon Patrika decisions and the bulletin list |
+| `data/bulletins/` | Decision summaries extracted from the Bulletin PDFs (`decisions.jsonl.gz`), and the glyph table used to repair them (the PDFs themselves are not committed) |
 | `data/sc/` | Harvested Supreme Court upload register and the important-decisions list |
 | `data/lawcommission.jsonl` | Harvested Law Commission instruments |
 | `docs/` | The website (static HTML, CSS and JS) and its generated indexes, served by GitHub Pages |
@@ -52,7 +54,27 @@ python3 -m http.server 8765 --directory docs
 ```bash
 python3 -I tools/dedupe.py && python3 -I tools/build_kb.py
 python3 -I tools/build_nkp.py && python3 -I tools/build_sc.py && python3 -I tools/build_library.py
+python3 -I tools/build_bulletins.py
 ```
+
+### Re-extracting the Bulletin
+
+The Bulletin PDFs need `pypdf` and `fonttools` (`python3 -m venv .venv && .venv/bin/pip install pypdf fonttools`).
+
+```bash
+python3 -I tools/harvest_bulletin_list.py
+python3 -I tools/fetch_bulletins.py
+.venv/bin/python -I tools/glyph_recover.py build
+.venv/bin/python -I tools/extract_bulletins.py
+```
+
+The court's PDFs come in three kinds of type:
+
+- **2077 BS onward:** Unicode with a font whose conjuncts map to Latin-1 placeholders, repaired by `tools/kalimati_fix.py`.
+- **2072–2076 BS:** the same font exported with those conjuncts unmapped. They are recovered by matching each glyph's outline against the newer issues (`tools/glyph_recover.py`).
+- **Before 2072 BS:** mostly legacy Preeti-layout fonts, converted by `tools/preeti.py`.
+
+83 issues are not yet extracted, mostly from 2065 and 2070–2071: they use an unnamed-glyph Kalimati export or Rukmini/Kokila fonts.
 
 ## How it was collected
 

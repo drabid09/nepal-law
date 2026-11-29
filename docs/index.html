@@ -5,12 +5,12 @@
 <title>Nepal Law · Rochak Dhungel</title>
 <meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="A personal Nepal-law research desk for Advocate Rochak Dhungel, co-founder of Kanooni Astra: corporate and commercial law, tens of thousands of Supreme Court judgments, and a conversational knowledge base.">
+<meta name="description" content="A personal Nepal-law research desk for Advocate Rochak Dhungel, co-founder of Kanooni Astra: corporate and commercial law, over 65,000 Supreme Court judgments, decision summaries and notes, and a conversational knowledge base.">
 <link rel="icon" href="https://kanooniastra.com/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=21">
+<link rel="stylesheet" href="style.css?v=22">
 </head>
 <body>
 <header class="nav">
@@ -62,6 +62,7 @@
       </div>
       <div class="segmented" id="casesSource">
         <button type="button" class="on" data-src="nkp">Published decisions (NKP)</button>
+        <button type="button" data-src="bul">Bulletin summaries</button>
         <button type="button" data-src="sc">All judgments since 2078 BS</button>
         <button type="button" data-src="lib">Laws &amp; publications</button>
       </div>
@@ -116,6 +117,7 @@
       <ul>
         <li><b>Curated notes</b> on statutes, procedures, institutions, history and landmark cases, each with its sources.</li>
         <li><b>Every decision published in Nepal Kanoon Patrika</b> (ने.का.प.), the Supreme Court's official law report: number, citation, bench, parties, headnote (नजिर), cited law and a link to the full judgment on nkp.gov.np.</li>
+        <li><b>Decision summaries from the Supreme Court Bulletin</b> (सर्वोच्च अदालत बुलेटिन), the court’s fortnightly digest, from 348 issues since 2065 BS: bench, case number, parties, decision date and the summary of what was held, with a link to the issue’s PDF. The text was extracted from the court’s PDFs, including older issues set in legacy Preeti fonts, so check the original before citing.</li>
         <li><b>Every Supreme Court judgment uploaded since 2078 BS</b>, from the court's public upload register: case number, parties, registration and decision dates, and official links to the full text.</li>
         <li><b>Legal headlines</b> from the Nepali press, refreshed weekly.</li>
       </ul>
@@ -129,7 +131,7 @@
       <h2>Make it yours</h2>
       <p>The <b>Customize</b> page changes the profile on Home, the practice areas, the focus (corporate, litigation or general), the accent colour and light or dark mode. To change what every visitor sees, edit <code>docs/profile.json</code> in the <a href="https://github.com/drabid09/nepal-law" target="_blank" rel="noopener">repository</a>.</p>
       <h2>How it stays current</h2>
-      <p>A GitHub Action runs every Monday: it pulls legal headlines, collects newly published Nepal Kanoon Patrika decisions and newly uploaded Supreme Court judgments, and rebuilds the indexes.</p>
+      <p>A GitHub Action runs every Monday: it pulls legal headlines, collects newly published Nepal Kanoon Patrika decisions, newly uploaded Supreme Court judgments, new Bulletin issues and new Law Commission instruments, and rebuilds the indexes.</p>
       <h2>What it is not</h2>
       <p>It is not legal advice, not a substitute for the official text, and not an advertisement or solicitation. Notes were researched from public sources and flag what could not be verified. Statutes change and court practice varies, so check the official text at lawcommission.gov.np and supremecourt.gov.np before relying on anything.</p>
     </div>
@@ -198,6 +200,6 @@
     <div id="detailBody"></div>
   </div>
 </div>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>

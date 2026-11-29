@@ -34,6 +34,11 @@ jobs:
         run: |
           last=$(python3 -c "import json; print(max(json.loads(l)['id'] for l in open('data/lawcommission.jsonl') if l.strip()))")
           python3 -I tools/harvest_lawcommission.py --start $((last - 50)) --end $((last + 400)) --workers 2
+      - name: Collect new Supreme Court Bulletin issues
+        run: |
+          pip install --quiet pypdf fonttools
+          python3 -I tools/harvest_bulletin_list.py
+          python3 -I tools/extract_bulletins.py --new
       - name: Rebuild every index
         run: |
           python3 -I tools/clean_nkp.py
@@ -41,12 +46,13 @@ jobs:
           python3 -I tools/build_nkp.py
           python3 -I tools/build_sc.py
           python3 -I tools/build_library.py
+          python3 -I tools/build_bulletins.py
       - name: Commit if changed
         run: |
           git config user.name "nepal-law-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/ data/nkp data/sc data/lawcommission.jsonl
-          git diff --cached --quiet || git commit -m "Weekly refresh: headlines, decisions, judgments, laws ($(date -u +%Y-%m-%d))"
+          git add docs/ data/nkp data/sc data/lawcommission.jsonl data/bulletins/decisions.jsonl.gz data/bulletins/done.txt
+          git diff --cached --quiet || git commit -m "Weekly refresh: headlines, decisions, judgments, bulletins, laws ($(date -u +%Y-%m-%d))"
           git push
 
   draft:
