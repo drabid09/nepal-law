@@ -4,6 +4,20 @@ A personal research desk on the law of Nepal for **Advocate Rochak Dhungel, co-f
 [Kanooni Astra](https://kanooniastra.com)**, set up for corporate and commercial practice:
 companies, restaurants and hospitality, contracts, trademarks and patents, tax, labour and disputes.
 
+## In plain words
+
+**What it is:** A searchable library of Nepal's law (court decisions, acts and legal news) with a chat box you can ask questions in English or Nepali. It runs entirely in the browser, with no AI service behind it.
+
+**What's inside:**
+- `data/`: the collected material, such as Supreme Court judgments and bulletins, decisions from the High, Special and District Courts, and Law Commission acts
+- `docs/`: the website itself, served free by GitHub Pages
+- `tools/`: small programs that collect the material from public government sites and turn it into searchable indexes
+- `.github/workflows/`: timers that keep collecting new court decisions and refresh the news and laws every week
+
+**Why it exists:** Nepal's legal information is spread across many government sites that are slow and hard to search. This brings it together in one fast place. It was set up for Advocate Rochak Dhungel (Kanooni Astra) for his corporate and commercial practice.
+
+**What I'm aiming for:** A complete, always-current legal research desk that updates itself, costs nothing to run, and makes finding the right case or law take seconds instead of hours. It is not legal advice; the official texts remain the authority.
+
 **Live site:** https://drabid09.github.io/nepal-law/
 
 It answers in a conversational chat, entirely in the browser, from a knowledge base of about
