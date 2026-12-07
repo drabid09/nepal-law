@@ -5,6 +5,10 @@ name: Harvest court decisions
 # lists (tools/harvest_causelists.py) on GitHub's servers, then rebuilds docs/courts/.
 # Resumable: each court keeps data/courts/<court>/done.txt, so every run continues where the last
 # stopped and, once the backlog is done, only picks up new hearing days.
+#
+# A full pass over every court can take more than a day, longer than the 6-hour schedule. A run
+# that starts while an earlier one is still going exits at once (and succeeds) instead of
+# waiting in the queue, where GitHub would cancel it when the next one arrived.
 
 on:
   schedule:
@@ -20,27 +24,41 @@ on:
 
 permissions:
   contents: write
-
-concurrency:
-  group: harvest-courts
-  cancel-in-progress: false
+  actions: read
 
 jobs:
   plan:
     runs-on: ubuntu-latest
     outputs:
       courts: ${{ steps.list.outputs.courts }}
+      busy: ${{ steps.busy.outputs.busy }}
     steps:
+      - id: busy
+        name: Is an earlier harvest still running?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          older=$(gh api "repos/${{ github.repository }}/actions/workflows/harvest-courts.yml/runs?per_page=50" \
+            --jq "[.workflow_runs[] | select(.id < ${{ github.run_id }} and (.status == \"in_progress\" or .status == \"queued\" or .status == \"waiting\" or .status == \"pending\"))] | length")
+          if [ "$older" -gt 0 ]; then
+            echo "busy=true" >> "$GITHUB_OUTPUT"
+            echo "An earlier harvest is still running; it will carry on. Nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "busy=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
+        if: steps.busy.outputs.busy != 'true'
         with:
           sparse-checkout: tools
       - id: list
+        if: steps.busy.outputs.busy != 'true'
         run: |
           sel="${{ github.event.inputs.courts || 'all' }}"
           python3 -I -c "import sys,json; sys.path.insert(0,'tools'); import harvest_causelists as H; s=sys.argv[1]; c=H.HIGH+['specialcourt']+H.DISTRICT if s=='all' else H.HIGH+['specialcourt'] if s=='hc' else H.DISTRICT if s=='dc' else s.split(','); print('courts='+json.dumps(c))" "$sel" >> "$GITHUB_OUTPUT"
 
   harvest:
     needs: plan
+    if: needs.plan.outputs.busy != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 345
     strategy:
@@ -67,8 +85,8 @@ jobs:
           exit 1
 
   build:
-    needs: harvest
-    if: always()
+    needs: [plan, harvest]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.busy != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
