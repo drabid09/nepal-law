@@ -46,7 +46,7 @@ jobs:
           else
             echo "busy=false" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: steps.busy.outputs.busy != 'true'
         with:
           sparse-checkout: tools
@@ -67,7 +67,7 @@ jobs:
       matrix:
         court: ${{ fromJson(needs.plan.outputs.courts) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           sparse-checkout: |
             tools
@@ -81,7 +81,10 @@ jobs:
           git add data/courts/${{ matrix.court }}
           git diff --cached --quiet && exit 0
           git commit -m "Court decisions: ${{ matrix.court }} ($(date -u +%Y-%m-%d))"
-          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 20 + 5)); done
+          for i in 1 2 3 4 5 6 7 8; do
+            if git pull --rebase -q; then git push -q && exit 0; else git rebase --abort 2>/dev/null; fi
+            sleep $((RANDOM % 20 + 5))
+          done
           exit 1
 
   build:
@@ -89,20 +92,25 @@ jobs:
     if: always() && needs.plan.result == 'success' && needs.plan.outputs.busy != 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           sparse-checkout: |
             tools
             data/courts
             docs/courts
-      - name: Rebuild docs/courts
-        run: python3 -I tools/build_courts.py
-      - name: Commit
+      - name: Rebuild docs/courts and commit
         run: |
           git config user.name "nepal-law-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A docs/courts
-          git diff --cached --quiet && exit 0
-          git commit -m "Rebuild High Court decisions index ($(date -u +%Y-%m-%d))"
-          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep 10; done
+          # docs/courts is generated, so never merge it: when main has moved,
+          # start again from the newest main and rebuild.
+          for i in 1 2 3 4 5 6; do
+            git fetch -q --depth 1 origin main && git reset -q --hard origin/main
+            python3 -I tools/build_courts.py
+            git add -A docs/courts
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Rebuild High Court decisions index ($(date -u +%Y-%m-%d))"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
           exit 1
