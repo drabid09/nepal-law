@@ -9,32 +9,53 @@ permissions:
   contents: write
   pull-requests: write
 
+# Each source is collected on its own: when one government site is down or
+# drops the connection, the others still go through, the indexes are rebuilt
+# and committed, and the run ends with a warning naming the source that was
+# skipped (next week's run picks it up), instead of failing and losing the
+# whole run's work.
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
 jobs:
   news:
     name: Refresh legal news feed
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Fetch RSS feeds
+        id: rss
+        continue-on-error: true
         run: python3 -I tools/fetch_updates.py
       - name: Re-harvest newly published NKP decisions
+        id: nkp
+        continue-on-error: true
         run: |
           last=$(cat data/nkp/*.jsonl | python3 -c "import sys,json; print(max(json.loads(l)['id'] for l in sys.stdin if l.strip()))")
           python3 -I tools/harvest_nkp.py --start $((last - 30)) --end $((last + 300)) --workers 2 --pause 0.3
       - name: Collect newly uploaded Supreme Court judgments (current and previous BS year)
+        id: sc
+        continue-on-error: true
         run: |
           y=$(ls data/sc/uploads-*.jsonl | sed 's/.*uploads-//; s/.jsonl//' | sort | tail -1)
           sed -i "/^$y\//d" data/sc/done-dates.txt || true
           python3 -I tools/harvest_sc_uploads.py --from $y --to $((y + 1)) --workers 2 --pause 0.3
           python3 -I tools/dedupe_sc.py
       - name: Collect new Law Commission instruments
+        id: lawcommission
+        continue-on-error: true
         run: |
           last=$(python3 -c "import json; print(max(json.loads(l)['id'] for l in open('data/lawcommission.jsonl') if l.strip()))")
           python3 -I tools/harvest_lawcommission.py --start $((last - 50)) --end $((last + 400)) --workers 2
       - name: Collect new Supreme Court Bulletin issues
+        id: bulletins
+        continue-on-error: true
         run: |
           pip install --quiet pypdf fonttools
           python3 -I tools/harvest_bulletin_list.py
@@ -53,8 +74,26 @@ jobs:
           git config user.name "nepal-law-bot"
           git config user.email "actions@users.noreply.github.com"
           git add docs/ data/nkp data/sc data/lawcommission.jsonl data/bulletins/decisions.jsonl.gz data/bulletins/done.txt
-          git diff --cached --quiet || git commit -m "Weekly refresh: headlines, decisions, judgments, bulletins, laws ($(date -u +%Y-%m-%d))"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Weekly refresh: headlines, decisions, judgments, bulletins, laws ($(date -u +%Y-%m-%d))"
+          # The court harvester pushes to main at the same time; rebase and retry.
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 20 + 5)); done
+          exit 1
+      - name: Report skipped sources
+        if: always()
+        run: |
+          skipped=""
+          [ "${{ steps.rss.outcome }}" = failure ] && skipped="$skipped RSS feeds,"
+          [ "${{ steps.nkp.outcome }}" = failure ] && skipped="$skipped NKP decisions,"
+          [ "${{ steps.sc.outcome }}" = failure ] && skipped="$skipped Supreme Court judgments,"
+          [ "${{ steps.lawcommission.outcome }}" = failure ] && skipped="$skipped Law Commission,"
+          [ "${{ steps.bulletins.outcome }}" = failure ] && skipped="$skipped Supreme Court Bulletin,"
+          if [ -n "$skipped" ]; then
+            echo "::warning::Skipped this week (source unreachable; next run retries):${skipped%,}"
+            echo "Skipped this week:${skipped%,}" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "All sources collected." >> "$GITHUB_STEP_SUMMARY"
+          fi
 
   draft:
     name: Draft new entries with Claude

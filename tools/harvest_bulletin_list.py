@@ -1,10 +1,24 @@
 #!/usr/bin/env python3
 """Refresh data/nkp/bulletins.json from the Supreme Court Bulletin list on nkp.gov.np."""
-import json, pathlib, re, urllib.request
+import json, pathlib, re, sys, time, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "nkp" / "bulletins.json"
 UA = "nepal-law-harvester/1.0 (+https://github.com/drabid09/nepal-law)"
-html = urllib.request.urlopen(urllib.request.Request("https://nkp.gov.np/bulletin", headers={"User-Agent": UA}), timeout=120).read().decode("utf-8", "replace")
+
+
+def fetch(url, tries=4):
+    """nkp.gov.np often drops the connection; try a few times before giving up."""
+    for attempt in range(1, tries + 1):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=120).read()
+        except Exception as e:
+            if attempt == tries:
+                raise
+            print(f"{url}: {e}; retrying in {30 * attempt}s", file=sys.stderr)
+            time.sleep(30 * attempt)
+
+
+html = fetch("https://nkp.gov.np/bulletin").decode("utf-8", "replace")
 items = []
 for row in re.findall(r"<tr.*?</tr>", html, re.S):
     url = re.findall(r'href="([^"]+\.pdf)"', row)
