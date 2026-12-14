@@ -1,43 +1,304 @@
 {
- "generated": "2026-11-30T10:27:21+00:00",
- "count": 57,
+ "generated": "2026-12-14T16:14:56+00:00",
+ "count": 80,
  "feeds": 18,
- "errors": [],
+ "errors": [
+  "The Kathmandu Post: parse error not well-formed (invalid token): line 1, column 13219"
+ ],
  "items": [
   {
-   "title": "Democracy isn’t holding Nepal back. Weak institutions are.",
-   "url": "https://english.onlinekhabar.com/democracy-isnt-holding-nepal-back-weak-institutions-are.html",
+   "title": "76 opposition lawmakers petition President to summon Parliament",
+   "url": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html",
    "source": "Onlinekhabar English",
-   "published": "2026-11-30",
-   "summary": "Nepal has changed its political system, rewritten its constitution and expanded political representation, yet the promise of economic prosperity remains largely unfulfilled. Unemployment, low productivity, limited industrial growth and the continued reliance on overseas employment remain defining features of its economy. For many frustrated citizens, democracy has increasingly become part of the p"
+   "published": "2026-12-14",
+   "summary": "Kathmandu, December 14 Opposition parties have submitted a formal petition to President Ram Chandra Paudel, demanding that the Federal Parliament be summoned. A total of 76 lawmakers signed the petition seeking a parliamentary session. Bhishmaraj Angdembe, leader of the main opposition Nepali Congress parliamentary party, confirmed on Monday that the petition had been registered. The […] \n The pos"
   },
   {
-   "title": "Australia raises onshore visa application fees by A$1,500 across several categories",
-   "url": "https://english.onlinekhabar.com/australia-raises-visa-fee.html",
+   "title": "28 charged in Rs 2.17 billion Malaysia medical check-up fraud case",
+   "url": "https://english.onlinekhabar.com/malaysia-medical-check-up-fraud-case.html",
    "source": "Onlinekhabar English",
-   "published": "2026-11-30",
-   "summary": "Sydney, November 30 Australia’s federal government has increased visa application fees for people applying from within the country, adding A$1,500 to charges across several visa categories. The new rules came into effect on Saturday, November 28, adding to an earlier fee increase introduced in July 2026. The government says the move is aimed at reducing […] \n The post  Australia raises onshore vis"
+   "published": "2026-12-14",
+   "summary": "Kathmandu, December 14 The Kathmandu District Government Attorney’s Office has filed a case against 28 people over alleged fraud in the medical examination process for Nepali workers travelling to Malaysia. The case was filed at the Kathmandu District Court on Monday following a two-month investigation by the Central Investigation Bureau (CIB) of Nepal Police. The […] \n The post  28 charged in Rs"
   },
   {
-   "title": "NHRC team visits Kathmandu police complex to check on Inam Sapkota’s condition",
-   "url": "https://english.onlinekhabar.com/nhrc-team-visits-inam-sapkotas.html",
+   "title": "President Paudel issues ordinance to amend forest and environment laws",
+   "url": "https://english.onlinekhabar.com/president-ordinance-forest-environment.html",
    "source": "Onlinekhabar English",
-   "published": "2026-11-30",
-   "summary": "Kathmandu, November 30 A team from the National Human Rights Commission has visited a police office to check on the condition of alleged fixer Inam Sapkota. The team went to the District Police Range, Kathmandu, on Monday. Sapkota was arrested on September 30. The District Police Range, Kathmandu, is investigating him on charges of money […] \n The post  NHRC team visits Kathmandu police complex to"
+   "published": "2026-12-14",
+   "summary": "Kathmandu, December 14 President Ram Chandra Paudel has issued another ordinance, the President’s Office said on Monday. According to President’s Office spokesperson Madan Koirala, Paudel issued the Ordinance to Amend Some Nepal Acts Related to Forests and the Environment, 2026, to facilitate investment and infrastructure development. The ordinance was issued on the recommendation of the […] \n The"
   },
   {
-   "title": "NHRC team visits Kathmandu Police Circle to assess condition of arrested Inam Sapkota",
-   "url": "https://english.khabarhub.com/2026/30/577493/",
+   "title": "Election Commission did not register Deuba faction’s petition today",
+   "url": "https://english.onlinekhabar.com/did-not-register-deuba-factions.html",
+   "source": "Onlinekhabar English",
+   "published": "2026-12-14",
+   "summary": "Kathmandu, December 14 The Election Commission did not register a petition submitted by Sher Bahadur Deuba’s faction of the Nepali Congress on Monday. The petition sought to update the party’s working committee elected at the faction’s general convention. Leaders of the faction went to the Election Commission to seek the update after a meeting of […] \n The post  Election Commission did not registe"
+  },
+  {
+   "title": "Malaysia fraud case filed against 28 people, Rs 2.17 billion claimed",
+   "url": "https://english.onlinekhabar.com/malaysia-fraud-case-filed.html",
+   "source": "Onlinekhabar English",
+   "published": "2026-12-14",
+   "summary": "Kathmandu, December 14 A case has been filed over the fraud involving health checkups for Nepali workers bound for Malaysia. The Kathmandu District Government Attorney’s Office filed the case at the Kathmandu District Court on Monday. It did so after a two-month investigation by the Central Investigation Bureau (CIB) of Nepal Police. The case names […] \n The post  Malaysia fraud case filed against"
+  },
+  {
+   "title": "Expelled RPP leader Uddhav Thapa contests for General Secretary",
+   "url": "https://english.onlinekhabar.com/expelled-rpp-leader-uddhav-thapa-contests-for-general-secretary.html",
+   "source": "Onlinekhabar English",
+   "published": "2026-12-14",
+   "summary": "Kathmandu, December 14 Uddhav Thapa, the former leader of the Rastriya Prajatantra Party (RPP) parliamentary party in Bagmati Province, who was expelled from the party for supporting the provincial government against its decision, has filed his candidacy for the post of general secretary. Thapa entered the race after a court order allowed party members facing […] \n The post  Expelled RPP leader Ud"
+  },
+  {
+   "title": "President invites opposition parties to Sheetal Niwas over parliament session demand",
+   "url": "https://english.khabarhub.com/2026/14/579348/",
    "source": "Khabarhub",
-   "published": "2026-11-30",
-   "summary": "KATHMANDU: A team from the National Human Rights Commission (NHRC) has visited the District Police Circle, Kathmandu, to assess the situation of Inam Sapkota, who was arrested on charges of acting as a middleman. Sapkota’s wife, Kabita Pandey, had filed a complaint with the commission on Friday, seeking protection for her husband’s life. Following the […]"
+   "published": "2026-12-14",
+   "summary": "KATHMANDU: President Ram Chandra Paudel has summoned the leaders of opposition parties who submitted a petition demanding the convening of a session of the Federal Parliament. The President has called the leaders of the concerned parliamentary parties to Sheetal Niwas at 12 noon tomorrow (Tuesday), according to opposition party leaders. On Monday, opposition parties submitted […]"
   },
   {
-   "title": "NHRC Annual Report presented to President Paudel",
-   "url": "https://english.khabarhub.com/2026/30/577485/",
+   "title": "Opposition parties submit petition to President to convene Federal Parliament session",
+   "url": "https://english.khabarhub.com/2026/14/579342/",
    "source": "Khabarhub",
-   "published": "2026-11-30",
-   "summary": "KATHMANDU: The National Human Rights Commission (NHRC) has submitted its annual report for the fiscal year 2082/83 BS to President Ramchandra Paudel. NHRC Chairperson Top Bahadur Magar presented the report to President Paudel during a programme held at the Office of the President, Shital Niwas, on Sunday, according to the Office of the President."
+   "published": "2026-12-14",
+   "summary": "KATHMANDU: Opposition parties have submitted a petition to President Ram Chandra Paudel, seeking the convening of a session of the Federal Parliament. According to an opposition party leader, they submitted the petition to the President’s Office on Monday after the government delayed calling the parliamentary session. The petition carries the signatures of 76 lawmakers, exceeding […]"
+  },
+  {
+   "title": "Two arrested in Chitwan over alleged cryptocurrency transactions worth Rs 39.1 million",
+   "url": "https://english.khabarhub.com/2026/14/579324/",
+   "source": "Khabarhub",
+   "published": "2026-12-14",
+   "summary": "CHITWAN: Police have arrested two people in Chitwan on suspicion of accumulating and trading cryptocurrency worth Rs 39.1 million. According to the District Police Office, Chitwan, police raided Saino Tea and Coffee Cafe in Bharatpur Metropolitan City-10 and arrested two people, including the cafe owner. The arrested individuals have been identified as Sandip Paudel, 25, […]"
+  },
+  {
+   "title": "Supreme Court Hearing on Gandaki CM's Petition Postponed",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkV4UXZjSmMwWlpYaTNTSkRJS0FFNjI1VllFcGZwQ0F3aWdjZzJYMXdfNFZJVzF0aklWbkJ3NElEQkVHVkl1Qjl5ZUpmZnBDNDB3ZEF5M2x5WEdaZ2VRRkNnN3RqV0FMdV9kVnJXdTdqVms4VXA4VW5RVWw2U3lDQjZEekZHbVAzZEpRRU9tSTBYbWxRWWhOdGJNZV85NVdsTHV2RnNUSnBwN3UxTTRMOWp5VFZZMlNseWlUWFFOZ1ZxOVN5NVVkUg?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-14",
+   "summary": "Supreme Court Hearing on Gandaki CM's Petition Postponed    Ratopati"
+  },
+  {
+   "title": "Government Amends Electricity Act via Ordinance, Opening Doors for Private Sector in Trade and Transmission",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVzBabzl3WFc3ZEowbzI1c1ptMXdfN3hjby1JZ0xHZkFLWVNrQ29IMEJ0X2tTNkh2UGRMSGh2ekxGV1V2bEpaVHVrcmhtYUJQN2RTcnlmQS1LY3pydHlPdEo2RkZsaDFoOU1Rb0FSZWZ1VzZKVFBxNE91djJtdzc0QkRDZlNHX25nUENua2FoOUw4eV8xV2g0cWtpUGE3M2pKX3FnSmVlWW9mZzFrRGxHWXJTM3Y4cUE1alFxNXVyNjl2ZEdFWEFpbnh1Z3RHTzdZMWNnNzEzOXdwbWdCM3NtOTR3ZTJfeFNRY01J?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-14",
+   "summary": "Government Amends Electricity Act via Ordinance, Opening Doors for Private Sector in Trade and Transmission    Ratopati"
+  },
+  {
+   "title": "Bill drafted to amend laws related to non-resident Nepalis",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UTUR3U1FhQm5PZFJ4MWNLWDc2bm5haWtuM2gtS0VTS3hvSUpaZTVqU2FZNjNwX2MxbGV4d2t1a3VPRmxDelRMejJnVks0cnNzaXpGM0pPRG9MMkFGcVlJSXUwOFcxRzlxWnFSLVlsZlZmeG5WQmhLNEc0TQ?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-12-14",
+   "summary": "Bill drafted to amend laws related to non-resident Nepalis    OnlineKhabar English News"
+  },
+  {
+   "title": "Special Court begins final hearing in Rs 10.13 billion Passport Procurement Corruption Case",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObTI4R2dWUjI0a0haREJIcXZweEkta3hMY2VIeWJYR2dKLUo1TVprQ2VoZmxLaDdFaG5STE9NX055akRFcU0tdGpZakFqVUtOMzZZTHNXVkhGT2dzZ3FGbDh0czU2ZHdmdVllenhuZ3haZUtmQjZHZWpDUndNTVdfSnp3VGxidzdhd3dJWVZ5WmlKZ3hheHRyY1lLU25IOEhIeWU5a1FvMG0wYXNIRUlFQUdtVnloRkNXYnl1Zi15aHY5bV9RaGVtVA?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-12-14",
+   "summary": "Special Court begins final hearing in Rs 10.13 billion Passport Procurement Corruption Case    OnlineKhabar English News"
+  },
+  {
+   "title": "President Issues Ordinance to Amend Electricity Laws for Investment Facilitation",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU5hTEw2VWgybjZjMW43RE9MbkE1b0xvQjVYby16OHhXamNrdDNiQU12QV9WMC1iVExoeEJjRDUtYzBXM2Y2V292LTBUeXRFN19jU2k0cUQ1RzQyYk1tRVBIRG55dFU0U3RIMXdGYXE3UXNneEpmbDc1ZHl5S1loRmNYbGw?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-11",
+   "summary": "President Issues Ordinance to Amend Electricity Laws for Investment Facilitation    Ratopati"
+  },
+  {
+   "title": "President Paudel Issues Ordinance to Amend Electricity Laws - Nepal Samaj",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3TWNkVWV5eUJjOG9IcGwtQ2dldml1M1VMY3ZVQjlBd2FpdDd3c0xYUWRUTDVQTmIzbWZF?oc=5",
+   "source": "Howl.Link",
+   "published": "2026-12-11",
+   "summary": "President Paudel Issues Ordinance to Amend Electricity Laws - Nepal Samaj    Howl.Link"
+  },
+  {
+   "title": "Government Amends Electricity Act to Facilitate Investment and Infrastructure Development",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNXzFQZWYxYURjTnlxLVN5MVNvb2djVk95T2xhNTRpQnR4NmtjWHowNFV6Qi1tSUZ1dE1uNDhoU1N4SWNwRVVvSzFma3A0bjktZUd1X1NRMGlwXzkySUpCeXFyMWVZOEFZdGgxSk5PSXdFbm9ZNVRYZkh6ZFY5OVVVQ3NVbG1iYjBHNUN1TWg5OFR0ZDYtdUloZ05HdUpKOTk5dDNSWElyRFR0T2RWQld5WjRxMk5LdTJvaklTa3lhSGczY0YybFNOakhOZWdGbmtNMEVNMlZrUnpJalY3dUpfWTlTcF9oSGcxX3p0ZjZpR0JPRkNlTkNLTEwzX2xETVFXZjlyVWFfWExVVlZTMkVKYnZXOA?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-11",
+   "summary": "Government Amends Electricity Act to Facilitate Investment and Infrastructure Development    Ratopati"
+  },
+  {
+   "title": "Lawyers Dance Viral on Social Media During Nepal Bar Association Event",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzQwYmladTZfQUpVOW5XSkR0Z1FBbmRPcEZzdWRGN0hUX2tvSVgtNEQ0b2otaE9qdHBXWnhjZ3dqSTFOUFBWZlotT1BTOWxYejhUTlQ5N0FSY09GSFVveldQRFNDZnozTm9PVXlEbEE1VDNYNmxLeWMwaGRmV2s1OGhTZkxpLXVLOHBuSXJjdXh3YmlaQWZkbFpSTmQ0SnVYUmhpQmZ6UXpyQVBUUFFYaFJpMTBNa0l0T1RF?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-11",
+   "summary": "Lawyers Dance Viral on Social Media During Nepal Bar Association Event    Ratopati"
+  },
+  {
+   "title": "Nepal Bar Association Demands Climate Change Reparations and Human Oversight in AI Use",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1RkV2F5NnNXdVEyRVkxMnY3SzlEOEp4UmZDRU5mbGFveVMxSFpjT0Q4bWVsdzdxRW0zUXpPUkRQWnNMYjUyeExVdnAyUlZCWDRuMWtDY0l2dFE3ME1EVnk5TUdKejl1bUNFVy1SRU9PdXI2d0F2d0pOYXVxbXJTX0pjZXNLY1hpM1pUVlZmcFhqRUhpVktYc3JLYnZFV05qQXV1RkJ3Rjk1Q25zdFg4YUdQQ0R1MlhGU1ZwNzJmRzVIOG9OQ1NNaVVEZng1REtlWHZWcw?oc=5",
+   "source": "Hamro Patro",
+   "published": "2026-12-11",
+   "summary": "Nepal Bar Association Demands Climate Change Reparations and Human Oversight in AI Use    Hamro Patro"
+  },
+  {
+   "title": "CIAA files corruption case against Nepal Oil Corporation employee over fake academic certificate",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDZ6cGpKaVBFLWVFcExzeTF0djdsa3g2NjlsNlpUTEpyUklyQURGTHpLZV9lYkN2OXdoQVdVeklTVExyRndaeUxrcjI4bm8zTWREaGZQdURVVDlCaFlXX2JwNkJTdm9fX0dWUXJxUFkzeU9nU2tFM2FkNWpyM0JqYmRNSHN3bGlOcmNKZFNDVkpNMkI3M2xGMmVFS204VXhET3JNdlBubXROU254XzdnclNfd0hyVkdGQUsxc0dlc0VUenFNdnJUeGI2b3VROWM?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-12-11",
+   "summary": "CIAA files corruption case against Nepal Oil Corporation employee over fake academic certificate    OnlineKhabar English News"
+  },
+  {
+   "title": "Government Recommends Ordinance to Amend Land Laws for Investment Facilitation",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1Y2QmFqbEowOXlSYUFaYlJ0UGlHcHE4emI4T2VLZVRGcGIyNkIyZFlLWldzYlN3ejlvaUpQLUFJX1M1NjRvYTVjbUd1cEdhaFI0Z2hCaVJ1VS1pNGtnUGZhbzJQd3ZyUVUxdlRPVHBoRmxmV2RVR1lfOGpibG4wU2pLVlU1RVZwUDl2TnkxVFY0VmN0eEtNR2FWSG92OHduaGV3?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-10",
+   "summary": "Government Recommends Ordinance to Amend Land Laws for Investment Facilitation    Ratopati"
+  },
+  {
+   "title": "Supreme Court Rules Land Ceiling Inapplicable to Bank-Seized Non-Banking Assets",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOC1wV05kdHNlRlJURndYQmRLc1F4THh0MzA3WjhUamxMX01kUmljaUk5TDRPdW1Uc2owQmFrVDJaUm95dW1PS1BkZ2JFZFM0QjJYY0ZXTmxFRDFoek4xM2xsdUNkZ2ZvMnV1em81dTUzanhPOG1Wd05ITS0yQmk0MU9fX3NTRjdIaExUZ0MwbmRFaE1oZlRFNnhMRFFoUWV0SmptUWw1cTZ3Mk5vQU5jMGp3cGJHNTFJQjF5YjJKUFlVTUJnc2RLNGFYcjFJSGlGenpsd25GVlM?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-10",
+   "summary": "Supreme Court Rules Land Ceiling Inapplicable to Bank-Seized Non-Banking Assets    Ratopati"
+  },
+  {
+   "title": "Nepal Bar Association Forms New Committee to Investigate Judge Fuyal-Sapkota Controversy",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmQxaTgzSnRubFNuWnhfR3ZXanc5eXZXcFNydFgwUFAwZjZSWmFvNU5lNlo1aUdfWWR2UExtd3B4c3BpbHRRdzJBNmJTaXNmUkhIUUNyYms2Z21zT1g5eVA3ODIzM1gxZGE4VlRnc2xqa3NyNmY0RWNDQUtOanpscXZSVmxEMi1VT0JxNWtJN2p5N2NqLXF1RVRLVDNoWEpFaU02blozbFQ?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-10",
+   "summary": "Nepal Bar Association Forms New Committee to Investigate Judge Fuyal-Sapkota Controversy    Ratopati"
+  },
+  {
+   "title": "TI Nepal Raises Concerns Over Ordinance-Based Law Amendments",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUkxa0RRcnBHQzlrbUk3UkcwQS1TVUItOXBBMnl2RS1Tb2lNQUNZc0FiZXlGY1FQVHNiRHNUWjBqX1dGMGZVb1Q5Z1hqd1dYamgxQTdVY2VlSkVFSjJwU2pWdlpNekRwZWZVTVpZY0dzcUx6UUNOaUlwdzQtZ2JBc0ZzOXVGb1VtbU03U0trbGpnZDBkdVNaQ1U0QnU5Um9ZeXpDRzRaZGhON240bkZHbw?oc=5",
+   "source": "Nepal Samaj",
+   "published": "2026-12-09",
+   "summary": "TI Nepal Raises Concerns Over Ordinance-Based Law Amendments    Nepal Samaj"
+  },
+  {
+   "title": "Government fast-tracks legal reforms ahead of infrastructure summit",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHNLTGhudGJ3VnFPU0FYRFdONmc5Q1o1ZnF6LTlfRmFyaVhWZ1QxRW56UjRmSW8tdzB5X3hJcVFJSTZXdnVQQ2x1RkhsY2JuRkRxeE9tUUZKdWwxT0I4RUE5bFk2aElXMEpybmF5LW1sU2M2TlJyOTZycVB1V2RsdzBkc29WUjlPU201U2ZCZVhtUjJiQjdfN3pMalZFMHdpbjVIRkM5WmJoS0hrM3FKOERzelpvZXJDX0JSLUZXRQ?oc=5",
+   "source": "myRepublica",
+   "published": "2026-12-09",
+   "summary": "Government fast-tracks legal reforms ahead of infrastructure summit    myRepublica"
+  },
+  {
+   "title": "Government Amends Labor and Foreign Employment Laws for Investment Facilitation",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPclFpWnBGUEZXTHhBVVpfZmpNRTlsOGVSMnpHWkdiZnpPUzFMTFNJdS1CcEV0WVZrRXdKM0pERHpSVld3eXVkZGRZX0o2dHY3empWNnRudlM0NUhnejBneVRpLTU4eXRtZGU4bDZWS1g0RnRfRXRRbUtWY1hRSkc3aW1uZ1A2VXdaX00wa3VfUjdyNnJ4SWQzR0trSUpxcDhPNEUxcVpYTWV1MEFZVHlQQW5HRHZDcVJKRkJucjR6MUJqdi1heEhqQVJ1TjJndmV5TWVwVHF5Z05WWC1rVVgyajhVZm9nRHdoX2NqaTNhazd6YmV6Vl93RGRDdzFJZw?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-09",
+   "summary": "Government Amends Labor and Foreign Employment Laws for Investment Facilitation    Ratopati"
+  },
+  {
+   "title": "NC ready for constitutional amendments, calls for consensus before elections",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVBMczdGZDRXQ1JrbUpaclBGVUZXWHFKYUxkU19vWTJFa21yeGF5azhiQU1sZzFUa3ZmTnlWQUxZaHJfTFl0TWw0UDhQT05yOTdmdW54Rm1RUV9GcmthYXB5cXRqejdoU0lvRnJZTVFaSG5mYkhXcl9ueHM3ZDNzak8yc092SjhEdld3Y2xrRlRrOWRGOXpuYnZORVhISnh3c1FpRVBhSGY1VGpYcWZzZGNCbmk2NW5SXzRnY0M0MzdCalNvT3MzU21R?oc=5",
+   "source": "myRepublica",
+   "published": "2026-12-09",
+   "summary": "NC ready for constitutional amendments, calls for consensus before elections    myRepublica"
+  },
+  {
+   "title": "Sri Lanka, Nepal, Philippines, Hungary: Chief Justice Impeachments in Broken Democracies",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmZkUHd0VTNnSkpNTFlxRWVIZ2xCNHFWamEwaFBPYnhRTUZLYlRaZ1lZNnZpem4wYTlpSDM2b3M5Q2Y1ZDVHMjc3cjBPdDZDeXY4OEhEM2V3ZHVvaWlLWDRZVW9wcWozX3l1QzVmNWY0dmMxQm8zNENWQ1ZQNHFpSFYyOEgzOHdx?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-09",
+   "summary": "Sri Lanka, Nepal, Philippines, Hungary: Chief Justice Impeachments in Broken Democracies    조선일보"
+  },
+  {
+   "title": "CIAA files corruption case against Madhyapur Thimi official and relative over alleged Rs 3.3 million bribe",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSFV0NTRvNU1ELWhxU2JaWDBHakRScnNXTVNlQXpCXzA3ZERIaG11bldIaU5XbllMcDBBM2FpOVJEcGh3QV9PWHFZTHkzYi02VGVYNFIxOERyZ2xvTG40T1N5ZXY1T3RuQTg2ZUl5LXhuMnBXd0o1cnl0Y1QxWU9GeDdQUFhzVHhNMDFYN2w3SWJrM3RPWllfc1JmNXhFYldrUXMtM09LdHI4NTFQLTdQRDhYbmc4UXZfdFl6WFZ1c0JYYzFVRXJndEVB?oc=5",
+   "source": "myRepublica",
+   "published": "2026-12-09",
+   "summary": "CIAA files corruption case against Madhyapur Thimi official and relative over alleged Rs 3.3 million bribe    myRepublica"
+  },
+  {
+   "title": "More than half a dozen ordinances propose changes to 31 laws",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeXlMOENUM0dkOGRqNHJxdlV4NDZCNE9QVjhER1BLQ2RqQzBQSzhLZGJBdzRzTUNwcW9fQjBXUzZMeThGd2dQYVNhOE5RZHEyd0FraTlBOXlSZUpvZC1JOHZlZXlwUWl6c3hnRjZFMG5XdV9kUmwzRndaQ1VkUVo1cWYwbUpZXzNObm9BTzg1SzZiTDlUa0FYazZQQUxUTnpOcldSempiaV9aQQ?oc=5",
+   "source": "The Kathmandu Post",
+   "published": "2026-12-08",
+   "summary": "More than half a dozen ordinances propose changes to 31 laws    The Kathmandu Post"
+  },
+  {
+   "title": "What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026?",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yc1VVTmpZU2Jxd1VtXzRkSVBhWDJrNXVFdHhkSEEyS000NmRnMFBZX1h4dTV6ejg1TzZkQ2JXZHM1ME1GWE9PY24yaEcxMHBrNnhfNTMzRHpYekFwUlFaSklWT0FKdjVQTGsza0txRUNfSmtLVzVlcWdlM3Rwdw?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-12-08",
+   "summary": "What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026?    OnlineKhabar English News"
+  },
+  {
+   "title": "Parties Debate Election Schedule and Constitutional Reforms in High-Level Meeting",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPb0ppR0JkRGxIRFhpekx2QU94WVV2d1E1ZHNrX3R5RkozTjQyRUZpUTFfdjNza19DeTlTNmVISXVhd1dmZG5OYUJoTWxFMWZmUFN5SUZKYWZMUUNmS09NN011ckp5WVJhQjJnQTM0OF96ckh5SVVrY0JKOW43RnJrS0ZlNWV2NWg5Nlc3aTY0WGxLNzBnUE51ck04aGNhbDVOWm1udjVTeGI3TGZBZmJKR09la2Vsb29qQlBreGR5aWxFT0FITXIwN0xPakF3VmZST251WF9XYmp3WlJOSWNYZ0ZFRWZ1aVJ1Y25kZ25vVlBORG5OWU1zY2FQQ1A0VmRrczROcA?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-08",
+   "summary": "Parties Debate Election Schedule and Constitutional Reforms in High-Level Meeting    Ratopati"
+  },
+  {
+   "title": "High Court Sends Banking Offense Case for Mediation Directly to Court's Center",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzRJbXBvTl8xZWFvY3c5VDFUM29DSFVRV1dBY2diVTBtSkp2bk9sTU55SWJYWDJYVzdSX19jWC1iYk43dlVMYnptSkVDSm9GMXZiRm5xMEoyR1UwVURzckNVM1BFMkphX3lrS2VUSHpmT1J2LVhEdVJGT21wSThmWnRMczdVQmlKWHhRTGl6SlV5R0d3WWxybXdoOERGaEc5Z2dibk0xODBCN1VocDlnbkRfRV9mVUo4YWJzN2piXzJjMzA1Vlhn?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-08",
+   "summary": "High Court Sends Banking Offense Case for Mediation Directly to Court's Center    Ratopati"
+  },
+  {
+   "title": "Senior Advocate Tripathi Accuses Supreme Court of Ineffective Role in Constitutional and Legal Interpretation",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjItbnhiRjlFU0hCSkw4eC04SXk1ckFxU3hyNWk1WlBDN25vUUsweXl0UkY1S2tRNjNROENVZUdIUWN1eWJsODVCbWZjWHItOWVYdXBhUkgzODRrQ2NYZll2N0xIQ2N6Uk9LSWJQY0ZhY3A2RUF4YWFwaXB2VWYwSkdTNW82SEhyRnpqTjMtaVFGTUt6dWEyT1JpSVRVVkxlOVZoc2d2UjhSZkdjTU84N0JnWF9WellBc0VoRXRSNS1OSkdLdElLeW1CMTk3SU1GVnpabk5n?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-07",
+   "summary": "Senior Advocate Tripathi Accuses Supreme Court of Ineffective Role in Constitutional and Legal Interpretation    Ratopati"
+  },
+  {
+   "title": "Government Issues Ordinance Amending Tourism and Aviation Laws",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV1d5Z0FjOEZodzlaR1dqYWc1NHQ1azV6M1BjbDJneS0zeXFhd3lnZGxzaldQQmFEd3hDTFkyYVlPczhNSFhKdWFtTTFOYW4xY2tZRWdDVHBsTURPZHY3Z2NWa2FiODhaaXZheHU1MkNRdlg2bENMQ0dUSUNJOFZubHpGTk1FX19ORUVValIxTWE5X0NDYmw4dUdCek5WYVNKc3FIZUFDSzR6NjdVWGRQUlFpelFEdFQ1VFBfUUVma2VrOWxJRkVocXdBN2ZoclVGRmhlLXBaOEw3T0U?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-04",
+   "summary": "Government Issues Ordinance Amending Tourism and Aviation Laws    Ratopati"
+  },
+  {
+   "title": "Supreme Court Petition Filed to Stop Elephant Tourism",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbERUZEdzUHFSVzNuSVM2NEFkTm5uQTFNUGhZRkxiX1BBa3k1R01zbEoyUHZvZGV2WWtsM3pERHcwRF9wRGxESmlhQ0NtbHB3dTJKSUo2YnpMM3JaRmxwdzFrMm81aEJfZlQ1RTY2YzFLWXlfQUtVNEthREY1V1NpNllSSVNNMmkwYWxLOENPTV9ZN1JCRHI1ckVNd1htTFJ3dWxWbFJpOWhLQm03ZmZXblJtU3lLekxaTWdHMGtTSFV2TkZpbVZDekpUendOU0J2cnc?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-02",
+   "summary": "Supreme Court Petition Filed to Stop Elephant Tourism    Ratopati"
+  },
+  {
+   "title": "House Committee passes Bill to reinstate provisions of laws repealed through ordinance",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzB4VXJMZ1BVeE5yQk90Q3d2N2ltcFJLYll0T1ZqbzFnMklpaXRWdjBmSVlzTmFtelZral9QN25EZUdvRnk1eWt6YVB5SkttUzZUNlF0eFJyX3ZnaDlXa2tCeWpGeV9weFlyOWFVZk95cGxFZmx4OHVVNVVVZG8tMFdVYmRRc0lFRk12ajNzdE44SWpJdEJldkhqN3RlSU9XUkIwemJtSms0Q1BHNzlFMlBRbFY?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-12-02",
+   "summary": "House Committee passes Bill to reinstate provisions of laws repealed through ordinance    OnlineKhabar English News"
+  },
+  {
+   "title": "Minister Gautam Explains Bill to Revive Old Legal Provisions",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVNIS3lJNGc0bVdvUnViY3FUOVJuSTJIdXVnd0p2d3RzX2RidWZiMC1xV1pUN0lHTDRnbWJJVlBEYkZjMUxNNElnLVAxMHBiSzdhTHRpUVIzOW5YdzZSMWVTbHVQX0R2MkhKcWNlSl9xRjhha2dqUEtUVURkRHcxT2EtYzRaRWFoY2JraEtLVGRRLU5UcTRYQVQyMXUwMWdtYkFjYWhtbDM3UGVHNjJicmFwa0k3ZUlqN1FjY3Yyd1NKaDFBcGF4QzVlejdBZ1lRZkVuNktZc1AwR0hKbWc?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-02",
+   "summary": "Minister Gautam Explains Bill to Revive Old Legal Provisions    Ratopati"
+  },
+  {
+   "title": "CPN Chief Whip Dulal Criticizes Government, Suggests Law Was Fine, Only People Needed Changing",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb3Y3c2NYQm1HV0Q4WUtUTW9OWEY4UFhRM3JUemR2VjhEc3dLVThPQW1hRFl3R25lMnR1SkdESUFFUnFSb0ZVY3JnTDBIdGJqX3pGSklqaWl1YjZnU3V5UzRGV2ZidFhscldOOUVwdFNhTlV6S1hYUlQyaWlKZU9PNnlsV1RBdldlU01QcjNrODJ3cUl1MVpaWHdHaEF4X0JLQzdZdG4tRXhpWFo3OElLd1NrSUp0dGRjNzJaS2JyTFltc0tEbUoxX1FjcEI4blAxNEpN?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-02",
+   "summary": "CPN Chief Whip Dulal Criticizes Government, Suggests Law Was Fine, Only People Needed Changing    Ratopati"
+  },
+  {
+   "title": "Rising cybercrime highlights need for stronger online protection",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43c1hKUFRzUHdxcy1zLXVhTmJtTHdNQkFJSjAtOUg1TW1kbnp6R3ZObmFva1VWRkV6SHZaYjhWdWVlZ21pVmk4WURjb3U0MFJG?oc=5",
+   "source": "The Rising Nepal",
+   "published": "2026-12-02",
+   "summary": "Rising cybercrime highlights need for stronger online protection    The Rising Nepal"
+  },
+  {
+   "title": "Former PM Madhav Kumar Nepal Corruption Case Hearing Continues",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSDhwNk03YU9GSy1RZ19pY0lfcjROYjN2a29iME0yQVdIOE92cEhNZDh0ZTFOb2VySWxoeUdsaHZ1MEwweTN0X1Z2MFFvcVB0cExWamRDVGw1TEhMN1dicWFndjJ3WEhsSWw0dmk1Q2JBREE5MjhsR0ZGUHB2MmE5VUlGZGt3WnRWdEdtZW11WEEtaUlLOHhRYkFoRksybEJkM0ZRREtFMmE1VEJteTd0UnozSHRLU2Iwck5Oenp6ZUNkYi1qQmdUS0NKMHBMVVdEYkh3?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-02",
+   "summary": "Former PM Madhav Kumar Nepal Corruption Case Hearing Continues    Ratopati"
+  },
+  {
+   "title": "Supreme Court Rules Misleading Medical Reports in Rape Cases Constitute Corruption",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0Jzc2wyYWtHVWJvNC1hcGh2azVIWWRXa3Q3a0xFN2szalRhbXgtMlQ3UVRRcGJqWHAtTkFTc0FTY0JWdG1ZamJ4UjYzY0hDdFFHcmtrbXpfNjF3SXhKRnZZVnZOamxnQU45ZzJQWlFmWDVwbkQ2TE9KWHlkaDRsZEQwbHVWSWdSLVhXeVpJODNZazdtaDNYU0xOQTdkb1l1dDhSNGNoNW5BR0d1TWduZy1NV2JWVW13eXFjaV83R094elk3cUlMaQ?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-01",
+   "summary": "Supreme Court Rules Misleading Medical Reports in Rape Cases Constitute Corruption    Ratopati"
+  },
+  {
+   "title": "Supreme Court Administration Faces Criticism for Rejecting Public Interest Petitions",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUNpaXJPYlVrLUM1OUwwTXpaSGNCck81R2djMERsakZKY2hOUng0eW8ybWgzNVFVUldieThGdmtQZFdOSXF2MXgzUXVscWtHenJqU0RqdE40RUVPQXNmR1dUQmlVTlp6ZFVhTW5GRk1uYkRYUmpDeWZZVUxZLWlfeGs2NXQ5blZuSHZOU2ZwVTRiY1gtU1VLcWM1SGRkWmxpRnRCR2R1b2V2VVgyb0QyNzJoWnJNX1BmR1hNcldyV2RRLXlxZ3Iw?oc=5",
+   "source": "Ratopati",
+   "published": "2026-12-01",
+   "summary": "Supreme Court Administration Faces Criticism for Rejecting Public Interest Petitions    Ratopati"
   },
   {
    "title": "President to consult constitutional experts over three ordinances",
@@ -54,18 +315,18 @@
    "summary": "Hearing continues in corruption case against Madhav Nepal    OnlineKhabar English News"
   },
   {
-   "title": "Embassy’s refusal stalls Supreme Court ruling on video testimony from abroad",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFEwLW4tM0NtVnEwaXNPOXZFTnR5bk1WUmFlQjI5ZnZsNVM2LUNOSDhhSjlrS0V1enlPdnotTmR2cmp1TlBPSTNBX0lXLUd4TzVnamMxQWN4QjJSTmhfUktoa2pNcVEwOEh5UURZUmtDSHB4dWFqVXZqZmJ0cG9TYURjdXNOZDk3ZzZBQzRtTU5sTjhoWGczUGV6LS13M0lyNEozUlVhb0hmSmduVFRfR3UzVzB2dFhFRnVFSmZ6ZUJlckNieFc0MjQ4UzIxUQ?oc=5",
-   "source": "The Kathmandu Post",
-   "published": "2026-11-29",
-   "summary": "Embassy’s refusal stalls Supreme Court ruling on video testimony from abroad    The Kathmandu Post"
-  },
-  {
    "title": "Supreme Court Postpones Maina Sunuwar Case Verdict Again",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWno4WFNCNUd3TEFxNVFCbjV2MlVsR2VjemxzcnJ5bGxpaUI2ZFdhall6VW96M0tMV2N6OG5nWkRreUs4bVI1c0xhMG1lR2lkY1N3bGpVc1c3LW5GbTVxbFB4WEVHZmlxbFozTjFXSnZUeWZfMW1Ra28wMFBWQ3Rvc0R5XzhRc0lwbmdUak5oLUZCQVlPZXc?oc=5",
    "source": "Ratopati",
    "published": "2026-11-29",
    "summary": "Supreme Court Postpones Maina Sunuwar Case Verdict Again    Ratopati"
+  },
+  {
+   "title": "Embassy’s refusal stalls Supreme Court ruling on video testimony from abroad",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFEwLW4tM0NtVnEwaXNPOXZFTnR5bk1WUmFlQjI5ZnZsNVM2LUNOSDhhSjlrS0V1enlPdnotTmR2cmp1TlBPSTNBX0lXLUd4TzVnamMxQWN4QjJSTmhfUktoa2pNcVEwOEh5UURZUmtDSHB4dWFqVXZqZmJ0cG9TYURjdXNOZDk3ZzZBQzRtTU5sTjhoWGczUGV6LS13M0lyNEozUlVhb0hmSmduVFRfR3UzVzB2dFhFRnVFSmZ6ZUJlckNieFc0MjQ4UzIxUQ?oc=5",
+   "source": "The Kathmandu Post",
+   "published": "2026-11-29",
+   "summary": "Embassy’s refusal stalls Supreme Court ruling on video testimony from abroad    The Kathmandu Post"
   },
   {
    "title": "RSP opposed ordinance rule in opposition. Now it governs by ordinances",
@@ -75,6 +336,13 @@
    "summary": "RSP opposed ordinance rule in opposition. Now it governs by ordinances    OnlineKhabar English News"
   },
   {
+   "title": "Nepal Bar Association protests arrest of client from law firm",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kNEFWODJNcXdUVFM4N1NDelJaVEhlWEFoZUo2aVFzSDVYNS1NbV8wejZZSGl4SjBWbGhwMUEwR2p5bG1KajhrcWZRZXFGdw?oc=5",
+   "source": "Setopati",
+   "published": "2026-11-26",
+   "summary": "Nepal Bar Association protests arrest of client from law firm    Setopati"
+  },
+  {
    "title": "Nepal Bar Association Protests Police Action Inside Law Firm",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUhfV3pmSVpSanNUdVFzSkhkZENpblJmNXFERnhoQzFMVEdZYktqQkRWUS11cDB3N3hQLW94eVIzaDJYbmRzQ1ZUT2lpQS1adC1mNDNKektsSmNMTHo4aXVaLTVmOEpENWJETUlZQWlDMUJmdVNSWEVaMFlLbjVXVDZ1aWZ3SndIYmg1bzVacDR6Vi1vWExVR3U5YmRpN3lwNWZTMHhZLV9yRHB2R3M4MF9NeldpZXVXSW55YmF2Wm5Nd2s?oc=5",
    "source": "Ratopati",
@@ -82,11 +350,46 @@
    "summary": "Nepal Bar Association Protests Police Action Inside Law Firm    Ratopati"
   },
   {
-   "title": "Gagan Thapa Comments on Supreme Court Ruling and Party Discipline",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNX0dqaVkxdHVCMDZmMWZ4LTFwdDRjdzJXZWMwSVpiQnVpVWFXdmFlR3JBRFZSOUJ4VDZQdDZFSTRldlNsUVFiT1ZaX3pNRkNOWkJmNVV0amRLWFEyZ2ZTSEd4RkF6aUpuTlhKSWpmdjBPR1g5VUljRllualdnOVotRG1sa25URHNnbmI3V05IVXhaSk1VU2ItRWNYdVc5eGxWUU5HMi1RZ0VwLTE4Z0h6dUIwb2ttcWxJVjNlZ1dNdmgtbG40X0FGUFRxdzhzX2JadEtnMnhxWVQweXRRcDk0REhhaFA3ZjNWZ09HQW9PbGVuaU9CMFhJV1hUTXY5Q1Qtd3VN?oc=5",
+   "title": "Supreme Court declines interim order in Dan Bahadur Karki’s petition",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdkdEY1ViSXd5bHRyZ3RvTVZrM1VRZDBucFNEcm5VWEpyUlh4dUNmeGpHSGFtX1NzLTVIcFdXajZ2d1RkUTdmMlZNY0FmRGFyMmN5dG9QQTF2VjR3TW5zTm40TFplMjJyVWxKcS1BekxPTVYwUkg1X2dtdFBCMFI2ZjdjNDM1NC1hZjB4SEhaZGRqQUEyWkJRa2o0VElfYmx3QmgyV0twdm95enNMRnFWR1R0b2o?oc=5",
+   "source": "The Kathmandu Post",
+   "published": "2026-11-25",
+   "summary": "Supreme Court declines interim order in Dan Bahadur Karki’s petition    The Kathmandu Post"
+  },
+  {
+   "title": "Supreme Court refuses interim order on Dan Bahadur Karki’s writ petition",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbGtoOXIzY3lyNGkzYmF1WnZfSXZEVHZVQXRzOExfajJQNzZCeUdVWWJnT2ptQ01iNUpKMkJGQ3ZNWWY1TWRLWnR0WlBuLUM0ZEpKdGtEdnNkNXowMm1Xc05fTjJNN2k5NmVCY3BBdm1ZZmV5WVJjU0ZlZExnWV8wMXhkSWhLZ1BJUmdtbnV4dEtOVUJTVnZWNERVQUVXNUNiMkV1ckVB?oc=5",
+   "source": "Nepalnews.com",
+   "published": "2026-11-25",
+   "summary": "Supreme Court refuses interim order on Dan Bahadur Karki’s writ petition    Nepalnews.com"
+  },
+  {
+   "title": "Supreme Court concludes hearing on former IGP Karki’s writ petition",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0N1ZWpxdUJjNkgxaDl1SDFaNDhPQTkxaDFwMWRuR0FjaVBUS0dnLUI4OWI3Nk1DdlRrNThzQ3hUMnN4RWFWeHpLOVdIbEtmek5EcklLc2ljZUNNdjBzNnRwLVc3X2w1YnR6S0dOVUVVYVVsODJ4S285MUdmd050bWZlRDYzS21vSGZIdWF4UGhvdlFfTGVYSmFuM3A0cG1hMEFvQTVJal94M3Ns?oc=5",
+   "source": "Nepalnews.com",
+   "published": "2026-11-25",
+   "summary": "Supreme Court concludes hearing on former IGP Karki’s writ petition    Nepalnews.com"
+  },
+  {
+   "title": "Hearing underway on writ petition challenging IGP appointment",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tc25GeVVQVnVXeWt3bGpYb3ZlVWM2UERVVHBseFA2YjZVOWpxTjhIMTNYeFpCSk5YT3FHbE5iNzBIdE5RN3ZaUnpGTDVzNGlyMl9iT3hnWTk?oc=5",
+   "source": "Khabarhub",
+   "published": "2026-11-25",
+   "summary": "Hearing underway on writ petition challenging IGP appointment    Khabarhub"
+  },
+  {
+   "title": "Supreme Court Receives Writ Demanding Free and Effective School Education",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSUZTTEl2bnVmV3p0SWpiTHJ4Z0s3a1BnbWx5Z283dUxKTG81N2lwZm1zaVFpcXotbkVDRWFmYUd2X05uREJ3T2ZLZlRMYzlsc2J6d1ZHM0pCQ0toX3VBWlhQb183WHNNQ0dMVVZQYWlwT0RPVTI0bGlFNmJVTVpnbElQa0x3NnR6UEpBVmFlNUlydUJhS0xGV0p6MnlnclQ2Uk9odGJIVW9ycG1JSHVLVmJ5SjhYelNYdjUzQzdudXk0SUFHME5jb1FuLXpMYk5IdVdIdVZ6TWh4OWRxSWc5VkF3OXRWUQ?oc=5",
    "source": "Ratopati",
    "published": "2026-11-24",
-   "summary": "Gagan Thapa Comments on Supreme Court Ruling and Party Discipline    Ratopati"
+   "summary": "Supreme Court Receives Writ Demanding Free and Effective School Education    Ratopati"
+  },
+  {
+   "title": "Supreme Court orders registration of AI-related writ against Tribhuvan University",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nTXBjVkFpTTA1VUl0X2pjQnQ1TWlVYndNblphdmlLcElHUG9qMWljX19wMkJfWVpWUFJZQWtBQVoxYkNfVkhHTjVSVFVHR1RNOV9oLU1GamphVlFxbzlYQVA2dG9MQ3NiejJ0cWVqd3BZQzdzTUdnNDZSTlc?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-11-23",
+   "summary": "Supreme Court orders registration of AI-related writ against Tribhuvan University    OnlineKhabar English News"
   },
   {
    "title": "Government to Abolish Outdated Laws for Economic Reform",
@@ -96,11 +399,88 @@
    "summary": "Government to Abolish Outdated Laws for Economic Reform    Ratopati"
   },
   {
+   "title": "Supreme Court refuses to register petition challenging universities’ use of AI detection software",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNWVczY2d0eWNwYlgzdDdDOG9xbUhUaklONW95TkpaTmNwX0JwdmVVcThxaTUyc3Rva2FuTWxGdjRwbDRzOVZTZHVlQlh6ZU1ZLUp0QUR6blNzTkRlbW8yekxrdElXSFczNGJNbFR3Wlk4cklUMFFJbw?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-11-22",
+   "summary": "Supreme Court refuses to register petition challenging universities’ use of AI detection software    OnlineKhabar English News"
+  },
+  {
+   "title": "Election Commission Proposes Legal Amendments for Overseas Voting and Inter-District Ballots",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGZvYVJEN0w5MG9Wc0RPNVVKb1dPUEhrd1c2WkJlbkRDSkhESGRwWmMzSVZxVDJ4UkIxQ2FmclVTWExFUDBrcVJKUFRCYnMzLVI5R1NsQmJLb2RIZWUtcW1ic0hrTHM1RExTN0oySEZqMHpzNEl2ZmxlRUp2RFhTZ29SZjFwVEZ2TzZieVczYVA1aC1EeFpBNG1IR0pXSTBSRjRNRFdsTkpONmt3bmFwZ2ZMXzQ?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-21",
+   "summary": "Election Commission Proposes Legal Amendments for Overseas Voting and Inter-District Ballots    Ratopati"
+  },
+  {
+   "title": "Nepal: Twenty Years After the Comprehensive Peace Agreement, Victims and Survivors still Await Justice - The International Commission of Jurists",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkx3amJkUEdRTDNGempqRXdnWjY0eTNieTJkenE5SjNrd0FWZWpoTGFveUxVRzFEbXRfTmZVLXVBVGQtaTZsOFdzOG5UTy1FOHVnVUFUS1haQk9EdEdXM2l0OHJWdV9pTy16LUE4Ny1DS21KWDdsa3Zpdm1pNmlVX2pjS2xrRmNTTkJ5MnY3bHdJSU1hZWp0dnVvbFRscWd6OUZmbDk1TnZMNUdub2NOemRhdDZMTVFCZ0dZcTNB?oc=5",
+   "source": "ICJ",
+   "published": "2026-11-20",
+   "summary": "Nepal: Twenty Years After the Comprehensive Peace Agreement, Victims and Survivors still Await Justice    The International Commission of Jurists - ICJ"
+  },
+  {
    "title": "CIAA files corruption case against senior National Investigation Department official",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUFhiMnU1bTgzbUlYUUFweHA0VmdnejlwUzVOVzlkUVJ3YTBSSWt0TDZWeUpzaVR3UnV6aUxoRnFFTWtPbWlSMGNDSlBiRUVLVUZSTWp1cnZIWHNmVllRS2x6S2pvdm9tcENNai05cFc2TXJNR2xDXzhzRWhyeVpVTjhjcWJVZ1ZKLTdLa0F0aHRRdHlybmNuN09rRVN0Sk1nLXgzYkNXblFiemNOZ2p2VmZ2OVFUc0pWNlVRc0FsX0dVQdIBXEFVX3lxTE9waVlseEQ1c3IzRF9lRUZRQjFUTXJzcUpINDJNTUhrOWUtNktHNUVmeG9kajNMWGQzS0c0V3JDWm9RV09tRGowSk13ekhFdVdLTlFCdEZQRDlHVmp1?oc=5",
    "source": "The Himalayan Times",
    "published": "2026-11-20",
    "summary": "CIAA files corruption case against senior National Investigation Department official    The Himalayan Times"
+  },
+  {
+   "title": "High Court Rules Nepal Life Insurance Must Pay Critical Illness Claim",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeElNNTE1ZXV6Y2tUak53b0Vsc01OcnV6X0pJUE4wRUg1aVl3cGZzSTdGUFJUSG5TNW1JQTBRMXVwaUppdXhfeU1peGIyT0l1eU00eHRSQVZMaFNUaklENnVBaFk2dndHbTFXZ3FyY1dWdHc4NHpKbVo3WW04eXdOcTd5dE84T3Jmcm9vS0h3WEd3R2VVQ0E4Z25Zb1VwLUI1aTVFNG85aHk3Rml2QTE4andiSTZQTGdwaDhkbVZBWVU1V0ZTWkhKckZ4TXQ1MDJneExlcnNTby1pd2FrSzIyZVJHUGU2a2xJTmF5QVJSTHByQ2N6?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-19",
+   "summary": "High Court Rules Nepal Life Insurance Must Pay Critical Illness Claim    Ratopati"
+  },
+  {
+   "title": "Supreme Court case stalls 20-year waste management plan, Biratnagar extends existing contracts",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkhILTRGNkRFdExPUEltd2s4UXl1QUlZSk81eFZ1cDYyNkNNcjJtc2xPV3BzWDF2aDVUUndrTnVBclVQRHZiS3ZIby16cWEyRUt2SGdGT2lKQ2ZKbC1scEI1WDdPdHQwNGZrWTY2bmY4YU1ZTkZac0NlbHdyaXoxU2FBbFdfYUhKalF2clpJV1lHdXAyQ2wtX1lZZjVnd2VNYVBqSDA2YWhSSWppWGZhX0tYOWRENmstek1EajdmVXFuXzNhWGFMdFc1aWJVZw?oc=5",
+   "source": "Nepalnews.com",
+   "published": "2026-11-19",
+   "summary": "Supreme Court case stalls 20-year waste management plan, Biratnagar extends existing contracts    Nepalnews.com"
+  },
+  {
+   "title": "Supreme Court Refuses Interim Order on Dan Bahadur Karki's Removal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVJkdUlqb2dpODNsX1NTZk40M2hENUwwUWZFTjI4WDlRMkd0TVdneDh4bjM0c0Zwb0FGTHN5WnBMbktWT1FTUTJZaHZQNHJLa1FQTGoydGtlVXhrVnNIaGltQi1YcEdocVRlMU8xZVJIbXJvZnlRWGZ4UnBrX2piMGdjWHVONkZpSFpxZnNrbEhTc1BqSGVKSHF4UEZ3Q3Q4a2tkb3RjWEpDdkllRk5Hai1tN0lVaWMwdnl3?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-18",
+   "summary": "Supreme Court Refuses Interim Order on Dan Bahadur Karki's Removal    Ratopati"
+  },
+  {
+   "title": "Nepal's Judiciary Faces Persistent Questions on Judicial Appointments and Independence",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWF9QVWI5cTJSVUtiV2I2c0JQRDhFM1AtWmZvWFNOSXFQbU9hV1BNbndTa3FOb0tDYV9YNE55WlBPd3BfZ0owcEp6QzBkVHJ2Q05idTh5enF0aHpXbklvUjNteVJ0b0hDSnBxS3EtaEF1MUlJdTVONkNMNlJNLVIyTHl5Zk9oTk52YmxaUUdMNTF3S1JMNldubWRENWE2YlBrcGpCaWdFODB6ZzlXQ3FIN2hwMnVaejAydUd5M1FGdm5wYWJUZ0F5cG83SW9kWWJCNXc3VDI2b3dpbTZ4Qnc?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-18",
+   "summary": "Nepal's Judiciary Faces Persistent Questions on Judicial Appointments and Independence    Ratopati"
+  },
+  {
+   "title": "Nepal’s attorney general’s office claims flaws in court verdicts on 33.5 kg gold smuggling case",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFpIbFlCcnlVbFpiZzV6ZDVSTncxU1hYZFR2XzN4Ui1lTlV5WEFzdlFXUllSTWtLWmJGRXpzOWVCZzBnQ0xHczlwZ1gwcm5IS0tTWTEwNEJqdUlIaE5lVmx0b2N6R1pNUDdJWmlyelR6c2hTWnMxcktfY3U0M054YXV4bXZpb3NOVkRUQlkwNzFTSlpIWnVZOGlmclJsMEZsQ3poMlAxZ1BVT2Jud1hMRmtBd1AzYmxSSF9R?oc=5",
+   "source": "Asia News Network",
+   "published": "2026-11-17",
+   "summary": "Nepal’s attorney general’s office claims flaws in court verdicts on 33.5 kg gold smuggling case    Asia News Network"
+  },
+  {
+   "title": "Supreme Court to hear Dan Bahadur Karki’s writ petition on Wednesday",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wTkpKRnhwVnBkelpBUDItQmE3c1ZYMzNuYlRjQXBmaHVUMDZ4ZlJrRl9PRndxRkwtbDJfSTl3bE95a1liU3puOXBaZzJSN0tQLUhfYnN4WnZOdVUtaGlzcTFYZWRlNHBwMklQd3RCQUU?oc=5",
+   "source": "OnlineKhabar English News",
+   "published": "2026-11-17",
+   "summary": "Supreme Court to hear Dan Bahadur Karki’s writ petition on Wednesday    OnlineKhabar English News"
+  },
+  {
+   "title": "Supreme Court to Hear Case Against Government Decision to Remove Trade Union Structures",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1VDTWZuWW82RnplQXJRWDVGY1o0STNFMU5OX0RUdTRYaEpTYlJoeTZ6NmtyeHdtcnFKbjRBLWl2U3BxbjRhdzdFUGdsb2xrUUxWNk1VY3gycy1hWTEydzhWdi0yekp5QU5yZGk1U1JrendIUklhcFVRZlhNT0NIUFc0SURpbWhQWmJydldKQmttN2xTU0I5cWNmaE9BS0tsckdmZ2lCc0xWNGF3dzZUeXJUamUxb2lHWW4zV0JGb0trQWM2U2ZZbTM2dHp6U2ZKd1lNTHpJZTk?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-17",
+   "summary": "Supreme Court to Hear Case Against Government Decision to Remove Trade Union Structures    Ratopati"
+  },
+  {
+   "title": "Supreme Court Orders Scientific Waste Management Nationwide, Dismisses Case",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ256Y3hJUUF1NHVuQ1NpR21jQXlRSkgxUUVFY202UWJDVWQ2RjdtNUZXLVd4ZkpvUTJIRDV6aVI4NFNsWlNwWDhmZ185LUo4QmVYbndkM1BPNE5QVnNsV1pEUHVWdTNGRlEzdFFTWTRLUmpmU3dRZnh4ZVRNV01oVmZMRlV1S0VDNEVqeW1JNDMzYWlJb3hSbFQ1Z25PdlBwRG5PWXd5TFJLY2ZDRGt2S055T2ZQOW9Ma0ZnLTFyUkVFbzBxYnZ0Tkx1OVhQLThvUk5wdElPanNtaXQz?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-17",
+   "summary": "Supreme Court Orders Scientific Waste Management Nationwide, Dismisses Case    Ratopati"
   },
   {
    "title": "Advocates call for urgent reforms to Nepal’s sexual violence laws",
@@ -110,18 +490,25 @@
    "summary": "Advocates call for urgent reforms to Nepal’s sexual violence laws    The Rising Nepal"
   },
   {
-   "title": "Government Reintroduces Laws Affected by Ordinance Expiry",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFhpaTdhVy1kTWpqZ2hYcnV6SXoxMmFhR0EybVppck9XM0Ytb1dHNUdfdUR3ak5SeEE5RUtnNDU0RnV3WVM0MkxpMzgzNVBDQmNTcDJDbW5LOUtJcVpOdlMyeGhRRnlPQWFldFNxZDNETlZRb0dPU295clBZWDZTVnE0TTBocF9SelVhRmdEZmtnN2JZYmlvUGxoTTYzbkVQVXlqZVBaNXBXVjB4ZXVZS2lMeFhmdw?oc=5",
-   "source": "Ratopati",
+   "title": "Students move Supreme Court against rejecting academic papers based solely on AI detector reports",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJSEZMR05rWUc2X3JZTGhkY19tUEVCcmJ5Y3Zqa2M4SG9xQkNiTWtzTnpOMDVvSmNWWEtjU3RvdDAwQ3F4TUNlbEFNYjM1UQ?oc=5",
+   "source": "Setopati",
    "published": "2026-11-16",
-   "summary": "Government Reintroduces Laws Affected by Ordinance Expiry    Ratopati"
+   "summary": "Students move Supreme Court against rejecting academic papers based solely on AI detector reports    Setopati"
   },
   {
    "title": "Govt amends citizenship regulations for fifth time, eases duplicate certificate process",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNmxjdjR6RFBTWUFmamZyclRDN3FhLVNRZFpvUWRlb0IweGJRV213T0VDal8xMV9nbkdTeDQ0aEgxUXZRTlV6a25pd0swdkt3bTg2YTYwZFRiNTNVOFppalk0MUpOUFhMRTBxMUFsUTBJWHlsdmdENVhuVUYzZ29FMmVsdEJfVXkzYmJXTFBJbHdzRkdPeklsRHJUWWRTd3Q1X1B3VGcwNWp2SFFzZTFZbmhDYmk4bTB5VHdnVmw3ajV0enU0MFlsMHR3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0R4OEVuR3dIaE1tVmxpeWwteWpZN1FENEVZLWpqU1lnWjhXcGZ2eEZWQ2RiUmRIaHVaaFdsS2xYTXhFTGtJVzd4cEg1YjFtanR2NFR0R3JvVEg1MTdqYVpFSWNjbFo5bXVTenhza0h4aVk1RUNISFNqUm8wRGNmX3F2cEU5VzU5TWNCMkF3S2llcmtIeVFyazAwSGlQSXlFOEZ2bmhsRzZhUGl3Yl9GSy1sbWZUQzcxOEFiOUc3TkZkOVlTRWo1TTdOSVB1T2s?oc=5",
    "source": "myRepublica",
    "published": "2026-11-16",
    "summary": "Govt amends citizenship regulations for fifth time, eases duplicate certificate process    myRepublica"
+  },
+  {
+   "title": "Nepal Bar Association Investigation Committee Faces Crisis",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUw1TjJuLUxuVDJ1NERsbmhkQVJid1haYmNIcl9lMlJoYS1rZ3h1ZEtVQm0yUXhGbkdCdkM3NERmTmtkd1YwS1ZRVWh2Sk5ZUXlSTkpDVmJ0MnJmLTJ4dzVkbG12TGZBemdnVmxVaXc4V2FRZnVFRmh3ZzN0WVBjX0JoeHlqbWxKSzJ3WGhXS2F1TU1xWmQ0aDBfY2NOcjdrUkE?oc=5",
+   "source": "Ratopati",
+   "published": "2026-11-15",
+   "summary": "Nepal Bar Association Investigation Committee Faces Crisis    Ratopati"
   },
   {
    "title": "Children born abroad to Nepali mothers with unidentified fathers can now obtain citizenship through self-declaration",
@@ -152,256 +539,32 @@
    "summary": "Transitional justice commissions remain without office-bearers for seven months    OnlineKhabar English News"
   },
   {
-   "title": "UN expert urges Nepal to revive stalled transitional justice process",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON19JZ1ZRb2lkZjh5YVdfYlkzdFlELWJ6NzE4dmo1X2puZldiMWhCeTlkczdYckc5YWZONnNnVEdNbFRvX2dCNXlzdzdiWG1kcjNtcmNxVF9OX255Z05PbTVTSkFQMVF6NXBiZVU3TjVqOG9rMjkyZEwxbUR2aWxVUlBVcWpQM203VXdVQkFoOHBXTHI0TDljM1UxWl9QbkxxZ1hlVWc2MGhvd1R0VFd3bmtFZlU?oc=5",
-   "source": "The Kathmandu Post",
+   "title": "Nepal Hemp Regulations: Supreme Court Issues 3-Month Deadline",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CWVBTeFhtRTNrWmhqT2Q4TlNwS1RUa0NwRG51alRUdWh3X2RNM3Q5SFlTOG0xQ2hITUwtSkN5NFU5bTRSbFN2MlZZeWJCSW9uZ3o1THkxckdiT2p1WGtSWV9ES1pXdHVYY0trclFodlBPeGl2VmhDOC1hdm1tdw?oc=5",
+   "source": "Hanf Magazin",
+   "published": "2026-11-09",
+   "summary": "Nepal Hemp Regulations: Supreme Court Issues 3-Month Deadline    Hanf Magazin"
+  },
+  {
+   "title": "Janak Pandey Proposes Understandable Court Verdicts",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTFM3VTkzQVJPSm5oMVVJSl9naDNhUEZuLWJJTk45V1hKN3ZDRFVVWTRIWEZnM1BlcEp2dzNzUDlwT1NGN0R3Q3llVlhHV0hOc0R0SC1wWTE3cjhmaE5Nb01GbUliZF9acG81UWlqVnM1YXRnLXNIYjhuWm8xQVp5X3MyOTBMSTNrNS1VeEJxSGx0ZWpzS0FwVlBVdlVyQVlSSmJEeGRuV1k4UzUtalEwSFROUzFveFZudmhmSElMN3NLQm1HWm8yX2pYMV93Q0RrVU5KZDE1TQ?oc=5",
+   "source": "Ratopati",
    "published": "2026-11-07",
-   "summary": "UN expert urges Nepal to revive stalled transitional justice process    The Kathmandu Post"
+   "summary": "Janak Pandey Proposes Understandable Court Verdicts    Ratopati"
   },
   {
-   "title": "Supreme Court to decide on ousted IG Karki’s writ petition today",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0FfNFNjV29FZ3BFX0NmRUlkWTY3ekdLX2lfVUctMTZQVC10YzdyWXQ1bVdsc0lncXROUXVyNnRwWkMzYU43UHNDYkkyVlhGODlRZ2JSazIta1BwY3JPcUJlenAxR2NaS0hfMG9FLVd1VExOVnpaVHBKZWh3TWtBM0dYSkRWUFExa0prMWRWYVpiUFJNMTJYMl8xVFlGWm1wYldwZFFNQ3hWbjhDVXBB?oc=5",
-   "source": "The Kathmandu Post",
-   "published": "2026-11-06",
-   "summary": "Supreme Court to decide on ousted IG Karki’s writ petition today    The Kathmandu Post"
+   "title": "Nepal's sacked police chief seeks Supreme Court reinstatement",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1AxakJkV3lQd2p6WVpYWjB4dGM5VGFudWV5R0Flbmp1VkdwMG5ZcUNBeHN0UmxUdm5iRHhzQm9BRTU3eTg1TWdVSjY1V3E1VUZ0RllETUFBdDRxRTVIRnZGamlmblBsR0JDeGFMaGFfNlhkRWxGUU9LQjZ6TVN5NGY0QTJGcVlPbWowUVd3Wkp0cUtPSlAtajJyV2dmdGg5aERpeFZQOHdYT2E2Q0xCeGJYOTNqdVR4UkNhUzZHUzkwYXAx?oc=5",
+   "source": "The Star",
+   "published": "2026-11-07",
+   "summary": "Nepal's sacked police chief seeks Supreme Court reinstatement    The Star"
   },
   {
-   "title": "Parliamentary study identifies political divisions, weak commissions as obstacles to transitional justice in Nepal",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjV3R1E4RTVCZG4wQmFxRi1oMXJ5YWhxZlRyN18tdjhXZnVQSGd5YlJ3Z1hnY0p4cjRJWE1zM3kxMXpWRE5JMkVPODllQlRqd09Oa2xKTFhxcjRjWWtaNmpDS3J5WkJxd2pfak5kb0ZWajcwUXVGWmhMYWE1dmVSa05BeXVfQXVrdkdySw?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-11-06",
-   "summary": "Parliamentary study identifies political divisions, weak commissions as obstacles to transitional justice in Nepal    OnlineKhabar English News"
-  },
-  {
-   "title": "Supreme Court Of Nepal Reiterates Protection For Well-Known Foreign Trademarks Against Bad-Faith Registration",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMVEwQXFod2FCc1RiYlhsUTNGenBSX0phV0xQRW1HeDFQbmotWWZBV0NDVFNBa3Qxc3JNcTlYdlktTWg1QTNSaGF0M3Z4dWlUZDhaekxXSm1mczkyRXNzTTlQQWhDZkotZFluYTh4Q1M5d2V4U1k2ZnlieGNoTHI0TVVPNW04V1hoQm1sNnFmUG9RWmZYYkRqMTFJbUZuajZzS042TDJVREp2enNjUTl5OVJpeGw1VTN4eFdTdzFlWm1IS0ktc3lDS1lhZ0NLbjF2RURfQ0tMQmRrdVZsMHlmTTZaVHFtbXNDRkotanZJY3RYelZtYTRJQUwtNmNIZ0luWDZyWGpB?oc=5",
-   "source": "Legal 500",
-   "published": "2026-11-03",
-   "summary": "Supreme Court Of Nepal Reiterates Protection For Well-Known Foreign Trademarks Against Bad-Faith Registration    Legal 500"
-  },
-  {
-   "title": "Nepal Bar Association to study recent issues on judiciary",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUd2RWxnTVFhRDZLRjVjWndRZDlaWDhWbTBjUmtPODU1YVlTNHpOTnpkLU5tQll3ZjMzRm83WmN1UGlnaE91Q3dzY2NLQmJheV82cUVlN0NoX2lkVlU1ZW1aY19wLTA5Q0FjQWlUMG9WMnVzRnJpc1dSWFdfdDRvQW9iamlSd1pBdjRIbF92UXdnM0pkV2dYZVFsV2Uwdw?oc=5",
-   "source": "Nepalnews.com",
-   "published": "2026-11-03",
-   "summary": "Nepal Bar Association to study recent issues on judiciary    Nepalnews.com"
-  },
-  {
-   "title": "Nepal Bar Association forms panel to study recent issues in judiciary",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VTi1namliV3JMaVVPX2ZoSkt3QTlEeXVuc0pvQ25WVGJqMlhEODh3ZHF1NGo3TnNtV3VnZzlhUjY0YmM2NkZDcjBMMGhWY0hGVHZHdktXUFE?oc=5",
-   "source": "Khabarhub",
-   "published": "2026-11-03",
-   "summary": "Nepal Bar Association forms panel to study recent issues in judiciary    Khabarhub"
-  },
-  {
-   "title": "CIAA files corruption case against Madhav Nepal, Minendra Rijal, 95 others over land swap, seeks Rs 735 million in damages",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpazdiQ05EZ3ZpOWpFbXd6RFBTU2NKQVlCbVlxWHhjWnNQenk5XzE0U0IzQi13ZHZacFdBeWRXM3lwZjJsbVU1al9YcF9fdFdtcmc?oc=5",
-   "source": "Setopati",
-   "published": "2026-11-03",
-   "summary": "CIAA files corruption case against Madhav Nepal, Minendra Rijal, 95 others over land swap, seeks Rs 735 million in damages    Setopati"
-  },
-  {
-   "title": "Nepal Bar Association Forms Committee to Investigate Judicial Reform and Corruption",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWFQ4dEgzbFB6VW9EVUlCOUdHcWllWmRTYVZza29CZHZMWmQxRk5uRVl3b1ZyVWxVSkdGQ2sxckFyMEdxclR6bkJZN3VFbEg5U2FkOUI0djFVLXFkaGN5S0FFYXJiSi1UclQwYnJQVmgyZGV6MXVDX0QwYkZpVm5VUDlHYzNXSVY3MHlpcGFUdF83ZUFsLW1XMGVYR0lGT0hLTTRfUlh6anFNaHdMMWc0LWt2MDJFQi1yMVNaRzRMTWFyOGg5Ym1PLWVPSkJHVGRk?oc=5",
-   "source": "Ekantipur",
-   "published": "2026-11-02",
-   "summary": "Nepal Bar Association Forms Committee to Investigate Judicial Reform and Corruption    Ekantipur"
-  },
-  {
-   "title": "Nepal court ruling could pave way for legal cannabis cultivation after five decades",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNmhxRHBuWXlGWFhYYzJfRC1wamtFNW9DMWtJNExXQTBHclRENEhCdnRCSG43Rl90SWhUc3NEM1ZGaG0zWTc0czNSdmZCai1VTVUzeW1UQlRDbUtLM0c2c0pfUlgxQVo4M1dZblBGdmFCMTZ5Qk03VTFET2hHT2dvRGloS2dheWstYnE3allaT3hrM1hXSjBYclM0NEdqTHl2WDVvVDM5N1I4cnBaZ2lHOGwxR1h5VTVDMHVvQWdPRTljSXJPM2M2RHhleHgtZS1tajQtWGRvczdjanlFcEFQaGhTckZSSHVqcVVj0gHwAUFVX3lxTE5PbmJ1OERTLTBVZ25aY0RaWFhwTDZPVFg4TFp3UEY4eV9fQVJNcVplVk5rMFc0cFVGbXZKVkZUYi15ZXBnTGhCeDRtY0VfdXlmU3JqR2FuY3BqaWpfYlJOZ2FqbmpOQndNcTRkdWJFUFVXU1pDc0dPVmZjbV9xRnFKQ2xPT1ZOQ1duRnA4NDB4d0NKekJpVlpOS25jYVdCYUMzMXRWbDUtcE9hTzdjd1FZV0QzWGp2Rno2cjBaeGtUV3pFcWg5TE5tVUFyWEp4amJGcURfNkdkUkR2NXVOMnV4Zy1RaG9SUDlIbktnQlNLRA?oc=5",
-   "source": "ETLegalWorld.com",
-   "published": "2026-11-02",
-   "summary": "Nepal court ruling could pave way for legal cannabis cultivation after five decades    ETLegalWorld.com"
-  },
-  {
-   "title": "Nepal Bar Association President Prof. Dr. Vijayprasad Mishra on Supreme Court Judges Meeting Intermediaries",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOU9CQU9oakRHN3NCcXJSTTBURnkzNktTVGxBX0kzMVgycXh4NTdUTmJrRUtTcWJHRG1yMXhsMEVDMVlfQlE3VFA5WHVzaWZpQnlPNHR1cG1tUE5LWUlmUml2a3FRbmhsTjdhZnZBYzNTbVZDakgtMHlZMmQyTmlTVHB2Yng2eUZiSTJHQ241SzFCWnRsUTJIMVNieXV3Ync4dm56YlJudnUzWnZESTJjU3VUN2JIWm1zdlJZdnJTRDB6UzcwSlpKS0JjT0l5YWtoZm1SMk1OMA?oc=5",
-   "source": "Ratopati",
-   "published": "2026-11-01",
-   "summary": "Nepal Bar Association President Prof. Dr. Vijayprasad Mishra on Supreme Court Judges Meeting Intermediaries    Ratopati"
-  },
-  {
-   "title": "Federal Parliament session likely by December",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpSjFzV0hGc082dXNLVmhiSFpEZzF1U3F4Z0xtTFI4Qkd0NmlUcjBWZy1wQ1NaNXZ5WUlIUnhQT2dOc0lQbVZwZW9XUzM3QWw3VDlEdXFzNjQ2dklIa1NYUzktSU1xOUxxbElVUEJsRDBpeVU?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-29",
-   "summary": "Federal Parliament session likely by December    OnlineKhabar English News"
-  },
-  {
-   "title": "Nepal Bar Association Demands Impartial Probe into Alleged Judicial Corruption",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdFpBV09jRVZaZjRqeXhJTGFWcmZnenRKVVdKNmRCLTRwTjR4S0FuQks0T2ttamFzVDViUEJ4emFSQ2RDbGoxSFlSdW9yblN2QzBCTEQwOXlsS3RoTmtvODVrVXlkMHd5eGdyV044dnlNWWZEWUVORTBVd1I2UjRJSXlFS2piZTZVMWZaTUtSaHVhQ3Rpb3k0MTBlWDJUdk5DMm1vRGVJZ2RpMUFmdnpJakZtQl93RzU5cWUzVGhJcTR3X2hzSUptMFlSVGQxMnVwZXlFcTRVS1BzUk5hYVE?oc=5",
-   "source": "Ratopati",
-   "published": "2026-10-29",
-   "summary": "Nepal Bar Association Demands Impartial Probe into Alleged Judicial Corruption    Ratopati"
-  },
-  {
-   "title": "36 bills pending in federal parliament, 24 under House committees",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTUdjT1dibndoVzFKSk5Wa2hFVE9DRXVZbE5uN0dlREtjMFNPSEotUzZPcEdsQ0gzZEZFUTQzbnVjUk9veXJZQ0NpSl9OOU93N3hkdVpLUEhSdE9IaC1WYV9CbTIzUjZrSFRseFUxdkRxRGM?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-26",
-   "summary": "36 bills pending in federal parliament, 24 under House committees    OnlineKhabar English News"
-  },
-  {
-   "title": "Nepali Congress Opposes Land Ordinance via Ordinance, Demands Parliamentary Discussion",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRkMteERLdDk3SExIZlI3bktIVVAybHh3MVE2TDd5VXluQ1dHcHBfS2tHTDRMdDlNS05TcU9Oa2FjUG1ETHV5SEVvMU9XSzNwNDFZUE01X0ZCTmptZzdyU01lcFY5YmNXamNldmpXeGJiYzZIRHdrSjlVeXpOSlFpUVJGOFJBUWxoRmY4V3hhNWc1clRpVUFhUVdxenlMN19WYXE5a3N6cjdtd2IyNXNkV0Rn?oc=5",
-   "source": "Ratopati",
-   "published": "2026-10-16",
-   "summary": "Nepali Congress Opposes Land Ordinance via Ordinance, Demands Parliamentary Discussion    Ratopati"
-  },
-  {
-   "title": "Parliament, government push to weaken Nepal Rastra Bank’s autonomy",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FN2hYMkUtV01yNVAtal9VZk9keDRxcURvcGpEVmtsYUwyeDZEcnVkMFAydmNvR3RpZVNmNGo3TFBQczVFOEZBcTFTd05PTjZTN2hwUW11RWg2d3BuNFRrTE1vckxqNjE1TDJsOENVM0JBVTVVS1E?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-13",
-   "summary": "Parliament, government push to weaken Nepal Rastra Bank’s autonomy    OnlineKhabar English News"
-  },
-  {
-   "title": "President Paudel issues two more ordinances on forest and land laws",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HLWJXMHRQYmpYd0Y1UGExZGZueVJfS0xvLXBXWGMxRG5EcU42NGExNGpZdlo0QU5DazlDSkUwMklvZjdsVTdKclFxbTRBblRVRmZwaDl2UkFGTndzcEZRZms2SFFtQ2xCTEZMdnhmYkdlYkNsVGhpcQ?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-13",
-   "summary": "President Paudel issues two more ordinances on forest and land laws    OnlineKhabar English News"
-  },
-  {
-   "title": "Twenty-three amendment proposals rejected in House of Representatives",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLWRiSHlvQ3ZqWWdFeThCVUs5cEdqZUtacERoNE41dUdGcURzS0hGVGhvbDMyamxMZDlVempjVzZiZWtrOHp5SVdDZU1vNlludDFzZnkxRjhsbnRPbXMwcjh6QlBDWDFYQXFQSVpNTWMxZWdOd0VpVGZFVDloRjRQY1BsaFJFNEd4MDZqVnpQa1JKY0wwVDZKQ0VDME96NjdTSU8tZTlQSEJLRVVPaTBCYUZuQk1FMVhTV1JpcmxpYm1wZnBGQmhHaHdJd1Iwc2I1RkZOdUM1TQ?oc=5",
-   "source": "Ratopati",
-   "published": "2026-10-12",
-   "summary": "Twenty-three amendment proposals rejected in House of Representatives    Ratopati"
-  },
-  {
-   "title": "President Paudel issues ordinance to amend disaster-related laws",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk4zTExyc2kyRThpcnhVNDVadTFXaU1kWHExX3FPOWRlN3l3a1J0MVI3U04tbG44RzVEaTJ6TkJhSmdnM3pMajl5RkdkTDZoNDRnSFg1X29rSmQyVWh1M0pwYnQ5S2hWNHBsNHh3ZVhuNlFkV0psYlBaWWJ1dGd0QWg2M2lwUnVxX0hmUVlTbE5SVTYwbk5MT01nMFA5emhOR0ZqM1F5ZzZ5VzZQQl9DamVyRzViZWN4bEJj?oc=5",
-   "source": "myRepublica",
-   "published": "2026-10-09",
-   "summary": "President Paudel issues ordinance to amend disaster-related laws    myRepublica"
-  },
-  {
-   "title": "President Paudel issues disaster-related ordinance, 2 others under review",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNR2lvUXdnVjlvODNpbUVtc3dLWDlqRUxhMnhOTk5mZmNrQ2NnZ1RwSC1hQWEyUkFSMEE4cFlObXBJdE5MOENkdFk3cTJBejc3RTMwR1NPM2htUUx3YmEzVmZhZG5JdDJ1ZjkwMXhSTGRPazdTcm5VSmM1RUNZQQ?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-09",
-   "summary": "President Paudel issues disaster-related ordinance, 2 others under review    OnlineKhabar English News"
-  },
-  {
-   "title": "History and Challenges of Nepal's Criminal Justice System",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzdKU0Q4bklLZWZoUUVlUUdFeENSY0hpMGlNYWJNTzgxTzc0MGNCbTBBdXptU0dUM0tTWlA5cVI1em1uZVdET1dnNkpoSEY3VzkzbURkTl81YnB1WXJJODg1S0xoU0FxYnM1QkVub2FoOTdWUmFvR1ZyZldsekpwQzk5Nzk4aUctSkE?oc=5",
-   "source": "Ratopati",
-   "published": "2026-10-08",
-   "summary": "History and Challenges of Nepal's Criminal Justice System    Ratopati"
-  },
-  {
-   "title": "Supreme Court bars Gandaki government from taking long-term decisions until writ is settled",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iUGpEN1RPZEVrcWlDRFFNZzJTc0dmLWVjbUhSdUJZVzlhT2lnSUZvdXUzdUt3T2dLaWxQS3E0UVp0aFdZT0RQZExCVkE2QmFUVmVYa1pHdFJpcTVveDJVNzhzc3ZnRExZb0xMNUR0QV9oM0hzSWxJ?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-07",
-   "summary": "Supreme Court bars Gandaki government from taking long-term decisions until writ is settled    OnlineKhabar English News"
-  },
-  {
-   "title": "Cabinet meeting: Decision to amend laws thru ordinance for compensation to disaster victims",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kcW1yd1dqTjlieHdqWnRGaWpEYmc4eXZhUURhZHFXSTFKQ2xUNDhlTGp6WHlVVTZzRWd2cjJ5LTdNaEVQME1MYk1QcEdHXzNO?oc=5",
-   "source": "The Rising Nepal",
-   "published": "2026-10-07",
-   "summary": "Cabinet meeting: Decision to amend laws thru ordinance for compensation to disaster victims    The Rising Nepal"
-  },
-  {
-   "title": "Law to be amended to declare missing persons dead after 45 days",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CQ1NENy1kc205RzdyTWJOZkZYWktlY0NmNTZkdWdKQ1BVR29Gd1VWTzNTbElnY2M5WjRORXU5SnE1dXVvTWtmVldNTjNHSWgzYTQwYm92N0lFc3E2LTkzdlI0QUZjN3RFcWg1SzJVQ1QwaEQwcm1xbTB3?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-07",
-   "summary": "Law to be amended to declare missing persons dead after 45 days    OnlineKhabar English News"
-  },
-  {
-   "title": "Nepal to amend laws for flood missing persons' death registration",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQjRrSzJiSlpKblhyQVg1RkpwTGd5dnhUSnNFazJXUVNXR3JweDVOTURmTDFISVRWSzZleGJuOWlsYlFKSWlQQnRHMVNTMC1EM0E3eFZfNEdMbTZlZ1JZNGJndGFQaTA5RG5IcnBJWVRVOVFvRlZTVGt3Ymxwc1NxSzFWQU04THBVT2VHN3lKRFpKbnR0SktyYzFWQ283dG5YbDNvaVlzdkh0c3BWMEV1Smdzb0pJTmRrSkljeXNuXzU3VHk4YXfSAcsBQVVfeXFMTVRXWXFGUk5QS1dDRF81UHliQy1OM0tRZGU2c3FCMUd5NkF2YkllZXVLUjVZSUJ1aDE2ZTBJTFZobkZsQ3FGZE5RY0U4VWtiNG0yOUNBZnpqUmRJVFNlM2dsYjJkaUlGb0t4Z3NIZmVMaHpab3kwbVFGWkFrREZFYm1oTDlQd1REeVFNcmloM01Nb3FVSUxXOTJXMy1LcmNLazI3R1EyOWFqakRXU0R5Xzk4Qm9vVzB4RG1JR0FaWXlReWNCcTlwYXBSNGM?oc=5",
-   "source": "India Today",
-   "published": "2026-10-07",
-   "summary": "Nepal to amend laws for flood missing persons' death registration    India Today"
-  },
-  {
-   "title": "Nepal moves to amend laws to facilitate death registration of 5,285 still missing after August 26 floods",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaEJSNlBsZWtzR2k4YkdhMFc3TVczY1lESlFNaUV3ZC1iMFl4blVpallDeDc1OXVHTGZoMWdDa1hwMnB2RlR2MlZPZjRKWFhrVmJVT1JoNDJmc0w2ZnJjalhYMktPakx5dzFYSjVCaE5zbTRXeER3U0EyNGVZSjNMdUphTXg5NkNTanRTQ2lkNzJwUUxieTB0aDFwWjVuVndxTk1sc2tSZDNkcEFsWnZzalJvSTFDOVRweHIyYzZGTHNCRWR5MnU4UDB3Z0hnMkhyRk5LR2xFMVFPeWZ5ZnhZcTlaanB6bFlnZ1dIZUZPenNpaXVaVHJZSjJpb9IBggJBVV95cUxNOEU0MFBVY240QWV6MVk4Um0zSnE5dHBVQjJVNUNmT1Ixb0dkNHhBTnpJUnlkVlctLW43eGVDcFh4WDlaeU1WWDROUkU0MlNZaGxSbVRRRGVtNjNlSmtDaF9aSDlCS21pZFY4d3E2UXNvMWg0WUNvVDFCdktTdno2UkQ2UGFWSmkzeXlQZmw4TGg3aDhCcDFTT0V3Vm5hd24tY1k3MnNMd0tsbV9IaXVJRzczRm00czZNdmFZSWctOVFhTlBQc3BrZnVUaVRYeVRXNFI2VEc5MFhfODVodFotbkh6YWZMUGl0OVJyMVU1VFF3YVNRRktkSFJUcXh4SEhRVEE?oc=5",
-   "source": "The Hindu",
-   "published": "2026-10-07",
-   "summary": "Nepal moves to amend laws to facilitate death registration of 5,285 still missing after August 26 floods    The Hindu"
-  },
-  {
-   "title": "The Law Must Come Before Arrest",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWEtzWG83azRXdm1pMkpId1o2aVR1VHFGUDdZZWNManVVREptRUpBSTl1YmFpaGtCZlluTjhnRExnTEljM3lEZVVJTUhseURESlIzcG5ldXNMNW9jSEN4OE0zaDFUTHMxQVBrM1pzVjNxNk8xQTBQTE9KakY3RGlQSl85ZWZpN2tNdzM3RXM3WQ?oc=5",
-   "source": "myRepublica",
-   "published": "2026-10-07",
-   "summary": "The Law Must Come Before Arrest    myRepublica"
-  },
-  {
-   "title": "Nepali Congress Central Working Committee Decides to Amend Party Constitution",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaldhSFRkQ1NJazhoREZrb2JabnFISE54SG5FVjd6WDFYMmREdXdUSnpCS09IMXA3TEpVN1ljb0pfNWFGcFhaaG9qMFNfRC1iMmlDanFaMk0wT0NlZ0tEd3ltMjR2SEFBcHI5WFZBYzZtSE9ndG4tQnZRMGtuczY2RzQ5d0ZyNEo3VUlPYkVRRk9wck45czl5Wlh6bEJORlBkOFpEZ2hXN0p2STBiRUVlZ0JMSldrWi1wZVNR?oc=5",
-   "source": "Ratopati",
-   "published": "2026-10-05",
-   "summary": "Nepali Congress Central Working Committee Decides to Amend Party Constitution    Ratopati"
-  },
-  {
-   "title": "Ruling issued against MPs addressing each other by name in parliamentary committee",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZUtRUlJhN3hFNUpFMnZUZ3liem9PWDVTYi1VbFVFdi1lS2s5Qm94LVFOVG1KQW52dmEzQTRZNVdrb3RKMFpZclJSdFdqalp0Q2doZHYzTUhyMVRPbGhGUkxib05yRUNOWE0tMmNuNjI2S29VSU5VUUtPbW0wTTdUcGpkUk9XUFZrb1pkV3JDZFdwTnhjNkpQVGFCSFJWZFdLbEJlQUNwMUVVMWUwVGVDZk9RWGtTNEVNZENXMg?oc=5",
-   "source": "OnlineKhabar English News",
-   "published": "2026-10-05",
-   "summary": "Ruling issued against MPs addressing each other by name in parliamentary committee    OnlineKhabar English News"
-  },
-  {
-   "title": "12 laws passed, 35 bills registered as budget session ends",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPME9XYUZyWWs0VUJiYXVrTk1hQ2R5SUFRNGU3TnJIR2FQRTdTb2tTOG96b1VHYnl4SmZ2NVRtMk00WjNDZm02UHR6Q1ZDclJHSk9MRVNhYlFfRV9xQ1JPZGIxNE80WmU0eVNpYy1QYnhKQjNnSjQ5X3R4WmlBbVpPTWs5bUhCRFdScUFPRTI0dmNyckktYW1NeU45c3c5Nk1JOFF6VUFn?oc=5",
-   "source": "The Kathmandu Post",
-   "published": "2026-10-03",
-   "summary": "12 laws passed, 35 bills registered as budget session ends    The Kathmandu Post"
-  },
-  {
-   "title": "Parliament passes 12 bills, 11 receive presidential certification during summer session",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmZFUVNhb2xCZktidTlCektRdzlpVVNadk54bHR5S1BPN0FvMzBadDd1TTFPNUQ5a1NlQ1ZiNjhxMFB3aFFRN0h0YlQxRjNwd3FhSWFPcXRQZm9YSl8zUDAySGpqMVRzZW1ISF92akJyQS1xMElrYTNBV3ozU1l5TFJqcmxMZHNpQ1lidlYzRDBnVXo5UDY0UGh3WmUweFlWSDlvQVNhMnVoSnNpT2JZWnJIengwUThrOWln?oc=5",
-   "source": "Deshsanchar",
-   "published": "2026-10-02",
-   "summary": "Parliament passes 12 bills, 11 receive presidential certification during summer session    Deshsanchar"
-  },
-  {
-   "title": "Ordinance to oust, bill to restore: Government moves to revive repealed laws",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNm1yMTBsN3pYdmFURWl1ekRvbW1EZUs1TjBQeTRaWE5zWEJiQ2Q2Wjdxa0F2YmxBUWxRSWVTaG85T3k3aU5RM0EyOXdhWnZBRkJXYmEtazlkMGxVSGtsa2t2TlFEYWZKRVZQYUc3R1BEazg4azVVckFHSmxzM1NDbUdpajhfTUVFZ2lnb05nM0hSNUFBeUlLa3RLRkVZWUM2SWRJS251YndybDBWNnhaM3pkM3VQdHc?oc=5",
-   "source": "Nepalnews.com",
-   "published": "2026-10-02",
-   "summary": "Ordinance to oust, bill to restore: Government moves to revive repealed laws    Nepalnews.com"
-  },
-  {
-   "title": "Supreme Court seeks case file in Deepak Bhatta habeas corpus petition",
-   "url": "https://kathmandupost.com/national/2026/11/30/supreme-court-seeks-case-file-in-deepak-bhatta-habeas-corpus-petition",
-   "source": "The Kathmandu Post",
-   "published": null,
-   "summary": "The court has called for the original file of an insurance-related case pending at Kathmandu District Court while hearing a petition filed by Bhatta’s father challenging his detention."
-  },
-  {
-   "title": "What happens now after Spain’s general election?",
-   "url": "https://kathmandupost.com/world/2026/11/30/what-happens-now-after-spain-s-general-election",
-   "source": "The Kathmandu Post",
-   "published": null,
-   "summary": "The PP and Vox must negotiate a governing deal before parliament votes on a prime minister, with failure to secure a majority within two months triggering fresh elections."
-  },
-  {
-   "title": "Government tightens rules on awarding construction contracts",
-   "url": "https://kathmandupost.com/money/2026/11/30/government-tightens-rules-on-awarding-construction-contracts",
-   "source": "The Kathmandu Post",
-   "published": null,
-   "summary": "A proposed ordinance would require public agencies to secure land, site access, environmental clearances and funding before inviting construction bids."
-  },
-  {
-   "title": "President to consult constitutional experts on pending ordinances",
-   "url": "https://kathmandupost.com/politics/2026/11/30/president-to-consult-constitutional-experts-on-pending-ordinances",
-   "source": "The Kathmandu Post",
-   "published": null,
-   "summary": "Paudel is particularly concerned about a proposal allowing a commission to settle most cases linked to the Gen Z protests."
-  },
-  {
-   "title": "Leadership inaction leaves 90 percent of Judicial Council complaints unresolved",
-   "url": "https://kathmandupost.com/national/2026/11/30/leadership-inaction-leaves-90-percent-of-judicial-council-complaints-unresolved",
-   "source": "The Kathmandu Post",
-   "published": null,
-   "summary": "Delayed decisions leave accused judges neither free to resume regular duties nor facing disciplinary action, affecting the overall administration of justice."
+   "title": "Nepal’s Supreme Court registers lawsuit by dismissed police chief — Kathmandu Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajlvbnVQcER2R3pWMzlwOTlFYTJhWE9rVlpFVk1CdTl6TjY5T19UMGFQU0poSVNBOVVMNVJlRGlPeF9SNzc5cDk2NnBDRi1HZnE5bUc0eEdvVE5YMS1WVm1ObzREUEo0eEkzUTRodmRwUGxZblB1VXV4SXI0OXFzRW10eXFwdmhXb0xKYWtoN3hGNDRYcndnb0RjLWhGYno3emZMTi1YSXA0bjFnUFBnNUdQRTR2SWM?oc=5",
+   "source": "UA.NEWS",
+   "published": "2026-11-07",
+   "summary": "Nepal’s Supreme Court registers lawsuit by dismissed police chief — Kathmandu Post    UA.NEWS"
   }
  ]
 }
