@@ -107,11 +107,16 @@ advocate, with a button to the firm's website. It already says "not an advertise
 solicitation". Rochak should confirm the page meets the Bar Council's professional conduct
 rules.
 
-C. **AD dates.**
-- Everything is in BS. Students and foreign readers need AD too, and limitation periods
-  make an approximate conversion unsafe.
-- Add a BS↔AD table taken from a verified calendar source, and test it at month and year
-  boundaries.
+C. **AD dates.** *Done on 14 December 2026.*
+- Every BS date on the site now shows its AD date, the Cases year filter shows the AD years each BS
+  year spans, and the chat converts dates both ways ("2080/05/10 in AD", "today in BS").
+- Two published calendar tables disagree for 2082 and 2083 BS. The courts settle it: no court sits
+  at weekends, and one table puts 2,375 of 2082's hearings on Saturdays and moves 2083's
+  Monday-to-Friday pattern onto Sunday-to-Thursday. The table used gives zero weekend hearings in
+  every year. It also matches known dates (Constitution day, the Codes' commencement) and the
+  court's daily-list page for today.
+- `check_site.py` re-tests the table on every deploy: known dates, year lengths, and the weekend
+  test over all 247,238 hearing dates.
 
 D. **Law-change markers (area 6).**
 - Nothing yet marks when a law was enacted, came into force, or first produced decided

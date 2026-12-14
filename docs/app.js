@@ -41,6 +41,70 @@
     }
     flush(); return out;
   }
+  // ---------- Bikram Sambat <-> AD ----------
+  // Month lengths for BS 2000-2090, one digit per month (days - 29), from the nepali-datetime calendar
+  // table. It was checked against every hearing date in the court data (no court sits at weekends:
+  // zero Saturday hearings in any year, where the other published table put 2,375 in 2082), against
+  // known dates (Constitution 2072/06/03 = 2015-09-20, Muluki Codes in force 2075/05/01 =
+  // 2018-08-17) and against the court site's own date. tools/check_site.py re-tests all of this.
+  const BS_FIRST = 2000, BS_LAST = 2090, BS_EPOCH = Date.UTC(1943, 3, 14);   // BS 2000/01/01
+  const BS_MONTHS = '132321110102223222101011223321101011232321110012132321110102223222101011223321101011232321110012222322011002223222101011223321101011232321110012222322011011223222101011223321101011232321110012222322011011223222101011232321101011232321110102222322101011223222101011232321110011232321110102222322101011223222101011232321110012132321110102223222101011223231101011232321110012132321110102223222101011223321101011232321110012132322011002223222101011223321101011232321110012222322011011223222101011223321101011232321110012222322011011223222101011232321101011232321110012222322101011223222101011232321110011232321110102222322101011223222101011232321110011232321110102223222101011223231101011232321110012132321110102223222101011223321101011232321110012222322010102223222101011223321101011232321110012222322011002223222101011223321101011232321110012222322011011223222101011232321101011232321110012222322101011223222101011232321110011232321110102222322101011223222101011232321110011232321110102223222101011223222101011223221110111232312110111132321110111223222101111123312110111132321110111132321110111';
+  const bsLen = (y, m) => (y < BS_FIRST || y > BS_LAST || m < 1 || m > 12) ? 0 : 29 + Number(BS_MONTHS[(y - BS_FIRST) * 12 + m - 1]);
+  const BS_YEAR_START = (() => { const a = [0]; for (let y = BS_FIRST; y <= BS_LAST; y++) { let n = 0; for (let m = 1; m <= 12; m++) n += bsLen(y, m); a.push(a[a.length - 1] + n); } return a; })();
+  function bsToAd(y, m, d) {
+    if (!(d >= 1 && d <= bsLen(y, m))) return null;
+    let n = BS_YEAR_START[y - BS_FIRST]; for (let k = 1; k < m; k++) n += bsLen(y, k);
+    return new Date(BS_EPOCH + (n + d - 1) * 864e5);
+  }
+  function adToBs(date) {
+    let n = Math.floor((Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) - BS_EPOCH) / 864e5);
+    if (n < 0 || n >= BS_YEAR_START[BS_YEAR_START.length - 1]) return null;
+    let y = BS_FIRST; while (n >= BS_YEAR_START[y - BS_FIRST + 1]) y++;
+    n -= BS_YEAR_START[y - BS_FIRST]; let m = 1; while (n >= bsLen(y, m)) { n -= bsLen(y, m); m++; }
+    return [y, m, n + 1];
+  }
+  const BS_MONTH_RE = [/^(बै|वै|बे|वे)(शा|सा)ख/, /^(ज्येष्ठ|जेष्ठ|जेठ)/, /^(आषाढ|असार|अषाढ|आसाढ|आसार|असाल)/, /^(श्रावण|श्रावन|साउन)/, /^(भाद्र|भदौ)/, /^(आश्विन|अश्विन|असोज|आसोज)/, /^(कार्त्तिक|कार्तिक|कात्तिक)/, /^(मार्ग|मं?ङ्?सि?ी?र|मंसि?ी?र)/, /^(पौष|पौस|पुु?स|पुष|षौष)/, /^माघ/, /^(फाल्गु[नण]|फागु[नण]|फागनु)/, /^चैत/];
+  const BS_MONTH_EN = ['Baisakh', 'Jestha', 'Asar', 'Shrawan', 'Bhadau', 'Asoj', 'Kartik', 'Mangsir', 'Poush', 'Magh', 'Falgun', 'Chait'];
+  // any BS date the data holds: "20830821", "2083/08/21", "2083-8-21", Nepali digits, "२०७८ भाद्र २५"
+  function parseBs(v) {
+    const t = DEV(v).trim(); let m;
+    if ((m = t.match(/^(\d{4})(\d{2})(\d{2})$/)) || (m = t.match(/^(\d{4})[\/.-](\d{1,2})[\/.-](\d{1,2})/)) || (m = t.match(/^(\d{4})\s+(\d{1,2})\s+(\d{1,2})$/))) return [+m[1], +m[2], +m[3]];
+    if ((m = t.match(/^(\d{4})\s+(\S+?)\s*(\d{1,2})\b/))) { const k = BS_MONTH_RE.findIndex(r => r.test(m[2])); if (k >= 0) return [+m[1], k + 1, +m[3]]; }
+    return null;
+  }
+  const AD_FMT = { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' };
+  const adText = dt => dt.toLocaleDateString('en-GB', AD_FMT);
+  // " (7 Dec 2026)" after a BS date, or nothing when it can't be converted
+  const adOf = v => { const p = parseBs(v); const dt = p && bsToAd(...p); return dt ? ` (${adText(dt)})` : ''; };
+  const AD_LONG = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' };
+  const bsText = ([y, m, d]) => `${d} ${BS_MONTH_EN[m - 1]} ${y} BS (${y}/${String(m).padStart(2, '0')}/${String(d).padStart(2, '0')})`;
+  // chat: "2080/05/10 in AD", "convert 2024-05-10 to BS", "today in BS"
+  function dateAnswer(t) {
+    const tl = t.toLowerCase(), dq = DEV(t);
+    const todayAsk = /\btoday\b.*\b(bs|b\.s\.|nepali|date|miti)\b|\b(bs|nepali) date\b.*\btoday\b|आजको मिति|आज कति गते|what('s| is) (the )?date today|today'?s date/.test(tl);
+    const dm = dq.match(/\b(\d{4})[\/.-](\d{1,2})[\/.-](\d{1,2})\b/);
+    if (!todayAsk && !(dm && (/\b(convert|conversion|bs|ad|b\.s|a\.d|english|nepali|date)\b|मिति|गते/i.test(tl) || dq.trim().length <= 12))) return null;
+    const note = '<p class="muted">From the Nepali calendar table this site uses for every date (2000 to 2090 BS), checked against the courts’ own hearing dates. Check an official calendar before relying on a date for a deadline.</p>';
+    if (!dm) {
+      const now = new Date(), np = new Date(now.getTime() + (5 * 60 + 45) * 6e4);   // Nepal time, UTC+5:45
+      const bs = adToBs(np); if (!bs) return null;
+      return { blocks: [`<p>Today in Nepal is <b>${esc(bsText(bs))}</b>, ${esc(np.toLocaleDateString('en-GB', AD_LONG))}.</p>`, note] };
+    }
+    const [y, m, d] = [+dm[1], +dm[2], +dm[3]];
+    const after = tl.slice(tl.indexOf(dm[0].toLowerCase()) + dm[0].length);
+    const saysBs = /^\s*(bs|b\.s\.?|वि\.?\s*सं)/.test(after) || /\b(to|in|into) (ad|english|a\.d)\b/.test(tl) || /\bbs\b.*\bto\b/.test(tl);
+    const saysAd = /^\s*(ad|a\.d\.?|ई\.?\s*सं)/.test(after) || /\b(to|in|into) (bs|b\.s|nepali)\b/.test(tl);
+    const fromBs = () => { const dt = bsToAd(y, m, d); if (dt) return `<p><b>${esc(bsText([y, m, d]))}</b> is <b>${esc(dt.toLocaleDateString('en-GB', AD_LONG))}</b>.</p>`; return y < BS_FIRST || y > BS_LAST ? `<p>${y} BS is outside the calendar table (${BS_FIRST} to ${BS_LAST} BS).</p>` : `<p>${y}/${m}/${d} BS doesn’t exist${m >= 1 && m <= 12 ? `: ${BS_MONTH_EN[m - 1]} ${y} has ${bsLen(y, m)} days` : ''}.</p>`; };
+    const fromAd = () => { const dt = new Date(Date.UTC(y, m - 1, d)); if (dt.getUTCMonth() !== m - 1 || dt.getUTCDate() !== d) return `<p>${y}-${m}-${d} AD isn’t a valid date.</p>`; const bs = adToBs(dt); return bs ? `<p><b>${esc(dt.toLocaleDateString('en-GB', AD_LONG))}</b> is <b>${esc(bsText(bs))}</b>.</p>` : `<p>That date is outside the calendar table (${BS_FIRST} to ${BS_LAST} BS).</p>`; };
+    let blocks;
+    if (saysBs && !saysAd) blocks = [fromBs()];
+    else if (saysAd && !saysBs) blocks = [fromAd()];
+    else if (y < 2000) blocks = [fromAd()];
+    else if (y > 2034) blocks = [fromBs()];
+    else blocks = ['<p>That year could be either calendar, so here are both:</p>', fromBs().replace('<p>', '<p>As BS: '), fromAd().replace('<p>', '<p>As AD: ')];
+    return { blocks: [...blocks, note] };
+  }
+  const adYears = y => `${y - 57}/${String(y - 56).slice(-2)}`;   // BS 2083 runs mid-April 2026 to mid-April 2027
   const plain = s => String(s || '').replace(/\*\*|__|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/^#+\s*/gm, '').trim();
 
   // ---------- profile & preferences ----------
@@ -225,12 +289,12 @@
     return (await NKP.shards.get(y))[String(no)] || null;
   }
   const nkpCite = r => `ने.का.प. ${r.bs_year || ''}${r.vol ? ', भाग ' + r.vol : ''}${r.issue ? ', अंक ' + r.issue : ''}, निर्णय नं. ${r.no}`;
-  const nkpRow = it => `<button class="row" data-nkp="${it[0]}"><div class="meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span>Decision ${it[0]} · ${esc(it[5] || '')} BS${it[7] ? ' · ' + esc(it[7]) : ''}</div><h3>${esc(it[2])}</h3>${it[8] ? `<p>${esc(it[8])}…</p>` : ''}</button>`;
+  const nkpRow = it => `<button class="row" data-nkp="${it[0]}"><div class="meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span>Decision ${it[0]} · ${esc(it[5] || '')} BS${esc(adOf(it[5]))}${it[7] ? ' · ' + esc(it[7]) : ''}</div><h3>${esc(it[2])}</h3>${it[8] ? `<p>${esc(it[8])}…</p>` : ''}</button>`;
   function nkpDoc(r) {
     const list = a => a && a.length ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
     return `<div class="doc"><div class="tags"><span class="chip c-${esc(r.type)}">${esc(r.type)}</span>${r.ad_year ? `<span class="chip year">${r.ad_year}</span>` : ''}<span class="chip">Supreme Court · NKP</span></div>
       <h2>Decision ${r.no}: ${esc(r.subject)}</h2>
-      <p class="cite">${esc(nkpCite(r))} · decided ${esc(r.date_bs || '')} BS${r.bench ? ' · ' + esc(r.bench) : ''}${r.case_nos && r.case_nos.length ? ' · ' + r.case_nos.map(esc).join(', ') : ''}</p>
+      <p class="cite">${esc(nkpCite(r))} · decided ${esc(r.date_bs || '')} BS${esc(adOf(r.date_bs))}${r.bench ? ' · ' + esc(r.bench) : ''}${r.case_nos && r.case_nos.length ? ' · ' + r.case_nos.map(esc).join(', ') : ''}</p>
       ${r.judges && r.judges.length ? `<p><b>Bench:</b> ${r.judges.map(esc).join(', ')}</p>` : ''}
       ${r.parties && r.parties.length ? `<div class="parties">${r.parties.map(p => `<div>${esc(p)}</div>`).join('')}</div>` : ''}
       ${r.headnotes && r.headnotes.length ? `<h3>Principle (नजिर)</h3>${r.headnotes.map((h, i) => `<blockquote>${esc(h)}${r.headnote_refs && r.headnote_refs[i] ? ` <small>(${esc(r.headnote_refs[i])})</small>` : ''}</blockquote>`).join('')}` : '<p class="cite">No headnote was published for this decision.</p>'}
@@ -289,14 +353,14 @@
     if (!BUL.shards.has(sr)) BUL.shards.set(sr, fetch(`bul/s${sr}.json`).then(r => r.json()).catch(() => ({})));
     return (await BUL.shards.get(sr))[id] || null;
   }
-  const bulRow = it => `<button class="row" data-bul="${esc(it[0])}"><div class="meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span>${esc(it[1])}${it[4] ? ' · decided ' + esc(it[4]) : ''} · Bulletin ${esc((BUL.meta && BUL.meta.labels && BUL.meta.labels[it[7]]) || '')}</div><h3>${esc(it[2])}${it[3] ? ` <span style="color:var(--faint);font-weight:400">·</span> ${esc(it[3])}` : ''}</h3>${it[8] ? `<p>${esc(it[8].slice(0, 220))}…</p>` : ''}</button>`;
+  const bulRow = it => `<button class="row" data-bul="${esc(it[0])}"><div class="meta"><span class="chip c-${esc(it[6])}">${esc(it[6])}</span>${esc(it[1])}${it[4] ? ' · decided ' + esc(it[4]) + esc(adOf(it[4])) : ''} · Bulletin ${esc((BUL.meta && BUL.meta.labels && BUL.meta.labels[it[7]]) || '')}</div><h3>${esc(it[2])}${it[3] ? ` <span style="color:var(--faint);font-weight:400">·</span> ${esc(it[3])}` : ''}</h3>${it[8] ? `<p>${esc(it[8].slice(0, 220))}…</p>` : ''}</button>`;
   function bulDoc(r) {
     const b = r.bulletin || {};
     const paras = String(r.summary || '').split(/(?<=।)\s+/).reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && last.length < 500) acc[acc.length - 1] = last + ' ' + x; else acc.push(x); return acc; }, []);
     return `<div class="doc"><div class="tags"><span class="chip c-${esc(r.type)}">${esc(r.type)}</span><span class="chip">Supreme Court Bulletin</span>${r.bench_kind ? `<span class="chip">${esc(r.bench_kind)}</span>` : ''}</div>
       <h2>${esc(r.case_type || 'Decision')}</h2>
       ${r.parties ? `<p class="lede">${esc(r.parties)}</p>` : ''}
-      <p class="cite">${esc(r.case_no)}${r.decided_bs ? ' · decided ' + esc(r.decided_bs) + ' BS' : ''} · सर्वोच्च अदालत बुलेटिन ${esc(b.year || '')} ${esc(b.month || '')}, वर्ष ${esc(b.volume || '')}, अंक ${esc(b.issue || '')} (पूर्णाङ्क ${esc(b.serial || '')})</p>
+      <p class="cite">${esc(r.case_no)}${r.decided_bs ? ' · decided ' + esc(r.decided_bs) + ' BS' + esc(adOf(r.decided_bs)) : ''} · सर्वोच्च अदालत बुलेटिन ${esc(b.year || '')} ${esc(b.month || '')}, वर्ष ${esc(b.volume || '')}, अंक ${esc(b.issue || '')} (पूर्णाङ्क ${esc(b.serial || '')})</p>
       ${r.bench ? `<p><b>Bench:</b> ${esc(r.bench)}</p>` : ''}
       <h3>Summary of the decision</h3>${paras.map(x => `<p>${esc(x)}</p>`).join('')}
       <div class="sources"><a href="${esc(r.pdf)}" target="_blank" rel="noopener">Open the bulletin issue (PDF) ↗</a> · Text extracted from the court’s PDF; check the original before citing.</div></div>`;
@@ -322,7 +386,7 @@
   // which court levels actually have data, in words ("High Courts and the Special Court")
   const hcLevels = () => { const b = (HC.meta && HC.meta.by_level) || {}; const w = [b.hc && 'High Courts', b.special && 'the Special Court', b.dc && 'District Courts'].filter(Boolean); return w.length ? w.join(w.length > 2 ? ', ' : ' and ').replace(/, (?=[^,]*$)/, ' and ') : 'High Courts'; };
   const DC_NOTE = 'The Special Court’s and District Courts’ cause lists are not available online at present (the court site returns an error for them), so their decisions are not included yet. They are added automatically once the lists return.';
-  const hcRow = (r, slug) => `<div class="row"><div class="meta">${r[5] ? `<span class="chip c-case">${esc(r[5])}</span>` : ''}${esc(r[0])} · decided ${esc(fmtBs(r[1]))} BS · ${esc(hcName(slug))} · <a href="https://supremecourt.gov.np/court/${esc(slug)}/" target="_blank" rel="noopener" title="Decision record from the court's public cause list, not the judgment">cause list ↗</a></div><h3>${esc(r[2])} <span style="color:var(--faint);font-weight:400">·</span> ${esc(r[3])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(r[4])}</h3><p>${outEn(r[5]) ? esc(outEn(r[5])) + ' · ' : ''}${esc(r[6] || '')}${r[9] ? ' · ' + esc(r[9]) : ''}</p></div>`;
+  const hcRow = (r, slug) => `<div class="row"><div class="meta">${r[5] ? `<span class="chip c-case">${esc(r[5])}</span>` : ''}${esc(r[0])} · decided ${esc(fmtBs(r[1]))} BS${esc(adOf(r[1]))} · ${esc(hcName(slug))} · <a href="https://supremecourt.gov.np/court/${esc(slug)}/" target="_blank" rel="noopener" title="Decision record from the court's public cause list, not the judgment">cause list ↗</a></div><h3>${esc(r[2])} <span style="color:var(--faint);font-weight:400">·</span> ${esc(r[3])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(r[4])}</h3><p>${outEn(r[5]) ? esc(outEn(r[5])) + ' · ' : ''}${esc(r[6] || '')}${r[9] ? ' · ' + esc(r[9]) : ''}</p></div>`;
   // match a question to High Court subjects ("लेनदेन", "चेक अनादर" ...) for outcome statistics
   async function hcStats(query, lv = 'hc') {
     await hcMeta(); const subjects = await hcSubjects(lv); if (!subjects) return null;
@@ -364,7 +428,7 @@
   }
   const scWord = it => `https://supremecourt.gov.np/lic/viewWord.php?case_id=${it[1]}&hearing_date=${it[3]}`;
   const scPdf = it => `https://supremecourt.gov.np/lic/viewpdf.php?case_id=${it[1]}&hearing_date=${it[3]}`;
-  const scRow = it => `<div class="row"><div class="meta"><span class="chip c-${scType(it[0])}">${scType(it[0])}</span>${esc(it[0])} · decided ${esc(fmtBs(it[3]))} BS · registered ${esc(fmtBs(it[2]))}</div><h3>${esc(it[4])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(it[5])}</h3><p>${it[6] ? `<a href="${scWord(it)}" target="_blank" rel="noopener">Full judgment ↗</a>` : ''}${it[6] && it[7] ? ' · ' : ''}${it[7] ? `<a href="${scPdf(it)}" target="_blank" rel="noopener">PDF ↗</a>` : ''}</p></div>`;
+  const scRow = it => `<div class="row"><div class="meta"><span class="chip c-${scType(it[0])}">${scType(it[0])}</span>${esc(it[0])} · decided ${esc(fmtBs(it[3]))} BS${esc(adOf(it[3]))} · registered ${esc(fmtBs(it[2]))}${esc(adOf(it[2]))}</div><h3>${esc(it[4])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(it[5])}</h3><p>${it[6] ? `<a href="${scWord(it)}" target="_blank" rel="noopener">Full judgment ↗</a>` : ''}${it[6] && it[7] ? ' · ' : ''}${it[7] ? `<a href="${scPdf(it)}" target="_blank" rel="noopener">PDF ↗</a>` : ''}</p></div>`;
 
   // ---------- library: acts, regulations, important decisions, bulletins ----------
   const LIB = { items: [], meta: null, ready: null };
@@ -511,6 +575,8 @@
     const oh = t.match(/^open high court cases (.+)$/i);
     if (oh) { casesSrc = 'hc'; document.querySelectorAll('#casesSource button').forEach(x => x.classList.toggle('on', x.dataset.src === 'hc')); $('casesSearch').value = oh[1]; go('cases'); return { blocks: ['<p>Opened the court decisions in Cases. Pick a court and year to browse.</p>'] }; }
     if (tl === 'open cases') { $('casesSearch').value = convo.topic || ''; go('cases'); return { blocks: ['<p>Opened the Cases tab with this topic.</p>'] }; }
+    // date conversion between BS and AD
+    const da = dateAnswer(t); if (da) return da;
     // case number
     const cn = normNo(t).match(/\b(\d{2,4})-([A-Z]{2})-(\d{3,5})\b/);
     if (cn) {
@@ -519,7 +585,7 @@
       const sc = SC.items.filter(it => it[0] === no);
       const bu = BUL.items.filter(it => it[1] === no);
       const blocks = [];
-      if (bu.length) { const r = await bulRecord(bu[0][0]); convo.topic = bu[0][2]; convo.label = `${bu[0][2]} (${no})`; convo.best = null; convo.offered = { say: 'show me the cases' }; blocks.push(`<p>The Supreme Court Bulletin summarised <b>${esc(no)}</b>${bu[0][4] ? ', decided ' + esc(bu[0][4]) + ' BS' : ''}:</p>`, r ? `<blockquote>${esc(r.summary.slice(0, 700))}${r.summary.length > 700 ? '…' : ''}</blockquote>` : '', `<div class="rows">${bu.map(bulRow).join('')}</div>`); }
+      if (bu.length) { const r = await bulRecord(bu[0][0]); convo.topic = bu[0][2]; convo.label = `${bu[0][2]} (${no})`; convo.best = null; convo.offered = { say: 'show me the cases' }; blocks.push(`<p>The Supreme Court Bulletin summarised <b>${esc(no)}</b>${bu[0][4] ? ', decided ' + esc(bu[0][4]) + ' BS' + esc(adOf(bu[0][4])) : ''}:</p>`, r ? `<blockquote>${esc(r.summary.slice(0, 700))}${r.summary.length > 700 ? '…' : ''}</blockquote>` : '', `<div class="rows">${bu.map(bulRow).join('')}</div>`); }
       if (sc.length) blocks.push(`<p>Found <b>${esc(no)}</b> in the Supreme Court’s judgment register.</p>`, `<div class="rows">${sc.map(scRow).join('')}</div>`);
       const nkHits = nkpSearch(no, 3).filter(h => h.s > 8);
       if (nkHits.length) blocks.push('<p>It may also be reported in Nepal Kanoon Patrika:</p>', `<div class="rows">${nkHits.map(h => nkpRow(h.it)).join('')}</div>`);
@@ -534,7 +600,7 @@
     if (dn) {
       await nkpLoad(); const it = NKP.byNo.get(Number(dn[1]));
       if (it) { const r = await nkpRecord(it[0]); convo.topic = it[2];
-        return { blocks: [`<p>Decision ${it[0]} is <b>${esc(it[2])}</b>, decided ${esc(it[5] || '')} BS.</p>`, r && r.headnotes && r.headnotes.length ? `<blockquote>${esc(r.headnotes[0])}</blockquote>` : '', `<div class="rows">${nkpRow(it)}</div>`], followups: [{ label: 'Similar decisions', say: 'show me the cases' }] }; }
+        return { blocks: [`<p>Decision ${it[0]} is <b>${esc(it[2])}</b>, decided ${esc(it[5] || '')} BS${esc(adOf(it[5]))}.</p>`, r && r.headnotes && r.headnotes.length ? `<blockquote>${esc(r.headnotes[0])}</blockquote>` : '', `<div class="rows">${nkpRow(it)}</div>`], followups: [{ label: 'Similar decisions', say: 'show me the cases' }] }; }
       return { blocks: [`<p>I don’t have decision ${esc(dn[1])} in the Nepal Kanoon Patrika archive.</p>`] };
     }
     // party search
@@ -720,7 +786,7 @@
     if (casesSrc === 'sc' && SC.meta) years = [...(SC.meta.years || [])].reverse();
     if (casesSrc === 'bul' && BUL.meta) years = [...BUL.meta.years].reverse();
     if (casesSrc === 'hc' && HC.meta) years = hcYears($('casesCourt').value);
-    sel.innerHTML = '<option value="">All years</option>' + years.map(y => `<option value="${y}">${y} BS</option>`).join('');
+    sel.innerHTML = '<option value="">All years</option>' + years.map(y => `<option value="${y}">${y} BS (${adYears(+y)})</option>`).join('');
     if (years.map(String).includes(cur)) sel.value = cur;
   }
   async function renderCases(reset = true) {
