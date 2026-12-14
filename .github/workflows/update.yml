@@ -69,6 +69,8 @@ jobs:
           python3 -I tools/build_library.py
           python3 -I tools/build_bulletins.py
           # docs/courts is rebuilt by harvest-courts.yml, which owns data/courts.
+      - name: Check the site before publishing
+        run: python3 -I tools/check_site.py
       - name: Commit if changed
         run: |
           git config user.name "nepal-law-bot"

@@ -6,6 +6,10 @@ name: Harvest court decisions
 # Resumable: each court keeps data/courts/<court>/done.txt, so every run continues where the last
 # stopped and, once the backlog is done, only picks up new hearing days.
 #
+# The District Courts' cause lists currently fail on the court site (HTTP 500 for every date), so
+# their jobs give up after 12 failed days in a row and finish in minutes; they retry every run and
+# fill in by themselves once the lists come back.
+#
 # A full pass over every court can take more than a day, longer than the 6-hour schedule. A run
 # that starts while an earlier one is still going exits at once (and succeeds) instead of
 # waiting in the queue, where GitHub would cancel it when the next one arrived.
@@ -107,6 +111,7 @@ jobs:
           for i in 1 2 3 4 5 6; do
             git fetch -q --depth 1 origin main && git reset -q --hard origin/main
             python3 -I tools/build_courts.py
+            python3 -I tools/check_site.py --courts   # never publish counts or names that fail the checks
             git add -A docs/courts
             git diff --cached --quiet && exit 0
             git commit -q -m "Rebuild High Court decisions index ($(date -u +%Y-%m-%d))"

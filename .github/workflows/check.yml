@@ -1,0 +1,31 @@
+name: Check site
+
+# Runs before anything a person pushes reaches the live site: every data file parses, the counts on
+# the home page match the files behind them, court subjects are clean, withheld names stay withheld,
+# and app.js and the Python tools are valid. The harvest and weekly workflows run the same checks
+# before they commit.
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", "tools/**", ".github/workflows/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            tools
+            docs
+      - name: JavaScript parses
+        run: node --check docs/app.js
+      - name: Data, counts and privacy checks
+        run: python3 -I tools/check_site.py

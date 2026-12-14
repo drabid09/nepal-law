@@ -14,7 +14,7 @@ cleanly and pick up next run.
 
     python3 -I tools/harvest_causelists.py --courts patanhc --from 2082/01 --to 2083/08 --max-minutes 300
 """
-import argparse, gzip, html, json, pathlib, re, time, urllib.parse, urllib.request
+import argparse, gzip, html, json, pathlib, re, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "courts"
@@ -24,8 +24,15 @@ DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 HIGH = "baglunghc biratnagarhc birganjhc butwalhc dhankutahc dipayalhc hetaudahc illamhc janakpurhc jumlahc mahendranagarhc nepalgunjhc okhaldhungahc patanhc pokharahc rajbirajhc surkhethc tulsipurhc".split()
 DISTRICT = "achhamdc argakhanchidc baglungdc baitadidc bajhangdc bajuradc bankedc baradc bardiyadc bhaktapurdc bhojpurdc chitwandc dadeldhuradc dailekhdc dangdc darchuladc dhadhingdc dhankutadc dhanusadc dolakhadc dolpadc dotidc gorkhadc gulmidc humladc ilamdc jajarkotdc jhapadc jumladc kailalidc kalikotdc kanchanpurdc kapilbastudc kaskidc kathmandudc kavrepalanchowkdc khotangdc lalitpurdc lamjungdc mahottaridc makwanpurdc manangdc morangdc mugudc mustangdc myagdidc nawalparasidc nawalpurdc nuwakotdc okhaldhungadc palpadc panchthardc parbatdc parsadc pyuthandc ramechapdc rasuwadc rautahatdc rolpadc rukumdc rukumkotdc rupandehidc salyandc sankhuwasabhadc saptaridc sarlahidc sindhulidc sindhupalchowkdc sirahadc solukhumbudc sunsaridc surkhetdc syangjyadc tanahundc taplejungdc therathumdc udayapurdc".split()
 PAUSE = 0.8
+GIVE_UP = 12   # consecutive hearing days that fail: the court's list is down, stop and try next run
+
+class ServerError(Exception):
+    """The court site answered with its own error page (HTTP 500): the list is not available."""
 
 def get(url, data=None, tries=4):
+    """Fetch a page. Returns None after repeated network trouble (timeouts, 502/503/504), and raises
+    ServerError at once when the site answers HTTP 500, which it does for every District Court
+    cause list: retrying that only burns hours."""
     body = urllib.parse.urlencode(data).encode() if data else None
     for i in range(tries):
         try:
@@ -33,6 +40,9 @@ def get(url, data=None, tries=4):
                 out = r.read().decode("utf-8", "replace")
             time.sleep(PAUSE)
             return out
+        except urllib.error.HTTPError as e:
+            if e.code == 500 and i >= 1: raise ServerError(url)
+            time.sleep(5 * (i + 1))
         except Exception:
             time.sleep(5 * (i + 1))
     return None
@@ -135,18 +145,25 @@ def run(court, frm, to, deadline, newest_first):
     t_ord = ordinal(today)
     ds = [d for d in dates(frm, to) if d not in done and ordinal(d) <= t_ord]
     if newest_first: ds.reverse()
-    n_rows = 0
+    n_rows, failed = 0, 0
     for d in ds:
         if time.time() > deadline: return n_rows, False
-        bl = benches(court, d)
-        if bl is None: continue            # network trouble: leave undone, retry next run
-        rows, ok = [], True
-        for b in bl:
-            if b["decided"] <= 0: continue
-            r = decided_rows(court, b)
-            if r is None: ok = False; break
-            rows.extend(r)
-        if not ok: continue
+        if failed >= GIVE_UP:
+            print(f"{court}: cause list unavailable ({failed} days in a row failed); will retry next run", flush=True)
+            break
+        try:
+            bl = benches(court, d)
+            if bl is None: failed += 1; continue            # network trouble: leave undone, retry next run
+            rows, ok = [], True
+            for b in bl:
+                if b["decided"] <= 0: continue
+                r = decided_rows(court, b)
+                if r is None: ok = False; break
+                rows.extend(r)
+        except ServerError:
+            failed += 1; continue
+        if not ok: failed += 1; continue
+        failed = 0
         if rows:
             if ordinal(d) >= t_ord - 10:   # avoid duplicates when a recent day is revisited
                 rows = [r for r in rows if (r["case_no"], r["hearing_date"]) not in recent_seen(folder, d)]

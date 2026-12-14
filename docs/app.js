@@ -311,7 +311,7 @@
   const HC = { meta: null, metaReady: null, shards: new Map(), idx: null, idxReady: null, subj: null, subjReady: null };
   const OUTCOME_EN = { 'शुरु सदर': 'lower court upheld', 'शुरू सदर': 'lower court upheld', 'सदर': 'upheld', 'केही उल्टी': 'partly reversed', 'केही उल्टि': 'partly reversed', 'उल्टी': 'reversed', 'शुरु उल्टी': 'lower court reversed', 'रिट खारेज': 'writ dismissed', 'रिट जारी': 'writ issued', 'आंशिक रिट जारी': 'writ partly issued', 'दाबी नपुग्ने': 'claim fails', 'दाबी पुग्ने': 'claim succeeds', 'पुनरावेदन फिर्ता': 'appeal withdrawn', 'पुनरावेदन जिकिर नपुग्ने': 'appeal fails', 'पुनः इन्साफको लागि पठाउने': 'sent back for retrial', 'खारेज': 'dismissed', 'तामेली': 'shelved', 'मिलापत्र': 'settled', 'निवेदन खारेज': 'petition dismissed' };
   const outEn = o => OUTCOME_EN[o] || OUTCOME_EN[String(o).replace(/‍|‌/g, '')] || '';
-  function hcMeta() { if (!HC.metaReady) HC.metaReady = fetch('courts/meta.json').then(r => r.ok ? r.json() : null).then(m => { HC.meta = m; updateCounts(); if (activeView() === 'home') renderHome(); }).catch(() => {}); return HC.metaReady; }
+  function hcMeta() { if (!HC.metaReady) HC.metaReady = fetch('courts/meta.json').then(r => r.ok ? r.json() : null).then(m => { HC.meta = m; updateCounts(); const b = document.querySelector('#casesSource [data-src="hc"]'); if (b && m) b.textContent = m.by_level && m.by_level.dc ? 'High & District Courts' : 'High Courts'; if (activeView() === 'home') renderHome(); }).catch(() => {}); return HC.metaReady; }
   function hcMonth(slug, ym) { const k = `${slug}/${ym}`; if (!HC.shards.has(k)) HC.shards.set(k, fetch(`courts/m/${k}.json`).then(r => r.ok ? r.json() : { j: [], r: [] }).then(d => d.r.map(x => { const y = x.slice(); y[6] = d.j[x[6]] || ''; return y; })).catch(() => [])); return HC.shards.get(k); }
   async function hcShard(slug, y) { await hcMeta(); const c = HC.meta && HC.meta.courts[slug]; if (!c) return []; const ms = Object.keys(c.months).filter(m => m.startsWith(String(y))).sort().reverse(); return (await Promise.all(ms.map(m => hcMonth(slug, m)))).flat(); }
   const hcYears = slug => { const c = HC.meta && HC.meta.courts[slug]; return c ? [...new Set(Object.keys(c.months).map(m => m.slice(0, 4)))].sort().reverse() : []; };
@@ -319,7 +319,10 @@
   const HC_SUBJ = new Map();
   function hcSubjects(lv) { if (!HC_SUBJ.has(lv)) HC_SUBJ.set(lv, fetch(`courts/subjects-${lv}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))); return HC_SUBJ.get(lv); }
   const hcName = slug => (HC.meta && HC.meta.courts[slug]) ? HC.meta.courts[slug].en : slug;
-  const hcRow = (r, slug) => `<div class="row"><div class="meta">${r[5] ? `<span class="chip c-case">${esc(r[5])}</span>` : ''}${esc(r[0])} · decided ${esc(fmtBs(r[1]))} BS · ${esc(hcName(slug))}</div><h3>${esc(r[2])} <span style="color:var(--faint);font-weight:400">·</span> ${esc(r[3])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(r[4])}</h3><p>${outEn(r[5]) ? esc(outEn(r[5])) + ' · ' : ''}${esc(r[6] || '')}${r[9] ? ' · ' + esc(r[9]) : ''}</p></div>`;
+  // which court levels actually have data, in words ("High Courts and the Special Court")
+  const hcLevels = () => { const b = (HC.meta && HC.meta.by_level) || {}; const w = [b.hc && 'High Courts', b.special && 'the Special Court', b.dc && 'District Courts'].filter(Boolean); return w.length ? w.join(w.length > 2 ? ', ' : ' and ').replace(/, (?=[^,]*$)/, ' and ') : 'High Courts'; };
+  const DC_NOTE = 'The Special Court’s and District Courts’ cause lists are not available online at present (the court site returns an error for them), so their decisions are not included yet. They are added automatically once the lists return.';
+  const hcRow = (r, slug) => `<div class="row"><div class="meta">${r[5] ? `<span class="chip c-case">${esc(r[5])}</span>` : ''}${esc(r[0])} · decided ${esc(fmtBs(r[1]))} BS · ${esc(hcName(slug))} · <a href="https://supremecourt.gov.np/court/${esc(slug)}/" target="_blank" rel="noopener" title="Decision record from the court's public cause list, not the judgment">cause list ↗</a></div><h3>${esc(r[2])} <span style="color:var(--faint);font-weight:400">·</span> ${esc(r[3])} <span style="color:var(--faint);font-weight:400">v.</span> ${esc(r[4])}</h3><p>${outEn(r[5]) ? esc(outEn(r[5])) + ' · ' : ''}${esc(r[6] || '')}${r[9] ? ' · ' + esc(r[9]) : ''}</p></div>`;
   // match a question to High Court subjects ("लेनदेन", "चेक अनादर" ...) for outcome statistics
   async function hcStats(query, lv = 'hc') {
     await hcMeta(); const subjects = await hcSubjects(lv); if (!subjects) return null;
@@ -327,10 +330,11 @@
     let best = null;
     for (const [s, v] of Object.entries(subjects)) {
       const toks = ntok(s); let hit = 0; for (const t of terms) if (toks.includes(t) || s.includes(t)) hit++;
-      if (!hit) continue; const score = hit / Math.max(1, toks.length) + Math.log10(v.n) / 10;
+      if (!hit || v.n < 20) continue;   // tiny subjects are usually misspellings; never let them win
+      const score = hit / Math.max(1, toks.length) + Math.log10(v.n) / 4;
       if (!best || score > best.score) best = { s, v, score };
     }
-    return best && best.v.n >= 5 ? best : null;
+    return best && (best.v.o ?? best.v.n) >= 5 ? best : null;
   }
 
   // ---------- Supreme Court upload register (every judgment uploaded since 2078 BS) ----------
@@ -394,7 +398,7 @@
   // ---------- views ----------
   const activeView = () => (document.querySelector('.tab.active') || {}).dataset?.view || 'home';
   function go(v) {
-    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === v));
+    document.querySelectorAll('.tab').forEach(t => { t.classList.toggle('active', t.dataset.view === v); t.setAttribute('aria-selected', t.dataset.view === v ? 'true' : 'false'); });
     document.querySelectorAll('.view').forEach(s => s.classList.toggle('active', s.id === 'view-' + v));
     const r = { home: renderHome, explore: renderExplore, timeline: renderTimeline, latest: renderLatest, cases: () => renderCases(true), customize: fillCustomize }[v];
     if (r) r();
@@ -405,8 +409,9 @@
   document.querySelector('[data-goto="home"]').addEventListener('click', e => { e.preventDefault(); go('home'); });
 
   // detail sheet
-  function showDetail(html) { $('detailBody').innerHTML = html; $('detail').classList.remove('hidden'); }
-  const hideDetail = () => $('detail').classList.add('hidden');
+  let detailReturn = null;
+  function showDetail(html) { const open = !$('detail').classList.contains('hidden'); if (!open) detailReturn = document.activeElement; $('detailBody').innerHTML = html; $('detail').classList.remove('hidden'); $('detailClose').focus(); }
+  const hideDetail = () => { if ($('detail').classList.contains('hidden')) return; $('detail').classList.add('hidden'); if (detailReturn && detailReturn.focus) detailReturn.focus(); detailReturn = null; };
   $('detailClose').addEventListener('click', hideDetail);
   $('detail').addEventListener('click', e => { if (e.target === $('detail')) hideDetail(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') hideDetail(); });
@@ -489,7 +494,7 @@
       return { blocks: ['<p>Happy to help. Anything else on this, or something new?</p>'] };
     if (/(who are you|what can you do|what do you know|how do you work|^help$)/.test(tl)) {
       const x = totals();
-      return { blocks: [`<p>I’m your research desk for Nepal law. I answer from a knowledge base of <b>${x.all.toLocaleString()}</b> items: ${x.notes.toLocaleString()} written notes on laws, procedures and practice, ${x.nkp.toLocaleString()} published Supreme Court decisions from Nepal Kanoon Patrika, ${x.sc.toLocaleString()} Supreme Court judgments uploaded since 2078 BS, ${x.bul.toLocaleString()} decision summaries from the Supreme Court Bulletin, ${x.hc.toLocaleString()} High Court and District Court decisions with their outcomes, ${x.lib.toLocaleString()} laws and official court publications, and the week’s legal headlines.</p>`, `<p>Ask in plain English or Nepali. You can follow up with “tell me more” or “show me the cases”, or type a case number like <code>079-CI-0473</code>.</p>`] };
+      return { blocks: [`<p>I’m your research desk for Nepal law. I answer from a knowledge base of <b>${x.all.toLocaleString()}</b> items: ${x.notes.toLocaleString()} written notes on laws, procedures and practice, ${x.nkp.toLocaleString()} published Supreme Court decisions from Nepal Kanoon Patrika, ${x.sc.toLocaleString()} Supreme Court judgments uploaded since 2078 BS, ${x.bul.toLocaleString()} decision summaries from the Supreme Court Bulletin, ${x.hc.toLocaleString()} decisions of the ${hcLevels()} with their outcomes, ${x.lib.toLocaleString()} laws and official court publications, and the week’s legal headlines.</p>`, `<p>Ask in plain English or Nepali. You can follow up with “tell me more” or “show me the cases”, or type a case number like <code>079-CI-0473</code>.</p>`] };
     }
     // follow-ups that act on the last topic
     if (convo.offered && /^(yes|yeah|yep|sure|ok|okay|please|go ahead|हो|हुन्छ)\b/.test(tl) && t.length < 30) return respond(convo.offered.say, convo.offered.rq);
@@ -605,9 +610,15 @@
       followups.push({ label: 'More cases', say: 'show me the cases' });
     }
     const [sth, std] = await Promise.all([hcStats(query, 'hc'), hcStats(query, 'dc')]);
-    const statLine = (st, who) => { const tot = st.v.out.reduce((a, [, n]) => a + n, 0) || st.v.n; const outs = st.v.out.slice(0, 3).map(([o, n]) => `${esc(o)}${outEn(o) ? ' (' + esc(outEn(o)) + ')' : ''} ${Math.round(100 * n / tot)}%`).join(', '); return `<p><b>${who}:</b> ${st.v.n.toLocaleString()} cases recorded as <b>${esc(st.s)}</b> decided since 2078 BS. Most common outcomes: ${outs}. Busiest: ${esc(hcName(st.v.courts[0][0]))}.</p>`; };
+    const statLine = (st, who) => {
+      const v = st.v, base = v.o ?? v.out.reduce((a, [, n]) => a + n, 0), ym = m => m ? m.replace('-', '/') : '';
+      const outs = v.out.slice(0, 3).map(([o, n]) => `${esc(o)}${outEn(o) ? ' (' + esc(outEn(o)) + ')' : ''} ${Math.round(100 * n / base)}%`).join(', ');
+      const span = v.first ? ` between ${esc(ym(v.first))} and ${esc(ym(v.last))} BS` : ' since 2078 BS';
+      const small = base < 30 ? ' <i>Few cases, so treat these shares as rough.</i>' : '';
+      return `<p><b>${who}:</b> ${v.n.toLocaleString()} <b>${esc(st.s)}</b> cases decided${span}. Of the ${base.toLocaleString()} with a recorded outcome: ${outs}.${small} Busiest: ${esc(hcName(v.courts[0][0]))}.</p>`;
+    };
     if (sth || std) {
-      blocks.push(`<div class="section"><p class="section-title">How the courts decide this</p>${sth ? statLine(sth, 'High Courts') : ''}${std ? statLine(std, 'District Courts') : ''}</div>`);
+      blocks.push(`<div class="section"><p class="section-title">How the courts decide this</p>${sth ? statLine(sth, 'High Courts') : ''}${std ? statLine(std, 'District Courts') : ''}<p class="muted">Counted from the courts’ daily cause lists. An outcome share describes past decisions, not the chance of winning a particular case.</p></div>`);
       followups.push({ label: 'Browse these decisions', say: 'open high court cases ' + (sth || std).s });
     }
     if (best) {
@@ -680,7 +691,7 @@
             <div><b>${x.sc ? x.sc.toLocaleString() : '…'}</b><span>Supreme Court judgments since 2078 BS</span></div>
             <div><b>${x.nkp ? x.nkp.toLocaleString() : '…'}</b><span>published decisions (NKP)</span></div>
             <div><b>${x.bul ? x.bul.toLocaleString() : '…'}</b><span>Bulletin decision summaries</span></div>
-            <div><b>${x.hc ? x.hc.toLocaleString() : '…'}</b><span>High &amp; District Court decisions</span></div>
+            <div><b>${x.hc ? x.hc.toLocaleString() : '…'}</b><span>decisions of the ${esc(hcLevels())}</span></div>
             <div><b>${x.notes ? x.notes.toLocaleString() : '…'}</b><span>written notes</span></div>
             <div><b>${x.lib ? x.lib.toLocaleString() : '…'}</b><span>laws &amp; official publications</span></div>
             <div><b>${x.news ? x.news.toLocaleString() : '…'}</b><span>legal headlines</span></div>
@@ -723,12 +734,12 @@
       $('casesCourt').classList.remove('hidden'); $('casesType').classList.add('hidden');
       await hcMeta();
       const courts = HC.meta ? Object.entries(HC.meta.courts).sort((a, b) => b[1].count - a[1].count) : [];
-      if (!courts.length) { $('casesList').innerHTML = '<p class="count">High Court decisions are still being collected. Check back soon.</p>'; return; }
+      if (!courts.length) { $('casesList').innerHTML = '<p class="count">Court decisions are still being collected. Check back soon.</p>'; return; }
       const sel = $('casesCourt');
       if (!sel.options.length) { const grp = (lv, label) => { const cs = courts.filter(([, c]) => c.level === lv); return cs.length ? `<optgroup label="${label}">${cs.map(([slug, c]) => `<option value="${slug}">${esc(c.en)} (${c.count.toLocaleString()})</option>`).join('')}</optgroup>` : ''; }; sel.innerHTML = grp('hc', 'High Courts') + grp('special', 'Special Court') + grp('dc', 'District Courts'); fillYears(); }
       const slug = sel.value, c = HC.meta.courts[slug];
       const yy = y || hcYears(slug)[0];
-      $('casesSub').textContent = `${HC.meta.count.toLocaleString()} decided cases from ${courts.length} courts’ public cause lists (High Courts, Special Court and District Courts), 2078 BS onward. Showing ${c.en}, ${yy} BS. Search by subject, party or case number in Nepali.`;
+      $('casesSub').textContent = `${HC.meta.count.toLocaleString()} decided cases from the public cause lists of ${courts.length} courts (${hcLevels()}), 2078 BS onward. These are decision records, not judgments. Showing ${c.en}, ${yy} BS${c.harvested ? ', collected up to ' + c.harvested + ' BS' : ''}. Search by subject, party or case number in Nepali. In sexual-offence, child, trafficking, domestic-violence and family cases, names of private individuals are withheld.${HC.meta.by_level && HC.meta.by_level.dc ? '' : ' ' + DC_NOTE}`;
       if (reset) {
         $('casesList').innerHTML = '<p class="count">Loading…</p>';
         const rows = await hcShard(slug, yy), nq = normNo(q), words = q.split(/\s+/).filter(w => w.length > 1);
@@ -837,6 +848,8 @@
     updateCounts();
     const start = (location.hash || '').slice(1);
     go(['chat', 'cases', 'explore', 'timeline', 'latest', 'about', 'customize'].includes(start) ? start : activeView());
-    setTimeout(nkpLoad, 300); setTimeout(scMeta, 600); setTimeout(bulMeta, 700); setTimeout(hcMeta, 800); setTimeout(libLoad, 900); setTimeout(bulLoad, 1500);
+    setTimeout(nkpLoad, 300); setTimeout(scMeta, 600); setTimeout(bulMeta, 700); setTimeout(hcMeta, 800); setTimeout(libLoad, 900);
+    // the Bulletin index is 16 MB: preload it only on a fast connection without data saver; otherwise it loads when first needed
+    const cn = navigator.connection; if (!cn || (!cn.saveData && (!cn.effectiveType || cn.effectiveType === '4g'))) setTimeout(bulLoad, 1500);
   }).catch(err => { $('home').innerHTML = `<p>Could not load the knowledge base (${esc(err.message)}). If you opened this file from disk, serve the folder over HTTP instead.</p>`; });
 })();
