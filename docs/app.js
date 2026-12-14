@@ -578,7 +578,8 @@
     }
     const hits = search(query, 6, { wantsCases: /\b(case|cases|decision|ruling|court|held|precedent|judgment)\b/i.test(t), howTo: /^(how|steps?|process|procedure|register|open|start|set up|get|apply|file)\b|\bhow (do|can|to)\b/.test(tl) });
     await nkpLoad(); const nk = nkpSearch(query, 4).filter(h => h.s >= 2.5);
-    await bulLoad(); const bu = bulSearch(query, 3).filter(h => h.s >= 4);
+    await Promise.race([bulLoad(), sleep(3000)]);   // don't hold the first answer for the 16 MB Bulletin index on a slow line
+    const bu = bulSearch(query, 3).filter(h => h.s >= 4);
     const best = hits[0] && hits[0].s >= 1.5 ? hits[0] : null;
     if (!best && !nk.length && !bu.length) {
       return { blocks: [`<p>I don’t have a good answer to that yet${name ? ', ' + esc(name) : ''}. Could you put it another way? Naming the law, the authority or the transaction usually helps, for example “restaurant liquor licence”, “trademark renewal” or “cheque bounce remedy”.</p>`] };

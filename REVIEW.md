@@ -90,7 +90,8 @@ Secondary text (`--faint`, #86868b) was 3.3:1 on the page background; AA needs 4
 
 ### 9. 16 MB download on every visit (slow networks)
 The site preloaded the Bulletin index on every visit. It now preloads it only on a fast
-connection with data saver off. Otherwise it loads when someone first needs it.
+connection with data saver off. Otherwise it loads when someone first needs it. The first chat answer also no longer waits more than
+three seconds for it: on a slow line it had taken 56 seconds to appear.
 
 ## Open: needs a decision or more work
 
